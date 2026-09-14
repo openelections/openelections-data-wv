@@ -1,0 +1,513 @@
+county,precinct,office,district,candidate,party,votes
+Jefferson,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,1
+Jefferson,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Jefferson,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,202
+Jefferson,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,1
+Jefferson,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,195
+Jefferson,Precinct 2,U.S. House,2,ALEX X. MOONEY,REP,173
+Jefferson,Precinct 2,U.S. House,2,DAVY JONES,LIB,13
+Jefferson,Precinct 2,U.S. House,2,ED RABEL,IND,9
+Jefferson,Precinct 2,U.S. House,2,NICK CASEY,DEM,201
+Jefferson,Precinct 2,State Senate,16,JOHN UNGER,DEM,250
+Jefferson,Precinct 2,State Senate,16,LARRY V. FAIRCLOTH,REP,144
+Jefferson,Precinct 2,State House,65,JILL UPSON,REP,156
+Jefferson,Precinct 2,State House,65,TIFFANY LAWRENCE,DEM,184
+Jefferson,Precinct 2,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,287
+Jefferson,Precinct 2,County Commission/County Council,19,ERIC BELL,REP,168
+Jefferson,Precinct 2,County Commission/County Council,19,RONDA LEHMAN,DEM,219
+Jefferson,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,5
+Jefferson,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Jefferson,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,261
+Jefferson,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,2
+Jefferson,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,259
+Jefferson,Precinct 3,U.S. House,2,ALEX X. MOONEY,REP,213
+Jefferson,Precinct 3,U.S. House,2,DAVY JONES,LIB,22
+Jefferson,Precinct 3,U.S. House,2,ED RABEL,IND,7
+Jefferson,Precinct 3,U.S. House,2,NICK CASEY,DEM,286
+Jefferson,Precinct 3,State Senate,16,JOHN UNGER,DEM,357
+Jefferson,Precinct 3,State Senate,16,LARRY V. FAIRCLOTH,REP,172
+Jefferson,Precinct 3,State House,65,JILL UPSON,REP,244
+Jefferson,Precinct 3,State House,65,TIFFANY LAWRENCE,DEM,282
+Jefferson,Precinct 3,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,354
+Jefferson,Precinct 3,County Commission/County Council,19,ERIC BELL,REP,210
+Jefferson,Precinct 3,County Commission/County Council,19,RONDA LEHMAN,DEM,297
+Jefferson,Precinct 4A,U.S. Senate,,BOB HENRY BABER,MTN,3
+Jefferson,Precinct 4A,U.S. Senate,,JOHN S. BUCKLEY,LIB,13
+Jefferson,Precinct 4A,U.S. Senate,,NATALIE TENNANT,DEM,107
+Jefferson,Precinct 4A,U.S. Senate,,PHIL HUDOK,CST,0
+Jefferson,Precinct 4A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,239
+Jefferson,Precinct 4A,U.S. House,2,ALEX X. MOONEY,REP,214
+Jefferson,Precinct 4A,U.S. House,2,DAVY JONES,LIB,21
+Jefferson,Precinct 4A,U.S. House,2,ED RABEL,IND,2
+Jefferson,Precinct 4A,U.S. House,2,NICK CASEY,DEM,123
+Jefferson,Precinct 4A,State Senate,16,JOHN UNGER,DEM,147
+Jefferson,Precinct 4A,State Senate,16,LARRY V. FAIRCLOTH,REP,214
+Jefferson,Precinct 4A,State House,65,JILL UPSON,REP,230
+Jefferson,Precinct 4A,State House,65,TIFFANY LAWRENCE,DEM,133
+Jefferson,Precinct 4A,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,192
+Jefferson,Precinct 4A,County Commission/County Council,19,ERIC BELL,REP,238
+Jefferson,Precinct 4A,County Commission/County Council,19,RONDA LEHMAN,DEM,119
+Jefferson,Precinct 4B,U.S. Senate,,BOB HENRY BABER,MTN,1
+Jefferson,Precinct 4B,U.S. Senate,,JOHN S. BUCKLEY,LIB,12
+Jefferson,Precinct 4B,U.S. Senate,,NATALIE TENNANT,DEM,113
+Jefferson,Precinct 4B,U.S. Senate,,PHIL HUDOK,CST,2
+Jefferson,Precinct 4B,U.S. Senate,,SHELLEY MOORE CAPITO,REP,241
+Jefferson,Precinct 4B,U.S. House,2,ALEX X. MOONEY,REP,204
+Jefferson,Precinct 4B,U.S. House,2,DAVY JONES,LIB,23
+Jefferson,Precinct 4B,U.S. House,2,ED RABEL,IND,3
+Jefferson,Precinct 4B,U.S. House,2,NICK CASEY,DEM,134
+Jefferson,Precinct 4B,State Senate,16,JOHN UNGER,DEM,177
+Jefferson,Precinct 4B,State Senate,16,LARRY V. FAIRCLOTH,REP,190
+Jefferson,Precinct 4B,State House,65,JILL UPSON,REP,204
+Jefferson,Precinct 4B,State House,65,TIFFANY LAWRENCE,DEM,163
+Jefferson,Precinct 4B,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,225
+Jefferson,Precinct 4B,County Commission/County Council,19,ERIC BELL,REP,214
+Jefferson,Precinct 4B,County Commission/County Council,19,RONDA LEHMAN,DEM,140
+Jefferson,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,1
+Jefferson,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Jefferson,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,45
+Jefferson,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,0
+Jefferson,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,44
+Jefferson,Precinct 6,U.S. House,2,ALEX X. MOONEY,REP,37
+Jefferson,Precinct 6,U.S. House,2,DAVY JONES,LIB,7
+Jefferson,Precinct 6,U.S. House,2,ED RABEL,IND,1
+Jefferson,Precinct 6,U.S. House,2,NICK CASEY,DEM,48
+Jefferson,Precinct 6,State Senate,16,JOHN UNGER,DEM,59
+Jefferson,Precinct 6,State Senate,16,LARRY V. FAIRCLOTH,REP,35
+Jefferson,Precinct 6,State House,65,JILL UPSON,REP,48
+Jefferson,Precinct 6,State House,65,TIFFANY LAWRENCE,DEM,50
+Jefferson,Precinct 6,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,71
+Jefferson,Precinct 6,County Commission/County Council,19,ERIC BELL,REP,38
+Jefferson,Precinct 6,County Commission/County Council,19,RONDA LEHMAN,DEM,52
+Jefferson,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,7
+Jefferson,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,10
+Jefferson,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,178
+Jefferson,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,0
+Jefferson,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,219
+Jefferson,Precinct 7,U.S. House,2,ALEX X. MOONEY,REP,195
+Jefferson,Precinct 7,U.S. House,2,DAVY JONES,LIB,24
+Jefferson,Precinct 7,U.S. House,2,ED RABEL,IND,3
+Jefferson,Precinct 7,U.S. House,2,NICK CASEY,DEM,191
+Jefferson,Precinct 7,State Senate,16,JOHN UNGER,DEM,249
+Jefferson,Precinct 7,State Senate,16,LARRY V. FAIRCLOTH,REP,161
+Jefferson,Precinct 7,State House,65,JILL UPSON,REP,210
+Jefferson,Precinct 7,State House,65,TIFFANY LAWRENCE,DEM,206
+Jefferson,Precinct 7,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,294
+Jefferson,Precinct 7,County Commission/County Council,19,ERIC BELL,REP,186
+Jefferson,Precinct 7,County Commission/County Council,19,RONDA LEHMAN,DEM,213
+Jefferson,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,3
+Jefferson,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,11
+Jefferson,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,110
+Jefferson,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,0
+Jefferson,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,195
+Jefferson,Precinct 12,U.S. House,2,ALEX X. MOONEY,REP,176
+Jefferson,Precinct 12,U.S. House,2,DAVY JONES,LIB,20
+Jefferson,Precinct 12,U.S. House,2,ED RABEL,IND,6
+Jefferson,Precinct 12,U.S. House,2,NICK CASEY,DEM,113
+Jefferson,Precinct 12,State Senate,16,JOHN UNGER,DEM,144
+Jefferson,Precinct 12,State Senate,16,LARRY V. FAIRCLOTH,REP,169
+Jefferson,Precinct 12,State House,67,PATRICIA RUCKER,REP,202
+Jefferson,Precinct 12,State House,67,STEPHEN SKINNER,DEM,151
+Jefferson,Precinct 12,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,171
+Jefferson,Precinct 12,County Commission/County Council,19,ERIC BELL,REP,176
+Jefferson,Precinct 12,County Commission/County Council,19,RONDA LEHMAN,DEM,129
+Jefferson,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,2
+Jefferson,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,9
+Jefferson,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,190
+Jefferson,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,2
+Jefferson,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,349
+Jefferson,Precinct 13,U.S. House,2,ALEX X. MOONEY,REP,327
+Jefferson,Precinct 13,U.S. House,2,DAVY JONES,LIB,25
+Jefferson,Precinct 13,U.S. House,2,ED RABEL,IND,2
+Jefferson,Precinct 13,U.S. House,2,NICK CASEY,DEM,199
+Jefferson,Precinct 13,State Senate,16,JOHN UNGER,DEM,247
+Jefferson,Precinct 13,State Senate,16,LARRY V. FAIRCLOTH,REP,299
+Jefferson,Precinct 13,State House,67,PATRICIA RUCKER,REP,354
+Jefferson,Precinct 13,State House,67,STEPHEN SKINNER,DEM,197
+Jefferson,Precinct 13,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,317
+Jefferson,Precinct 13,County Commission/County Council,19,ERIC BELL,REP,327
+Jefferson,Precinct 13,County Commission/County Council,19,RONDA LEHMAN,DEM,220
+Jefferson,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,0
+Jefferson,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Jefferson,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,98
+Jefferson,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,0
+Jefferson,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,34
+Jefferson,Precinct 14,U.S. House,2,ALEX X. MOONEY,REP,26
+Jefferson,Precinct 14,U.S. House,2,DAVY JONES,LIB,4
+Jefferson,Precinct 14,U.S. House,2,ED RABEL,IND,3
+Jefferson,Precinct 14,U.S. House,2,NICK CASEY,DEM,94
+Jefferson,Precinct 14,State Senate,16,JOHN UNGER,DEM,112
+Jefferson,Precinct 14,State Senate,16,LARRY V. FAIRCLOTH,REP,19
+Jefferson,Precinct 14,State House,67,PATRICIA RUCKER,REP,29
+Jefferson,Precinct 14,State House,67,STEPHEN SKINNER,DEM,99
+Jefferson,Precinct 14,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,95
+Jefferson,Precinct 14,County Commission/County Council,19,ERIC BELL,REP,27
+Jefferson,Precinct 14,County Commission/County Council,19,RONDA LEHMAN,DEM,101
+Jefferson,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,3
+Jefferson,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,11
+Jefferson,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,106
+Jefferson,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,1
+Jefferson,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,141
+Jefferson,Precinct 15,U.S. House,2,ALEX X. MOONEY,REP,112
+Jefferson,Precinct 15,U.S. House,2,DAVY JONES,LIB,24
+Jefferson,Precinct 15,U.S. House,2,ED RABEL,IND,2
+Jefferson,Precinct 15,U.S. House,2,NICK CASEY,DEM,121
+Jefferson,Precinct 15,State Senate,16,JOHN UNGER,DEM,164
+Jefferson,Precinct 15,State Senate,16,LARRY V. FAIRCLOTH,REP,94
+Jefferson,Precinct 15,State House,67,PATRICIA RUCKER,REP,129
+Jefferson,Precinct 15,State House,67,STEPHEN SKINNER,DEM,127
+Jefferson,Precinct 15,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,177
+Jefferson,Precinct 15,County Commission/County Council,19,ERIC BELL,REP,115
+Jefferson,Precinct 15,County Commission/County Council,19,RONDA LEHMAN,DEM,135
+Jefferson,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,2
+Jefferson,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Jefferson,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,86
+Jefferson,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,1
+Jefferson,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,157
+Jefferson,Precinct 16,U.S. House,2,ALEX X. MOONEY,REP,152
+Jefferson,Precinct 16,U.S. House,2,DAVY JONES,LIB,17
+Jefferson,Precinct 16,U.S. House,2,ED RABEL,IND,6
+Jefferson,Precinct 16,U.S. House,2,NICK CASEY,DEM,77
+Jefferson,Precinct 16,State Senate,16,JOHN UNGER,DEM,115
+Jefferson,Precinct 16,State Senate,16,LARRY V. FAIRCLOTH,REP,133
+Jefferson,Precinct 16,State House,66,DANIEL P. LUTZ JR.,MTN,53
+Jefferson,Precinct 16,State House,66,PAUL ESPINOSA,REP,195
+Jefferson,Precinct 16,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,141
+Jefferson,Precinct 16,County Commission/County Council,19,ERIC BELL,REP,150
+Jefferson,Precinct 16,County Commission/County Council,19,RONDA LEHMAN,DEM,92
+Jefferson,Precinct 17,U.S. Senate,,BOB HENRY BABER,MTN,6
+Jefferson,Precinct 17,U.S. Senate,,JOHN S. BUCKLEY,LIB,13
+Jefferson,Precinct 17,U.S. Senate,,NATALIE TENNANT,DEM,182
+Jefferson,Precinct 17,U.S. Senate,,PHIL HUDOK,CST,5
+Jefferson,Precinct 17,U.S. Senate,,SHELLEY MOORE CAPITO,REP,339
+Jefferson,Precinct 17,U.S. House,2,ALEX X. MOONEY,REP,307
+Jefferson,Precinct 17,U.S. House,2,DAVY JONES,LIB,30
+Jefferson,Precinct 17,U.S. House,2,ED RABEL,IND,19
+Jefferson,Precinct 17,U.S. House,2,NICK CASEY,DEM,184
+Jefferson,Precinct 17,State Senate,16,JOHN UNGER,DEM,248
+Jefferson,Precinct 17,State Senate,16,LARRY V. FAIRCLOTH,REP,293
+Jefferson,Precinct 17,State House,67,PATRICIA RUCKER,REP,362
+Jefferson,Precinct 17,State House,67,STEPHEN SKINNER,DEM,180
+Jefferson,Precinct 17,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,307
+Jefferson,Precinct 17,County Commission/County Council,19,ERIC BELL,REP,326
+Jefferson,Precinct 17,County Commission/County Council,19,RONDA LEHMAN,DEM,220
+Jefferson,Precinct 19,U.S. Senate,,BOB HENRY BABER,MTN,1
+Jefferson,Precinct 19,U.S. Senate,,JOHN S. BUCKLEY,LIB,12
+Jefferson,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,124
+Jefferson,Precinct 19,U.S. Senate,,PHIL HUDOK,CST,2
+Jefferson,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,233
+Jefferson,Precinct 19,U.S. House,2,ALEX X. MOONEY,REP,211
+Jefferson,Precinct 19,U.S. House,2,DAVY JONES,LIB,23
+Jefferson,Precinct 19,U.S. House,2,ED RABEL,IND,6
+Jefferson,Precinct 19,U.S. House,2,NICK CASEY,DEM,131
+Jefferson,Precinct 19,State Senate,16,JOHN UNGER,DEM,179
+Jefferson,Precinct 19,State Senate,16,LARRY V. FAIRCLOTH,REP,194
+Jefferson,Precinct 19,State House,65,JILL UPSON,REP,221
+Jefferson,Precinct 19,State House,65,TIFFANY LAWRENCE,DEM,152
+Jefferson,Precinct 19,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,230
+Jefferson,Precinct 19,County Commission/County Council,19,ERIC BELL,REP,209
+Jefferson,Precinct 19,County Commission/County Council,19,RONDA LEHMAN,DEM,158
+Jefferson,Precinct 20,U.S. Senate,,BOB HENRY BABER,MTN,10
+Jefferson,Precinct 20,U.S. Senate,,JOHN S. BUCKLEY,LIB,11
+Jefferson,Precinct 20,U.S. Senate,,NATALIE TENNANT,DEM,223
+Jefferson,Precinct 20,U.S. Senate,,PHIL HUDOK,CST,2
+Jefferson,Precinct 20,U.S. Senate,,SHELLEY MOORE CAPITO,REP,434
+Jefferson,Precinct 20,U.S. House,2,ALEX X. MOONEY,REP,397
+Jefferson,Precinct 20,U.S. House,2,DAVY JONES,LIB,33
+Jefferson,Precinct 20,U.S. House,2,ED RABEL,IND,7
+Jefferson,Precinct 20,U.S. House,2,NICK CASEY,DEM,245
+Jefferson,Precinct 20,State Senate,16,JOHN UNGER,DEM,325
+Jefferson,Precinct 20,State Senate,16,LARRY V. FAIRCLOTH,REP,352
+Jefferson,Precinct 20,State House,66,DANIEL P. LUTZ JR.,MTN,116
+Jefferson,Precinct 20,State House,66,PAUL ESPINOSA,REP,493
+Jefferson,Precinct 20,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,397
+Jefferson,Precinct 20,County Commission/County Council,19,ERIC BELL,REP,413
+Jefferson,Precinct 20,County Commission/County Council,19,RONDA LEHMAN,DEM,257
+Jefferson,Precinct 21A,U.S. Senate,,BOB HENRY BABER,MTN,11
+Jefferson,Precinct 21A,U.S. Senate,,JOHN S. BUCKLEY,LIB,14
+Jefferson,Precinct 21A,U.S. Senate,,NATALIE TENNANT,DEM,179
+Jefferson,Precinct 21A,U.S. Senate,,PHIL HUDOK,CST,1
+Jefferson,Precinct 21A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,316
+Jefferson,Precinct 21A,U.S. House,2,ALEX X. MOONEY,REP,293
+Jefferson,Precinct 21A,U.S. House,2,DAVY JONES,LIB,31
+Jefferson,Precinct 21A,U.S. House,2,ED RABEL,IND,11
+Jefferson,Precinct 21A,U.S. House,2,NICK CASEY,DEM,180
+Jefferson,Precinct 21A,State Senate,16,JOHN UNGER,DEM,225
+Jefferson,Precinct 21A,State Senate,16,LARRY V. FAIRCLOTH,REP,294
+Jefferson,Precinct 21A,State House,66,DANIEL P. LUTZ JR.,MTN,134
+Jefferson,Precinct 21A,State House,66,PAUL ESPINOSA,REP,325
+Jefferson,Precinct 21A,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,286
+Jefferson,Precinct 21A,County Commission/County Council,19,ERIC BELL,REP,306
+Jefferson,Precinct 21A,County Commission/County Council,19,RONDA LEHMAN,DEM,200
+Jefferson,Precinct 21B,U.S. Senate,,BOB HENRY BABER,MTN,8
+Jefferson,Precinct 21B,U.S. Senate,,JOHN S. BUCKLEY,LIB,15
+Jefferson,Precinct 21B,U.S. Senate,,NATALIE TENNANT,DEM,129
+Jefferson,Precinct 21B,U.S. Senate,,PHIL HUDOK,CST,0
+Jefferson,Precinct 21B,U.S. Senate,,SHELLEY MOORE CAPITO,REP,309
+Jefferson,Precinct 21B,U.S. House,2,ALEX X. MOONEY,REP,292
+Jefferson,Precinct 21B,U.S. House,2,DAVY JONES,LIB,27
+Jefferson,Precinct 21B,U.S. House,2,ED RABEL,IND,11
+Jefferson,Precinct 21B,U.S. House,2,NICK CASEY,DEM,129
+Jefferson,Precinct 21B,State Senate,16,JOHN UNGER,DEM,185
+Jefferson,Precinct 21B,State Senate,16,LARRY V. FAIRCLOTH,REP,276
+Jefferson,Precinct 21B,State House,66,DANIEL P. LUTZ JR.,MTN,97
+Jefferson,Precinct 21B,State House,66,PAUL ESPINOSA,REP,323
+Jefferson,Precinct 21B,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,236
+Jefferson,Precinct 21B,County Commission/County Council,19,ERIC BELL,REP,299
+Jefferson,Precinct 21B,County Commission/County Council,19,RONDA LEHMAN,DEM,155
+Jefferson,Precinct 22,U.S. Senate,,BOB HENRY BABER,MTN,5
+Jefferson,Precinct 22,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Jefferson,Precinct 22,U.S. Senate,,NATALIE TENNANT,DEM,186
+Jefferson,Precinct 22,U.S. Senate,,PHIL HUDOK,CST,0
+Jefferson,Precinct 22,U.S. Senate,,SHELLEY MOORE CAPITO,REP,320
+Jefferson,Precinct 22,U.S. House,2,ALEX X. MOONEY,REP,288
+Jefferson,Precinct 22,U.S. House,2,DAVY JONES,LIB,22
+Jefferson,Precinct 22,U.S. House,2,ED RABEL,IND,3
+Jefferson,Precinct 22,U.S. House,2,NICK CASEY,DEM,198
+Jefferson,Precinct 22,State Senate,16,JOHN UNGER,DEM,265
+Jefferson,Precinct 22,State Senate,16,LARRY V. FAIRCLOTH,REP,249
+Jefferson,Precinct 22,State House,66,DANIEL P. LUTZ JR.,MTN,99
+Jefferson,Precinct 22,State House,66,PAUL ESPINOSA,REP,352
+Jefferson,Precinct 22,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,307
+Jefferson,Precinct 22,County Commission/County Council,19,ERIC BELL,REP,296
+Jefferson,Precinct 22,County Commission/County Council,19,RONDA LEHMAN,DEM,209
+Jefferson,Precinct 23A,U.S. Senate,,BOB HENRY BABER,MTN,1
+Jefferson,Precinct 23A,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Jefferson,Precinct 23A,U.S. Senate,,NATALIE TENNANT,DEM,148
+Jefferson,Precinct 23A,U.S. Senate,,PHIL HUDOK,CST,1
+Jefferson,Precinct 23A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,292
+Jefferson,Precinct 23A,U.S. House,2,ALEX X. MOONEY,REP,261
+Jefferson,Precinct 23A,U.S. House,2,DAVY JONES,LIB,21
+Jefferson,Precinct 23A,U.S. House,2,ED RABEL,IND,2
+Jefferson,Precinct 23A,U.S. House,2,NICK CASEY,DEM,161
+Jefferson,Precinct 23A,State Senate,16,JOHN UNGER,DEM,221
+Jefferson,Precinct 23A,State Senate,16,LARRY V. FAIRCLOTH,REP,218
+Jefferson,Precinct 23A,State House,65,JILL UPSON,REP,266
+Jefferson,Precinct 23A,State House,65,TIFFANY LAWRENCE,DEM,183
+Jefferson,Precinct 23A,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,272
+Jefferson,Precinct 23A,County Commission/County Council,19,ERIC BELL,REP,254
+Jefferson,Precinct 23A,County Commission/County Council,19,RONDA LEHMAN,DEM,171
+Jefferson,Precinct 23B,U.S. Senate,,BOB HENRY BABER,MTN,3
+Jefferson,Precinct 23B,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Jefferson,Precinct 23B,U.S. Senate,,NATALIE TENNANT,DEM,140
+Jefferson,Precinct 23B,U.S. Senate,,PHIL HUDOK,CST,1
+Jefferson,Precinct 23B,U.S. Senate,,SHELLEY MOORE CAPITO,REP,355
+Jefferson,Precinct 23B,U.S. House,2,ALEX X. MOONEY,REP,317
+Jefferson,Precinct 23B,U.S. House,2,DAVY JONES,LIB,15
+Jefferson,Precinct 23B,U.S. House,2,ED RABEL,IND,7
+Jefferson,Precinct 23B,U.S. House,2,NICK CASEY,DEM,155
+Jefferson,Precinct 23B,State Senate,16,JOHN UNGER,DEM,214
+Jefferson,Precinct 23B,State Senate,16,LARRY V. FAIRCLOTH,REP,281
+Jefferson,Precinct 23B,State House,65,JILL UPSON,REP,327
+Jefferson,Precinct 23B,State House,65,TIFFANY LAWRENCE,DEM,176
+Jefferson,Precinct 23B,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,300
+Jefferson,Precinct 23B,County Commission/County Council,19,ERIC BELL,REP,322
+Jefferson,Precinct 23B,County Commission/County Council,19,RONDA LEHMAN,DEM,164
+Jefferson,Precinct 24,U.S. Senate,,BOB HENRY BABER,MTN,2
+Jefferson,Precinct 24,U.S. Senate,,JOHN S. BUCKLEY,LIB,11
+Jefferson,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,140
+Jefferson,Precinct 24,U.S. Senate,,PHIL HUDOK,CST,1
+Jefferson,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,227
+Jefferson,Precinct 24,U.S. House,2,ALEX X. MOONEY,REP,213
+Jefferson,Precinct 24,U.S. House,2,DAVY JONES,LIB,20
+Jefferson,Precinct 24,U.S. House,2,ED RABEL,IND,3
+Jefferson,Precinct 24,U.S. House,2,NICK CASEY,DEM,147
+Jefferson,Precinct 24,State Senate,16,JOHN UNGER,DEM,173
+Jefferson,Precinct 24,State Senate,16,LARRY V. FAIRCLOTH,REP,210
+Jefferson,Precinct 24,State House,65,JILL UPSON,REP,231
+Jefferson,Precinct 24,State House,65,TIFFANY LAWRENCE,DEM,152
+Jefferson,Precinct 24,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,240
+Jefferson,Precinct 24,County Commission/County Council,19,ERIC BELL,REP,229
+Jefferson,Precinct 24,County Commission/County Council,19,RONDA LEHMAN,DEM,146
+Jefferson,Precinct 25A,U.S. Senate,,BOB HENRY BABER,MTN,1
+Jefferson,Precinct 25A,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Jefferson,Precinct 25A,U.S. Senate,,NATALIE TENNANT,DEM,89
+Jefferson,Precinct 25A,U.S. Senate,,PHIL HUDOK,CST,0
+Jefferson,Precinct 25A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,235
+Jefferson,Precinct 25A,U.S. House,2,ALEX X. MOONEY,REP,200
+Jefferson,Precinct 25A,U.S. House,2,DAVY JONES,LIB,15
+Jefferson,Precinct 25A,U.S. House,2,ED RABEL,IND,1
+Jefferson,Precinct 25A,U.S. House,2,NICK CASEY,DEM,101
+Jefferson,Precinct 25A,State Senate,16,JOHN UNGER,DEM,166
+Jefferson,Precinct 25A,State Senate,16,LARRY V. FAIRCLOTH,REP,159
+Jefferson,Precinct 25A,State House,66,DANIEL P. LUTZ JR.,MTN,60
+Jefferson,Precinct 25A,State House,66,PAUL ESPINOSA,REP,245
+Jefferson,Precinct 25A,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,210
+Jefferson,Precinct 25A,County Commission/County Council,19,ERIC BELL,REP,207
+Jefferson,Precinct 25A,County Commission/County Council,19,RONDA LEHMAN,DEM,110
+Jefferson,Precinct 25B,U.S. Senate,,BOB HENRY BABER,MTN,4
+Jefferson,Precinct 25B,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Jefferson,Precinct 25B,U.S. Senate,,NATALIE TENNANT,DEM,86
+Jefferson,Precinct 25B,U.S. Senate,,PHIL HUDOK,CST,1
+Jefferson,Precinct 25B,U.S. Senate,,SHELLEY MOORE CAPITO,REP,211
+Jefferson,Precinct 25B,U.S. House,2,ALEX X. MOONEY,REP,192
+Jefferson,Precinct 25B,U.S. House,2,DAVY JONES,LIB,16
+Jefferson,Precinct 25B,U.S. House,2,ED RABEL,IND,1
+Jefferson,Precinct 25B,U.S. House,2,NICK CASEY,DEM,100
+Jefferson,Precinct 25B,State Senate,16,JOHN UNGER,DEM,140
+Jefferson,Precinct 25B,State Senate,16,LARRY V. FAIRCLOTH,REP,166
+Jefferson,Precinct 25B,State House,66,DANIEL P. LUTZ JR.,MTN,55
+Jefferson,Precinct 25B,State House,66,PAUL ESPINOSA,REP,227
+Jefferson,Precinct 25B,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,181
+Jefferson,Precinct 25B,County Commission/County Council,19,ERIC BELL,REP,184
+Jefferson,Precinct 25B,County Commission/County Council,19,RONDA LEHMAN,DEM,113
+Jefferson,Precinct 26,U.S. Senate,,BOB HENRY BABER,MTN,4
+Jefferson,Precinct 26,U.S. Senate,,JOHN S. BUCKLEY,LIB,12
+Jefferson,Precinct 26,U.S. Senate,,NATALIE TENNANT,DEM,206
+Jefferson,Precinct 26,U.S. Senate,,PHIL HUDOK,CST,4
+Jefferson,Precinct 26,U.S. Senate,,SHELLEY MOORE CAPITO,REP,419
+Jefferson,Precinct 26,U.S. House,2,ALEX X. MOONEY,REP,365
+Jefferson,Precinct 26,U.S. House,2,DAVY JONES,LIB,43
+Jefferson,Precinct 26,U.S. House,2,ED RABEL,IND,7
+Jefferson,Precinct 26,U.S. House,2,NICK CASEY,DEM,225
+Jefferson,Precinct 26,State Senate,16,JOHN UNGER,DEM,322
+Jefferson,Precinct 26,State Senate,16,LARRY V. FAIRCLOTH,REP,322
+Jefferson,Precinct 26,State House,66,DANIEL P. LUTZ JR.,MTN,148
+Jefferson,Precinct 26,State House,66,PAUL ESPINOSA,REP,444
+Jefferson,Precinct 26,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,375
+Jefferson,Precinct 26,County Commission/County Council,19,ERIC BELL,REP,376
+Jefferson,Precinct 26,County Commission/County Council,19,RONDA LEHMAN,DEM,245
+Jefferson,Precinct 27,U.S. Senate,,BOB HENRY BABER,MTN,3
+Jefferson,Precinct 27,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Jefferson,Precinct 27,U.S. Senate,,NATALIE TENNANT,DEM,132
+Jefferson,Precinct 27,U.S. Senate,,PHIL HUDOK,CST,2
+Jefferson,Precinct 27,U.S. Senate,,SHELLEY MOORE CAPITO,REP,266
+Jefferson,Precinct 27,U.S. House,2,ALEX X. MOONEY,REP,243
+Jefferson,Precinct 27,U.S. House,2,DAVY JONES,LIB,16
+Jefferson,Precinct 27,U.S. House,2,ED RABEL,IND,10
+Jefferson,Precinct 27,U.S. House,2,NICK CASEY,DEM,137
+Jefferson,Precinct 27,State Senate,16,JOHN UNGER,DEM,179
+Jefferson,Precinct 27,State Senate,16,LARRY V. FAIRCLOTH,REP,224
+Jefferson,Precinct 27,State House,66,DANIEL P. LUTZ JR.,MTN,73
+Jefferson,Precinct 27,State House,66,PAUL ESPINOSA,REP,290
+Jefferson,Precinct 27,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,229
+Jefferson,Precinct 27,County Commission/County Council,19,ERIC BELL,REP,242
+Jefferson,Precinct 27,County Commission/County Council,19,RONDA LEHMAN,DEM,152
+Jefferson,Precinct 28,U.S. Senate,,BOB HENRY BABER,MTN,4
+Jefferson,Precinct 28,U.S. Senate,,JOHN S. BUCKLEY,LIB,10
+Jefferson,Precinct 28,U.S. Senate,,NATALIE TENNANT,DEM,128
+Jefferson,Precinct 28,U.S. Senate,,PHIL HUDOK,CST,0
+Jefferson,Precinct 28,U.S. Senate,,SHELLEY MOORE CAPITO,REP,226
+Jefferson,Precinct 28,U.S. House,2,ALEX X. MOONEY,REP,189
+Jefferson,Precinct 28,U.S. House,2,DAVY JONES,LIB,27
+Jefferson,Precinct 28,U.S. House,2,ED RABEL,IND,2
+Jefferson,Precinct 28,U.S. House,2,NICK CASEY,DEM,147
+Jefferson,Precinct 28,State Senate,16,JOHN UNGER,DEM,206
+Jefferson,Precinct 28,State Senate,16,LARRY V. FAIRCLOTH,REP,157
+Jefferson,Precinct 28,State House,65,JILL UPSON,REP,198
+Jefferson,Precinct 28,State House,65,TIFFANY LAWRENCE,DEM,167
+Jefferson,Precinct 28,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,260
+Jefferson,Precinct 28,County Commission/County Council,19,ERIC BELL,REP,187
+Jefferson,Precinct 28,County Commission/County Council,19,RONDA LEHMAN,DEM,173
+Jefferson,Precinct 29,U.S. Senate,,BOB HENRY BABER,MTN,2
+Jefferson,Precinct 29,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Jefferson,Precinct 29,U.S. Senate,,NATALIE TENNANT,DEM,84
+Jefferson,Precinct 29,U.S. Senate,,PHIL HUDOK,CST,0
+Jefferson,Precinct 29,U.S. Senate,,SHELLEY MOORE CAPITO,REP,162
+Jefferson,Precinct 29,U.S. House,2,ALEX X. MOONEY,REP,148
+Jefferson,Precinct 29,U.S. House,2,DAVY JONES,LIB,15
+Jefferson,Precinct 29,U.S. House,2,ED RABEL,IND,2
+Jefferson,Precinct 29,U.S. House,2,NICK CASEY,DEM,91
+Jefferson,Precinct 29,State Senate,16,JOHN UNGER,DEM,119
+Jefferson,Precinct 29,State Senate,16,LARRY V. FAIRCLOTH,REP,138
+Jefferson,Precinct 29,State House,66,DANIEL P. LUTZ JR.,MTN,41
+Jefferson,Precinct 29,State House,66,PAUL ESPINOSA,REP,180
+Jefferson,Precinct 29,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,146
+Jefferson,Precinct 29,County Commission/County Council,19,ERIC BELL,REP,141
+Jefferson,Precinct 29,County Commission/County Council,19,RONDA LEHMAN,DEM,103
+Jefferson,Precinct 31,U.S. Senate,,BOB HENRY BABER,MTN,2
+Jefferson,Precinct 31,U.S. Senate,,JOHN S. BUCKLEY,LIB,18
+Jefferson,Precinct 31,U.S. Senate,,NATALIE TENNANT,DEM,295
+Jefferson,Precinct 31,U.S. Senate,,PHIL HUDOK,CST,3
+Jefferson,Precinct 31,U.S. Senate,,SHELLEY MOORE CAPITO,REP,327
+Jefferson,Precinct 31,U.S. House,2,ALEX X. MOONEY,REP,286
+Jefferson,Precinct 31,U.S. House,2,DAVY JONES,LIB,32
+Jefferson,Precinct 31,U.S. House,2,ED RABEL,IND,13
+Jefferson,Precinct 31,U.S. House,2,NICK CASEY,DEM,309
+Jefferson,Precinct 31,State Senate,16,JOHN UNGER,DEM,383
+Jefferson,Precinct 31,State Senate,16,LARRY V. FAIRCLOTH,REP,254
+Jefferson,Precinct 31,State House,67,PATRICIA RUCKER,REP,300
+Jefferson,Precinct 31,State House,67,STEPHEN SKINNER,DEM,338
+Jefferson,Precinct 31,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,420
+Jefferson,Precinct 31,County Commission/County Council,19,ERIC BELL,REP,308
+Jefferson,Precinct 31,County Commission/County Council,19,RONDA LEHMAN,DEM,313
+Jefferson,Precinct 32,U.S. Senate,,BOB HENRY BABER,MTN,8
+Jefferson,Precinct 32,U.S. Senate,,JOHN S. BUCKLEY,LIB,9
+Jefferson,Precinct 32,U.S. Senate,,NATALIE TENNANT,DEM,250
+Jefferson,Precinct 32,U.S. Senate,,PHIL HUDOK,CST,0
+Jefferson,Precinct 32,U.S. Senate,,SHELLEY MOORE CAPITO,REP,373
+Jefferson,Precinct 32,U.S. House,2,ALEX X. MOONEY,REP,347
+Jefferson,Precinct 32,U.S. House,2,DAVY JONES,LIB,33
+Jefferson,Precinct 32,U.S. House,2,ED RABEL,IND,8
+Jefferson,Precinct 32,U.S. House,2,NICK CASEY,DEM,243
+Jefferson,Precinct 32,State Senate,16,JOHN UNGER,DEM,335
+Jefferson,Precinct 32,State Senate,16,LARRY V. FAIRCLOTH,REP,296
+Jefferson,Precinct 32,State House,67,PATRICIA RUCKER,REP,362
+Jefferson,Precinct 32,State House,67,STEPHEN SKINNER,DEM,275
+Jefferson,Precinct 32,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,385
+Jefferson,Precinct 32,County Commission/County Council,19,ERIC BELL,REP,356
+Jefferson,Precinct 32,County Commission/County Council,19,RONDA LEHMAN,DEM,274
+Jefferson,Precinct 33,U.S. Senate,,BOB HENRY BABER,MTN,7
+Jefferson,Precinct 33,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Jefferson,Precinct 33,U.S. Senate,,NATALIE TENNANT,DEM,208
+Jefferson,Precinct 33,U.S. Senate,,PHIL HUDOK,CST,1
+Jefferson,Precinct 33,U.S. Senate,,SHELLEY MOORE CAPITO,REP,54
+Jefferson,Precinct 33,U.S. House,2,ALEX X. MOONEY,REP,44
+Jefferson,Precinct 33,U.S. House,2,DAVY JONES,LIB,8
+Jefferson,Precinct 33,U.S. House,2,ED RABEL,IND,8
+Jefferson,Precinct 33,U.S. House,2,NICK CASEY,DEM,217
+Jefferson,Precinct 33,State Senate,16,JOHN UNGER,DEM,239
+Jefferson,Precinct 33,State Senate,16,LARRY V. FAIRCLOTH,REP,34
+Jefferson,Precinct 33,State House,67,PATRICIA RUCKER,REP,48
+Jefferson,Precinct 33,State House,67,STEPHEN SKINNER,DEM,229
+Jefferson,Precinct 33,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,227
+Jefferson,Precinct 33,County Commission/County Council,19,ERIC BELL,REP,52
+Jefferson,Precinct 33,County Commission/County Council,19,RONDA LEHMAN,DEM,208
+Jefferson,Precinct 34,U.S. Senate,,BOB HENRY BABER,MTN,5
+Jefferson,Precinct 34,U.S. Senate,,JOHN S. BUCKLEY,LIB,16
+Jefferson,Precinct 34,U.S. Senate,,NATALIE TENNANT,DEM,372
+Jefferson,Precinct 34,U.S. Senate,,PHIL HUDOK,CST,7
+Jefferson,Precinct 34,U.S. Senate,,SHELLEY MOORE CAPITO,REP,334
+Jefferson,Precinct 34,U.S. House,2,ALEX X. MOONEY,REP,291
+Jefferson,Precinct 34,U.S. House,2,DAVY JONES,LIB,40
+Jefferson,Precinct 34,U.S. House,2,ED RABEL,IND,9
+Jefferson,Precinct 34,U.S. House,2,NICK CASEY,DEM,380
+Jefferson,Precinct 34,State Senate,16,JOHN UNGER,DEM,451
+Jefferson,Precinct 34,State Senate,16,LARRY V. FAIRCLOTH,REP,275
+Jefferson,Precinct 34,State House,67,PATRICIA RUCKER,REP,326
+Jefferson,Precinct 34,State House,67,STEPHEN SKINNER,DEM,406
+Jefferson,Precinct 34,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,495
+Jefferson,Precinct 34,County Commission/County Council,19,ERIC BELL,REP,336
+Jefferson,Precinct 34,County Commission/County Council,19,RONDA LEHMAN,DEM,370
+Jefferson,Precinct 35A,U.S. Senate,,BOB HENRY BABER,MTN,7
+Jefferson,Precinct 35A,U.S. Senate,,JOHN S. BUCKLEY,LIB,14
+Jefferson,Precinct 35A,U.S. Senate,,NATALIE TENNANT,DEM,260
+Jefferson,Precinct 35A,U.S. Senate,,PHIL HUDOK,CST,1
+Jefferson,Precinct 35A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,207
+Jefferson,Precinct 35A,U.S. House,2,ALEX X. MOONEY,REP,190
+Jefferson,Precinct 35A,U.S. House,2,DAVY JONES,LIB,22
+Jefferson,Precinct 35A,U.S. House,2,ED RABEL,IND,6
+Jefferson,Precinct 35A,U.S. House,2,NICK CASEY,DEM,271
+Jefferson,Precinct 35A,State Senate,16,JOHN UNGER,DEM,309
+Jefferson,Precinct 35A,State Senate,16,LARRY V. FAIRCLOTH,REP,170
+Jefferson,Precinct 35A,State House,67,PATRICIA RUCKER,REP,188
+Jefferson,Precinct 35A,State House,67,STEPHEN SKINNER,DEM,297
+Jefferson,Precinct 35A,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,343
+Jefferson,Precinct 35A,County Commission/County Council,19,ERIC BELL,REP,207
+Jefferson,Precinct 35A,County Commission/County Council,19,RONDA LEHMAN,DEM,257
+Jefferson,Precinct 35B,U.S. Senate,,BOB HENRY BABER,MTN,3
+Jefferson,Precinct 35B,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Jefferson,Precinct 35B,U.S. Senate,,NATALIE TENNANT,DEM,299
+Jefferson,Precinct 35B,U.S. Senate,,PHIL HUDOK,CST,3
+Jefferson,Precinct 35B,U.S. Senate,,SHELLEY MOORE CAPITO,REP,231
+Jefferson,Precinct 35B,U.S. House,2,ALEX X. MOONEY,REP,183
+Jefferson,Precinct 35B,U.S. House,2,DAVY JONES,LIB,26
+Jefferson,Precinct 35B,U.S. House,2,ED RABEL,IND,10
+Jefferson,Precinct 35B,U.S. House,2,NICK CASEY,DEM,317
+Jefferson,Precinct 35B,State Senate,16,JOHN UNGER,DEM,365
+Jefferson,Precinct 35B,State Senate,16,LARRY V. FAIRCLOTH,REP,171
+Jefferson,Precinct 35B,State House,67,PATRICIA RUCKER,REP,203
+Jefferson,Precinct 35B,State House,67,STEPHEN SKINNER,DEM,337
+Jefferson,Precinct 35B,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,394
+Jefferson,Precinct 35B,County Commission/County Council,19,ERIC BELL,REP,205
+Jefferson,Precinct 35B,County Commission/County Council,19,RONDA LEHMAN,DEM,308

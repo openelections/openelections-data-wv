@@ -1,0 +1,535 @@
+county,precinct,office,district,candidate,party,votes
+Clay,Precinct 1,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,8,JAMES A DUFFIELD,DEM,30
+Clay,Precinct 1,U.S. Senate,,DAVID B. WAMSLEY,DEM,1
+Clay,Precinct 1,U.S. Senate,,DENNIS MELTON,DEM,8
+Clay,Precinct 1,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Clay,Precinct 1,U.S. Senate,,MATTHEW DODRILL,REP,3
+Clay,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,42
+Clay,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,12
+Clay,Precinct 1,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,8,KAREN NICHOLAS,REP,13
+Clay,Precinct 1,U.S. House,2,ALEX X. MOONEY,REP,5
+Clay,Precinct 1,U.S. House,2,CHARLOTTE LANE,REP,1
+Clay,Precinct 1,U.S. House,2,JIM MOSS,REP,0
+Clay,Precinct 1,U.S. House,2,KEN REED,REP,2
+Clay,Precinct 1,U.S. House,2,MESHEA L. POORE,DEM,13
+Clay,Precinct 1,U.S. House,2,NICK CASEY,DEM,25
+Clay,Precinct 1,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Clay,Precinct 1,U.S. House,2,RON WALTERS JR.,REP,2
+Clay,Precinct 1,U.S. House,2,STEVE HARRISON,REP,2
+Clay,Precinct 1,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,12
+Clay,Precinct 1,State Senate,12,MIKE ROMANO,DEM,30
+Clay,Precinct 1,State Senate,12,"SAMUEL J ""SAM"" CANN",DEM,14
+Clay,Precinct 1,State House,33,DAVID A. WALKER,DEM,43
+Clay,Precinct 1,State House,33,ROGER HANSHAW,REP,15
+Clay,Precinct 1,County Commission/County Council,8,GREG FITZWATER,DEM,34
+Clay,Precinct 1,County Commission/County Council,8,MIKE PIERSON,DEM,20
+Clay,Precinct 1,Sheriff,8,DAVID A HOLCOMB,DEM,4
+Clay,Precinct 1,Sheriff,8,GARRETT SAMPLES,DEM,27
+Clay,Precinct 1,Sheriff,8,PETER TRIPLETT,DEM,22
+Clay,Precinct 1,Board Of Education,8,CHERYL A WHITE,,10
+Clay,Precinct 1,Board Of Education,8,DAVE MULLINS,,43
+Clay,Precinct 1,Board Of Education,8,JACK BROWN,,9
+Clay,Precinct 1,Board Of Education,8,JASON TRIPLETT,,16
+Clay,Precinct 1,Board Of Education,8,"JIM ""ROHO"" RYAN",,15
+Clay,Precinct 1,Board Of Education,8,JIM PERDUE,,14
+Clay,Precinct 1,Board Of Education,8,MORGAN TRIPLETT,,37
+Clay,Precinct 1,Board Of Education,8,SUSAN MARKLE BODKINS,,12
+Clay,Precinct 1,Conservation District Supervisor,8,GLEN SUTTON,,41
+Clay,Precinct 1,Democratic State Executive Committee -- Female,12,ROBIN W. STULTZ,DEM,31
+Clay,Precinct 1,Democratic State Executive Committee -- Male,12,BOB STULTZ,DEM,10
+Clay,Precinct 1,Democratic State Executive Committee -- Male,12,DAVID A WALKER,DEM,45
+Clay,Precinct 1,Democratic State Executive Committee -- Male,12,GEORGE F. FORDHAM,DEM,3
+Clay,Precinct 1,Democratic State Executive Committee -- Male,12,MARTIN SHAFFER,DEM,4
+Clay,Precinct 1,Democratic State Executive Committee -- Male,12,RON FRAGALE,DEM,1
+Clay,Precinct 1,Democratic State Executive Committee -- Male,12,TIMOTHY J. FULLERTON,DEM,3
+Clay,Precinct 1,Republican State Executive Committee -- Female,12,DIANA BARTLEY,REP,9
+Clay,Precinct 1,Republican State Executive Committee -- Female,12,LAURA KENNEDY,REP,12
+Clay,Precinct 1,Republican State Executive Committee -- Male,12,ERNEST BENNETT,REP,10
+Clay,Precinct 1,Republican State Executive Committee -- Male,12,RUSS SNYDER,REP,4
+Clay,Precinct 1,Republican State Executive Committee -- Male,12,RYAN KENNEDY,REP,6
+Clay,Precinct 4,U.S. Senate,,DAVID B. WAMSLEY,DEM,1
+Clay,Precinct 4,U.S. Senate,,DENNIS MELTON,DEM,5
+Clay,Precinct 4,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Clay,Precinct 4,U.S. Senate,,MATTHEW DODRILL,REP,0
+Clay,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,14
+Clay,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,6
+Clay,Precinct 4,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,8,LINDA S RHODES,REP,4
+Clay,Precinct 4,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,8,SANDRA BOGGS,REP,5
+Clay,Precinct 4,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,8,MICHAEL BOGGS,REP,6
+Clay,Precinct 4,U.S. House,2,ALEX X. MOONEY,REP,2
+Clay,Precinct 4,U.S. House,2,CHARLOTTE LANE,REP,2
+Clay,Precinct 4,U.S. House,2,JIM MOSS,REP,0
+Clay,Precinct 4,U.S. House,2,KEN REED,REP,2
+Clay,Precinct 4,U.S. House,2,MESHEA L. POORE,DEM,4
+Clay,Precinct 4,U.S. House,2,NICK CASEY,DEM,14
+Clay,Precinct 4,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Clay,Precinct 4,U.S. House,2,RON WALTERS JR.,REP,0
+Clay,Precinct 4,U.S. House,2,STEVE HARRISON,REP,0
+Clay,Precinct 4,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,6
+Clay,Precinct 4,State Senate,12,MIKE ROMANO,DEM,8
+Clay,Precinct 4,State Senate,12,"SAMUEL J ""SAM"" CANN",DEM,12
+Clay,Precinct 4,State House,33,DAVID A. WALKER,DEM,20
+Clay,Precinct 4,State House,33,ROGER HANSHAW,REP,6
+Clay,Precinct 4,County Commission/County Council,8,GREG FITZWATER,DEM,7
+Clay,Precinct 4,County Commission/County Council,8,MIKE PIERSON,DEM,12
+Clay,Precinct 4,Sheriff,8,DAVID A HOLCOMB,DEM,0
+Clay,Precinct 4,Sheriff,8,GARRETT SAMPLES,DEM,14
+Clay,Precinct 4,Sheriff,8,PETER TRIPLETT,DEM,6
+Clay,Precinct 4,Board Of Education,8,CHERYL A WHITE,,8
+Clay,Precinct 4,Board Of Education,8,DAVE MULLINS,,15
+Clay,Precinct 4,Board Of Education,8,JACK BROWN,,5
+Clay,Precinct 4,Board Of Education,8,JASON TRIPLETT,,9
+Clay,Precinct 4,Board Of Education,8,"JIM ""ROHO"" RYAN",,7
+Clay,Precinct 4,Board Of Education,8,JIM PERDUE,,3
+Clay,Precinct 4,Board Of Education,8,MORGAN TRIPLETT,,15
+Clay,Precinct 4,Board Of Education,8,SUSAN MARKLE BODKINS,,6
+Clay,Precinct 4,Conservation District Supervisor,8,GLEN SUTTON,,24
+Clay,Precinct 4,Democratic State Executive Committee -- Female,12,ROBIN W. STULTZ,DEM,16
+Clay,Precinct 4,Democratic State Executive Committee -- Male,12,BOB STULTZ,DEM,6
+Clay,Precinct 4,Democratic State Executive Committee -- Male,12,DAVID A WALKER,DEM,17
+Clay,Precinct 4,Democratic State Executive Committee -- Male,12,GEORGE F. FORDHAM,DEM,5
+Clay,Precinct 4,Democratic State Executive Committee -- Male,12,MARTIN SHAFFER,DEM,2
+Clay,Precinct 4,Democratic State Executive Committee -- Male,12,RON FRAGALE,DEM,2
+Clay,Precinct 4,Democratic State Executive Committee -- Male,12,TIMOTHY J. FULLERTON,DEM,0
+Clay,Precinct 4,Republican State Executive Committee -- Female,12,DIANA BARTLEY,REP,4
+Clay,Precinct 4,Republican State Executive Committee -- Female,12,LAURA KENNEDY,REP,6
+Clay,Precinct 4,Republican State Executive Committee -- Male,12,ERNEST BENNETT,REP,6
+Clay,Precinct 4,Republican State Executive Committee -- Male,12,RUSS SNYDER,REP,2
+Clay,Precinct 4,Republican State Executive Committee -- Male,12,RYAN KENNEDY,REP,2
+Clay,Precinct 12,U.S. Senate,,DAVID B. WAMSLEY,DEM,6
+Clay,Precinct 12,U.S. Senate,,DENNIS MELTON,DEM,8
+Clay,Precinct 12,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Clay,Precinct 12,U.S. Senate,,MATTHEW DODRILL,REP,0
+Clay,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,79
+Clay,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,9
+Clay,Precinct 12,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,8,LINDA S RHODES,REP,7
+Clay,Precinct 12,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,8,SANDRA BOGGS,REP,6
+Clay,Precinct 12,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,8,MICHAEL BOGGS,REP,6
+Clay,Precinct 12,U.S. House,2,ALEX X. MOONEY,REP,1
+Clay,Precinct 12,U.S. House,2,CHARLOTTE LANE,REP,4
+Clay,Precinct 12,U.S. House,2,JIM MOSS,REP,0
+Clay,Precinct 12,U.S. House,2,KEN REED,REP,0
+Clay,Precinct 12,U.S. House,2,MESHEA L. POORE,DEM,23
+Clay,Precinct 12,U.S. House,2,NICK CASEY,DEM,65
+Clay,Precinct 12,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Clay,Precinct 12,U.S. House,2,RON WALTERS JR.,REP,1
+Clay,Precinct 12,U.S. House,2,STEVE HARRISON,REP,2
+Clay,Precinct 12,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,7
+Clay,Precinct 12,State Senate,12,MIKE ROMANO,DEM,46
+Clay,Precinct 12,State Senate,12,"SAMUEL J ""SAM"" CANN",DEM,43
+Clay,Precinct 12,State House,33,DAVID A. WALKER,DEM,87
+Clay,Precinct 12,State House,33,ROGER HANSHAW,REP,8
+Clay,Precinct 12,County Commission/County Council,8,GREG FITZWATER,DEM,50
+Clay,Precinct 12,County Commission/County Council,8,MIKE PIERSON,DEM,49
+Clay,Precinct 12,Sheriff,8,DAVID A HOLCOMB,DEM,7
+Clay,Precinct 12,Sheriff,8,GARRETT SAMPLES,DEM,35
+Clay,Precinct 12,Sheriff,8,PETER TRIPLETT,DEM,58
+Clay,Precinct 12,Board Of Education,8,CHERYL A WHITE,,29
+Clay,Precinct 12,Board Of Education,8,DAVE MULLINS,,59
+Clay,Precinct 12,Board Of Education,8,JACK BROWN,,28
+Clay,Precinct 12,Board Of Education,8,JASON TRIPLETT,,26
+Clay,Precinct 12,Board Of Education,8,"JIM ""ROHO"" RYAN",,25
+Clay,Precinct 12,Board Of Education,8,JIM PERDUE,,13
+Clay,Precinct 12,Board Of Education,8,MORGAN TRIPLETT,,67
+Clay,Precinct 12,Board Of Education,8,SUSAN MARKLE BODKINS,,17
+Clay,Precinct 12,Conservation District Supervisor,8,GLEN SUTTON,,67
+Clay,Precinct 12,Democratic State Executive Committee -- Female,12,ROBIN W. STULTZ,DEM,63
+Clay,Precinct 12,Democratic State Executive Committee -- Male,12,BOB STULTZ,DEM,15
+Clay,Precinct 12,Democratic State Executive Committee -- Male,12,DAVID A WALKER,DEM,81
+Clay,Precinct 12,Democratic State Executive Committee -- Male,12,GEORGE F. FORDHAM,DEM,7
+Clay,Precinct 12,Democratic State Executive Committee -- Male,12,MARTIN SHAFFER,DEM,8
+Clay,Precinct 12,Democratic State Executive Committee -- Male,12,RON FRAGALE,DEM,5
+Clay,Precinct 12,Democratic State Executive Committee -- Male,12,TIMOTHY J. FULLERTON,DEM,4
+Clay,Precinct 12,Republican State Executive Committee -- Female,12,DIANA BARTLEY,REP,4
+Clay,Precinct 12,Republican State Executive Committee -- Female,12,LAURA KENNEDY,REP,5
+Clay,Precinct 12,Republican State Executive Committee -- Male,12,ERNEST BENNETT,REP,5
+Clay,Precinct 12,Republican State Executive Committee -- Male,12,RUSS SNYDER,REP,2
+Clay,Precinct 12,Republican State Executive Committee -- Male,12,RYAN KENNEDY,REP,2
+Clay,Precinct 15,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,8,JAMES A DUFFIELD,DEM,110
+Clay,Precinct 15,U.S. Senate,,DAVID B. WAMSLEY,DEM,12
+Clay,Precinct 15,U.S. Senate,,DENNIS MELTON,DEM,17
+Clay,Precinct 15,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Clay,Precinct 15,U.S. Senate,,MATTHEW DODRILL,REP,1
+Clay,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,157
+Clay,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,53
+Clay,Precinct 15,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,8,KAREN NICHOLAS,REP,47
+Clay,Precinct 15,U.S. House,2,ALEX X. MOONEY,REP,15
+Clay,Precinct 15,U.S. House,2,CHARLOTTE LANE,REP,18
+Clay,Precinct 15,U.S. House,2,JIM MOSS,REP,0
+Clay,Precinct 15,U.S. House,2,KEN REED,REP,11
+Clay,Precinct 15,U.S. House,2,MESHEA L. POORE,DEM,49
+Clay,Precinct 15,U.S. House,2,NICK CASEY,DEM,106
+Clay,Precinct 15,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,1
+Clay,Precinct 15,U.S. House,2,RON WALTERS JR.,REP,5
+Clay,Precinct 15,U.S. House,2,STEVE HARRISON,REP,3
+Clay,Precinct 15,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,42
+Clay,Precinct 15,State Senate,12,MIKE ROMANO,DEM,93
+Clay,Precinct 15,State Senate,12,"SAMUEL J ""SAM"" CANN",DEM,86
+Clay,Precinct 15,State House,33,DAVID A. WALKER,DEM,169
+Clay,Precinct 15,State House,33,ROGER HANSHAW,REP,51
+Clay,Precinct 15,County Commission/County Council,8,GREG FITZWATER,DEM,115
+Clay,Precinct 15,County Commission/County Council,8,MIKE PIERSON,DEM,86
+Clay,Precinct 15,Sheriff,8,DAVID A HOLCOMB,DEM,15
+Clay,Precinct 15,Sheriff,8,GARRETT SAMPLES,DEM,115
+Clay,Precinct 15,Sheriff,8,PETER TRIPLETT,DEM,72
+Clay,Precinct 15,Board Of Education,8,CHERYL A WHITE,,118
+Clay,Precinct 15,Board Of Education,8,DAVE MULLINS,,141
+Clay,Precinct 15,Board Of Education,8,JACK BROWN,,19
+Clay,Precinct 15,Board Of Education,8,JASON TRIPLETT,,56
+Clay,Precinct 15,Board Of Education,8,"JIM ""ROHO"" RYAN",,40
+Clay,Precinct 15,Board Of Education,8,JIM PERDUE,,64
+Clay,Precinct 15,Board Of Education,8,MORGAN TRIPLETT,,106
+Clay,Precinct 15,Board Of Education,8,SUSAN MARKLE BODKINS,,65
+Clay,Precinct 15,Conservation District Supervisor,8,GLEN SUTTON,,168
+Clay,Precinct 15,Democratic State Executive Committee -- Female,12,ROBIN W. STULTZ,DEM,116
+Clay,Precinct 15,Democratic State Executive Committee -- Male,12,BOB STULTZ,DEM,38
+Clay,Precinct 15,Democratic State Executive Committee -- Male,12,DAVID A WALKER,DEM,159
+Clay,Precinct 15,Democratic State Executive Committee -- Male,12,GEORGE F. FORDHAM,DEM,22
+Clay,Precinct 15,Democratic State Executive Committee -- Male,12,MARTIN SHAFFER,DEM,23
+Clay,Precinct 15,Democratic State Executive Committee -- Male,12,RON FRAGALE,DEM,15
+Clay,Precinct 15,Democratic State Executive Committee -- Male,12,TIMOTHY J. FULLERTON,DEM,11
+Clay,Precinct 15,Republican State Executive Committee -- Female,12,DIANA BARTLEY,REP,24
+Clay,Precinct 15,Republican State Executive Committee -- Female,12,LAURA KENNEDY,REP,33
+Clay,Precinct 15,Republican State Executive Committee -- Male,12,ERNEST BENNETT,REP,24
+Clay,Precinct 15,Republican State Executive Committee -- Male,12,RUSS SNYDER,REP,19
+Clay,Precinct 15,Republican State Executive Committee -- Male,12,RYAN KENNEDY,REP,16
+Clay,Precinct 17,U.S. Senate,,DAVID B. WAMSLEY,DEM,23
+Clay,Precinct 17,U.S. Senate,,DENNIS MELTON,DEM,24
+Clay,Precinct 17,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Clay,Precinct 17,U.S. Senate,,MATTHEW DODRILL,REP,1
+Clay,Precinct 17,U.S. Senate,,NATALIE TENNANT,DEM,155
+Clay,Precinct 17,U.S. Senate,,SHELLEY MOORE CAPITO,REP,51
+Clay,Precinct 17,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,8,LINDA S RHODES,REP,38
+Clay,Precinct 17,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,8,SANDRA BOGGS,REP,31
+Clay,Precinct 17,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,8,MICHAEL BOGGS,REP,39
+Clay,Precinct 17,U.S. House,2,ALEX X. MOONEY,REP,22
+Clay,Precinct 17,U.S. House,2,CHARLOTTE LANE,REP,15
+Clay,Precinct 17,U.S. House,2,JIM MOSS,REP,1
+Clay,Precinct 17,U.S. House,2,KEN REED,REP,2
+Clay,Precinct 17,U.S. House,2,MESHEA L. POORE,DEM,49
+Clay,Precinct 17,U.S. House,2,NICK CASEY,DEM,120
+Clay,Precinct 17,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Clay,Precinct 17,U.S. House,2,RON WALTERS JR.,REP,3
+Clay,Precinct 17,U.S. House,2,STEVE HARRISON,REP,2
+Clay,Precinct 17,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,36
+Clay,Precinct 17,State Senate,12,MIKE ROMANO,DEM,106
+Clay,Precinct 17,State Senate,12,"SAMUEL J ""SAM"" CANN",DEM,82
+Clay,Precinct 17,State House,33,DAVID A. WALKER,DEM,178
+Clay,Precinct 17,State House,33,ROGER HANSHAW,REP,46
+Clay,Precinct 17,County Commission/County Council,8,GREG FITZWATER,DEM,145
+Clay,Precinct 17,County Commission/County Council,8,MIKE PIERSON,DEM,68
+Clay,Precinct 17,Sheriff,8,DAVID A HOLCOMB,DEM,21
+Clay,Precinct 17,Sheriff,8,GARRETT SAMPLES,DEM,105
+Clay,Precinct 17,Sheriff,8,PETER TRIPLETT,DEM,87
+Clay,Precinct 17,Board Of Education,8,CHERYL A WHITE,,89
+Clay,Precinct 17,Board Of Education,8,DAVE MULLINS,,143
+Clay,Precinct 17,Board Of Education,8,JACK BROWN,,26
+Clay,Precinct 17,Board Of Education,8,JASON TRIPLETT,,57
+Clay,Precinct 17,Board Of Education,8,"JIM ""ROHO"" RYAN",,75
+Clay,Precinct 17,Board Of Education,8,JIM PERDUE,,54
+Clay,Precinct 17,Board Of Education,8,MORGAN TRIPLETT,,139
+Clay,Precinct 17,Board Of Education,8,SUSAN MARKLE BODKINS,,73
+Clay,Precinct 17,Conservation District Supervisor,8,GLEN SUTTON,,163
+Clay,Precinct 17,Democratic State Executive Committee -- Female,12,ROBIN W. STULTZ,DEM,116
+Clay,Precinct 17,Democratic State Executive Committee -- Male,12,BOB STULTZ,DEM,35
+Clay,Precinct 17,Democratic State Executive Committee -- Male,12,DAVID A WALKER,DEM,179
+Clay,Precinct 17,Democratic State Executive Committee -- Male,12,GEORGE F. FORDHAM,DEM,13
+Clay,Precinct 17,Democratic State Executive Committee -- Male,12,MARTIN SHAFFER,DEM,10
+Clay,Precinct 17,Democratic State Executive Committee -- Male,12,RON FRAGALE,DEM,15
+Clay,Precinct 17,Democratic State Executive Committee -- Male,12,TIMOTHY J. FULLERTON,DEM,10
+Clay,Precinct 17,Republican State Executive Committee -- Female,12,DIANA BARTLEY,REP,29
+Clay,Precinct 17,Republican State Executive Committee -- Female,12,LAURA KENNEDY,REP,28
+Clay,Precinct 17,Republican State Executive Committee -- Male,12,ERNEST BENNETT,REP,22
+Clay,Precinct 17,Republican State Executive Committee -- Male,12,RUSS SNYDER,REP,15
+Clay,Precinct 17,Republican State Executive Committee -- Male,12,RYAN KENNEDY,REP,17
+Clay,Precinct 24,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,8,JAMES A DUFFIELD,DEM,43
+Clay,Precinct 24,U.S. Senate,,DAVID B. WAMSLEY,DEM,3
+Clay,Precinct 24,U.S. Senate,,DENNIS MELTON,DEM,10
+Clay,Precinct 24,U.S. Senate,,LARRY EUGENE BUTCHER,REP,4
+Clay,Precinct 24,U.S. Senate,,MATTHEW DODRILL,REP,1
+Clay,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,63
+Clay,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,14
+Clay,Precinct 24,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,8,KAREN NICHOLAS,REP,15
+Clay,Precinct 24,U.S. House,2,ALEX X. MOONEY,REP,10
+Clay,Precinct 24,U.S. House,2,CHARLOTTE LANE,REP,5
+Clay,Precinct 24,U.S. House,2,JIM MOSS,REP,1
+Clay,Precinct 24,U.S. House,2,KEN REED,REP,2
+Clay,Precinct 24,U.S. House,2,MESHEA L. POORE,DEM,17
+Clay,Precinct 24,U.S. House,2,NICK CASEY,DEM,47
+Clay,Precinct 24,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Clay,Precinct 24,U.S. House,2,RON WALTERS JR.,REP,2
+Clay,Precinct 24,U.S. House,2,STEVE HARRISON,REP,0
+Clay,Precinct 24,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,16
+Clay,Precinct 24,State Senate,12,MIKE ROMANO,DEM,27
+Clay,Precinct 24,State Senate,12,"SAMUEL J ""SAM"" CANN",DEM,46
+Clay,Precinct 24,State House,33,DAVID A. WALKER,DEM,77
+Clay,Precinct 24,State House,33,ROGER HANSHAW,REP,16
+Clay,Precinct 24,County Commission/County Council,8,GREG FITZWATER,DEM,35
+Clay,Precinct 24,County Commission/County Council,8,MIKE PIERSON,DEM,52
+Clay,Precinct 24,Sheriff,8,DAVID A HOLCOMB,DEM,8
+Clay,Precinct 24,Sheriff,8,GARRETT SAMPLES,DEM,42
+Clay,Precinct 24,Sheriff,8,PETER TRIPLETT,DEM,33
+Clay,Precinct 24,Board Of Education,8,CHERYL A WHITE,,33
+Clay,Precinct 24,Board Of Education,8,DAVE MULLINS,,63
+Clay,Precinct 24,Board Of Education,8,JACK BROWN,,2
+Clay,Precinct 24,Board Of Education,8,JASON TRIPLETT,,10
+Clay,Precinct 24,Board Of Education,8,"JIM ""ROHO"" RYAN",,45
+Clay,Precinct 24,Board Of Education,8,JIM PERDUE,,21
+Clay,Precinct 24,Board Of Education,8,MORGAN TRIPLETT,,40
+Clay,Precinct 24,Board Of Education,8,SUSAN MARKLE BODKINS,,20
+Clay,Precinct 24,Conservation District Supervisor,8,GLEN SUTTON,,59
+Clay,Precinct 24,Democratic State Executive Committee -- Female,12,ROBIN W. STULTZ,DEM,47
+Clay,Precinct 24,Democratic State Executive Committee -- Male,12,BOB STULTZ,DEM,8
+Clay,Precinct 24,Democratic State Executive Committee -- Male,12,DAVID A WALKER,DEM,75
+Clay,Precinct 24,Democratic State Executive Committee -- Male,12,GEORGE F. FORDHAM,DEM,3
+Clay,Precinct 24,Democratic State Executive Committee -- Male,12,MARTIN SHAFFER,DEM,4
+Clay,Precinct 24,Democratic State Executive Committee -- Male,12,RON FRAGALE,DEM,4
+Clay,Precinct 24,Democratic State Executive Committee -- Male,12,TIMOTHY J. FULLERTON,DEM,1
+Clay,Precinct 24,Republican State Executive Committee -- Female,12,DIANA BARTLEY,REP,6
+Clay,Precinct 24,Republican State Executive Committee -- Female,12,LAURA KENNEDY,REP,9
+Clay,Precinct 24,Republican State Executive Committee -- Male,12,ERNEST BENNETT,REP,3
+Clay,Precinct 24,Republican State Executive Committee -- Male,12,RUSS SNYDER,REP,7
+Clay,Precinct 24,Republican State Executive Committee -- Male,12,RYAN KENNEDY,REP,6
+Clay,Precinct 25,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,8,JAMES A DUFFIELD,DEM,90
+Clay,Precinct 25,U.S. Senate,,DAVID B. WAMSLEY,DEM,16
+Clay,Precinct 25,U.S. Senate,,DENNIS MELTON,DEM,17
+Clay,Precinct 25,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Clay,Precinct 25,U.S. Senate,,MATTHEW DODRILL,REP,3
+Clay,Precinct 25,U.S. Senate,,NATALIE TENNANT,DEM,96
+Clay,Precinct 25,U.S. Senate,,SHELLEY MOORE CAPITO,REP,17
+Clay,Precinct 25,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,8,KAREN NICHOLAS,REP,15
+Clay,Precinct 25,U.S. House,2,ALEX X. MOONEY,REP,5
+Clay,Precinct 25,U.S. House,2,CHARLOTTE LANE,REP,7
+Clay,Precinct 25,U.S. House,2,JIM MOSS,REP,0
+Clay,Precinct 25,U.S. House,2,KEN REED,REP,3
+Clay,Precinct 25,U.S. House,2,MESHEA L. POORE,DEM,21
+Clay,Precinct 25,U.S. House,2,NICK CASEY,DEM,91
+Clay,Precinct 25,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Clay,Precinct 25,U.S. House,2,RON WALTERS JR.,REP,2
+Clay,Precinct 25,U.S. House,2,STEVE HARRISON,REP,2
+Clay,Precinct 25,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,15
+Clay,Precinct 25,State Senate,12,MIKE ROMANO,DEM,59
+Clay,Precinct 25,State Senate,12,"SAMUEL J ""SAM"" CANN",DEM,69
+Clay,Precinct 25,State House,33,DAVID A. WALKER,DEM,127
+Clay,Precinct 25,State House,33,ROGER HANSHAW,REP,17
+Clay,Precinct 25,County Commission/County Council,8,GREG FITZWATER,DEM,84
+Clay,Precinct 25,County Commission/County Council,8,MIKE PIERSON,DEM,56
+Clay,Precinct 25,Sheriff,8,DAVID A HOLCOMB,DEM,13
+Clay,Precinct 25,Sheriff,8,GARRETT SAMPLES,DEM,70
+Clay,Precinct 25,Sheriff,8,PETER TRIPLETT,DEM,63
+Clay,Precinct 25,Board Of Education,8,CHERYL A WHITE,,44
+Clay,Precinct 25,Board Of Education,8,DAVE MULLINS,,73
+Clay,Precinct 25,Board Of Education,8,JACK BROWN,,19
+Clay,Precinct 25,Board Of Education,8,JASON TRIPLETT,,27
+Clay,Precinct 25,Board Of Education,8,"JIM ""ROHO"" RYAN",,92
+Clay,Precinct 25,Board Of Education,8,JIM PERDUE,,35
+Clay,Precinct 25,Board Of Education,8,MORGAN TRIPLETT,,66
+Clay,Precinct 25,Board Of Education,8,SUSAN MARKLE BODKINS,,28
+Clay,Precinct 25,Conservation District Supervisor,8,GLEN SUTTON,,98
+Clay,Precinct 25,Democratic State Executive Committee -- Female,12,ROBIN W. STULTZ,DEM,88
+Clay,Precinct 25,Democratic State Executive Committee -- Male,12,BOB STULTZ,DEM,26
+Clay,Precinct 25,Democratic State Executive Committee -- Male,12,DAVID A WALKER,DEM,115
+Clay,Precinct 25,Democratic State Executive Committee -- Male,12,GEORGE F. FORDHAM,DEM,9
+Clay,Precinct 25,Democratic State Executive Committee -- Male,12,MARTIN SHAFFER,DEM,9
+Clay,Precinct 25,Democratic State Executive Committee -- Male,12,RON FRAGALE,DEM,9
+Clay,Precinct 25,Democratic State Executive Committee -- Male,12,TIMOTHY J. FULLERTON,DEM,11
+Clay,Precinct 25,Republican State Executive Committee -- Female,12,DIANA BARTLEY,REP,12
+Clay,Precinct 25,Republican State Executive Committee -- Female,12,LAURA KENNEDY,REP,13
+Clay,Precinct 25,Republican State Executive Committee -- Male,12,ERNEST BENNETT,REP,11
+Clay,Precinct 25,Republican State Executive Committee -- Male,12,RUSS SNYDER,REP,7
+Clay,Precinct 25,Republican State Executive Committee -- Male,12,RYAN KENNEDY,REP,7
+Clay,Precinct 29,U.S. Senate,,DAVID B. WAMSLEY,DEM,13
+Clay,Precinct 29,U.S. Senate,,DENNIS MELTON,DEM,13
+Clay,Precinct 29,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Clay,Precinct 29,U.S. Senate,,MATTHEW DODRILL,REP,1
+Clay,Precinct 29,U.S. Senate,,NATALIE TENNANT,DEM,138
+Clay,Precinct 29,U.S. Senate,,SHELLEY MOORE CAPITO,REP,70
+Clay,Precinct 29,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,8,LESLIE OSBURN,REP,58
+Clay,Precinct 29,U.S. House,2,ALEX X. MOONEY,REP,23
+Clay,Precinct 29,U.S. House,2,CHARLOTTE LANE,REP,22
+Clay,Precinct 29,U.S. House,2,JIM MOSS,REP,3
+Clay,Precinct 29,U.S. House,2,KEN REED,REP,9
+Clay,Precinct 29,U.S. House,2,MESHEA L. POORE,DEM,44
+Clay,Precinct 29,U.S. House,2,NICK CASEY,DEM,91
+Clay,Precinct 29,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Clay,Precinct 29,U.S. House,2,RON WALTERS JR.,REP,7
+Clay,Precinct 29,U.S. House,2,STEVE HARRISON,REP,4
+Clay,Precinct 29,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,58
+Clay,Precinct 29,State Senate,12,MIKE ROMANO,DEM,100
+Clay,Precinct 29,State Senate,12,"SAMUEL J ""SAM"" CANN",DEM,54
+Clay,Precinct 29,State House,32,DAVE PERRY,DEM,98
+Clay,Precinct 29,State House,32,JOHN PINO,DEM,76
+Clay,Precinct 29,State House,32,KAYLA KESSINGER,REP,36
+Clay,Precinct 29,State House,32,MARGARET ANNE STAGGERS,DEM,101
+Clay,Precinct 29,State House,32,TIGHE BULLOCK,MTN,0
+Clay,Precinct 29,State House,32,TOM FAST,REP,42
+Clay,Precinct 29,State House,32,WILLIAM F. HUGHES,REP,32
+Clay,Precinct 29,County Commission/County Council,8,GREG FITZWATER,DEM,112
+Clay,Precinct 29,County Commission/County Council,8,MIKE PIERSON,DEM,64
+Clay,Precinct 29,Sheriff,8,DAVID A HOLCOMB,DEM,29
+Clay,Precinct 29,Sheriff,8,GARRETT SAMPLES,DEM,100
+Clay,Precinct 29,Sheriff,8,PETER TRIPLETT,DEM,47
+Clay,Precinct 29,Board Of Education,8,CHERYL A WHITE,,93
+Clay,Precinct 29,Board Of Education,8,DAVE MULLINS,,81
+Clay,Precinct 29,Board Of Education,8,JACK BROWN,,21
+Clay,Precinct 29,Board Of Education,8,JASON TRIPLETT,,33
+Clay,Precinct 29,Board Of Education,8,"JIM ""ROHO"" RYAN",,25
+Clay,Precinct 29,Board Of Education,8,JIM PERDUE,,74
+Clay,Precinct 29,Board Of Education,8,MORGAN TRIPLETT,,91
+Clay,Precinct 29,Board Of Education,8,SUSAN MARKLE BODKINS,,183
+Clay,Precinct 29,Conservation District Supervisor,8,GLEN SUTTON,,174
+Clay,Precinct 29,Democratic State Executive Committee -- Female,12,ROBIN W. STULTZ,DEM,112
+Clay,Precinct 29,Democratic State Executive Committee -- Male,12,BOB STULTZ,DEM,41
+Clay,Precinct 29,Democratic State Executive Committee -- Male,12,DAVID A WALKER,DEM,129
+Clay,Precinct 29,Democratic State Executive Committee -- Male,12,GEORGE F. FORDHAM,DEM,14
+Clay,Precinct 29,Democratic State Executive Committee -- Male,12,MARTIN SHAFFER,DEM,9
+Clay,Precinct 29,Democratic State Executive Committee -- Male,12,RON FRAGALE,DEM,14
+Clay,Precinct 29,Democratic State Executive Committee -- Male,12,TIMOTHY J. FULLERTON,DEM,11
+Clay,Precinct 29,Republican State Executive Committee -- Female,12,DIANA BARTLEY,REP,30
+Clay,Precinct 29,Republican State Executive Committee -- Female,12,LAURA KENNEDY,REP,43
+Clay,Precinct 29,Republican State Executive Committee -- Male,12,ERNEST BENNETT,REP,27
+Clay,Precinct 29,Republican State Executive Committee -- Male,12,RUSS SNYDER,REP,26
+Clay,Precinct 29,Republican State Executive Committee -- Male,12,RYAN KENNEDY,REP,25
+Clay,Precinct 33,U.S. Senate,,DAVID B. WAMSLEY,DEM,5
+Clay,Precinct 33,U.S. Senate,,DENNIS MELTON,DEM,22
+Clay,Precinct 33,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Clay,Precinct 33,U.S. Senate,,MATTHEW DODRILL,REP,2
+Clay,Precinct 33,U.S. Senate,,NATALIE TENNANT,DEM,86
+Clay,Precinct 33,U.S. Senate,,SHELLEY MOORE CAPITO,REP,58
+Clay,Precinct 33,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,8,LINDA S RHODES,REP,42
+Clay,Precinct 33,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,8,SANDRA BOGGS,REP,39
+Clay,Precinct 33,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,8,MICHAEL BOGGS,REP,43
+Clay,Precinct 33,U.S. House,2,ALEX X. MOONEY,REP,20
+Clay,Precinct 33,U.S. House,2,CHARLOTTE LANE,REP,20
+Clay,Precinct 33,U.S. House,2,JIM MOSS,REP,7
+Clay,Precinct 33,U.S. House,2,KEN REED,REP,3
+Clay,Precinct 33,U.S. House,2,MESHEA L. POORE,DEM,27
+Clay,Precinct 33,U.S. House,2,NICK CASEY,DEM,68
+Clay,Precinct 33,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,1
+Clay,Precinct 33,U.S. House,2,RON WALTERS JR.,REP,3
+Clay,Precinct 33,U.S. House,2,STEVE HARRISON,REP,1
+Clay,Precinct 33,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,48
+Clay,Precinct 33,State Senate,12,MIKE ROMANO,DEM,57
+Clay,Precinct 33,State Senate,12,"SAMUEL J ""SAM"" CANN",DEM,57
+Clay,Precinct 33,State House,33,DAVID A. WALKER,DEM,102
+Clay,Precinct 33,State House,33,ROGER HANSHAW,REP,57
+Clay,Precinct 33,County Commission/County Council,8,GREG FITZWATER,DEM,94
+Clay,Precinct 33,County Commission/County Council,8,MIKE PIERSON,DEM,34
+Clay,Precinct 33,Sheriff,8,DAVID A HOLCOMB,DEM,37
+Clay,Precinct 33,Sheriff,8,GARRETT SAMPLES,DEM,66
+Clay,Precinct 33,Sheriff,8,PETER TRIPLETT,DEM,28
+Clay,Precinct 33,Board Of Education,8,CHERYL A WHITE,,67
+Clay,Precinct 33,Board Of Education,8,DAVE MULLINS,,99
+Clay,Precinct 33,Board Of Education,8,JACK BROWN,,22
+Clay,Precinct 33,Board Of Education,8,JASON TRIPLETT,,31
+Clay,Precinct 33,Board Of Education,8,"JIM ""ROHO"" RYAN",,33
+Clay,Precinct 33,Board Of Education,8,JIM PERDUE,,29
+Clay,Precinct 33,Board Of Education,8,MORGAN TRIPLETT,,96
+Clay,Precinct 33,Board Of Education,8,SUSAN MARKLE BODKINS,,73
+Clay,Precinct 33,Conservation District Supervisor,8,GLEN SUTTON,,107
+Clay,Precinct 33,Democratic State Executive Committee -- Female,12,ROBIN W. STULTZ,DEM,70
+Clay,Precinct 33,Democratic State Executive Committee -- Male,12,BOB STULTZ,DEM,21
+Clay,Precinct 33,Democratic State Executive Committee -- Male,12,DAVID A WALKER,DEM,93
+Clay,Precinct 33,Democratic State Executive Committee -- Male,12,GEORGE F. FORDHAM,DEM,10
+Clay,Precinct 33,Democratic State Executive Committee -- Male,12,MARTIN SHAFFER,DEM,8
+Clay,Precinct 33,Democratic State Executive Committee -- Male,12,RON FRAGALE,DEM,13
+Clay,Precinct 33,Democratic State Executive Committee -- Male,12,TIMOTHY J. FULLERTON,DEM,7
+Clay,Precinct 33,Republican State Executive Committee -- Female,12,DIANA BARTLEY,REP,34
+Clay,Precinct 33,Republican State Executive Committee -- Female,12,LAURA KENNEDY,REP,40
+Clay,Precinct 33,Republican State Executive Committee -- Male,12,ERNEST BENNETT,REP,29
+Clay,Precinct 33,Republican State Executive Committee -- Male,12,RUSS SNYDER,REP,24
+Clay,Precinct 33,Republican State Executive Committee -- Male,12,RYAN KENNEDY,REP,28
+Clay,Precinct 36,U.S. Senate,,DAVID B. WAMSLEY,DEM,5
+Clay,Precinct 36,U.S. Senate,,DENNIS MELTON,DEM,7
+Clay,Precinct 36,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Clay,Precinct 36,U.S. Senate,,MATTHEW DODRILL,REP,2
+Clay,Precinct 36,U.S. Senate,,NATALIE TENNANT,DEM,62
+Clay,Precinct 36,U.S. Senate,,SHELLEY MOORE CAPITO,REP,33
+Clay,Precinct 36,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,8,LESLIE OSBURN,REP,19
+Clay,Precinct 36,U.S. House,2,ALEX X. MOONEY,REP,17
+Clay,Precinct 36,U.S. House,2,CHARLOTTE LANE,REP,5
+Clay,Precinct 36,U.S. House,2,JIM MOSS,REP,0
+Clay,Precinct 36,U.S. House,2,KEN REED,REP,2
+Clay,Precinct 36,U.S. House,2,MESHEA L. POORE,DEM,22
+Clay,Precinct 36,U.S. House,2,NICK CASEY,DEM,45
+Clay,Precinct 36,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,2
+Clay,Precinct 36,U.S. House,2,RON WALTERS JR.,REP,3
+Clay,Precinct 36,U.S. House,2,STEVE HARRISON,REP,6
+Clay,Precinct 36,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,20
+Clay,Precinct 36,State Senate,12,MIKE ROMANO,DEM,39
+Clay,Precinct 36,State Senate,12,"SAMUEL J ""SAM"" CANN",DEM,32
+Clay,Precinct 36,State House,33,DAVID A. WALKER,DEM,69
+Clay,Precinct 36,State House,33,ROGER HANSHAW,REP,31
+Clay,Precinct 36,County Commission/County Council,8,GREG FITZWATER,DEM,42
+Clay,Precinct 36,County Commission/County Council,8,MIKE PIERSON,DEM,33
+Clay,Precinct 36,Sheriff,8,DAVID A HOLCOMB,DEM,17
+Clay,Precinct 36,Sheriff,8,GARRETT SAMPLES,DEM,43
+Clay,Precinct 36,Sheriff,8,PETER TRIPLETT,DEM,16
+Clay,Precinct 36,Board Of Education,8,CHERYL A WHITE,,48
+Clay,Precinct 36,Board Of Education,8,DAVE MULLINS,,48
+Clay,Precinct 36,Board Of Education,8,JACK BROWN,,12
+Clay,Precinct 36,Board Of Education,8,JASON TRIPLETT,,26
+Clay,Precinct 36,Board Of Education,8,"JIM ""ROHO"" RYAN",,23
+Clay,Precinct 36,Board Of Education,8,JIM PERDUE,,42
+Clay,Precinct 36,Board Of Education,8,MORGAN TRIPLETT,,50
+Clay,Precinct 36,Board Of Education,8,SUSAN MARKLE BODKINS,,35
+Clay,Precinct 36,Conservation District Supervisor,8,GLEN SUTTON,,94
+Clay,Precinct 36,Democratic State Executive Committee -- Female,12,ROBIN W. STULTZ,DEM,51
+Clay,Precinct 36,Democratic State Executive Committee -- Male,12,BOB STULTZ,DEM,14
+Clay,Precinct 36,Democratic State Executive Committee -- Male,12,DAVID A WALKER,DEM,65
+Clay,Precinct 36,Democratic State Executive Committee -- Male,12,GEORGE F. FORDHAM,DEM,4
+Clay,Precinct 36,Democratic State Executive Committee -- Male,12,MARTIN SHAFFER,DEM,1
+Clay,Precinct 36,Democratic State Executive Committee -- Male,12,RON FRAGALE,DEM,3
+Clay,Precinct 36,Democratic State Executive Committee -- Male,12,TIMOTHY J. FULLERTON,DEM,6
+Clay,Precinct 36,Republican State Executive Committee -- Female,12,DIANA BARTLEY,REP,17
+Clay,Precinct 36,Republican State Executive Committee -- Female,12,LAURA KENNEDY,REP,16
+Clay,Precinct 36,Republican State Executive Committee -- Male,12,ERNEST BENNETT,REP,12
+Clay,Precinct 36,Republican State Executive Committee -- Male,12,RUSS SNYDER,REP,12
+Clay,Precinct 36,Republican State Executive Committee -- Male,12,RYAN KENNEDY,REP,8
+Clay,Precinct 37,U.S. Senate,,DAVID B. WAMSLEY,DEM,7
+Clay,Precinct 37,U.S. Senate,,DENNIS MELTON,DEM,18
+Clay,Precinct 37,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Clay,Precinct 37,U.S. Senate,,MATTHEW DODRILL,REP,0
+Clay,Precinct 37,U.S. Senate,,NATALIE TENNANT,DEM,62
+Clay,Precinct 37,U.S. Senate,,SHELLEY MOORE CAPITO,REP,30
+Clay,Precinct 37,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,8,LESLIE OSBURN,REP,20
+Clay,Precinct 37,U.S. House,2,ALEX X. MOONEY,REP,14
+Clay,Precinct 37,U.S. House,2,CHARLOTTE LANE,REP,6
+Clay,Precinct 37,U.S. House,2,JIM MOSS,REP,3
+Clay,Precinct 37,U.S. House,2,KEN REED,REP,0
+Clay,Precinct 37,U.S. House,2,MESHEA L. POORE,DEM,23
+Clay,Precinct 37,U.S. House,2,NICK CASEY,DEM,54
+Clay,Precinct 37,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Clay,Precinct 37,U.S. House,2,RON WALTERS JR.,REP,1
+Clay,Precinct 37,U.S. House,2,STEVE HARRISON,REP,4
+Clay,Precinct 37,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,19
+Clay,Precinct 37,State Senate,12,MIKE ROMANO,DEM,36
+Clay,Precinct 37,State Senate,12,"SAMUEL J ""SAM"" CANN",DEM,41
+Clay,Precinct 37,State House,33,DAVID A. WALKER,DEM,81
+Clay,Precinct 37,State House,33,ROGER HANSHAW,REP,24
+Clay,Precinct 37,County Commission/County Council,8,GREG FITZWATER,DEM,59
+Clay,Precinct 37,County Commission/County Council,8,MIKE PIERSON,DEM,38
+Clay,Precinct 37,Sheriff,8,DAVID A HOLCOMB,DEM,8
+Clay,Precinct 37,Sheriff,8,GARRETT SAMPLES,DEM,62
+Clay,Precinct 37,Sheriff,8,PETER TRIPLETT,DEM,29
+Clay,Precinct 37,Board Of Education,8,CHERYL A WHITE,,35
+Clay,Precinct 37,Board Of Education,8,DAVE MULLINS,,56
+Clay,Precinct 37,Board Of Education,8,JACK BROWN,,15
+Clay,Precinct 37,Board Of Education,8,JASON TRIPLETT,,25
+Clay,Precinct 37,Board Of Education,8,"JIM ""ROHO"" RYAN",,31
+Clay,Precinct 37,Board Of Education,8,JIM PERDUE,,43
+Clay,Precinct 37,Board Of Education,8,MORGAN TRIPLETT,,49
+Clay,Precinct 37,Board Of Education,8,SUSAN MARKLE BODKINS,,31
+Clay,Precinct 37,Conservation District Supervisor,8,GLEN SUTTON,,73
+Clay,Precinct 37,Democratic State Executive Committee -- Female,12,ROBIN W. STULTZ,DEM,52
+Clay,Precinct 37,Democratic State Executive Committee -- Male,12,BOB STULTZ,DEM,17
+Clay,Precinct 37,Democratic State Executive Committee -- Male,12,DAVID A WALKER,DEM,79
+Clay,Precinct 37,Democratic State Executive Committee -- Male,12,GEORGE F. FORDHAM,DEM,7
+Clay,Precinct 37,Democratic State Executive Committee -- Male,12,MARTIN SHAFFER,DEM,5
+Clay,Precinct 37,Democratic State Executive Committee -- Male,12,RON FRAGALE,DEM,6
+Clay,Precinct 37,Democratic State Executive Committee -- Male,12,TIMOTHY J. FULLERTON,DEM,5
+Clay,Precinct 37,Republican State Executive Committee -- Female,12,DIANA BARTLEY,REP,13
+Clay,Precinct 37,Republican State Executive Committee -- Female,12,LAURA KENNEDY,REP,18
+Clay,Precinct 37,Republican State Executive Committee -- Male,12,ERNEST BENNETT,REP,12
+Clay,Precinct 37,Republican State Executive Committee -- Male,12,RUSS SNYDER,REP,7
+Clay,Precinct 37,Republican State Executive Committee -- Male,12,RYAN KENNEDY,REP,11

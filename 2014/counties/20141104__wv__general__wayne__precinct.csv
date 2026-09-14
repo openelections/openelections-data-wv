@@ -1,0 +1,548 @@
+county,precinct,office,district,candidate,party,votes
+Wayne,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,2
+Wayne,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Wayne,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,140
+Wayne,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,1
+Wayne,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,293
+Wayne,Precinct 1,U.S. House,3,EVAN JENKINS,REP,261
+Wayne,Precinct 1,U.S. House,3,NICK J. RAHALL II,DEM,169
+Wayne,Precinct 1,State Senate,6,H. TRUMAN CHAFIN,DEM,182
+Wayne,Precinct 1,State Senate,6,MARK R. MAYNARD,REP,240
+Wayne,Precinct 1,State House,19,DON PERDUE,DEM,227
+Wayne,Precinct 1,State House,19,KEN HICKS,DEM,186
+Wayne,Precinct 1,State House,19,RANDY TOMBLIN,REP,143
+Wayne,Precinct 1,State House,19,STEVE MARCUM,REP,189
+Wayne,Precinct 1,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,272
+Wayne,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,4
+Wayne,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Wayne,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,116
+Wayne,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,1
+Wayne,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,209
+Wayne,Precinct 5,U.S. House,3,EVAN JENKINS,REP,180
+Wayne,Precinct 5,U.S. House,3,NICK J. RAHALL II,DEM,145
+Wayne,Precinct 5,State Senate,6,H. TRUMAN CHAFIN,DEM,134
+Wayne,Precinct 5,State Senate,6,MARK R. MAYNARD,REP,183
+Wayne,Precinct 5,State House,19,DON PERDUE,DEM,182
+Wayne,Precinct 5,State House,19,KEN HICKS,DEM,167
+Wayne,Precinct 5,State House,19,RANDY TOMBLIN,REP,101
+Wayne,Precinct 5,State House,19,STEVE MARCUM,REP,152
+Wayne,Precinct 5,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,232
+Wayne,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,0
+Wayne,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Wayne,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,42
+Wayne,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,0
+Wayne,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,70
+Wayne,Precinct 6,U.S. House,3,EVAN JENKINS,REP,55
+Wayne,Precinct 6,U.S. House,3,NICK J. RAHALL II,DEM,55
+Wayne,Precinct 6,State Senate,6,H. TRUMAN CHAFIN,DEM,60
+Wayne,Precinct 6,State Senate,6,MARK R. MAYNARD,REP,57
+Wayne,Precinct 6,State House,19,DON PERDUE,DEM,68
+Wayne,Precinct 6,State House,19,KEN HICKS,DEM,48
+Wayne,Precinct 6,State House,19,RANDY TOMBLIN,REP,37
+Wayne,Precinct 6,State House,19,STEVE MARCUM,REP,43
+Wayne,Precinct 6,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,77
+Wayne,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wayne,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Wayne,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,79
+Wayne,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,0
+Wayne,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,104
+Wayne,Precinct 11,U.S. House,3,EVAN JENKINS,REP,87
+Wayne,Precinct 11,U.S. House,3,NICK J. RAHALL II,DEM,90
+Wayne,Precinct 11,State Senate,5,MIKE WOELFEL,DEM,101
+Wayne,Precinct 11,State Senate,5,ROY L. RAMEY,IND,4
+Wayne,Precinct 11,State Senate,5,VICKI DUNN-MARSHALL,REP,70
+Wayne,Precinct 11,State House,19,DON PERDUE,DEM,96
+Wayne,Precinct 11,State House,19,KEN HICKS,DEM,108
+Wayne,Precinct 11,State House,19,RANDY TOMBLIN,REP,40
+Wayne,Precinct 11,State House,19,STEVE MARCUM,REP,92
+Wayne,Precinct 11,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,132
+Wayne,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wayne,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Wayne,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,89
+Wayne,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,0
+Wayne,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,126
+Wayne,Precinct 12,U.S. House,3,EVAN JENKINS,REP,106
+Wayne,Precinct 12,U.S. House,3,NICK J. RAHALL II,DEM,112
+Wayne,Precinct 12,State Senate,5,MIKE WOELFEL,DEM,116
+Wayne,Precinct 12,State Senate,5,ROY L. RAMEY,IND,11
+Wayne,Precinct 12,State Senate,5,VICKI DUNN-MARSHALL,REP,79
+Wayne,Precinct 12,State House,19,DON PERDUE,DEM,115
+Wayne,Precinct 12,State House,19,KEN HICKS,DEM,132
+Wayne,Precinct 12,State House,19,RANDY TOMBLIN,REP,46
+Wayne,Precinct 12,State House,19,STEVE MARCUM,REP,84
+Wayne,Precinct 12,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,156
+Wayne,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,3
+Wayne,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Wayne,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,105
+Wayne,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,1
+Wayne,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,153
+Wayne,Precinct 13,U.S. House,3,EVAN JENKINS,REP,123
+Wayne,Precinct 13,U.S. House,3,NICK J. RAHALL II,DEM,136
+Wayne,Precinct 13,State Senate,5,MIKE WOELFEL,DEM,132
+Wayne,Precinct 13,State Senate,5,ROY L. RAMEY,IND,18
+Wayne,Precinct 13,State Senate,5,VICKI DUNN-MARSHALL,REP,107
+Wayne,Precinct 13,State House,19,DON PERDUE,DEM,126
+Wayne,Precinct 13,State House,19,KEN HICKS,DEM,160
+Wayne,Precinct 13,State House,19,RANDY TOMBLIN,REP,58
+Wayne,Precinct 13,State House,19,STEVE MARCUM,REP,116
+Wayne,Precinct 13,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,195
+Wayne,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,8
+Wayne,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Wayne,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,160
+Wayne,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,3
+Wayne,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,354
+Wayne,Precinct 14,U.S. House,3,EVAN JENKINS,REP,315
+Wayne,Precinct 14,U.S. House,3,NICK J. RAHALL II,DEM,203
+Wayne,Precinct 14,State Senate,5,MIKE WOELFEL,DEM,216
+Wayne,Precinct 14,State Senate,5,ROY L. RAMEY,IND,18
+Wayne,Precinct 14,State Senate,5,VICKI DUNN-MARSHALL,REP,266
+Wayne,Precinct 14,State House,19,DON PERDUE,DEM,210
+Wayne,Precinct 14,State House,19,KEN HICKS,DEM,316
+Wayne,Precinct 14,State House,19,RANDY TOMBLIN,REP,168
+Wayne,Precinct 14,State House,19,STEVE MARCUM,REP,252
+Wayne,Precinct 14,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,343
+Wayne,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wayne,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Wayne,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,64
+Wayne,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,1
+Wayne,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,121
+Wayne,Precinct 16,U.S. House,3,EVAN JENKINS,REP,109
+Wayne,Precinct 16,U.S. House,3,NICK J. RAHALL II,DEM,74
+Wayne,Precinct 16,State Senate,5,MIKE WOELFEL,DEM,92
+Wayne,Precinct 16,State Senate,5,ROY L. RAMEY,IND,8
+Wayne,Precinct 16,State Senate,5,VICKI DUNN-MARSHALL,REP,70
+Wayne,Precinct 16,State House,19,DON PERDUE,DEM,77
+Wayne,Precinct 16,State House,19,KEN HICKS,DEM,116
+Wayne,Precinct 16,State House,19,RANDY TOMBLIN,REP,29
+Wayne,Precinct 16,State House,19,STEVE MARCUM,REP,99
+Wayne,Precinct 16,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,122
+Wayne,Precinct 17,U.S. Senate,,BOB HENRY BABER,MTN,5
+Wayne,Precinct 17,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Wayne,Precinct 17,U.S. Senate,,NATALIE TENNANT,DEM,110
+Wayne,Precinct 17,U.S. Senate,,PHIL HUDOK,CST,4
+Wayne,Precinct 17,U.S. Senate,,SHELLEY MOORE CAPITO,REP,177
+Wayne,Precinct 17,U.S. House,3,EVAN JENKINS,REP,173
+Wayne,Precinct 17,U.S. House,3,NICK J. RAHALL II,DEM,119
+Wayne,Precinct 17,State Senate,5,MIKE WOELFEL,DEM,135
+Wayne,Precinct 17,State Senate,5,ROY L. RAMEY,IND,14
+Wayne,Precinct 17,State Senate,5,VICKI DUNN-MARSHALL,REP,135
+Wayne,Precinct 17,State House,19,DON PERDUE,DEM,119
+Wayne,Precinct 17,State House,19,KEN HICKS,DEM,181
+Wayne,Precinct 17,State House,19,RANDY TOMBLIN,REP,82
+Wayne,Precinct 17,State House,19,STEVE MARCUM,REP,145
+Wayne,Precinct 17,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,199
+Wayne,Precinct 18,U.S. Senate,,BOB HENRY BABER,MTN,4
+Wayne,Precinct 18,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Wayne,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,115
+Wayne,Precinct 18,U.S. Senate,,PHIL HUDOK,CST,1
+Wayne,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,148
+Wayne,Precinct 18,U.S. House,3,EVAN JENKINS,REP,154
+Wayne,Precinct 18,U.S. House,3,NICK J. RAHALL II,DEM,114
+Wayne,Precinct 18,State Senate,6,H. TRUMAN CHAFIN,DEM,104
+Wayne,Precinct 18,State Senate,6,MARK R. MAYNARD,REP,145
+Wayne,Precinct 18,State House,19,DON PERDUE,DEM,135
+Wayne,Precinct 18,State House,19,KEN HICKS,DEM,119
+Wayne,Precinct 18,State House,19,RANDY TOMBLIN,REP,80
+Wayne,Precinct 18,State House,19,STEVE MARCUM,REP,154
+Wayne,Precinct 18,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,191
+Wayne,Precinct 19,U.S. Senate,,BOB HENRY BABER,MTN,8
+Wayne,Precinct 19,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Wayne,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,131
+Wayne,Precinct 19,U.S. Senate,,PHIL HUDOK,CST,2
+Wayne,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,267
+Wayne,Precinct 19,U.S. House,3,EVAN JENKINS,REP,258
+Wayne,Precinct 19,U.S. House,3,NICK J. RAHALL II,DEM,148
+Wayne,Precinct 19,State Senate,7,GARY JOHNGRASS,REP,216
+Wayne,Precinct 19,State Senate,7,RON STOLLINGS,DEM,135
+Wayne,Precinct 19,State House,19,DON PERDUE,DEM,146
+Wayne,Precinct 19,State House,19,KEN HICKS,DEM,201
+Wayne,Precinct 19,State House,19,RANDY TOMBLIN,REP,141
+Wayne,Precinct 19,State House,19,STEVE MARCUM,REP,230
+Wayne,Precinct 19,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,274
+Wayne,Precinct 20,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wayne,Precinct 20,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Wayne,Precinct 20,U.S. Senate,,NATALIE TENNANT,DEM,112
+Wayne,Precinct 20,U.S. Senate,,PHIL HUDOK,CST,0
+Wayne,Precinct 20,U.S. Senate,,SHELLEY MOORE CAPITO,REP,158
+Wayne,Precinct 20,U.S. House,3,EVAN JENKINS,REP,131
+Wayne,Precinct 20,U.S. House,3,NICK J. RAHALL II,DEM,134
+Wayne,Precinct 20,State Senate,5,MIKE WOELFEL,DEM,138
+Wayne,Precinct 20,State Senate,5,ROY L. RAMEY,IND,10
+Wayne,Precinct 20,State Senate,5,VICKI DUNN-MARSHALL,REP,101
+Wayne,Precinct 20,State House,19,DON PERDUE,DEM,117
+Wayne,Precinct 20,State House,19,KEN HICKS,DEM,161
+Wayne,Precinct 20,State House,19,RANDY TOMBLIN,REP,69
+Wayne,Precinct 20,State House,19,STEVE MARCUM,REP,128
+Wayne,Precinct 20,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,167
+Wayne,Precinct 21,U.S. Senate,,BOB HENRY BABER,MTN,3
+Wayne,Precinct 21,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Wayne,Precinct 21,U.S. Senate,,NATALIE TENNANT,DEM,68
+Wayne,Precinct 21,U.S. Senate,,PHIL HUDOK,CST,0
+Wayne,Precinct 21,U.S. Senate,,SHELLEY MOORE CAPITO,REP,127
+Wayne,Precinct 21,U.S. House,3,EVAN JENKINS,REP,113
+Wayne,Precinct 21,U.S. House,3,NICK J. RAHALL II,DEM,79
+Wayne,Precinct 21,State Senate,5,MIKE WOELFEL,DEM,96
+Wayne,Precinct 21,State Senate,5,ROY L. RAMEY,IND,5
+Wayne,Precinct 21,State Senate,5,VICKI DUNN-MARSHALL,REP,81
+Wayne,Precinct 21,State House,19,DON PERDUE,DEM,96
+Wayne,Precinct 21,State House,19,KEN HICKS,DEM,116
+Wayne,Precinct 21,State House,19,RANDY TOMBLIN,REP,41
+Wayne,Precinct 21,State House,19,STEVE MARCUM,REP,80
+Wayne,Precinct 21,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,130
+Wayne,Precinct 22,U.S. Senate,,BOB HENRY BABER,MTN,5
+Wayne,Precinct 22,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Wayne,Precinct 22,U.S. Senate,,NATALIE TENNANT,DEM,99
+Wayne,Precinct 22,U.S. Senate,,PHIL HUDOK,CST,2
+Wayne,Precinct 22,U.S. Senate,,SHELLEY MOORE CAPITO,REP,183
+Wayne,Precinct 22,U.S. House,3,EVAN JENKINS,REP,176
+Wayne,Precinct 22,U.S. House,3,NICK J. RAHALL II,DEM,107
+Wayne,Precinct 22,State Senate,7,GARY JOHNGRASS,REP,132
+Wayne,Precinct 22,State Senate,7,RON STOLLINGS,DEM,108
+Wayne,Precinct 22,State House,19,DON PERDUE,DEM,123
+Wayne,Precinct 22,State House,19,KEN HICKS,DEM,134
+Wayne,Precinct 22,State House,19,RANDY TOMBLIN,REP,99
+Wayne,Precinct 22,State House,19,STEVE MARCUM,REP,139
+Wayne,Precinct 22,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,198
+Wayne,Precinct 30,U.S. Senate,,BOB HENRY BABER,MTN,5
+Wayne,Precinct 30,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Wayne,Precinct 30,U.S. Senate,,NATALIE TENNANT,DEM,118
+Wayne,Precinct 30,U.S. Senate,,PHIL HUDOK,CST,0
+Wayne,Precinct 30,U.S. Senate,,SHELLEY MOORE CAPITO,REP,241
+Wayne,Precinct 30,U.S. House,3,EVAN JENKINS,REP,201
+Wayne,Precinct 30,U.S. House,3,NICK J. RAHALL II,DEM,161
+Wayne,Precinct 30,State Senate,6,H. TRUMAN CHAFIN,DEM,102
+Wayne,Precinct 30,State Senate,6,MARK R. MAYNARD,REP,254
+Wayne,Precinct 30,State House,19,DON PERDUE,DEM,172
+Wayne,Precinct 30,State House,19,KEN HICKS,DEM,163
+Wayne,Precinct 30,State House,19,RANDY TOMBLIN,REP,131
+Wayne,Precinct 30,State House,19,STEVE MARCUM,REP,179
+Wayne,Precinct 30,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,241
+Wayne,Precinct 31,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wayne,Precinct 31,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Wayne,Precinct 31,U.S. Senate,,NATALIE TENNANT,DEM,65
+Wayne,Precinct 31,U.S. Senate,,PHIL HUDOK,CST,1
+Wayne,Precinct 31,U.S. Senate,,SHELLEY MOORE CAPITO,REP,72
+Wayne,Precinct 31,U.S. House,3,EVAN JENKINS,REP,70
+Wayne,Precinct 31,U.S. House,3,NICK J. RAHALL II,DEM,65
+Wayne,Precinct 31,State Senate,6,H. TRUMAN CHAFIN,DEM,61
+Wayne,Precinct 31,State Senate,6,MARK R. MAYNARD,REP,75
+Wayne,Precinct 31,State House,19,DON PERDUE,DEM,75
+Wayne,Precinct 31,State House,19,KEN HICKS,DEM,64
+Wayne,Precinct 31,State House,19,RANDY TOMBLIN,REP,45
+Wayne,Precinct 31,State House,19,STEVE MARCUM,REP,57
+Wayne,Precinct 31,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,100
+Wayne,Precinct 34,U.S. Senate,,BOB HENRY BABER,MTN,0
+Wayne,Precinct 34,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Wayne,Precinct 34,U.S. Senate,,NATALIE TENNANT,DEM,92
+Wayne,Precinct 34,U.S. Senate,,PHIL HUDOK,CST,0
+Wayne,Precinct 34,U.S. Senate,,SHELLEY MOORE CAPITO,REP,105
+Wayne,Precinct 34,U.S. House,3,EVAN JENKINS,REP,89
+Wayne,Precinct 34,U.S. House,3,NICK J. RAHALL II,DEM,102
+Wayne,Precinct 34,State Senate,6,H. TRUMAN CHAFIN,DEM,124
+Wayne,Precinct 34,State Senate,6,MARK R. MAYNARD,REP,70
+Wayne,Precinct 34,State House,19,DON PERDUE,DEM,135
+Wayne,Precinct 34,State House,19,KEN HICKS,DEM,121
+Wayne,Precinct 34,State House,19,RANDY TOMBLIN,REP,36
+Wayne,Precinct 34,State House,19,STEVE MARCUM,REP,62
+Wayne,Precinct 34,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,142
+Wayne,Precinct 36,U.S. Senate,,BOB HENRY BABER,MTN,2
+Wayne,Precinct 36,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Wayne,Precinct 36,U.S. Senate,,NATALIE TENNANT,DEM,86
+Wayne,Precinct 36,U.S. Senate,,PHIL HUDOK,CST,0
+Wayne,Precinct 36,U.S. Senate,,SHELLEY MOORE CAPITO,REP,155
+Wayne,Precinct 36,U.S. House,3,EVAN JENKINS,REP,137
+Wayne,Precinct 36,U.S. House,3,NICK J. RAHALL II,DEM,99
+Wayne,Precinct 36,State Senate,6,H. TRUMAN CHAFIN,DEM,111
+Wayne,Precinct 36,State Senate,6,MARK R. MAYNARD,REP,127
+Wayne,Precinct 36,State House,19,DON PERDUE,DEM,126
+Wayne,Precinct 36,State House,19,KEN HICKS,DEM,119
+Wayne,Precinct 36,State House,19,RANDY TOMBLIN,REP,84
+Wayne,Precinct 36,State House,19,STEVE MARCUM,REP,100
+Wayne,Precinct 36,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,135
+Wayne,Precinct 37,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wayne,Precinct 37,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Wayne,Precinct 37,U.S. Senate,,NATALIE TENNANT,DEM,58
+Wayne,Precinct 37,U.S. Senate,,PHIL HUDOK,CST,1
+Wayne,Precinct 37,U.S. Senate,,SHELLEY MOORE CAPITO,REP,159
+Wayne,Precinct 37,U.S. House,3,EVAN JENKINS,REP,124
+Wayne,Precinct 37,U.S. House,3,NICK J. RAHALL II,DEM,90
+Wayne,Precinct 37,State Senate,6,H. TRUMAN CHAFIN,DEM,104
+Wayne,Precinct 37,State Senate,6,MARK R. MAYNARD,REP,102
+Wayne,Precinct 37,State House,19,DON PERDUE,DEM,91
+Wayne,Precinct 37,State House,19,KEN HICKS,DEM,71
+Wayne,Precinct 37,State House,19,RANDY TOMBLIN,REP,80
+Wayne,Precinct 37,State House,19,STEVE MARCUM,REP,113
+Wayne,Precinct 37,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,101
+Wayne,Precinct 41,U.S. Senate,,BOB HENRY BABER,MTN,0
+Wayne,Precinct 41,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Wayne,Precinct 41,U.S. Senate,,NATALIE TENNANT,DEM,73
+Wayne,Precinct 41,U.S. Senate,,PHIL HUDOK,CST,1
+Wayne,Precinct 41,U.S. Senate,,SHELLEY MOORE CAPITO,REP,74
+Wayne,Precinct 41,U.S. House,3,EVAN JENKINS,REP,65
+Wayne,Precinct 41,U.S. House,3,NICK J. RAHALL II,DEM,85
+Wayne,Precinct 41,State Senate,7,GARY JOHNGRASS,REP,58
+Wayne,Precinct 41,State Senate,7,RON STOLLINGS,DEM,70
+Wayne,Precinct 41,State House,19,DON PERDUE,DEM,85
+Wayne,Precinct 41,State House,19,KEN HICKS,DEM,77
+Wayne,Precinct 41,State House,19,RANDY TOMBLIN,REP,45
+Wayne,Precinct 41,State House,19,STEVE MARCUM,REP,52
+Wayne,Precinct 41,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,95
+Wayne,Precinct 42,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wayne,Precinct 42,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Wayne,Precinct 42,U.S. Senate,,NATALIE TENNANT,DEM,69
+Wayne,Precinct 42,U.S. Senate,,PHIL HUDOK,CST,0
+Wayne,Precinct 42,U.S. Senate,,SHELLEY MOORE CAPITO,REP,51
+Wayne,Precinct 42,U.S. House,3,EVAN JENKINS,REP,41
+Wayne,Precinct 42,U.S. House,3,NICK J. RAHALL II,DEM,75
+Wayne,Precinct 42,State Senate,7,GARY JOHNGRASS,REP,39
+Wayne,Precinct 42,State Senate,7,RON STOLLINGS,DEM,60
+Wayne,Precinct 42,State House,19,DON PERDUE,DEM,68
+Wayne,Precinct 42,State House,19,KEN HICKS,DEM,77
+Wayne,Precinct 42,State House,19,RANDY TOMBLIN,REP,24
+Wayne,Precinct 42,State House,19,STEVE MARCUM,REP,30
+Wayne,Precinct 42,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,91
+Wayne,Precinct 45,U.S. Senate,,BOB HENRY BABER,MTN,2
+Wayne,Precinct 45,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Wayne,Precinct 45,U.S. Senate,,NATALIE TENNANT,DEM,76
+Wayne,Precinct 45,U.S. Senate,,PHIL HUDOK,CST,4
+Wayne,Precinct 45,U.S. Senate,,SHELLEY MOORE CAPITO,REP,88
+Wayne,Precinct 45,U.S. House,3,EVAN JENKINS,REP,79
+Wayne,Precinct 45,U.S. House,3,NICK J. RAHALL II,DEM,90
+Wayne,Precinct 45,State Senate,7,GARY JOHNGRASS,REP,71
+Wayne,Precinct 45,State Senate,7,RON STOLLINGS,DEM,86
+Wayne,Precinct 45,State House,19,DON PERDUE,DEM,101
+Wayne,Precinct 45,State House,19,KEN HICKS,DEM,98
+Wayne,Precinct 45,State House,19,RANDY TOMBLIN,REP,54
+Wayne,Precinct 45,State House,19,STEVE MARCUM,REP,60
+Wayne,Precinct 45,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,119
+Wayne,Precinct 48,U.S. Senate,,BOB HENRY BABER,MTN,2
+Wayne,Precinct 48,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Wayne,Precinct 48,U.S. Senate,,NATALIE TENNANT,DEM,139
+Wayne,Precinct 48,U.S. Senate,,PHIL HUDOK,CST,2
+Wayne,Precinct 48,U.S. Senate,,SHELLEY MOORE CAPITO,REP,230
+Wayne,Precinct 48,U.S. House,3,EVAN JENKINS,REP,212
+Wayne,Precinct 48,U.S. House,3,NICK J. RAHALL II,DEM,159
+Wayne,Precinct 48,State Senate,7,GARY JOHNGRASS,REP,175
+Wayne,Precinct 48,State Senate,7,RON STOLLINGS,DEM,155
+Wayne,Precinct 48,State House,19,DON PERDUE,DEM,193
+Wayne,Precinct 48,State House,19,KEN HICKS,DEM,177
+Wayne,Precinct 48,State House,19,RANDY TOMBLIN,REP,127
+Wayne,Precinct 48,State House,19,STEVE MARCUM,REP,152
+Wayne,Precinct 48,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,265
+Wayne,Precinct 49,U.S. Senate,,BOB HENRY BABER,MTN,6
+Wayne,Precinct 49,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Wayne,Precinct 49,U.S. Senate,,NATALIE TENNANT,DEM,152
+Wayne,Precinct 49,U.S. Senate,,PHIL HUDOK,CST,2
+Wayne,Precinct 49,U.S. Senate,,SHELLEY MOORE CAPITO,REP,267
+Wayne,Precinct 49,U.S. House,3,EVAN JENKINS,REP,239
+Wayne,Precinct 49,U.S. House,3,NICK J. RAHALL II,DEM,181
+Wayne,Precinct 49,State Senate,7,GARY JOHNGRASS,REP,194
+Wayne,Precinct 49,State Senate,7,RON STOLLINGS,DEM,180
+Wayne,Precinct 49,State House,19,DON PERDUE,DEM,211
+Wayne,Precinct 49,State House,19,KEN HICKS,DEM,197
+Wayne,Precinct 49,State House,19,RANDY TOMBLIN,REP,151
+Wayne,Precinct 49,State House,19,STEVE MARCUM,REP,166
+Wayne,Precinct 49,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,301
+Wayne,Precinct 50,U.S. Senate,,BOB HENRY BABER,MTN,4
+Wayne,Precinct 50,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Wayne,Precinct 50,U.S. Senate,,NATALIE TENNANT,DEM,102
+Wayne,Precinct 50,U.S. Senate,,PHIL HUDOK,CST,0
+Wayne,Precinct 50,U.S. Senate,,SHELLEY MOORE CAPITO,REP,179
+Wayne,Precinct 50,U.S. House,3,EVAN JENKINS,REP,162
+Wayne,Precinct 50,U.S. House,3,NICK J. RAHALL II,DEM,120
+Wayne,Precinct 50,State Senate,7,GARY JOHNGRASS,REP,134
+Wayne,Precinct 50,State Senate,7,RON STOLLINGS,DEM,115
+Wayne,Precinct 50,State House,19,DON PERDUE,DEM,142
+Wayne,Precinct 50,State House,19,KEN HICKS,DEM,135
+Wayne,Precinct 50,State House,19,RANDY TOMBLIN,REP,88
+Wayne,Precinct 50,State House,19,STEVE MARCUM,REP,123
+Wayne,Precinct 50,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,221
+Wayne,Precinct 51,U.S. Senate,,BOB HENRY BABER,MTN,3
+Wayne,Precinct 51,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Wayne,Precinct 51,U.S. Senate,,NATALIE TENNANT,DEM,114
+Wayne,Precinct 51,U.S. Senate,,PHIL HUDOK,CST,4
+Wayne,Precinct 51,U.S. Senate,,SHELLEY MOORE CAPITO,REP,183
+Wayne,Precinct 51,U.S. House,3,EVAN JENKINS,REP,148
+Wayne,Precinct 51,U.S. House,3,NICK J. RAHALL II,DEM,156
+Wayne,Precinct 51,State Senate,7,GARY JOHNGRASS,REP,119
+Wayne,Precinct 51,State Senate,7,RON STOLLINGS,DEM,131
+Wayne,Precinct 51,State House,19,DON PERDUE,DEM,183
+Wayne,Precinct 51,State House,19,KEN HICKS,DEM,149
+Wayne,Precinct 51,State House,19,RANDY TOMBLIN,REP,71
+Wayne,Precinct 51,State House,19,STEVE MARCUM,REP,110
+Wayne,Precinct 51,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,246
+Wayne,Precinct 52,U.S. Senate,,BOB HENRY BABER,MTN,0
+Wayne,Precinct 52,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Wayne,Precinct 52,U.S. Senate,,NATALIE TENNANT,DEM,65
+Wayne,Precinct 52,U.S. Senate,,PHIL HUDOK,CST,1
+Wayne,Precinct 52,U.S. Senate,,SHELLEY MOORE CAPITO,REP,79
+Wayne,Precinct 52,U.S. House,3,EVAN JENKINS,REP,68
+Wayne,Precinct 52,U.S. House,3,NICK J. RAHALL II,DEM,71
+Wayne,Precinct 52,State Senate,7,GARY JOHNGRASS,REP,61
+Wayne,Precinct 52,State Senate,7,RON STOLLINGS,DEM,71
+Wayne,Precinct 52,State House,19,DON PERDUE,DEM,73
+Wayne,Precinct 52,State House,19,KEN HICKS,DEM,86
+Wayne,Precinct 52,State House,19,RANDY TOMBLIN,REP,37
+Wayne,Precinct 52,State House,19,STEVE MARCUM,REP,51
+Wayne,Precinct 52,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,101
+Wayne,Precinct 53,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wayne,Precinct 53,U.S. Senate,,JOHN S. BUCKLEY,LIB,9
+Wayne,Precinct 53,U.S. Senate,,NATALIE TENNANT,DEM,96
+Wayne,Precinct 53,U.S. Senate,,PHIL HUDOK,CST,2
+Wayne,Precinct 53,U.S. Senate,,SHELLEY MOORE CAPITO,REP,205
+Wayne,Precinct 53,U.S. House,3,EVAN JENKINS,REP,193
+Wayne,Precinct 53,U.S. House,3,NICK J. RAHALL II,DEM,118
+Wayne,Precinct 53,State Senate,7,GARY JOHNGRASS,REP,145
+Wayne,Precinct 53,State Senate,7,RON STOLLINGS,DEM,121
+Wayne,Precinct 53,State House,19,DON PERDUE,DEM,152
+Wayne,Precinct 53,State House,19,KEN HICKS,DEM,140
+Wayne,Precinct 53,State House,19,RANDY TOMBLIN,REP,113
+Wayne,Precinct 53,State House,19,STEVE MARCUM,REP,151
+Wayne,Precinct 53,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,221
+Wayne,Precinct 54,U.S. Senate,,BOB HENRY BABER,MTN,2
+Wayne,Precinct 54,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Wayne,Precinct 54,U.S. Senate,,NATALIE TENNANT,DEM,91
+Wayne,Precinct 54,U.S. Senate,,PHIL HUDOK,CST,4
+Wayne,Precinct 54,U.S. Senate,,SHELLEY MOORE CAPITO,REP,139
+Wayne,Precinct 54,U.S. House,3,EVAN JENKINS,REP,121
+Wayne,Precinct 54,U.S. House,3,NICK J. RAHALL II,DEM,114
+Wayne,Precinct 54,State Senate,7,GARY JOHNGRASS,REP,108
+Wayne,Precinct 54,State Senate,7,RON STOLLINGS,DEM,95
+Wayne,Precinct 54,State House,19,DON PERDUE,DEM,135
+Wayne,Precinct 54,State House,19,KEN HICKS,DEM,130
+Wayne,Precinct 54,State House,19,RANDY TOMBLIN,REP,69
+Wayne,Precinct 54,State House,19,STEVE MARCUM,REP,95
+Wayne,Precinct 54,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,171
+Wayne,Precinct 56,U.S. Senate,,BOB HENRY BABER,MTN,5
+Wayne,Precinct 56,U.S. Senate,,JOHN S. BUCKLEY,LIB,13
+Wayne,Precinct 56,U.S. Senate,,NATALIE TENNANT,DEM,159
+Wayne,Precinct 56,U.S. Senate,,PHIL HUDOK,CST,1
+Wayne,Precinct 56,U.S. Senate,,SHELLEY MOORE CAPITO,REP,290
+Wayne,Precinct 56,U.S. House,3,EVAN JENKINS,REP,249
+Wayne,Precinct 56,U.S. House,3,NICK J. RAHALL II,DEM,205
+Wayne,Precinct 56,State Senate,5,MIKE WOELFEL,DEM,210
+Wayne,Precinct 56,State Senate,5,ROY L. RAMEY,IND,14
+Wayne,Precinct 56,State Senate,5,VICKI DUNN-MARSHALL,REP,211
+Wayne,Precinct 56,State House,17,DALE STEPHENS,DEM,213
+Wayne,Precinct 56,State House,17,DOUG REYNOLDS,DEM,244
+Wayne,Precinct 56,State House,17,JOYCE W. HOLLAND,REP,151
+Wayne,Precinct 56,State House,17,MATTHEW ROHRBACH,REP,233
+Wayne,Precinct 56,Greater Huntington Park and Recreation District,4,GENE RANDALL RHOADES,REP,196
+Wayne,Precinct 56,Greater Huntington Park and Recreation District,3,GORDON D. JONES,,100
+Wayne,Precinct 56,Greater Huntington Park and Recreation District,,SANDRA EARL PINSON,REP,340
+Wayne,Precinct 56,Greater Huntington Park and Recreation District -- Unexpired Term,3,KENT PERRY,REP,275
+Wayne,Precinct 56,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,298
+Wayne,Precinct 57,U.S. Senate,,BOB HENRY BABER,MTN,2
+Wayne,Precinct 57,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Wayne,Precinct 57,U.S. Senate,,NATALIE TENNANT,DEM,87
+Wayne,Precinct 57,U.S. Senate,,PHIL HUDOK,CST,3
+Wayne,Precinct 57,U.S. Senate,,SHELLEY MOORE CAPITO,REP,149
+Wayne,Precinct 57,U.S. House,3,EVAN JENKINS,REP,136
+Wayne,Precinct 57,U.S. House,3,NICK J. RAHALL II,DEM,104
+Wayne,Precinct 57,State Senate,5,MIKE WOELFEL,DEM,110
+Wayne,Precinct 57,State Senate,5,ROY L. RAMEY,IND,15
+Wayne,Precinct 57,State Senate,5,VICKI DUNN-MARSHALL,REP,106
+Wayne,Precinct 57,State House,19,DON PERDUE,DEM,108
+Wayne,Precinct 57,State House,19,KEN HICKS,DEM,128
+Wayne,Precinct 57,State House,19,RANDY TOMBLIN,REP,78
+Wayne,Precinct 57,State House,19,STEVE MARCUM,REP,114
+Wayne,Precinct 57,Greater Huntington Park and Recreation District,4,GENE RANDALL RHOADES,REP,99
+Wayne,Precinct 57,Greater Huntington Park and Recreation District,3,GORDON D. JONES,,50
+Wayne,Precinct 57,Greater Huntington Park and Recreation District,,SANDRA EARL PINSON,REP,165
+Wayne,Precinct 57,Greater Huntington Park and Recreation District -- Unexpired Term,3,KENT PERRY,REP,145
+Wayne,Precinct 57,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,168
+Wayne,Precinct 59,U.S. Senate,,BOB HENRY BABER,MTN,2
+Wayne,Precinct 59,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Wayne,Precinct 59,U.S. Senate,,NATALIE TENNANT,DEM,120
+Wayne,Precinct 59,U.S. Senate,,PHIL HUDOK,CST,2
+Wayne,Precinct 59,U.S. Senate,,SHELLEY MOORE CAPITO,REP,174
+Wayne,Precinct 59,U.S. House,3,EVAN JENKINS,REP,155
+Wayne,Precinct 59,U.S. House,3,NICK J. RAHALL II,DEM,143
+Wayne,Precinct 59,State Senate,5,MIKE WOELFEL,DEM,151
+Wayne,Precinct 59,State Senate,5,ROY L. RAMEY,IND,9
+Wayne,Precinct 59,State Senate,5,VICKI DUNN-MARSHALL,REP,127
+Wayne,Precinct 59,State House,17,DALE STEPHENS,DEM,137
+Wayne,Precinct 59,State House,17,DOUG REYNOLDS,DEM,159
+Wayne,Precinct 59,State House,17,JOYCE W. HOLLAND,REP,98
+Wayne,Precinct 59,State House,17,MATTHEW ROHRBACH,REP,160
+Wayne,Precinct 59,Greater Huntington Park and Recreation District,4,GENE RANDALL RHOADES,REP,113
+Wayne,Precinct 59,Greater Huntington Park and Recreation District,3,GORDON D. JONES,,58
+Wayne,Precinct 59,Greater Huntington Park and Recreation District,,SANDRA EARL PINSON,REP,243
+Wayne,Precinct 59,Greater Huntington Park and Recreation District -- Unexpired Term,3,KENT PERRY,REP,174
+Wayne,Precinct 59,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,208
+Wayne,Precinct 60,U.S. Senate,,BOB HENRY BABER,MTN,2
+Wayne,Precinct 60,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Wayne,Precinct 60,U.S. Senate,,NATALIE TENNANT,DEM,130
+Wayne,Precinct 60,U.S. Senate,,PHIL HUDOK,CST,4
+Wayne,Precinct 60,U.S. Senate,,SHELLEY MOORE CAPITO,REP,153
+Wayne,Precinct 60,U.S. House,3,EVAN JENKINS,REP,143
+Wayne,Precinct 60,U.S. House,3,NICK J. RAHALL II,DEM,130
+Wayne,Precinct 60,State Senate,5,MIKE WOELFEL,DEM,163
+Wayne,Precinct 60,State Senate,5,ROY L. RAMEY,IND,8
+Wayne,Precinct 60,State Senate,5,VICKI DUNN-MARSHALL,REP,108
+Wayne,Precinct 60,State House,17,DALE STEPHENS,DEM,133
+Wayne,Precinct 60,State House,17,DOUG REYNOLDS,DEM,171
+Wayne,Precinct 60,State House,17,JOYCE W. HOLLAND,REP,69
+Wayne,Precinct 60,State House,17,MATTHEW ROHRBACH,REP,149
+Wayne,Precinct 60,Greater Huntington Park and Recreation District,4,GENE RANDALL RHOADES,REP,109
+Wayne,Precinct 60,Greater Huntington Park and Recreation District,3,GORDON D. JONES,,59
+Wayne,Precinct 60,Greater Huntington Park and Recreation District,,SANDRA EARL PINSON,REP,219
+Wayne,Precinct 60,Greater Huntington Park and Recreation District -- Unexpired Term,3,KENT PERRY,REP,162
+Wayne,Precinct 60,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,209
+Wayne,Precinct 61,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wayne,Precinct 61,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Wayne,Precinct 61,U.S. Senate,,NATALIE TENNANT,DEM,93
+Wayne,Precinct 61,U.S. Senate,,PHIL HUDOK,CST,0
+Wayne,Precinct 61,U.S. Senate,,SHELLEY MOORE CAPITO,REP,119
+Wayne,Precinct 61,U.S. House,3,EVAN JENKINS,REP,108
+Wayne,Precinct 61,U.S. House,3,NICK J. RAHALL II,DEM,102
+Wayne,Precinct 61,State Senate,5,MIKE WOELFEL,DEM,135
+Wayne,Precinct 61,State Senate,5,ROY L. RAMEY,IND,4
+Wayne,Precinct 61,State Senate,5,VICKI DUNN-MARSHALL,REP,71
+Wayne,Precinct 61,State House,17,DALE STEPHENS,DEM,98
+Wayne,Precinct 61,State House,17,DOUG REYNOLDS,DEM,120
+Wayne,Precinct 61,State House,17,JOYCE W. HOLLAND,REP,48
+Wayne,Precinct 61,State House,17,MATTHEW ROHRBACH,REP,113
+Wayne,Precinct 61,Greater Huntington Park and Recreation District,4,GENE RANDALL RHOADES,REP,84
+Wayne,Precinct 61,Greater Huntington Park and Recreation District,3,GORDON D. JONES,,46
+Wayne,Precinct 61,Greater Huntington Park and Recreation District,,SANDRA EARL PINSON,REP,171
+Wayne,Precinct 61,Greater Huntington Park and Recreation District -- Unexpired Term,3,KENT PERRY,REP,127
+Wayne,Precinct 61,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,158
+Wayne,Precinct 62,U.S. Senate,,BOB HENRY BABER,MTN,4
+Wayne,Precinct 62,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Wayne,Precinct 62,U.S. Senate,,NATALIE TENNANT,DEM,153
+Wayne,Precinct 62,U.S. Senate,,PHIL HUDOK,CST,0
+Wayne,Precinct 62,U.S. Senate,,SHELLEY MOORE CAPITO,REP,315
+Wayne,Precinct 62,U.S. House,3,EVAN JENKINS,REP,288
+Wayne,Precinct 62,U.S. House,3,NICK J. RAHALL II,DEM,189
+Wayne,Precinct 62,State Senate,5,MIKE WOELFEL,DEM,208
+Wayne,Precinct 62,State Senate,5,ROY L. RAMEY,IND,15
+Wayne,Precinct 62,State Senate,5,VICKI DUNN-MARSHALL,REP,227
+Wayne,Precinct 62,State House,19,DON PERDUE,DEM,170
+Wayne,Precinct 62,State House,19,KEN HICKS,DEM,254
+Wayne,Precinct 62,State House,19,RANDY TOMBLIN,REP,164
+Wayne,Precinct 62,State House,19,STEVE MARCUM,REP,221
+Wayne,Precinct 62,Greater Huntington Park and Recreation District,4,GENE RANDALL RHOADES,REP,196
+Wayne,Precinct 62,Greater Huntington Park and Recreation District,3,GORDON D. JONES,,84
+Wayne,Precinct 62,Greater Huntington Park and Recreation District,,SANDRA EARL PINSON,REP,354
+Wayne,Precinct 62,Greater Huntington Park and Recreation District -- Unexpired Term,3,KENT PERRY,REP,282
+Wayne,Precinct 62,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,283
+Wayne,Precinct 63,U.S. Senate,,BOB HENRY BABER,MTN,2
+Wayne,Precinct 63,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Wayne,Precinct 63,U.S. Senate,,NATALIE TENNANT,DEM,81
+Wayne,Precinct 63,U.S. Senate,,PHIL HUDOK,CST,1
+Wayne,Precinct 63,U.S. Senate,,SHELLEY MOORE CAPITO,REP,111
+Wayne,Precinct 63,U.S. House,3,EVAN JENKINS,REP,102
+Wayne,Precinct 63,U.S. House,3,NICK J. RAHALL II,DEM,85
+Wayne,Precinct 63,State Senate,5,MIKE WOELFEL,DEM,104
+Wayne,Precinct 63,State Senate,5,ROY L. RAMEY,IND,6
+Wayne,Precinct 63,State Senate,5,VICKI DUNN-MARSHALL,REP,77
+Wayne,Precinct 63,State House,17,DALE STEPHENS,DEM,85
+Wayne,Precinct 63,State House,17,DOUG REYNOLDS,DEM,97
+Wayne,Precinct 63,State House,17,JOYCE W. HOLLAND,REP,59
+Wayne,Precinct 63,State House,17,MATTHEW ROHRBACH,REP,111
+Wayne,Precinct 63,Greater Huntington Park and Recreation District,4,GENE RANDALL RHOADES,REP,88
+Wayne,Precinct 63,Greater Huntington Park and Recreation District,3,GORDON D. JONES,,42
+Wayne,Precinct 63,Greater Huntington Park and Recreation District,,SANDRA EARL PINSON,REP,151
+Wayne,Precinct 63,Greater Huntington Park and Recreation District -- Unexpired Term,3,KENT PERRY,REP,130
+Wayne,Precinct 63,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,140

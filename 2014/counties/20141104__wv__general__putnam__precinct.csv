@@ -1,0 +1,782 @@
+county,precinct,office,district,candidate,party,votes
+Putnam,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,4
+Putnam,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Putnam,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,85
+Putnam,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,2
+Putnam,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,208
+Putnam,Precinct 1,U.S. House,2,ALEX X. MOONEY,REP,150
+Putnam,Precinct 1,U.S. House,2,DAVY JONES,LIB,11
+Putnam,Precinct 1,U.S. House,2,ED RABEL,IND,15
+Putnam,Precinct 1,U.S. House,2,NICK CASEY,DEM,106
+Putnam,Precinct 1,State Senate,8,ED GAUNCH,REP,177
+Putnam,Precinct 1,State Senate,8,ERIK P. WELLS,DEM,98
+Putnam,Precinct 1,State Senate,8,MIKE FISHER,CST,11
+Putnam,Precinct 1,State House,13,JOSH MCGRATH,DEM,93
+Putnam,Precinct 1,State House,13,JOSHUA MARTIN,DEM,118
+Putnam,Precinct 1,State House,13,MICHAEL IHLE,REP,145
+Putnam,Precinct 1,State House,13,SCOTT CADLE,REP,157
+Putnam,Precinct 1,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,77
+Putnam,Precinct 1,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,207
+Putnam,Precinct 1,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,222
+Putnam,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,2
+Putnam,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Putnam,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,60
+Putnam,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,126
+Putnam,Precinct 2,U.S. House,2,ALEX X. MOONEY,REP,89
+Putnam,Precinct 2,U.S. House,2,DAVY JONES,LIB,9
+Putnam,Precinct 2,U.S. House,2,ED RABEL,IND,11
+Putnam,Precinct 2,U.S. House,2,NICK CASEY,DEM,74
+Putnam,Precinct 2,State Senate,8,ED GAUNCH,REP,120
+Putnam,Precinct 2,State Senate,8,ERIK P. WELLS,DEM,64
+Putnam,Precinct 2,State Senate,8,MIKE FISHER,CST,5
+Putnam,Precinct 2,State House,13,JOSH MCGRATH,DEM,59
+Putnam,Precinct 2,State House,13,JOSHUA MARTIN,DEM,76
+Putnam,Precinct 2,State House,13,MICHAEL IHLE,REP,79
+Putnam,Precinct 2,State House,13,SCOTT CADLE,REP,108
+Putnam,Precinct 2,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,36
+Putnam,Precinct 2,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,150
+Putnam,Precinct 2,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,138
+Putnam,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,1
+Putnam,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Putnam,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,71
+Putnam,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,0
+Putnam,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,178
+Putnam,Precinct 4,U.S. House,2,ALEX X. MOONEY,REP,122
+Putnam,Precinct 4,U.S. House,2,DAVY JONES,LIB,13
+Putnam,Precinct 4,U.S. House,2,ED RABEL,IND,12
+Putnam,Precinct 4,U.S. House,2,NICK CASEY,DEM,89
+Putnam,Precinct 4,State Senate,8,ED GAUNCH,REP,151
+Putnam,Precinct 4,State Senate,8,ERIK P. WELLS,DEM,81
+Putnam,Precinct 4,State Senate,8,MIKE FISHER,CST,11
+Putnam,Precinct 4,State House,13,JOSH MCGRATH,DEM,74
+Putnam,Precinct 4,State House,13,JOSHUA MARTIN,DEM,115
+Putnam,Precinct 4,State House,13,MICHAEL IHLE,REP,110
+Putnam,Precinct 4,State House,13,SCOTT CADLE,REP,129
+Putnam,Precinct 4,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,61
+Putnam,Precinct 4,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,184
+Putnam,Precinct 4,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,194
+Putnam,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,3
+Putnam,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Putnam,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,102
+Putnam,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,142
+Putnam,Precinct 7,U.S. House,2,ALEX X. MOONEY,REP,104
+Putnam,Precinct 7,U.S. House,2,DAVY JONES,LIB,5
+Putnam,Precinct 7,U.S. House,2,ED RABEL,IND,17
+Putnam,Precinct 7,U.S. House,2,NICK CASEY,DEM,122
+Putnam,Precinct 7,State Senate,4,MIKE HALL,REP,187
+Putnam,Precinct 7,State House,22,GARY MCCALLISTER,DEM,84
+Putnam,Precinct 7,State House,22,JEFF ELDRIDGE,DEM,83
+Putnam,Precinct 7,State House,22,JUSTIN MULLINS,REP,80
+Putnam,Precinct 7,State House,22,MICHEL G. MOFFATT,REP,164
+Putnam,Precinct 7,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,101
+Putnam,Precinct 7,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,141
+Putnam,Precinct 7,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,182
+Putnam,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,3
+Putnam,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Putnam,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,99
+Putnam,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,193
+Putnam,Precinct 9,U.S. House,2,ALEX X. MOONEY,REP,136
+Putnam,Precinct 9,U.S. House,2,DAVY JONES,LIB,16
+Putnam,Precinct 9,U.S. House,2,ED RABEL,IND,12
+Putnam,Precinct 9,U.S. House,2,NICK CASEY,DEM,130
+Putnam,Precinct 9,State Senate,4,MIKE HALL,REP,222
+Putnam,Precinct 9,State House,22,GARY MCCALLISTER,DEM,86
+Putnam,Precinct 9,State House,22,JEFF ELDRIDGE,DEM,90
+Putnam,Precinct 9,State House,22,JUSTIN MULLINS,REP,121
+Putnam,Precinct 9,State House,22,MICHEL G. MOFFATT,REP,214
+Putnam,Precinct 9,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,113
+Putnam,Precinct 9,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,174
+Putnam,Precinct 9,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,219
+Putnam,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,1
+Putnam,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Putnam,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,77
+Putnam,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,2
+Putnam,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,192
+Putnam,Precinct 11,U.S. House,2,ALEX X. MOONEY,REP,150
+Putnam,Precinct 11,U.S. House,2,DAVY JONES,LIB,5
+Putnam,Precinct 11,U.S. House,2,ED RABEL,IND,14
+Putnam,Precinct 11,U.S. House,2,NICK CASEY,DEM,93
+Putnam,Precinct 11,State Senate,4,MIKE HALL,REP,222
+Putnam,Precinct 11,State House,15,CHRISTIAN WATTS,IND,45
+Putnam,Precinct 11,State House,15,GEOFF FOSTER,REP,181
+Putnam,Precinct 11,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,75
+Putnam,Precinct 11,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,183
+Putnam,Precinct 11,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,210
+Putnam,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,3
+Putnam,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Putnam,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,133
+Putnam,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,4
+Putnam,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,303
+Putnam,Precinct 14,U.S. House,2,ALEX X. MOONEY,REP,218
+Putnam,Precinct 14,U.S. House,2,DAVY JONES,LIB,15
+Putnam,Precinct 14,U.S. House,2,ED RABEL,IND,22
+Putnam,Precinct 14,U.S. House,2,NICK CASEY,DEM,179
+Putnam,Precinct 14,State Senate,8,ED GAUNCH,REP,279
+Putnam,Precinct 14,State Senate,8,ERIK P. WELLS,DEM,151
+Putnam,Precinct 14,State Senate,8,MIKE FISHER,CST,11
+Putnam,Precinct 14,State House,13,JOSH MCGRATH,DEM,162
+Putnam,Precinct 14,State House,13,JOSHUA MARTIN,DEM,205
+Putnam,Precinct 14,State House,13,MICHAEL IHLE,REP,188
+Putnam,Precinct 14,State House,13,SCOTT CADLE,REP,205
+Putnam,Precinct 14,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,111
+Putnam,Precinct 14,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,312
+Putnam,Precinct 14,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,327
+Putnam,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,6
+Putnam,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Putnam,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,90
+Putnam,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,2
+Putnam,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,143
+Putnam,Precinct 15,U.S. House,2,ALEX X. MOONEY,REP,108
+Putnam,Precinct 15,U.S. House,2,DAVY JONES,LIB,13
+Putnam,Precinct 15,U.S. House,2,ED RABEL,IND,10
+Putnam,Precinct 15,U.S. House,2,NICK CASEY,DEM,97
+Putnam,Precinct 15,State Senate,8,ED GAUNCH,REP,137
+Putnam,Precinct 15,State Senate,8,ERIK P. WELLS,DEM,97
+Putnam,Precinct 15,State Senate,8,MIKE FISHER,CST,10
+Putnam,Precinct 15,State House,13,JOSH MCGRATH,DEM,96
+Putnam,Precinct 15,State House,13,JOSHUA MARTIN,DEM,135
+Putnam,Precinct 15,State House,13,MICHAEL IHLE,REP,82
+Putnam,Precinct 15,State House,13,SCOTT CADLE,REP,91
+Putnam,Precinct 15,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,74
+Putnam,Precinct 15,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,165
+Putnam,Precinct 15,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,173
+Putnam,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,2
+Putnam,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Putnam,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,106
+Putnam,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,2
+Putnam,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,190
+Putnam,Precinct 16,U.S. House,2,ALEX X. MOONEY,REP,118
+Putnam,Precinct 16,U.S. House,2,DAVY JONES,LIB,13
+Putnam,Precinct 16,U.S. House,2,ED RABEL,IND,20
+Putnam,Precinct 16,U.S. House,2,NICK CASEY,DEM,140
+Putnam,Precinct 16,State Senate,8,ED GAUNCH,REP,171
+Putnam,Precinct 16,State Senate,8,ERIK P. WELLS,DEM,123
+Putnam,Precinct 16,State Senate,8,MIKE FISHER,CST,5
+Putnam,Precinct 16,State House,13,JOSH MCGRATH,DEM,120
+Putnam,Precinct 16,State House,13,JOSHUA MARTIN,DEM,167
+Putnam,Precinct 16,State House,13,MICHAEL IHLE,REP,113
+Putnam,Precinct 16,State House,13,SCOTT CADLE,REP,116
+Putnam,Precinct 16,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,103
+Putnam,Precinct 16,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,190
+Putnam,Precinct 16,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,223
+Putnam,Precinct 17,U.S. Senate,,BOB HENRY BABER,MTN,4
+Putnam,Precinct 17,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Putnam,Precinct 17,U.S. Senate,,NATALIE TENNANT,DEM,86
+Putnam,Precinct 17,U.S. Senate,,PHIL HUDOK,CST,0
+Putnam,Precinct 17,U.S. Senate,,SHELLEY MOORE CAPITO,REP,244
+Putnam,Precinct 17,U.S. House,2,ALEX X. MOONEY,REP,186
+Putnam,Precinct 17,U.S. House,2,DAVY JONES,LIB,11
+Putnam,Precinct 17,U.S. House,2,ED RABEL,IND,8
+Putnam,Precinct 17,U.S. House,2,NICK CASEY,DEM,116
+Putnam,Precinct 17,State Senate,8,ED GAUNCH,REP,216
+Putnam,Precinct 17,State Senate,8,ERIK P. WELLS,DEM,102
+Putnam,Precinct 17,State Senate,8,MIKE FISHER,CST,10
+Putnam,Precinct 17,State House,13,JOSH MCGRATH,DEM,78
+Putnam,Precinct 17,State House,13,JOSHUA MARTIN,DEM,125
+Putnam,Precinct 17,State House,13,MICHAEL IHLE,REP,186
+Putnam,Precinct 17,State House,13,SCOTT CADLE,REP,184
+Putnam,Precinct 17,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,57
+Putnam,Precinct 17,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,270
+Putnam,Precinct 17,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,266
+Putnam,Precinct 18,U.S. Senate,,BOB HENRY BABER,MTN,0
+Putnam,Precinct 18,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Putnam,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,59
+Putnam,Precinct 18,U.S. Senate,,PHIL HUDOK,CST,0
+Putnam,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,58
+Putnam,Precinct 18,U.S. House,2,ALEX X. MOONEY,REP,36
+Putnam,Precinct 18,U.S. House,2,DAVY JONES,LIB,4
+Putnam,Precinct 18,U.S. House,2,ED RABEL,IND,8
+Putnam,Precinct 18,U.S. House,2,NICK CASEY,DEM,64
+Putnam,Precinct 18,State Senate,8,ED GAUNCH,REP,48
+Putnam,Precinct 18,State Senate,8,ERIK P. WELLS,DEM,64
+Putnam,Precinct 18,State Senate,8,MIKE FISHER,CST,8
+Putnam,Precinct 18,State House,13,JOSH MCGRATH,DEM,59
+Putnam,Precinct 18,State House,13,JOSHUA MARTIN,DEM,86
+Putnam,Precinct 18,State House,13,MICHAEL IHLE,REP,34
+Putnam,Precinct 18,State House,13,SCOTT CADLE,REP,31
+Putnam,Precinct 18,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,49
+Putnam,Precinct 18,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,70
+Putnam,Precinct 18,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,80
+Putnam,Precinct 19,U.S. Senate,,BOB HENRY BABER,MTN,1
+Putnam,Precinct 19,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Putnam,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,47
+Putnam,Precinct 19,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,67
+Putnam,Precinct 19,U.S. House,2,ALEX X. MOONEY,REP,37
+Putnam,Precinct 19,U.S. House,2,DAVY JONES,LIB,8
+Putnam,Precinct 19,U.S. House,2,ED RABEL,IND,8
+Putnam,Precinct 19,U.S. House,2,NICK CASEY,DEM,63
+Putnam,Precinct 19,State Senate,8,ED GAUNCH,REP,48
+Putnam,Precinct 19,State Senate,8,ERIK P. WELLS,DEM,61
+Putnam,Precinct 19,State Senate,8,MIKE FISHER,CST,8
+Putnam,Precinct 19,State House,13,JOSH MCGRATH,DEM,53
+Putnam,Precinct 19,State House,13,JOSHUA MARTIN,DEM,79
+Putnam,Precinct 19,State House,13,MICHAEL IHLE,REP,26
+Putnam,Precinct 19,State House,13,SCOTT CADLE,REP,40
+Putnam,Precinct 19,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,30
+Putnam,Precinct 19,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,85
+Putnam,Precinct 19,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,82
+Putnam,Precinct 21,U.S. Senate,,BOB HENRY BABER,MTN,3
+Putnam,Precinct 21,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Putnam,Precinct 21,U.S. Senate,,NATALIE TENNANT,DEM,56
+Putnam,Precinct 21,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 21,U.S. Senate,,SHELLEY MOORE CAPITO,REP,108
+Putnam,Precinct 21,U.S. House,2,ALEX X. MOONEY,REP,82
+Putnam,Precinct 21,U.S. House,2,DAVY JONES,LIB,10
+Putnam,Precinct 21,U.S. House,2,ED RABEL,IND,7
+Putnam,Precinct 21,U.S. House,2,NICK CASEY,DEM,66
+Putnam,Precinct 21,State Senate,8,ED GAUNCH,REP,98
+Putnam,Precinct 21,State Senate,8,ERIK P. WELLS,DEM,64
+Putnam,Precinct 21,State Senate,8,MIKE FISHER,CST,3
+Putnam,Precinct 21,State House,13,JOSH MCGRATH,DEM,62
+Putnam,Precinct 21,State House,13,JOSHUA MARTIN,DEM,80
+Putnam,Precinct 21,State House,13,MICHAEL IHLE,REP,73
+Putnam,Precinct 21,State House,13,SCOTT CADLE,REP,81
+Putnam,Precinct 21,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,56
+Putnam,Precinct 21,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,108
+Putnam,Precinct 21,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,125
+Putnam,Precinct 22,U.S. Senate,,BOB HENRY BABER,MTN,3
+Putnam,Precinct 22,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Putnam,Precinct 22,U.S. Senate,,NATALIE TENNANT,DEM,77
+Putnam,Precinct 22,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 22,U.S. Senate,,SHELLEY MOORE CAPITO,REP,115
+Putnam,Precinct 22,U.S. House,2,ALEX X. MOONEY,REP,75
+Putnam,Precinct 22,U.S. House,2,DAVY JONES,LIB,18
+Putnam,Precinct 22,U.S. House,2,ED RABEL,IND,14
+Putnam,Precinct 22,U.S. House,2,NICK CASEY,DEM,88
+Putnam,Precinct 22,State Senate,8,ED GAUNCH,REP,104
+Putnam,Precinct 22,State Senate,8,ERIK P. WELLS,DEM,83
+Putnam,Precinct 22,State Senate,8,MIKE FISHER,CST,16
+Putnam,Precinct 22,State House,38,PATRICK LANE,REP,148
+Putnam,Precinct 22,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,74
+Putnam,Precinct 22,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,120
+Putnam,Precinct 22,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,144
+Putnam,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,5
+Putnam,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Putnam,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,124
+Putnam,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,3
+Putnam,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,206
+Putnam,Precinct 23,U.S. House,2,ALEX X. MOONEY,REP,150
+Putnam,Precinct 23,U.S. House,2,DAVY JONES,LIB,19
+Putnam,Precinct 23,U.S. House,2,ED RABEL,IND,11
+Putnam,Precinct 23,U.S. House,2,NICK CASEY,DEM,154
+Putnam,Precinct 23,State Senate,8,ED GAUNCH,REP,193
+Putnam,Precinct 23,State Senate,8,ERIK P. WELLS,DEM,139
+Putnam,Precinct 23,State Senate,8,MIKE FISHER,CST,10
+Putnam,Precinct 23,State House,13,JOSH MCGRATH,DEM,146
+Putnam,Precinct 23,State House,13,JOSHUA MARTIN,DEM,159
+Putnam,Precinct 23,State House,13,MICHAEL IHLE,REP,146
+Putnam,Precinct 23,State House,13,SCOTT CADLE,REP,147
+Putnam,Precinct 23,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,101
+Putnam,Precinct 23,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,225
+Putnam,Precinct 23,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,256
+Putnam,Precinct 24,U.S. Senate,,BOB HENRY BABER,MTN,5
+Putnam,Precinct 24,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Putnam,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,74
+Putnam,Precinct 24,U.S. Senate,,PHIL HUDOK,CST,0
+Putnam,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,167
+Putnam,Precinct 24,U.S. House,2,ALEX X. MOONEY,REP,131
+Putnam,Precinct 24,U.S. House,2,DAVY JONES,LIB,9
+Putnam,Precinct 24,U.S. House,2,ED RABEL,IND,18
+Putnam,Precinct 24,U.S. House,2,NICK CASEY,DEM,86
+Putnam,Precinct 24,State Senate,4,MIKE HALL,REP,198
+Putnam,Precinct 24,State House,15,CHRISTIAN WATTS,IND,53
+Putnam,Precinct 24,State House,15,GEOFF FOSTER,REP,157
+Putnam,Precinct 24,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,79
+Putnam,Precinct 24,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,159
+Putnam,Precinct 24,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,189
+Putnam,Precinct 30,U.S. Senate,,BOB HENRY BABER,MTN,3
+Putnam,Precinct 30,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Putnam,Precinct 30,U.S. Senate,,NATALIE TENNANT,DEM,134
+Putnam,Precinct 30,U.S. Senate,,PHIL HUDOK,CST,0
+Putnam,Precinct 30,U.S. Senate,,SHELLEY MOORE CAPITO,REP,312
+Putnam,Precinct 30,U.S. House,2,ALEX X. MOONEY,REP,226
+Putnam,Precinct 30,U.S. House,2,DAVY JONES,LIB,25
+Putnam,Precinct 30,U.S. House,2,ED RABEL,IND,24
+Putnam,Precinct 30,U.S. House,2,NICK CASEY,DEM,163
+Putnam,Precinct 30,State Senate,4,MIKE HALL,REP,378
+Putnam,Precinct 30,State House,14,JIM BUTLER,REP,300
+Putnam,Precinct 30,State House,14,JOHNNY ROACH,DEM,131
+Putnam,Precinct 30,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,136
+Putnam,Precinct 30,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,297
+Putnam,Precinct 30,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,351
+Putnam,Precinct 31,U.S. Senate,,BOB HENRY BABER,MTN,8
+Putnam,Precinct 31,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Putnam,Precinct 31,U.S. Senate,,NATALIE TENNANT,DEM,102
+Putnam,Precinct 31,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 31,U.S. Senate,,SHELLEY MOORE CAPITO,REP,168
+Putnam,Precinct 31,U.S. House,2,ALEX X. MOONEY,REP,138
+Putnam,Precinct 31,U.S. House,2,DAVY JONES,LIB,11
+Putnam,Precinct 31,U.S. House,2,ED RABEL,IND,14
+Putnam,Precinct 31,U.S. House,2,NICK CASEY,DEM,116
+Putnam,Precinct 31,State Senate,4,MIKE HALL,REP,206
+Putnam,Precinct 31,State House,14,JIM BUTLER,REP,159
+Putnam,Precinct 31,State House,14,JOHNNY ROACH,DEM,111
+Putnam,Precinct 31,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,125
+Putnam,Precinct 31,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,148
+Putnam,Precinct 31,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,194
+Putnam,Precinct 32,U.S. Senate,,BOB HENRY BABER,MTN,0
+Putnam,Precinct 32,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Putnam,Precinct 32,U.S. Senate,,NATALIE TENNANT,DEM,50
+Putnam,Precinct 32,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 32,U.S. Senate,,SHELLEY MOORE CAPITO,REP,202
+Putnam,Precinct 32,U.S. House,2,ALEX X. MOONEY,REP,151
+Putnam,Precinct 32,U.S. House,2,DAVY JONES,LIB,11
+Putnam,Precinct 32,U.S. House,2,ED RABEL,IND,5
+Putnam,Precinct 32,U.S. House,2,NICK CASEY,DEM,76
+Putnam,Precinct 32,State Senate,4,MIKE HALL,REP,219
+Putnam,Precinct 32,State House,14,JIM BUTLER,REP,189
+Putnam,Precinct 32,State House,14,JOHNNY ROACH,DEM,48
+Putnam,Precinct 32,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,66
+Putnam,Precinct 32,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,179
+Putnam,Precinct 32,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,213
+Putnam,Precinct 34,U.S. Senate,,BOB HENRY BABER,MTN,0
+Putnam,Precinct 34,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Putnam,Precinct 34,U.S. Senate,,NATALIE TENNANT,DEM,80
+Putnam,Precinct 34,U.S. Senate,,PHIL HUDOK,CST,0
+Putnam,Precinct 34,U.S. Senate,,SHELLEY MOORE CAPITO,REP,132
+Putnam,Precinct 34,U.S. House,2,ALEX X. MOONEY,REP,94
+Putnam,Precinct 34,U.S. House,2,DAVY JONES,LIB,5
+Putnam,Precinct 34,U.S. House,2,ED RABEL,IND,12
+Putnam,Precinct 34,U.S. House,2,NICK CASEY,DEM,92
+Putnam,Precinct 34,State Senate,8,ED GAUNCH,REP,111
+Putnam,Precinct 34,State Senate,8,ERIK P. WELLS,DEM,87
+Putnam,Precinct 34,State Senate,8,MIKE FISHER,CST,11
+Putnam,Precinct 34,State House,13,JOSH MCGRATH,DEM,64
+Putnam,Precinct 34,State House,13,JOSHUA MARTIN,DEM,99
+Putnam,Precinct 34,State House,13,MICHAEL IHLE,REP,92
+Putnam,Precinct 34,State House,13,SCOTT CADLE,REP,94
+Putnam,Precinct 34,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,53
+Putnam,Precinct 34,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,154
+Putnam,Precinct 34,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,145
+Putnam,Precinct 35,U.S. Senate,,BOB HENRY BABER,MTN,0
+Putnam,Precinct 35,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Putnam,Precinct 35,U.S. Senate,,NATALIE TENNANT,DEM,25
+Putnam,Precinct 35,U.S. Senate,,PHIL HUDOK,CST,0
+Putnam,Precinct 35,U.S. Senate,,SHELLEY MOORE CAPITO,REP,79
+Putnam,Precinct 35,U.S. House,2,ALEX X. MOONEY,REP,58
+Putnam,Precinct 35,U.S. House,2,DAVY JONES,LIB,8
+Putnam,Precinct 35,U.S. House,2,ED RABEL,IND,6
+Putnam,Precinct 35,U.S. House,2,NICK CASEY,DEM,26
+Putnam,Precinct 35,State Senate,8,ED GAUNCH,REP,64
+Putnam,Precinct 35,State Senate,8,ERIK P. WELLS,DEM,22
+Putnam,Precinct 35,State Senate,8,MIKE FISHER,CST,8
+Putnam,Precinct 35,State House,13,JOSH MCGRATH,DEM,19
+Putnam,Precinct 35,State House,13,JOSHUA MARTIN,DEM,26
+Putnam,Precinct 35,State House,13,MICHAEL IHLE,REP,60
+Putnam,Precinct 35,State House,13,SCOTT CADLE,REP,63
+Putnam,Precinct 35,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,18
+Putnam,Precinct 35,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,71
+Putnam,Precinct 35,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,73
+Putnam,Precinct 37,U.S. Senate,,BOB HENRY BABER,MTN,0
+Putnam,Precinct 37,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Putnam,Precinct 37,U.S. Senate,,NATALIE TENNANT,DEM,67
+Putnam,Precinct 37,U.S. Senate,,PHIL HUDOK,CST,2
+Putnam,Precinct 37,U.S. Senate,,SHELLEY MOORE CAPITO,REP,57
+Putnam,Precinct 37,U.S. House,2,ALEX X. MOONEY,REP,43
+Putnam,Precinct 37,U.S. House,2,DAVY JONES,LIB,8
+Putnam,Precinct 37,U.S. House,2,ED RABEL,IND,2
+Putnam,Precinct 37,U.S. House,2,NICK CASEY,DEM,74
+Putnam,Precinct 37,State Senate,8,ED GAUNCH,REP,52
+Putnam,Precinct 37,State Senate,8,ERIK P. WELLS,DEM,68
+Putnam,Precinct 37,State Senate,8,MIKE FISHER,CST,7
+Putnam,Precinct 37,State House,13,JOSH MCGRATH,DEM,57
+Putnam,Precinct 37,State House,13,JOSHUA MARTIN,DEM,86
+Putnam,Precinct 37,State House,13,MICHAEL IHLE,REP,38
+Putnam,Precinct 37,State House,13,SCOTT CADLE,REP,46
+Putnam,Precinct 37,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,42
+Putnam,Precinct 37,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,88
+Putnam,Precinct 37,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,92
+Putnam,Precinct 38,U.S. Senate,,BOB HENRY BABER,MTN,4
+Putnam,Precinct 38,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Putnam,Precinct 38,U.S. Senate,,NATALIE TENNANT,DEM,88
+Putnam,Precinct 38,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 38,U.S. Senate,,SHELLEY MOORE CAPITO,REP,193
+Putnam,Precinct 38,U.S. House,2,ALEX X. MOONEY,REP,130
+Putnam,Precinct 38,U.S. House,2,DAVY JONES,LIB,14
+Putnam,Precinct 38,U.S. House,2,ED RABEL,IND,21
+Putnam,Precinct 38,U.S. House,2,NICK CASEY,DEM,110
+Putnam,Precinct 38,State Senate,8,ED GAUNCH,REP,174
+Putnam,Precinct 38,State Senate,8,ERIK P. WELLS,DEM,93
+Putnam,Precinct 38,State Senate,8,MIKE FISHER,CST,19
+Putnam,Precinct 38,State House,13,JOSH MCGRATH,DEM,91
+Putnam,Precinct 38,State House,13,JOSHUA MARTIN,DEM,139
+Putnam,Precinct 38,State House,13,MICHAEL IHLE,REP,132
+Putnam,Precinct 38,State House,13,SCOTT CADLE,REP,128
+Putnam,Precinct 38,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,76
+Putnam,Precinct 38,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,206
+Putnam,Precinct 38,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,215
+Putnam,Precinct 40,U.S. Senate,,BOB HENRY BABER,MTN,4
+Putnam,Precinct 40,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Putnam,Precinct 40,U.S. Senate,,NATALIE TENNANT,DEM,164
+Putnam,Precinct 40,U.S. Senate,,PHIL HUDOK,CST,3
+Putnam,Precinct 40,U.S. Senate,,SHELLEY MOORE CAPITO,REP,265
+Putnam,Precinct 40,U.S. House,2,ALEX X. MOONEY,REP,185
+Putnam,Precinct 40,U.S. House,2,DAVY JONES,LIB,25
+Putnam,Precinct 40,U.S. House,2,ED RABEL,IND,31
+Putnam,Precinct 40,U.S. House,2,NICK CASEY,DEM,176
+Putnam,Precinct 40,State Senate,8,ED GAUNCH,REP,251
+Putnam,Precinct 40,State Senate,8,ERIK P. WELLS,DEM,168
+Putnam,Precinct 40,State Senate,8,MIKE FISHER,CST,11
+Putnam,Precinct 40,State House,13,JOSH MCGRATH,DEM,129
+Putnam,Precinct 40,State House,13,JOSHUA MARTIN,DEM,188
+Putnam,Precinct 40,State House,13,MICHAEL IHLE,REP,236
+Putnam,Precinct 40,State House,13,SCOTT CADLE,REP,209
+Putnam,Precinct 40,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,108
+Putnam,Precinct 40,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,315
+Putnam,Precinct 40,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,308
+Putnam,Precinct 41,U.S. Senate,,BOB HENRY BABER,MTN,3
+Putnam,Precinct 41,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Putnam,Precinct 41,U.S. Senate,,NATALIE TENNANT,DEM,111
+Putnam,Precinct 41,U.S. Senate,,PHIL HUDOK,CST,3
+Putnam,Precinct 41,U.S. Senate,,SHELLEY MOORE CAPITO,REP,272
+Putnam,Precinct 41,U.S. House,2,ALEX X. MOONEY,REP,203
+Putnam,Precinct 41,U.S. House,2,DAVY JONES,LIB,10
+Putnam,Precinct 41,U.S. House,2,ED RABEL,IND,16
+Putnam,Precinct 41,U.S. House,2,NICK CASEY,DEM,152
+Putnam,Precinct 41,State Senate,4,MIKE HALL,REP,327
+Putnam,Precinct 41,State House,15,CHRISTIAN WATTS,IND,85
+Putnam,Precinct 41,State House,15,GEOFF FOSTER,REP,254
+Putnam,Precinct 41,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,105
+Putnam,Precinct 41,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,267
+Putnam,Precinct 41,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,321
+Putnam,Precinct 42,U.S. Senate,,BOB HENRY BABER,MTN,4
+Putnam,Precinct 42,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Putnam,Precinct 42,U.S. Senate,,NATALIE TENNANT,DEM,90
+Putnam,Precinct 42,U.S. Senate,,PHIL HUDOK,CST,0
+Putnam,Precinct 42,U.S. Senate,,SHELLEY MOORE CAPITO,REP,323
+Putnam,Precinct 42,U.S. House,2,ALEX X. MOONEY,REP,252
+Putnam,Precinct 42,U.S. House,2,DAVY JONES,LIB,18
+Putnam,Precinct 42,U.S. House,2,ED RABEL,IND,12
+Putnam,Precinct 42,U.S. House,2,NICK CASEY,DEM,129
+Putnam,Precinct 42,State Senate,4,MIKE HALL,REP,345
+Putnam,Precinct 42,State House,15,CHRISTIAN WATTS,IND,55
+Putnam,Precinct 42,State House,15,GEOFF FOSTER,REP,307
+Putnam,Precinct 42,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,106
+Putnam,Precinct 42,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,294
+Putnam,Precinct 42,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,342
+Putnam,Precinct 47,U.S. Senate,,BOB HENRY BABER,MTN,2
+Putnam,Precinct 47,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Putnam,Precinct 47,U.S. Senate,,NATALIE TENNANT,DEM,118
+Putnam,Precinct 47,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 47,U.S. Senate,,SHELLEY MOORE CAPITO,REP,294
+Putnam,Precinct 47,U.S. House,2,ALEX X. MOONEY,REP,222
+Putnam,Precinct 47,U.S. House,2,DAVY JONES,LIB,14
+Putnam,Precinct 47,U.S. House,2,ED RABEL,IND,18
+Putnam,Precinct 47,U.S. House,2,NICK CASEY,DEM,158
+Putnam,Precinct 47,State Senate,4,MIKE HALL,REP,335
+Putnam,Precinct 47,State House,38,PATRICK LANE,REP,311
+Putnam,Precinct 47,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,122
+Putnam,Precinct 47,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,271
+Putnam,Precinct 47,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,331
+Putnam,Precinct 6-1,U.S. Senate,,BOB HENRY BABER,MTN,3
+Putnam,Precinct 6-1,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Putnam,Precinct 6-1,U.S. Senate,,NATALIE TENNANT,DEM,129
+Putnam,Precinct 6-1,U.S. Senate,,PHIL HUDOK,CST,2
+Putnam,Precinct 6-1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,341
+Putnam,Precinct 6-1,U.S. House,2,ALEX X. MOONEY,REP,263
+Putnam,Precinct 6-1,U.S. House,2,DAVY JONES,LIB,14
+Putnam,Precinct 6-1,U.S. House,2,ED RABEL,IND,18
+Putnam,Precinct 6-1,U.S. House,2,NICK CASEY,DEM,169
+Putnam,Precinct 6-1,State Senate,4,MIKE HALL,REP,388
+Putnam,Precinct 6-1,State House,22,GARY MCCALLISTER,DEM,102
+Putnam,Precinct 6-1,State House,22,JEFF ELDRIDGE,DEM,110
+Putnam,Precinct 6-1,State House,22,JUSTIN MULLINS,REP,221
+Putnam,Precinct 6-1,State House,22,MICHEL G. MOFFATT,REP,355
+Putnam,Precinct 6-1,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,166
+Putnam,Precinct 6-1,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,291
+Putnam,Precinct 6-1,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,386
+Putnam,Precinct 6-2,U.S. Senate,,BOB HENRY BABER,MTN,3
+Putnam,Precinct 6-2,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Putnam,Precinct 6-2,U.S. Senate,,NATALIE TENNANT,DEM,101
+Putnam,Precinct 6-2,U.S. Senate,,PHIL HUDOK,CST,3
+Putnam,Precinct 6-2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,316
+Putnam,Precinct 6-2,U.S. House,2,ALEX X. MOONEY,REP,248
+Putnam,Precinct 6-2,U.S. House,2,DAVY JONES,LIB,18
+Putnam,Precinct 6-2,U.S. House,2,ED RABEL,IND,12
+Putnam,Precinct 6-2,U.S. House,2,NICK CASEY,DEM,139
+Putnam,Precinct 6-2,State Senate,4,MIKE HALL,REP,363
+Putnam,Precinct 6-2,State House,22,GARY MCCALLISTER,DEM,74
+Putnam,Precinct 6-2,State House,22,JEFF ELDRIDGE,DEM,92
+Putnam,Precinct 6-2,State House,22,JUSTIN MULLINS,REP,192
+Putnam,Precinct 6-2,State House,22,MICHEL G. MOFFATT,REP,333
+Putnam,Precinct 6-2,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,129
+Putnam,Precinct 6-2,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,281
+Putnam,Precinct 6-2,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,356
+Putnam,Precinct 8-1,U.S. Senate,,BOB HENRY BABER,MTN,2
+Putnam,Precinct 8-1,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Putnam,Precinct 8-1,U.S. Senate,,NATALIE TENNANT,DEM,61
+Putnam,Precinct 8-1,U.S. Senate,,PHIL HUDOK,CST,2
+Putnam,Precinct 8-1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,187
+Putnam,Precinct 8-1,U.S. House,2,ALEX X. MOONEY,REP,129
+Putnam,Precinct 8-1,U.S. House,2,DAVY JONES,LIB,12
+Putnam,Precinct 8-1,U.S. House,2,ED RABEL,IND,16
+Putnam,Precinct 8-1,U.S. House,2,NICK CASEY,DEM,90
+Putnam,Precinct 8-1,State Senate,4,MIKE HALL,REP,212
+Putnam,Precinct 8-1,State House,22,GARY MCCALLISTER,DEM,54
+Putnam,Precinct 8-1,State House,22,JEFF ELDRIDGE,DEM,56
+Putnam,Precinct 8-1,State House,22,JUSTIN MULLINS,REP,87
+Putnam,Precinct 8-1,State House,22,MICHEL G. MOFFATT,REP,196
+Putnam,Precinct 8-1,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,104
+Putnam,Precinct 8-1,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,149
+Putnam,Precinct 8-1,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,202
+Putnam,Precinct 8-2,U.S. Senate,,BOB HENRY BABER,MTN,3
+Putnam,Precinct 8-2,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Putnam,Precinct 8-2,U.S. Senate,,NATALIE TENNANT,DEM,106
+Putnam,Precinct 8-2,U.S. Senate,,PHIL HUDOK,CST,2
+Putnam,Precinct 8-2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,203
+Putnam,Precinct 8-2,U.S. House,2,ALEX X. MOONEY,REP,152
+Putnam,Precinct 8-2,U.S. House,2,DAVY JONES,LIB,16
+Putnam,Precinct 8-2,U.S. House,2,ED RABEL,IND,19
+Putnam,Precinct 8-2,U.S. House,2,NICK CASEY,DEM,123
+Putnam,Precinct 8-2,State Senate,4,MIKE HALL,REP,246
+Putnam,Precinct 8-2,State House,22,GARY MCCALLISTER,DEM,82
+Putnam,Precinct 8-2,State House,22,JEFF ELDRIDGE,DEM,82
+Putnam,Precinct 8-2,State House,22,JUSTIN MULLINS,REP,119
+Putnam,Precinct 8-2,State House,22,MICHEL G. MOFFATT,REP,232
+Putnam,Precinct 8-2,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,111
+Putnam,Precinct 8-2,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,191
+Putnam,Precinct 8-2,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,243
+Putnam,Precinct 10-1,U.S. Senate,,BOB HENRY BABER,MTN,5
+Putnam,Precinct 10-1,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Putnam,Precinct 10-1,U.S. Senate,,NATALIE TENNANT,DEM,103
+Putnam,Precinct 10-1,U.S. Senate,,PHIL HUDOK,CST,2
+Putnam,Precinct 10-1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,223
+Putnam,Precinct 10-1,U.S. House,2,ALEX X. MOONEY,REP,162
+Putnam,Precinct 10-1,U.S. House,2,DAVY JONES,LIB,13
+Putnam,Precinct 10-1,U.S. House,2,ED RABEL,IND,26
+Putnam,Precinct 10-1,U.S. House,2,NICK CASEY,DEM,130
+Putnam,Precinct 10-1,State Senate,4,MIKE HALL,REP,257
+Putnam,Precinct 10-1,State House,22,GARY MCCALLISTER,DEM,114
+Putnam,Precinct 10-1,State House,22,JEFF ELDRIDGE,DEM,101
+Putnam,Precinct 10-1,State House,22,JUSTIN MULLINS,REP,127
+Putnam,Precinct 10-1,State House,22,MICHEL G. MOFFATT,REP,223
+Putnam,Precinct 10-1,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,142
+Putnam,Precinct 10-1,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,188
+Putnam,Precinct 10-1,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,258
+Putnam,Precinct 10-2,U.S. Senate,,BOB HENRY BABER,MTN,10
+Putnam,Precinct 10-2,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Putnam,Precinct 10-2,U.S. Senate,,NATALIE TENNANT,DEM,88
+Putnam,Precinct 10-2,U.S. Senate,,PHIL HUDOK,CST,0
+Putnam,Precinct 10-2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,249
+Putnam,Precinct 10-2,U.S. House,2,ALEX X. MOONEY,REP,188
+Putnam,Precinct 10-2,U.S. House,2,DAVY JONES,LIB,13
+Putnam,Precinct 10-2,U.S. House,2,ED RABEL,IND,21
+Putnam,Precinct 10-2,U.S. House,2,NICK CASEY,DEM,118
+Putnam,Precinct 10-2,State Senate,4,MIKE HALL,REP,280
+Putnam,Precinct 10-2,State House,22,GARY MCCALLISTER,DEM,79
+Putnam,Precinct 10-2,State House,22,JEFF ELDRIDGE,DEM,83
+Putnam,Precinct 10-2,State House,22,JUSTIN MULLINS,REP,149
+Putnam,Precinct 10-2,State House,22,MICHEL G. MOFFATT,REP,255
+Putnam,Precinct 10-2,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,139
+Putnam,Precinct 10-2,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,196
+Putnam,Precinct 10-2,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,278
+Putnam,Precinct 25-1,U.S. Senate,,BOB HENRY BABER,MTN,3
+Putnam,Precinct 25-1,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Putnam,Precinct 25-1,U.S. Senate,,NATALIE TENNANT,DEM,140
+Putnam,Precinct 25-1,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 25-1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,379
+Putnam,Precinct 25-1,U.S. House,2,ALEX X. MOONEY,REP,275
+Putnam,Precinct 25-1,U.S. House,2,DAVY JONES,LIB,17
+Putnam,Precinct 25-1,U.S. House,2,ED RABEL,IND,21
+Putnam,Precinct 25-1,U.S. House,2,NICK CASEY,DEM,192
+Putnam,Precinct 25-1,State Senate,4,MIKE HALL,REP,430
+Putnam,Precinct 25-1,State House,15,CHRISTIAN WATTS,IND,109
+Putnam,Precinct 25-1,State House,15,GEOFF FOSTER,REP,355
+Putnam,Precinct 25-1,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,142
+Putnam,Precinct 25-1,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,346
+Putnam,Precinct 25-1,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,413
+Putnam,Precinct 25-2,U.S. Senate,,BOB HENRY BABER,MTN,4
+Putnam,Precinct 25-2,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Putnam,Precinct 25-2,U.S. Senate,,NATALIE TENNANT,DEM,110
+Putnam,Precinct 25-2,U.S. Senate,,PHIL HUDOK,CST,3
+Putnam,Precinct 25-2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,378
+Putnam,Precinct 25-2,U.S. House,2,ALEX X. MOONEY,REP,279
+Putnam,Precinct 25-2,U.S. House,2,DAVY JONES,LIB,15
+Putnam,Precinct 25-2,U.S. House,2,ED RABEL,IND,27
+Putnam,Precinct 25-2,U.S. House,2,NICK CASEY,DEM,169
+Putnam,Precinct 25-2,State Senate,4,MIKE HALL,REP,405
+Putnam,Precinct 25-2,State House,15,CHRISTIAN WATTS,IND,118
+Putnam,Precinct 25-2,State House,15,GEOFF FOSTER,REP,323
+Putnam,Precinct 25-2,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,125
+Putnam,Precinct 25-2,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,336
+Putnam,Precinct 25-2,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,399
+Putnam,Precinct 26-1,U.S. Senate,,BOB HENRY BABER,MTN,1
+Putnam,Precinct 26-1,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Putnam,Precinct 26-1,U.S. Senate,,NATALIE TENNANT,DEM,120
+Putnam,Precinct 26-1,U.S. Senate,,PHIL HUDOK,CST,0
+Putnam,Precinct 26-1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,293
+Putnam,Precinct 26-1,U.S. House,2,ALEX X. MOONEY,REP,203
+Putnam,Precinct 26-1,U.S. House,2,DAVY JONES,LIB,23
+Putnam,Precinct 26-1,U.S. House,2,ED RABEL,IND,26
+Putnam,Precinct 26-1,U.S. House,2,NICK CASEY,DEM,160
+Putnam,Precinct 26-1,State Senate,4,MIKE HALL,REP,339
+Putnam,Precinct 26-1,State House,15,CHRISTIAN WATTS,IND,79
+Putnam,Precinct 26-1,State House,15,GEOFF FOSTER,REP,284
+Putnam,Precinct 26-1,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,121
+Putnam,Precinct 26-1,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,281
+Putnam,Precinct 26-1,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,309
+Putnam,Precinct 26-2,U.S. Senate,,BOB HENRY BABER,MTN,3
+Putnam,Precinct 26-2,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Putnam,Precinct 26-2,U.S. Senate,,NATALIE TENNANT,DEM,106
+Putnam,Precinct 26-2,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 26-2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,289
+Putnam,Precinct 26-2,U.S. House,2,ALEX X. MOONEY,REP,200
+Putnam,Precinct 26-2,U.S. House,2,DAVY JONES,LIB,21
+Putnam,Precinct 26-2,U.S. House,2,ED RABEL,IND,18
+Putnam,Precinct 26-2,U.S. House,2,NICK CASEY,DEM,154
+Putnam,Precinct 26-2,State Senate,4,MIKE HALL,REP,325
+Putnam,Precinct 26-2,State House,15,CHRISTIAN WATTS,IND,72
+Putnam,Precinct 26-2,State House,15,GEOFF FOSTER,REP,292
+Putnam,Precinct 26-2,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,102
+Putnam,Precinct 26-2,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,287
+Putnam,Precinct 26-2,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,314
+Putnam,Precinct 27-1,U.S. Senate,,BOB HENRY BABER,MTN,0
+Putnam,Precinct 27-1,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Putnam,Precinct 27-1,U.S. Senate,,NATALIE TENNANT,DEM,117
+Putnam,Precinct 27-1,U.S. Senate,,PHIL HUDOK,CST,0
+Putnam,Precinct 27-1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,314
+Putnam,Precinct 27-1,U.S. House,2,ALEX X. MOONEY,REP,225
+Putnam,Precinct 27-1,U.S. House,2,DAVY JONES,LIB,14
+Putnam,Precinct 27-1,U.S. House,2,ED RABEL,IND,19
+Putnam,Precinct 27-1,U.S. House,2,NICK CASEY,DEM,166
+Putnam,Precinct 27-1,State Senate,4,MIKE HALL,REP,350
+Putnam,Precinct 27-1,State House,38,PATRICK LANE,REP,327
+Putnam,Precinct 27-1,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,116
+Putnam,Precinct 27-1,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,296
+Putnam,Precinct 27-1,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,342
+Putnam,Precinct 27-2,U.S. Senate,,BOB HENRY BABER,MTN,6
+Putnam,Precinct 27-2,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Putnam,Precinct 27-2,U.S. Senate,,NATALIE TENNANT,DEM,88
+Putnam,Precinct 27-2,U.S. Senate,,PHIL HUDOK,CST,2
+Putnam,Precinct 27-2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,282
+Putnam,Precinct 27-2,U.S. House,2,ALEX X. MOONEY,REP,207
+Putnam,Precinct 27-2,U.S. House,2,DAVY JONES,LIB,21
+Putnam,Precinct 27-2,U.S. House,2,ED RABEL,IND,25
+Putnam,Precinct 27-2,U.S. House,2,NICK CASEY,DEM,117
+Putnam,Precinct 27-2,State Senate,4,MIKE HALL,REP,318
+Putnam,Precinct 27-2,State House,38,PATRICK LANE,REP,289
+Putnam,Precinct 27-2,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,108
+Putnam,Precinct 27-2,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,255
+Putnam,Precinct 27-2,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,309
+Putnam,Precinct 28-1,U.S. Senate,,BOB HENRY BABER,MTN,3
+Putnam,Precinct 28-1,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Putnam,Precinct 28-1,U.S. Senate,,NATALIE TENNANT,DEM,90
+Putnam,Precinct 28-1,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 28-1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,306
+Putnam,Precinct 28-1,U.S. House,2,ALEX X. MOONEY,REP,244
+Putnam,Precinct 28-1,U.S. House,2,DAVY JONES,LIB,8
+Putnam,Precinct 28-1,U.S. House,2,ED RABEL,IND,26
+Putnam,Precinct 28-1,U.S. House,2,NICK CASEY,DEM,120
+Putnam,Precinct 28-1,State Senate,4,MIKE HALL,REP,347
+Putnam,Precinct 28-1,State House,38,PATRICK LANE,REP,326
+Putnam,Precinct 28-1,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,91
+Putnam,Precinct 28-1,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,299
+Putnam,Precinct 28-1,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,334
+Putnam,Precinct 28-2,U.S. Senate,,BOB HENRY BABER,MTN,1
+Putnam,Precinct 28-2,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Putnam,Precinct 28-2,U.S. Senate,,NATALIE TENNANT,DEM,93
+Putnam,Precinct 28-2,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 28-2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,247
+Putnam,Precinct 28-2,U.S. House,2,ALEX X. MOONEY,REP,190
+Putnam,Precinct 28-2,U.S. House,2,DAVY JONES,LIB,10
+Putnam,Precinct 28-2,U.S. House,2,ED RABEL,IND,20
+Putnam,Precinct 28-2,U.S. House,2,NICK CASEY,DEM,118
+Putnam,Precinct 28-2,State Senate,4,MIKE HALL,REP,285
+Putnam,Precinct 28-2,State House,38,PATRICK LANE,REP,264
+Putnam,Precinct 28-2,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,90
+Putnam,Precinct 28-2,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,234
+Putnam,Precinct 28-2,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,267
+Putnam,Precinct 29-1,U.S. Senate,,BOB HENRY BABER,MTN,3
+Putnam,Precinct 29-1,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Putnam,Precinct 29-1,U.S. Senate,,NATALIE TENNANT,DEM,114
+Putnam,Precinct 29-1,U.S. Senate,,PHIL HUDOK,CST,0
+Putnam,Precinct 29-1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,305
+Putnam,Precinct 29-1,U.S. House,2,ALEX X. MOONEY,REP,210
+Putnam,Precinct 29-1,U.S. House,2,DAVY JONES,LIB,8
+Putnam,Precinct 29-1,U.S. House,2,ED RABEL,IND,20
+Putnam,Precinct 29-1,U.S. House,2,NICK CASEY,DEM,168
+Putnam,Precinct 29-1,State Senate,4,MIKE HALL,REP,339
+Putnam,Precinct 29-1,State House,15,CHRISTIAN WATTS,IND,70
+Putnam,Precinct 29-1,State House,15,GEOFF FOSTER,REP,291
+Putnam,Precinct 29-1,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,124
+Putnam,Precinct 29-1,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,273
+Putnam,Precinct 29-1,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,333
+Putnam,Precinct 29-2,U.S. Senate,,BOB HENRY BABER,MTN,4
+Putnam,Precinct 29-2,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Putnam,Precinct 29-2,U.S. Senate,,NATALIE TENNANT,DEM,116
+Putnam,Precinct 29-2,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 29-2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,329
+Putnam,Precinct 29-2,U.S. House,2,ALEX X. MOONEY,REP,230
+Putnam,Precinct 29-2,U.S. House,2,DAVY JONES,LIB,11
+Putnam,Precinct 29-2,U.S. House,2,ED RABEL,IND,25
+Putnam,Precinct 29-2,U.S. House,2,NICK CASEY,DEM,173
+Putnam,Precinct 29-2,State Senate,4,MIKE HALL,REP,368
+Putnam,Precinct 29-2,State House,15,CHRISTIAN WATTS,IND,101
+Putnam,Precinct 29-2,State House,15,GEOFF FOSTER,REP,289
+Putnam,Precinct 29-2,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,135
+Putnam,Precinct 29-2,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,298
+Putnam,Precinct 29-2,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,358
+Putnam,Precinct 33-1,U.S. Senate,,BOB HENRY BABER,MTN,1
+Putnam,Precinct 33-1,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Putnam,Precinct 33-1,U.S. Senate,,NATALIE TENNANT,DEM,61
+Putnam,Precinct 33-1,U.S. Senate,,PHIL HUDOK,CST,0
+Putnam,Precinct 33-1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,238
+Putnam,Precinct 33-1,U.S. House,2,ALEX X. MOONEY,REP,185
+Putnam,Precinct 33-1,U.S. House,2,DAVY JONES,LIB,8
+Putnam,Precinct 33-1,U.S. House,2,ED RABEL,IND,12
+Putnam,Precinct 33-1,U.S. House,2,NICK CASEY,DEM,92
+Putnam,Precinct 33-1,State Senate,4,MIKE HALL,REP,257
+Putnam,Precinct 33-1,State House,15,CHRISTIAN WATTS,IND,38
+Putnam,Precinct 33-1,State House,15,GEOFF FOSTER,REP,230
+Putnam,Precinct 33-1,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,75
+Putnam,Precinct 33-1,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,223
+Putnam,Precinct 33-1,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,252
+Putnam,Precinct 33-2,U.S. Senate,,BOB HENRY BABER,MTN,1
+Putnam,Precinct 33-2,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Putnam,Precinct 33-2,U.S. Senate,,NATALIE TENNANT,DEM,89
+Putnam,Precinct 33-2,U.S. Senate,,PHIL HUDOK,CST,1
+Putnam,Precinct 33-2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,255
+Putnam,Precinct 33-2,U.S. House,2,ALEX X. MOONEY,REP,181
+Putnam,Precinct 33-2,U.S. House,2,DAVY JONES,LIB,7
+Putnam,Precinct 33-2,U.S. House,2,ED RABEL,IND,9
+Putnam,Precinct 33-2,U.S. House,2,NICK CASEY,DEM,142
+Putnam,Precinct 33-2,State Senate,4,MIKE HALL,REP,289
+Putnam,Precinct 33-2,State House,15,CHRISTIAN WATTS,IND,62
+Putnam,Precinct 33-2,State House,15,GEOFF FOSTER,REP,235
+Putnam,Precinct 33-2,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,105
+Putnam,Precinct 33-2,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,235
+Putnam,Precinct 33-2,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,273
+Putnam,Precinct 43-1,U.S. Senate,,BOB HENRY BABER,MTN,6
+Putnam,Precinct 43-1,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Putnam,Precinct 43-1,U.S. Senate,,NATALIE TENNANT,DEM,157
+Putnam,Precinct 43-1,U.S. Senate,,PHIL HUDOK,CST,0
+Putnam,Precinct 43-1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,534
+Putnam,Precinct 43-1,U.S. House,2,ALEX X. MOONEY,REP,411
+Putnam,Precinct 43-1,U.S. House,2,DAVY JONES,LIB,12
+Putnam,Precinct 43-1,U.S. House,2,ED RABEL,IND,30
+Putnam,Precinct 43-1,U.S. House,2,NICK CASEY,DEM,234
+Putnam,Precinct 43-1,State Senate,4,MIKE HALL,REP,593
+Putnam,Precinct 43-1,State House,15,CHRISTIAN WATTS,IND,98
+Putnam,Precinct 43-1,State House,15,GEOFF FOSTER,REP,523
+Putnam,Precinct 43-1,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,191
+Putnam,Precinct 43-1,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,471
+Putnam,Precinct 43-1,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,569
+Putnam,Precinct 43-2,U.S. Senate,,BOB HENRY BABER,MTN,11
+Putnam,Precinct 43-2,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Putnam,Precinct 43-2,U.S. Senate,,NATALIE TENNANT,DEM,179
+Putnam,Precinct 43-2,U.S. Senate,,PHIL HUDOK,CST,3
+Putnam,Precinct 43-2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,498
+Putnam,Precinct 43-2,U.S. House,2,ALEX X. MOONEY,REP,361
+Putnam,Precinct 43-2,U.S. House,2,DAVY JONES,LIB,11
+Putnam,Precinct 43-2,U.S. House,2,ED RABEL,IND,26
+Putnam,Precinct 43-2,U.S. House,2,NICK CASEY,DEM,282
+Putnam,Precinct 43-2,State Senate,4,MIKE HALL,REP,564
+Putnam,Precinct 43-2,State House,15,CHRISTIAN WATTS,IND,110
+Putnam,Precinct 43-2,State House,15,GEOFF FOSTER,REP,488
+Putnam,Precinct 43-2,Family Court Judge - Unexpired Term,26,DAVID L HILL,DEM,182
+Putnam,Precinct 43-2,Family Court Judge - Unexpired Term,26,"RICHARD ""RICK"" WITT",REP,474
+Putnam,Precinct 43-2,County Commission/County Council,40,"STEPHEN ""STEVE"" ANDES",REP,559

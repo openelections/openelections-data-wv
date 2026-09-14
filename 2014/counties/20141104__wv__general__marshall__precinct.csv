@@ -1,0 +1,698 @@
+county,precinct,office,district,candidate,party,votes
+Marshall,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Marshall,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,78
+Marshall,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,131
+Marshall,Precinct 1,U.S. House,1,DAVID B. MCKINLEY,REP,141
+Marshall,Precinct 1,U.S. House,1,GLEN B GAINER III,DEM,71
+Marshall,Precinct 1,State Senate,2,JEFFREY FRANK JARRELL,CST,4
+Marshall,Precinct 1,State Senate,2,KENT LEONHARDT,REP,88
+Marshall,Precinct 1,State Senate,2,LARRY JOHN EDGELL,DEM,115
+Marshall,Precinct 1,State House,4,DAVE HALL,DEM,97
+Marshall,Precinct 1,State House,4,DAVID A. EVANS,REP,93
+Marshall,Precinct 1,State House,4,MIKE FERRO,DEM,108
+Marshall,Precinct 1,State House,4,RON MORRIS,REP,96
+Marshall,Precinct 1,County Commission/County Council,25,FRED BRUNNER,REP,97
+Marshall,Precinct 1,County Commission/County Council,25,SCOTT VARNER,DEM,119
+Marshall,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,0
+Marshall,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Marshall,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,70
+Marshall,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,224
+Marshall,Precinct 4,U.S. House,1,DAVID B. MCKINLEY,REP,227
+Marshall,Precinct 4,U.S. House,1,GLEN B GAINER III,DEM,62
+Marshall,Precinct 4,State Senate,2,JEFFREY FRANK JARRELL,CST,3
+Marshall,Precinct 4,State Senate,2,KENT LEONHARDT,REP,138
+Marshall,Precinct 4,State Senate,2,LARRY JOHN EDGELL,DEM,138
+Marshall,Precinct 4,State House,4,DAVE HALL,DEM,126
+Marshall,Precinct 4,State House,4,DAVID A. EVANS,REP,133
+Marshall,Precinct 4,State House,4,MIKE FERRO,DEM,141
+Marshall,Precinct 4,State House,4,RON MORRIS,REP,138
+Marshall,Precinct 4,County Commission/County Council,25,FRED BRUNNER,REP,143
+Marshall,Precinct 4,County Commission/County Council,25,SCOTT VARNER,DEM,148
+Marshall,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,5
+Marshall,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Marshall,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,30
+Marshall,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,73
+Marshall,Precinct 6,U.S. House,1,DAVID B. MCKINLEY,REP,78
+Marshall,Precinct 6,U.S. House,1,GLEN B GAINER III,DEM,31
+Marshall,Precinct 6,State Senate,2,JEFFREY FRANK JARRELL,CST,5
+Marshall,Precinct 6,State Senate,2,KENT LEONHARDT,REP,50
+Marshall,Precinct 6,State Senate,2,LARRY JOHN EDGELL,DEM,56
+Marshall,Precinct 6,State House,4,DAVE HALL,DEM,36
+Marshall,Precinct 6,State House,4,DAVID A. EVANS,REP,56
+Marshall,Precinct 6,State House,4,MIKE FERRO,DEM,50
+Marshall,Precinct 6,State House,4,RON MORRIS,REP,56
+Marshall,Precinct 6,County Commission/County Council,25,FRED BRUNNER,REP,50
+Marshall,Precinct 6,County Commission/County Council,25,SCOTT VARNER,DEM,58
+Marshall,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,4
+Marshall,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Marshall,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,122
+Marshall,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,2
+Marshall,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,204
+Marshall,Precinct 7,U.S. House,1,DAVID B. MCKINLEY,REP,221
+Marshall,Precinct 7,U.S. House,1,GLEN B GAINER III,DEM,102
+Marshall,Precinct 7,State Senate,2,JEFFREY FRANK JARRELL,CST,9
+Marshall,Precinct 7,State Senate,2,KENT LEONHARDT,REP,128
+Marshall,Precinct 7,State Senate,2,LARRY JOHN EDGELL,DEM,189
+Marshall,Precinct 7,State House,4,DAVE HALL,DEM,159
+Marshall,Precinct 7,State House,4,DAVID A. EVANS,REP,145
+Marshall,Precinct 7,State House,4,MIKE FERRO,DEM,174
+Marshall,Precinct 7,State House,4,RON MORRIS,REP,124
+Marshall,Precinct 7,County Commission/County Council,25,FRED BRUNNER,REP,127
+Marshall,Precinct 7,County Commission/County Council,25,SCOTT VARNER,DEM,198
+Marshall,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,4
+Marshall,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Marshall,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,75
+Marshall,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,143
+Marshall,Precinct 9,U.S. House,1,DAVID B. MCKINLEY,REP,150
+Marshall,Precinct 9,U.S. House,1,GLEN B GAINER III,DEM,73
+Marshall,Precinct 9,State Senate,2,JEFFREY FRANK JARRELL,CST,3
+Marshall,Precinct 9,State Senate,2,KENT LEONHARDT,REP,79
+Marshall,Precinct 9,State Senate,2,LARRY JOHN EDGELL,DEM,139
+Marshall,Precinct 9,State House,4,DAVE HALL,DEM,117
+Marshall,Precinct 9,State House,4,DAVID A. EVANS,REP,81
+Marshall,Precinct 9,State House,4,MIKE FERRO,DEM,128
+Marshall,Precinct 9,State House,4,RON MORRIS,REP,82
+Marshall,Precinct 9,County Commission/County Council,25,FRED BRUNNER,REP,99
+Marshall,Precinct 9,County Commission/County Council,25,SCOTT VARNER,DEM,129
+Marshall,Precinct 9A,U.S. Senate,,BOB HENRY BABER,MTN,3
+Marshall,Precinct 9A,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Marshall,Precinct 9A,U.S. Senate,,NATALIE TENNANT,DEM,98
+Marshall,Precinct 9A,U.S. Senate,,PHIL HUDOK,CST,4
+Marshall,Precinct 9A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,211
+Marshall,Precinct 9A,U.S. House,1,DAVID B. MCKINLEY,REP,227
+Marshall,Precinct 9A,U.S. House,1,GLEN B GAINER III,DEM,79
+Marshall,Precinct 9A,State Senate,2,JEFFREY FRANK JARRELL,CST,7
+Marshall,Precinct 9A,State Senate,2,KENT LEONHARDT,REP,130
+Marshall,Precinct 9A,State Senate,2,LARRY JOHN EDGELL,DEM,159
+Marshall,Precinct 9A,State House,4,DAVE HALL,DEM,172
+Marshall,Precinct 9A,State House,4,DAVID A. EVANS,REP,104
+Marshall,Precinct 9A,State House,4,MIKE FERRO,DEM,156
+Marshall,Precinct 9A,State House,4,RON MORRIS,REP,152
+Marshall,Precinct 9A,County Commission/County Council,25,FRED BRUNNER,REP,158
+Marshall,Precinct 9A,County Commission/County Council,25,SCOTT VARNER,DEM,153
+Marshall,Precinct 10,U.S. Senate,,BOB HENRY BABER,MTN,2
+Marshall,Precinct 10,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Marshall,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,56
+Marshall,Precinct 10,U.S. Senate,,PHIL HUDOK,CST,2
+Marshall,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,103
+Marshall,Precinct 10,U.S. House,1,DAVID B. MCKINLEY,REP,121
+Marshall,Precinct 10,U.S. House,1,GLEN B GAINER III,DEM,46
+Marshall,Precinct 10,State Senate,2,JEFFREY FRANK JARRELL,CST,4
+Marshall,Precinct 10,State Senate,2,KENT LEONHARDT,REP,68
+Marshall,Precinct 10,State Senate,2,LARRY JOHN EDGELL,DEM,90
+Marshall,Precinct 10,State House,4,DAVE HALL,DEM,74
+Marshall,Precinct 10,State House,4,DAVID A. EVANS,REP,82
+Marshall,Precinct 10,State House,4,MIKE FERRO,DEM,81
+Marshall,Precinct 10,State House,4,RON MORRIS,REP,63
+Marshall,Precinct 10,County Commission/County Council,25,FRED BRUNNER,REP,66
+Marshall,Precinct 10,County Commission/County Council,25,SCOTT VARNER,DEM,100
+Marshall,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,3
+Marshall,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Marshall,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,110
+Marshall,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,3
+Marshall,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,208
+Marshall,Precinct 11,U.S. House,1,DAVID B. MCKINLEY,REP,226
+Marshall,Precinct 11,U.S. House,1,GLEN B GAINER III,DEM,90
+Marshall,Precinct 11,State Senate,2,JEFFREY FRANK JARRELL,CST,7
+Marshall,Precinct 11,State Senate,2,KENT LEONHARDT,REP,147
+Marshall,Precinct 11,State Senate,2,LARRY JOHN EDGELL,DEM,164
+Marshall,Precinct 11,State House,4,DAVE HALL,DEM,143
+Marshall,Precinct 11,State House,4,DAVID A. EVANS,REP,171
+Marshall,Precinct 11,State House,4,MIKE FERRO,DEM,166
+Marshall,Precinct 11,State House,4,RON MORRIS,REP,139
+Marshall,Precinct 11,County Commission/County Council,25,FRED BRUNNER,REP,130
+Marshall,Precinct 11,County Commission/County Council,25,SCOTT VARNER,DEM,196
+Marshall,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,3
+Marshall,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Marshall,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,81
+Marshall,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,181
+Marshall,Precinct 12,U.S. House,1,DAVID B. MCKINLEY,REP,195
+Marshall,Precinct 12,U.S. House,1,GLEN B GAINER III,DEM,67
+Marshall,Precinct 12,State Senate,2,JEFFREY FRANK JARRELL,CST,5
+Marshall,Precinct 12,State Senate,2,KENT LEONHARDT,REP,127
+Marshall,Precinct 12,State Senate,2,LARRY JOHN EDGELL,DEM,125
+Marshall,Precinct 12,State House,4,DAVE HALL,DEM,100
+Marshall,Precinct 12,State House,4,DAVID A. EVANS,REP,164
+Marshall,Precinct 12,State House,4,MIKE FERRO,DEM,145
+Marshall,Precinct 12,State House,4,RON MORRIS,REP,96
+Marshall,Precinct 12,County Commission/County Council,25,FRED BRUNNER,REP,105
+Marshall,Precinct 12,County Commission/County Council,25,SCOTT VARNER,DEM,160
+Marshall,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,0
+Marshall,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Marshall,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,78
+Marshall,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,166
+Marshall,Precinct 13,U.S. House,1,DAVID B. MCKINLEY,REP,165
+Marshall,Precinct 13,U.S. House,1,GLEN B GAINER III,DEM,75
+Marshall,Precinct 13,State Senate,2,JEFFREY FRANK JARRELL,CST,9
+Marshall,Precinct 13,State Senate,2,KENT LEONHARDT,REP,91
+Marshall,Precinct 13,State Senate,2,LARRY JOHN EDGELL,DEM,134
+Marshall,Precinct 13,State House,4,DAVE HALL,DEM,132
+Marshall,Precinct 13,State House,4,DAVID A. EVANS,REP,85
+Marshall,Precinct 13,State House,4,MIKE FERRO,DEM,142
+Marshall,Precinct 13,State House,4,RON MORRIS,REP,96
+Marshall,Precinct 13,County Commission/County Council,25,FRED BRUNNER,REP,112
+Marshall,Precinct 13,County Commission/County Council,25,SCOTT VARNER,DEM,126
+Marshall,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Marshall,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,95
+Marshall,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,232
+Marshall,Precinct 14,U.S. House,1,DAVID B. MCKINLEY,REP,262
+Marshall,Precinct 14,U.S. House,1,GLEN B GAINER III,DEM,70
+Marshall,Precinct 14,State Senate,2,JEFFREY FRANK JARRELL,CST,7
+Marshall,Precinct 14,State Senate,2,KENT LEONHARDT,REP,149
+Marshall,Precinct 14,State Senate,2,LARRY JOHN EDGELL,DEM,166
+Marshall,Precinct 14,State House,4,DAVE HALL,DEM,174
+Marshall,Precinct 14,State House,4,DAVID A. EVANS,REP,120
+Marshall,Precinct 14,State House,4,MIKE FERRO,DEM,185
+Marshall,Precinct 14,State House,4,RON MORRIS,REP,140
+Marshall,Precinct 14,County Commission/County Council,25,FRED BRUNNER,REP,155
+Marshall,Precinct 14,County Commission/County Council,25,SCOTT VARNER,DEM,169
+Marshall,Precinct 15A,U.S. Senate,,BOB HENRY BABER,MTN,4
+Marshall,Precinct 15A,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Marshall,Precinct 15A,U.S. Senate,,NATALIE TENNANT,DEM,43
+Marshall,Precinct 15A,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 15A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,134
+Marshall,Precinct 15A,U.S. House,1,DAVID B. MCKINLEY,REP,152
+Marshall,Precinct 15A,U.S. House,1,GLEN B GAINER III,DEM,25
+Marshall,Precinct 15A,State Senate,2,JEFFREY FRANK JARRELL,CST,4
+Marshall,Precinct 15A,State Senate,2,KENT LEONHARDT,REP,93
+Marshall,Precinct 15A,State Senate,2,LARRY JOHN EDGELL,DEM,78
+Marshall,Precinct 15A,State House,4,DAVE HALL,DEM,58
+Marshall,Precinct 15A,State House,4,DAVID A. EVANS,REP,107
+Marshall,Precinct 15A,State House,4,MIKE FERRO,DEM,70
+Marshall,Precinct 15A,State House,4,RON MORRIS,REP,96
+Marshall,Precinct 15A,County Commission/County Council,25,FRED BRUNNER,REP,94
+Marshall,Precinct 15A,County Commission/County Council,25,SCOTT VARNER,DEM,83
+Marshall,Precinct 17,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 17,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Marshall,Precinct 17,U.S. Senate,,NATALIE TENNANT,DEM,75
+Marshall,Precinct 17,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 17,U.S. Senate,,SHELLEY MOORE CAPITO,REP,117
+Marshall,Precinct 17,U.S. House,1,DAVID B. MCKINLEY,REP,140
+Marshall,Precinct 17,U.S. House,1,GLEN B GAINER III,DEM,45
+Marshall,Precinct 17,State Senate,2,JEFFREY FRANK JARRELL,CST,11
+Marshall,Precinct 17,State Senate,2,KENT LEONHARDT,REP,73
+Marshall,Precinct 17,State Senate,2,LARRY JOHN EDGELL,DEM,107
+Marshall,Precinct 17,State House,4,DAVE HALL,DEM,77
+Marshall,Precinct 17,State House,4,DAVID A. EVANS,REP,106
+Marshall,Precinct 17,State House,4,MIKE FERRO,DEM,92
+Marshall,Precinct 17,State House,4,RON MORRIS,REP,75
+Marshall,Precinct 17,County Commission/County Council,25,FRED BRUNNER,REP,77
+Marshall,Precinct 17,County Commission/County Council,25,SCOTT VARNER,DEM,116
+Marshall,Precinct 17A,U.S. Senate,,BOB HENRY BABER,MTN,2
+Marshall,Precinct 17A,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Marshall,Precinct 17A,U.S. Senate,,NATALIE TENNANT,DEM,46
+Marshall,Precinct 17A,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 17A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,133
+Marshall,Precinct 17A,U.S. House,1,DAVID B. MCKINLEY,REP,140
+Marshall,Precinct 17A,U.S. House,1,GLEN B GAINER III,DEM,38
+Marshall,Precinct 17A,State Senate,2,JEFFREY FRANK JARRELL,CST,7
+Marshall,Precinct 17A,State Senate,2,KENT LEONHARDT,REP,82
+Marshall,Precinct 17A,State Senate,2,LARRY JOHN EDGELL,DEM,85
+Marshall,Precinct 17A,State House,4,DAVE HALL,DEM,68
+Marshall,Precinct 17A,State House,4,DAVID A. EVANS,REP,84
+Marshall,Precinct 17A,State House,4,MIKE FERRO,DEM,94
+Marshall,Precinct 17A,State House,4,RON MORRIS,REP,79
+Marshall,Precinct 17A,County Commission/County Council,25,FRED BRUNNER,REP,76
+Marshall,Precinct 17A,County Commission/County Council,25,SCOTT VARNER,DEM,102
+Marshall,Precinct 18,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 18,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Marshall,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,78
+Marshall,Precinct 18,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,151
+Marshall,Precinct 18,U.S. House,1,DAVID B. MCKINLEY,REP,167
+Marshall,Precinct 18,U.S. House,1,GLEN B GAINER III,DEM,59
+Marshall,Precinct 18,State Senate,2,JEFFREY FRANK JARRELL,CST,4
+Marshall,Precinct 18,State Senate,2,KENT LEONHARDT,REP,83
+Marshall,Precinct 18,State Senate,2,LARRY JOHN EDGELL,DEM,140
+Marshall,Precinct 18,State House,4,DAVE HALL,DEM,109
+Marshall,Precinct 18,State House,4,DAVID A. EVANS,REP,80
+Marshall,Precinct 18,State House,4,MIKE FERRO,DEM,134
+Marshall,Precinct 18,State House,4,RON MORRIS,REP,96
+Marshall,Precinct 18,County Commission/County Council,25,FRED BRUNNER,REP,90
+Marshall,Precinct 18,County Commission/County Council,25,SCOTT VARNER,DEM,143
+Marshall,Precinct 19,U.S. Senate,,BOB HENRY BABER,MTN,2
+Marshall,Precinct 19,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Marshall,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,26
+Marshall,Precinct 19,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,38
+Marshall,Precinct 19,U.S. House,1,DAVID B. MCKINLEY,REP,42
+Marshall,Precinct 19,U.S. House,1,GLEN B GAINER III,DEM,22
+Marshall,Precinct 19,State Senate,2,JEFFREY FRANK JARRELL,CST,2
+Marshall,Precinct 19,State Senate,2,KENT LEONHARDT,REP,22
+Marshall,Precinct 19,State Senate,2,LARRY JOHN EDGELL,DEM,41
+Marshall,Precinct 19,State House,4,DAVE HALL,DEM,34
+Marshall,Precinct 19,State House,4,DAVID A. EVANS,REP,22
+Marshall,Precinct 19,State House,4,MIKE FERRO,DEM,44
+Marshall,Precinct 19,State House,4,RON MORRIS,REP,23
+Marshall,Precinct 19,County Commission/County Council,25,FRED BRUNNER,REP,24
+Marshall,Precinct 19,County Commission/County Council,25,SCOTT VARNER,DEM,41
+Marshall,Precinct 20,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 20,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Marshall,Precinct 20,U.S. Senate,,NATALIE TENNANT,DEM,50
+Marshall,Precinct 20,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 20,U.S. Senate,,SHELLEY MOORE CAPITO,REP,37
+Marshall,Precinct 20,U.S. House,1,DAVID B. MCKINLEY,REP,51
+Marshall,Precinct 20,U.S. House,1,GLEN B GAINER III,DEM,39
+Marshall,Precinct 20,State Senate,2,JEFFREY FRANK JARRELL,CST,5
+Marshall,Precinct 20,State Senate,2,KENT LEONHARDT,REP,14
+Marshall,Precinct 20,State Senate,2,LARRY JOHN EDGELL,DEM,67
+Marshall,Precinct 20,State House,4,DAVE HALL,DEM,63
+Marshall,Precinct 20,State House,4,DAVID A. EVANS,REP,18
+Marshall,Precinct 20,State House,4,MIKE FERRO,DEM,76
+Marshall,Precinct 20,State House,4,RON MORRIS,REP,11
+Marshall,Precinct 20,County Commission/County Council,25,FRED BRUNNER,REP,17
+Marshall,Precinct 20,County Commission/County Council,25,SCOTT VARNER,DEM,73
+Marshall,Precinct 21,U.S. Senate,,BOB HENRY BABER,MTN,0
+Marshall,Precinct 21,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Marshall,Precinct 21,U.S. Senate,,NATALIE TENNANT,DEM,51
+Marshall,Precinct 21,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 21,U.S. Senate,,SHELLEY MOORE CAPITO,REP,86
+Marshall,Precinct 21,U.S. House,1,DAVID B. MCKINLEY,REP,96
+Marshall,Precinct 21,U.S. House,1,GLEN B GAINER III,DEM,39
+Marshall,Precinct 21,State Senate,2,JEFFREY FRANK JARRELL,CST,2
+Marshall,Precinct 21,State Senate,2,KENT LEONHARDT,REP,58
+Marshall,Precinct 21,State Senate,2,LARRY JOHN EDGELL,DEM,72
+Marshall,Precinct 21,State House,4,DAVE HALL,DEM,61
+Marshall,Precinct 21,State House,4,DAVID A. EVANS,REP,65
+Marshall,Precinct 21,State House,4,MIKE FERRO,DEM,70
+Marshall,Precinct 21,State House,4,RON MORRIS,REP,63
+Marshall,Precinct 21,County Commission/County Council,25,FRED BRUNNER,REP,50
+Marshall,Precinct 21,County Commission/County Council,25,SCOTT VARNER,DEM,82
+Marshall,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Marshall,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,40
+Marshall,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,62
+Marshall,Precinct 23,U.S. House,1,DAVID B. MCKINLEY,REP,72
+Marshall,Precinct 23,U.S. House,1,GLEN B GAINER III,DEM,29
+Marshall,Precinct 23,State Senate,2,JEFFREY FRANK JARRELL,CST,0
+Marshall,Precinct 23,State Senate,2,KENT LEONHARDT,REP,38
+Marshall,Precinct 23,State Senate,2,LARRY JOHN EDGELL,DEM,62
+Marshall,Precinct 23,State House,4,DAVE HALL,DEM,44
+Marshall,Precinct 23,State House,4,DAVID A. EVANS,REP,37
+Marshall,Precinct 23,State House,4,MIKE FERRO,DEM,81
+Marshall,Precinct 23,State House,4,RON MORRIS,REP,20
+Marshall,Precinct 23,County Commission/County Council,25,FRED BRUNNER,REP,25
+Marshall,Precinct 23,County Commission/County Council,25,SCOTT VARNER,DEM,78
+Marshall,Precinct 24,U.S. Senate,,BOB HENRY BABER,MTN,0
+Marshall,Precinct 24,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Marshall,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,70
+Marshall,Precinct 24,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,123
+Marshall,Precinct 24,U.S. House,1,DAVID B. MCKINLEY,REP,141
+Marshall,Precinct 24,U.S. House,1,GLEN B GAINER III,DEM,53
+Marshall,Precinct 24,State Senate,2,JEFFREY FRANK JARRELL,CST,5
+Marshall,Precinct 24,State Senate,2,KENT LEONHARDT,REP,87
+Marshall,Precinct 24,State Senate,2,LARRY JOHN EDGELL,DEM,102
+Marshall,Precinct 24,State House,4,DAVE HALL,DEM,93
+Marshall,Precinct 24,State House,4,DAVID A. EVANS,REP,83
+Marshall,Precinct 24,State House,4,MIKE FERRO,DEM,98
+Marshall,Precinct 24,State House,4,RON MORRIS,REP,82
+Marshall,Precinct 24,County Commission/County Council,25,FRED BRUNNER,REP,89
+Marshall,Precinct 24,County Commission/County Council,25,SCOTT VARNER,DEM,103
+Marshall,Precinct 25,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 25,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Marshall,Precinct 25,U.S. Senate,,NATALIE TENNANT,DEM,45
+Marshall,Precinct 25,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 25,U.S. Senate,,SHELLEY MOORE CAPITO,REP,81
+Marshall,Precinct 25,U.S. House,1,DAVID B. MCKINLEY,REP,97
+Marshall,Precinct 25,U.S. House,1,GLEN B GAINER III,DEM,26
+Marshall,Precinct 25,State Senate,2,JEFFREY FRANK JARRELL,CST,5
+Marshall,Precinct 25,State Senate,2,KENT LEONHARDT,REP,52
+Marshall,Precinct 25,State Senate,2,LARRY JOHN EDGELL,DEM,64
+Marshall,Precinct 25,State House,4,DAVE HALL,DEM,54
+Marshall,Precinct 25,State House,4,DAVID A. EVANS,REP,37
+Marshall,Precinct 25,State House,4,MIKE FERRO,DEM,96
+Marshall,Precinct 25,State House,4,RON MORRIS,REP,38
+Marshall,Precinct 25,County Commission/County Council,25,FRED BRUNNER,REP,52
+Marshall,Precinct 25,County Commission/County Council,25,SCOTT VARNER,DEM,75
+Marshall,Precinct 26,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 26,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Marshall,Precinct 26,U.S. Senate,,NATALIE TENNANT,DEM,55
+Marshall,Precinct 26,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 26,U.S. Senate,,SHELLEY MOORE CAPITO,REP,66
+Marshall,Precinct 26,U.S. House,1,DAVID B. MCKINLEY,REP,77
+Marshall,Precinct 26,U.S. House,1,GLEN B GAINER III,DEM,42
+Marshall,Precinct 26,State Senate,2,JEFFREY FRANK JARRELL,CST,4
+Marshall,Precinct 26,State Senate,2,KENT LEONHARDT,REP,50
+Marshall,Precinct 26,State Senate,2,LARRY JOHN EDGELL,DEM,67
+Marshall,Precinct 26,State House,4,DAVE HALL,DEM,66
+Marshall,Precinct 26,State House,4,DAVID A. EVANS,REP,50
+Marshall,Precinct 26,State House,4,MIKE FERRO,DEM,86
+Marshall,Precinct 26,State House,4,RON MORRIS,REP,29
+Marshall,Precinct 26,County Commission/County Council,25,FRED BRUNNER,REP,48
+Marshall,Precinct 26,County Commission/County Council,25,SCOTT VARNER,DEM,74
+Marshall,Precinct 27,U.S. Senate,,BOB HENRY BABER,MTN,0
+Marshall,Precinct 27,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Marshall,Precinct 27,U.S. Senate,,NATALIE TENNANT,DEM,41
+Marshall,Precinct 27,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 27,U.S. Senate,,SHELLEY MOORE CAPITO,REP,103
+Marshall,Precinct 27,U.S. House,1,DAVID B. MCKINLEY,REP,117
+Marshall,Precinct 27,U.S. House,1,GLEN B GAINER III,DEM,25
+Marshall,Precinct 27,State Senate,2,JEFFREY FRANK JARRELL,CST,4
+Marshall,Precinct 27,State Senate,2,KENT LEONHARDT,REP,71
+Marshall,Precinct 27,State Senate,2,LARRY JOHN EDGELL,DEM,64
+Marshall,Precinct 27,State House,4,DAVE HALL,DEM,54
+Marshall,Precinct 27,State House,4,DAVID A. EVANS,REP,55
+Marshall,Precinct 27,State House,4,MIKE FERRO,DEM,90
+Marshall,Precinct 27,State House,4,RON MORRIS,REP,58
+Marshall,Precinct 27,County Commission/County Council,25,FRED BRUNNER,REP,63
+Marshall,Precinct 27,County Commission/County Council,25,SCOTT VARNER,DEM,75
+Marshall,Precinct 28,U.S. Senate,,BOB HENRY BABER,MTN,5
+Marshall,Precinct 28,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Marshall,Precinct 28,U.S. Senate,,NATALIE TENNANT,DEM,107
+Marshall,Precinct 28,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 28,U.S. Senate,,SHELLEY MOORE CAPITO,REP,133
+Marshall,Precinct 28,U.S. House,1,DAVID B. MCKINLEY,REP,165
+Marshall,Precinct 28,U.S. House,1,GLEN B GAINER III,DEM,72
+Marshall,Precinct 28,State Senate,2,JEFFREY FRANK JARRELL,CST,5
+Marshall,Precinct 28,State Senate,2,KENT LEONHARDT,REP,81
+Marshall,Precinct 28,State Senate,2,LARRY JOHN EDGELL,DEM,152
+Marshall,Precinct 28,State House,4,DAVE HALL,DEM,134
+Marshall,Precinct 28,State House,4,DAVID A. EVANS,REP,69
+Marshall,Precinct 28,State House,4,MIKE FERRO,DEM,196
+Marshall,Precinct 28,State House,4,RON MORRIS,REP,51
+Marshall,Precinct 28,County Commission/County Council,25,FRED BRUNNER,REP,67
+Marshall,Precinct 28,County Commission/County Council,25,SCOTT VARNER,DEM,176
+Marshall,Precinct 29,U.S. Senate,,BOB HENRY BABER,MTN,0
+Marshall,Precinct 29,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Marshall,Precinct 29,U.S. Senate,,NATALIE TENNANT,DEM,65
+Marshall,Precinct 29,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 29,U.S. Senate,,SHELLEY MOORE CAPITO,REP,153
+Marshall,Precinct 29,U.S. House,1,DAVID B. MCKINLEY,REP,168
+Marshall,Precinct 29,U.S. House,1,GLEN B GAINER III,DEM,49
+Marshall,Precinct 29,State Senate,2,JEFFREY FRANK JARRELL,CST,2
+Marshall,Precinct 29,State Senate,2,KENT LEONHARDT,REP,110
+Marshall,Precinct 29,State Senate,2,LARRY JOHN EDGELL,DEM,101
+Marshall,Precinct 29,State House,4,DAVE HALL,DEM,85
+Marshall,Precinct 29,State House,4,DAVID A. EVANS,REP,113
+Marshall,Precinct 29,State House,4,MIKE FERRO,DEM,128
+Marshall,Precinct 29,State House,4,RON MORRIS,REP,88
+Marshall,Precinct 29,County Commission/County Council,25,FRED BRUNNER,REP,87
+Marshall,Precinct 29,County Commission/County Council,25,SCOTT VARNER,DEM,133
+Marshall,Precinct 30,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 30,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Marshall,Precinct 30,U.S. Senate,,NATALIE TENNANT,DEM,43
+Marshall,Precinct 30,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 30,U.S. Senate,,SHELLEY MOORE CAPITO,REP,60
+Marshall,Precinct 30,U.S. House,1,DAVID B. MCKINLEY,REP,76
+Marshall,Precinct 30,U.S. House,1,GLEN B GAINER III,DEM,32
+Marshall,Precinct 30,State Senate,2,JEFFREY FRANK JARRELL,CST,6
+Marshall,Precinct 30,State Senate,2,KENT LEONHARDT,REP,34
+Marshall,Precinct 30,State Senate,2,LARRY JOHN EDGELL,DEM,67
+Marshall,Precinct 30,State House,4,DAVE HALL,DEM,57
+Marshall,Precinct 30,State House,4,DAVID A. EVANS,REP,26
+Marshall,Precinct 30,State House,4,MIKE FERRO,DEM,86
+Marshall,Precinct 30,State House,4,RON MORRIS,REP,28
+Marshall,Precinct 30,County Commission/County Council,25,FRED BRUNNER,REP,33
+Marshall,Precinct 30,County Commission/County Council,25,SCOTT VARNER,DEM,73
+Marshall,Precinct 33,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 33,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Marshall,Precinct 33,U.S. Senate,,NATALIE TENNANT,DEM,95
+Marshall,Precinct 33,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 33,U.S. Senate,,SHELLEY MOORE CAPITO,REP,256
+Marshall,Precinct 33,U.S. House,1,DAVID B. MCKINLEY,REP,282
+Marshall,Precinct 33,U.S. House,1,GLEN B GAINER III,DEM,65
+Marshall,Precinct 33,State Senate,2,JEFFREY FRANK JARRELL,CST,5
+Marshall,Precinct 33,State Senate,2,KENT LEONHARDT,REP,170
+Marshall,Precinct 33,State Senate,2,LARRY JOHN EDGELL,DEM,171
+Marshall,Precinct 33,State House,4,DAVE HALL,DEM,121
+Marshall,Precinct 33,State House,4,DAVID A. EVANS,REP,173
+Marshall,Precinct 33,State House,4,MIKE FERRO,DEM,187
+Marshall,Precinct 33,State House,4,RON MORRIS,REP,157
+Marshall,Precinct 33,County Commission/County Council,25,FRED BRUNNER,REP,167
+Marshall,Precinct 33,County Commission/County Council,25,SCOTT VARNER,DEM,183
+Marshall,Precinct 34,U.S. Senate,,BOB HENRY BABER,MTN,2
+Marshall,Precinct 34,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Marshall,Precinct 34,U.S. Senate,,NATALIE TENNANT,DEM,86
+Marshall,Precinct 34,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 34,U.S. Senate,,SHELLEY MOORE CAPITO,REP,161
+Marshall,Precinct 34,U.S. House,1,DAVID B. MCKINLEY,REP,191
+Marshall,Precinct 34,U.S. House,1,GLEN B GAINER III,DEM,61
+Marshall,Precinct 34,State Senate,2,JEFFREY FRANK JARRELL,CST,2
+Marshall,Precinct 34,State Senate,2,KENT LEONHARDT,REP,109
+Marshall,Precinct 34,State Senate,2,LARRY JOHN EDGELL,DEM,136
+Marshall,Precinct 34,State House,4,DAVE HALL,DEM,91
+Marshall,Precinct 34,State House,4,DAVID A. EVANS,REP,122
+Marshall,Precinct 34,State House,4,MIKE FERRO,DEM,146
+Marshall,Precinct 34,State House,4,RON MORRIS,REP,105
+Marshall,Precinct 34,County Commission/County Council,25,FRED BRUNNER,REP,101
+Marshall,Precinct 34,County Commission/County Council,25,SCOTT VARNER,DEM,142
+Marshall,Precinct 35,U.S. Senate,,BOB HENRY BABER,MTN,6
+Marshall,Precinct 35,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Marshall,Precinct 35,U.S. Senate,,NATALIE TENNANT,DEM,71
+Marshall,Precinct 35,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 35,U.S. Senate,,SHELLEY MOORE CAPITO,REP,145
+Marshall,Precinct 35,U.S. House,1,DAVID B. MCKINLEY,REP,154
+Marshall,Precinct 35,U.S. House,1,GLEN B GAINER III,DEM,58
+Marshall,Precinct 35,State Senate,1,ROCKY FITZSIMMONS,DEM,113
+Marshall,Precinct 35,State Senate,1,RYAN FERNS,REP,111
+Marshall,Precinct 35,State House,4,DAVE HALL,DEM,89
+Marshall,Precinct 35,State House,4,DAVID A. EVANS,REP,145
+Marshall,Precinct 35,State House,4,MIKE FERRO,DEM,113
+Marshall,Precinct 35,State House,4,RON MORRIS,REP,82
+Marshall,Precinct 35,County Commission/County Council,25,FRED BRUNNER,REP,101
+Marshall,Precinct 35,County Commission/County Council,25,SCOTT VARNER,DEM,121
+Marshall,Precinct 36,U.S. Senate,,BOB HENRY BABER,MTN,0
+Marshall,Precinct 36,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Marshall,Precinct 36,U.S. Senate,,NATALIE TENNANT,DEM,15
+Marshall,Precinct 36,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 36,U.S. Senate,,SHELLEY MOORE CAPITO,REP,55
+Marshall,Precinct 36,U.S. House,1,DAVID B. MCKINLEY,REP,55
+Marshall,Precinct 36,U.S. House,1,GLEN B GAINER III,DEM,16
+Marshall,Precinct 36,State Senate,1,ROCKY FITZSIMMONS,DEM,20
+Marshall,Precinct 36,State Senate,1,RYAN FERNS,REP,51
+Marshall,Precinct 36,State House,4,DAVE HALL,DEM,23
+Marshall,Precinct 36,State House,4,DAVID A. EVANS,REP,57
+Marshall,Precinct 36,State House,4,MIKE FERRO,DEM,15
+Marshall,Precinct 36,State House,4,RON MORRIS,REP,33
+Marshall,Precinct 36,County Commission/County Council,25,FRED BRUNNER,REP,37
+Marshall,Precinct 36,County Commission/County Council,25,SCOTT VARNER,DEM,32
+Marshall,Precinct 38,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 38,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Marshall,Precinct 38,U.S. Senate,,NATALIE TENNANT,DEM,48
+Marshall,Precinct 38,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 38,U.S. Senate,,SHELLEY MOORE CAPITO,REP,99
+Marshall,Precinct 38,U.S. House,1,DAVID B. MCKINLEY,REP,113
+Marshall,Precinct 38,U.S. House,1,GLEN B GAINER III,DEM,39
+Marshall,Precinct 38,State Senate,1,ROCKY FITZSIMMONS,DEM,56
+Marshall,Precinct 38,State Senate,1,RYAN FERNS,REP,96
+Marshall,Precinct 38,State House,4,DAVE HALL,DEM,40
+Marshall,Precinct 38,State House,4,DAVID A. EVANS,REP,79
+Marshall,Precinct 38,State House,4,MIKE FERRO,DEM,90
+Marshall,Precinct 38,State House,4,RON MORRIS,REP,61
+Marshall,Precinct 38,County Commission/County Council,25,FRED BRUNNER,REP,60
+Marshall,Precinct 38,County Commission/County Council,25,SCOTT VARNER,DEM,90
+Marshall,Precinct 39,U.S. Senate,,BOB HENRY BABER,MTN,3
+Marshall,Precinct 39,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Marshall,Precinct 39,U.S. Senate,,NATALIE TENNANT,DEM,50
+Marshall,Precinct 39,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 39,U.S. Senate,,SHELLEY MOORE CAPITO,REP,170
+Marshall,Precinct 39,U.S. House,1,DAVID B. MCKINLEY,REP,187
+Marshall,Precinct 39,U.S. House,1,GLEN B GAINER III,DEM,37
+Marshall,Precinct 39,State Senate,1,ROCKY FITZSIMMONS,DEM,107
+Marshall,Precinct 39,State Senate,1,RYAN FERNS,REP,117
+Marshall,Precinct 39,State House,4,DAVE HALL,DEM,67
+Marshall,Precinct 39,State House,4,DAVID A. EVANS,REP,140
+Marshall,Precinct 39,State House,4,MIKE FERRO,DEM,97
+Marshall,Precinct 39,State House,4,RON MORRIS,REP,101
+Marshall,Precinct 39,County Commission/County Council,25,FRED BRUNNER,REP,119
+Marshall,Precinct 39,County Commission/County Council,25,SCOTT VARNER,DEM,97
+Marshall,Precinct 40,U.S. Senate,,BOB HENRY BABER,MTN,0
+Marshall,Precinct 40,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Marshall,Precinct 40,U.S. Senate,,NATALIE TENNANT,DEM,20
+Marshall,Precinct 40,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 40,U.S. Senate,,SHELLEY MOORE CAPITO,REP,70
+Marshall,Precinct 40,U.S. House,1,DAVID B. MCKINLEY,REP,70
+Marshall,Precinct 40,U.S. House,1,GLEN B GAINER III,DEM,17
+Marshall,Precinct 40,State Senate,2,JEFFREY FRANK JARRELL,CST,1
+Marshall,Precinct 40,State Senate,2,KENT LEONHARDT,REP,47
+Marshall,Precinct 40,State Senate,2,LARRY JOHN EDGELL,DEM,45
+Marshall,Precinct 40,State House,4,DAVE HALL,DEM,27
+Marshall,Precinct 40,State House,4,DAVID A. EVANS,REP,78
+Marshall,Precinct 40,State House,4,MIKE FERRO,DEM,27
+Marshall,Precinct 40,State House,4,RON MORRIS,REP,33
+Marshall,Precinct 40,County Commission/County Council,25,FRED BRUNNER,REP,51
+Marshall,Precinct 40,County Commission/County Council,25,SCOTT VARNER,DEM,37
+Marshall,Precinct 41,U.S. Senate,,BOB HENRY BABER,MTN,2
+Marshall,Precinct 41,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Marshall,Precinct 41,U.S. Senate,,NATALIE TENNANT,DEM,27
+Marshall,Precinct 41,U.S. Senate,,PHIL HUDOK,CST,2
+Marshall,Precinct 41,U.S. Senate,,SHELLEY MOORE CAPITO,REP,84
+Marshall,Precinct 41,U.S. House,1,DAVID B. MCKINLEY,REP,98
+Marshall,Precinct 41,U.S. House,1,GLEN B GAINER III,DEM,14
+Marshall,Precinct 41,State Senate,2,JEFFREY FRANK JARRELL,CST,6
+Marshall,Precinct 41,State Senate,2,KENT LEONHARDT,REP,60
+Marshall,Precinct 41,State Senate,2,LARRY JOHN EDGELL,DEM,45
+Marshall,Precinct 41,State House,4,DAVE HALL,DEM,45
+Marshall,Precinct 41,State House,4,DAVID A. EVANS,REP,78
+Marshall,Precinct 41,State House,4,MIKE FERRO,DEM,37
+Marshall,Precinct 41,State House,4,RON MORRIS,REP,52
+Marshall,Precinct 41,County Commission/County Council,25,FRED BRUNNER,REP,56
+Marshall,Precinct 41,County Commission/County Council,25,SCOTT VARNER,DEM,60
+Marshall,Precinct 43,U.S. Senate,,BOB HENRY BABER,MTN,3
+Marshall,Precinct 43,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Marshall,Precinct 43,U.S. Senate,,NATALIE TENNANT,DEM,75
+Marshall,Precinct 43,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 43,U.S. Senate,,SHELLEY MOORE CAPITO,REP,218
+Marshall,Precinct 43,U.S. House,1,DAVID B. MCKINLEY,REP,236
+Marshall,Precinct 43,U.S. House,1,GLEN B GAINER III,DEM,55
+Marshall,Precinct 43,State Senate,2,JEFFREY FRANK JARRELL,CST,12
+Marshall,Precinct 43,State Senate,2,KENT LEONHARDT,REP,153
+Marshall,Precinct 43,State Senate,2,LARRY JOHN EDGELL,DEM,126
+Marshall,Precinct 43,State House,4,DAVE HALL,DEM,112
+Marshall,Precinct 43,State House,4,DAVID A. EVANS,REP,185
+Marshall,Precinct 43,State House,4,MIKE FERRO,DEM,106
+Marshall,Precinct 43,State House,4,RON MORRIS,REP,139
+Marshall,Precinct 43,County Commission/County Council,25,FRED BRUNNER,REP,150
+Marshall,Precinct 43,County Commission/County Council,25,SCOTT VARNER,DEM,145
+Marshall,Precinct 44,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 44,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Marshall,Precinct 44,U.S. Senate,,NATALIE TENNANT,DEM,74
+Marshall,Precinct 44,U.S. Senate,,PHIL HUDOK,CST,2
+Marshall,Precinct 44,U.S. Senate,,SHELLEY MOORE CAPITO,REP,123
+Marshall,Precinct 44,U.S. House,1,DAVID B. MCKINLEY,REP,132
+Marshall,Precinct 44,U.S. House,1,GLEN B GAINER III,DEM,64
+Marshall,Precinct 44,State Senate,2,JEFFREY FRANK JARRELL,CST,4
+Marshall,Precinct 44,State Senate,2,KENT LEONHARDT,REP,77
+Marshall,Precinct 44,State Senate,2,LARRY JOHN EDGELL,DEM,116
+Marshall,Precinct 44,State House,4,DAVE HALL,DEM,87
+Marshall,Precinct 44,State House,4,DAVID A. EVANS,REP,90
+Marshall,Precinct 44,State House,4,MIKE FERRO,DEM,106
+Marshall,Precinct 44,State House,4,RON MORRIS,REP,83
+Marshall,Precinct 44,County Commission/County Council,25,FRED BRUNNER,REP,79
+Marshall,Precinct 44,County Commission/County Council,25,SCOTT VARNER,DEM,121
+Marshall,Precinct 45,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 45,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Marshall,Precinct 45,U.S. Senate,,NATALIE TENNANT,DEM,33
+Marshall,Precinct 45,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 45,U.S. Senate,,SHELLEY MOORE CAPITO,REP,126
+Marshall,Precinct 45,U.S. House,1,DAVID B. MCKINLEY,REP,133
+Marshall,Precinct 45,U.S. House,1,GLEN B GAINER III,DEM,30
+Marshall,Precinct 45,State Senate,2,JEFFREY FRANK JARRELL,CST,3
+Marshall,Precinct 45,State Senate,2,KENT LEONHARDT,REP,95
+Marshall,Precinct 45,State Senate,2,LARRY JOHN EDGELL,DEM,63
+Marshall,Precinct 45,State House,4,DAVE HALL,DEM,55
+Marshall,Precinct 45,State House,4,DAVID A. EVANS,REP,98
+Marshall,Precinct 45,State House,4,MIKE FERRO,DEM,79
+Marshall,Precinct 45,State House,4,RON MORRIS,REP,74
+Marshall,Precinct 45,County Commission/County Council,25,FRED BRUNNER,REP,65
+Marshall,Precinct 45,County Commission/County Council,25,SCOTT VARNER,DEM,96
+Marshall,Precinct 46,U.S. Senate,,BOB HENRY BABER,MTN,2
+Marshall,Precinct 46,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Marshall,Precinct 46,U.S. Senate,,NATALIE TENNANT,DEM,86
+Marshall,Precinct 46,U.S. Senate,,PHIL HUDOK,CST,1
+Marshall,Precinct 46,U.S. Senate,,SHELLEY MOORE CAPITO,REP,200
+Marshall,Precinct 46,U.S. House,1,DAVID B. MCKINLEY,REP,221
+Marshall,Precinct 46,U.S. House,1,GLEN B GAINER III,DEM,68
+Marshall,Precinct 46,State Senate,2,JEFFREY FRANK JARRELL,CST,5
+Marshall,Precinct 46,State Senate,2,KENT LEONHARDT,REP,127
+Marshall,Precinct 46,State Senate,2,LARRY JOHN EDGELL,DEM,152
+Marshall,Precinct 46,State House,4,DAVE HALL,DEM,129
+Marshall,Precinct 46,State House,4,DAVID A. EVANS,REP,140
+Marshall,Precinct 46,State House,4,MIKE FERRO,DEM,139
+Marshall,Precinct 46,State House,4,RON MORRIS,REP,128
+Marshall,Precinct 46,County Commission/County Council,25,FRED BRUNNER,REP,129
+Marshall,Precinct 46,County Commission/County Council,25,SCOTT VARNER,DEM,163
+Marshall,Precinct 48,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 48,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Marshall,Precinct 48,U.S. Senate,,NATALIE TENNANT,DEM,22
+Marshall,Precinct 48,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 48,U.S. Senate,,SHELLEY MOORE CAPITO,REP,52
+Marshall,Precinct 48,U.S. House,1,DAVID B. MCKINLEY,REP,50
+Marshall,Precinct 48,U.S. House,1,GLEN B GAINER III,DEM,21
+Marshall,Precinct 48,State Senate,2,JEFFREY FRANK JARRELL,CST,1
+Marshall,Precinct 48,State Senate,2,KENT LEONHARDT,REP,40
+Marshall,Precinct 48,State Senate,2,LARRY JOHN EDGELL,DEM,30
+Marshall,Precinct 48,State House,4,DAVE HALL,DEM,25
+Marshall,Precinct 48,State House,4,DAVID A. EVANS,REP,60
+Marshall,Precinct 48,State House,4,MIKE FERRO,DEM,24
+Marshall,Precinct 48,State House,4,RON MORRIS,REP,27
+Marshall,Precinct 48,County Commission/County Council,25,FRED BRUNNER,REP,35
+Marshall,Precinct 48,County Commission/County Council,25,SCOTT VARNER,DEM,36
+Marshall,Precinct 52,U.S. Senate,,BOB HENRY BABER,MTN,2
+Marshall,Precinct 52,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Marshall,Precinct 52,U.S. Senate,,NATALIE TENNANT,DEM,58
+Marshall,Precinct 52,U.S. Senate,,PHIL HUDOK,CST,6
+Marshall,Precinct 52,U.S. Senate,,SHELLEY MOORE CAPITO,REP,120
+Marshall,Precinct 52,U.S. House,1,DAVID B. MCKINLEY,REP,130
+Marshall,Precinct 52,U.S. House,1,GLEN B GAINER III,DEM,55
+Marshall,Precinct 52,State Senate,2,JEFFREY FRANK JARRELL,CST,9
+Marshall,Precinct 52,State Senate,2,KENT LEONHARDT,REP,72
+Marshall,Precinct 52,State Senate,2,LARRY JOHN EDGELL,DEM,103
+Marshall,Precinct 52,State House,4,DAVE HALL,DEM,76
+Marshall,Precinct 52,State House,4,DAVID A. EVANS,REP,100
+Marshall,Precinct 52,State House,4,MIKE FERRO,DEM,87
+Marshall,Precinct 52,State House,4,RON MORRIS,REP,74
+Marshall,Precinct 52,County Commission/County Council,25,FRED BRUNNER,REP,78
+Marshall,Precinct 52,County Commission/County Council,25,SCOTT VARNER,DEM,107
+Marshall,Precinct 56,U.S. Senate,,BOB HENRY BABER,MTN,2
+Marshall,Precinct 56,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Marshall,Precinct 56,U.S. Senate,,NATALIE TENNANT,DEM,54
+Marshall,Precinct 56,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 56,U.S. Senate,,SHELLEY MOORE CAPITO,REP,100
+Marshall,Precinct 56,U.S. House,1,DAVID B. MCKINLEY,REP,119
+Marshall,Precinct 56,U.S. House,1,GLEN B GAINER III,DEM,40
+Marshall,Precinct 56,State Senate,1,ROCKY FITZSIMMONS,DEM,71
+Marshall,Precinct 56,State Senate,1,RYAN FERNS,REP,87
+Marshall,Precinct 56,State House,4,DAVE HALL,DEM,70
+Marshall,Precinct 56,State House,4,DAVID A. EVANS,REP,131
+Marshall,Precinct 56,State House,4,MIKE FERRO,DEM,42
+Marshall,Precinct 56,State House,4,RON MORRIS,REP,44
+Marshall,Precinct 56,County Commission/County Council,25,FRED BRUNNER,REP,66
+Marshall,Precinct 56,County Commission/County Council,25,SCOTT VARNER,DEM,90
+Marshall,Precinct 58,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 58,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Marshall,Precinct 58,U.S. Senate,,NATALIE TENNANT,DEM,22
+Marshall,Precinct 58,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 58,U.S. Senate,,SHELLEY MOORE CAPITO,REP,72
+Marshall,Precinct 58,U.S. House,1,DAVID B. MCKINLEY,REP,76
+Marshall,Precinct 58,U.S. House,1,GLEN B GAINER III,DEM,17
+Marshall,Precinct 58,State Senate,1,ROCKY FITZSIMMONS,DEM,28
+Marshall,Precinct 58,State Senate,1,RYAN FERNS,REP,70
+Marshall,Precinct 58,State House,4,DAVE HALL,DEM,27
+Marshall,Precinct 58,State House,4,DAVID A. EVANS,REP,79
+Marshall,Precinct 58,State House,4,MIKE FERRO,DEM,28
+Marshall,Precinct 58,State House,4,RON MORRIS,REP,34
+Marshall,Precinct 58,County Commission/County Council,25,FRED BRUNNER,REP,48
+Marshall,Precinct 58,County Commission/County Council,25,SCOTT VARNER,DEM,45
+Marshall,Precinct 60,U.S. Senate,,BOB HENRY BABER,MTN,2
+Marshall,Precinct 60,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Marshall,Precinct 60,U.S. Senate,,NATALIE TENNANT,DEM,27
+Marshall,Precinct 60,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 60,U.S. Senate,,SHELLEY MOORE CAPITO,REP,121
+Marshall,Precinct 60,U.S. House,1,DAVID B. MCKINLEY,REP,120
+Marshall,Precinct 60,U.S. House,1,GLEN B GAINER III,DEM,27
+Marshall,Precinct 60,State Senate,2,JEFFREY FRANK JARRELL,CST,3
+Marshall,Precinct 60,State Senate,2,KENT LEONHARDT,REP,78
+Marshall,Precinct 60,State Senate,2,LARRY JOHN EDGELL,DEM,59
+Marshall,Precinct 60,State House,4,DAVE HALL,DEM,52
+Marshall,Precinct 60,State House,4,DAVID A. EVANS,REP,109
+Marshall,Precinct 60,State House,4,MIKE FERRO,DEM,54
+Marshall,Precinct 60,State House,4,RON MORRIS,REP,64
+Marshall,Precinct 60,County Commission/County Council,25,FRED BRUNNER,REP,82
+Marshall,Precinct 60,County Commission/County Council,25,SCOTT VARNER,DEM,64
+Marshall,Precinct 61,U.S. Senate,,BOB HENRY BABER,MTN,1
+Marshall,Precinct 61,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Marshall,Precinct 61,U.S. Senate,,NATALIE TENNANT,DEM,16
+Marshall,Precinct 61,U.S. Senate,,PHIL HUDOK,CST,0
+Marshall,Precinct 61,U.S. Senate,,SHELLEY MOORE CAPITO,REP,65
+Marshall,Precinct 61,U.S. House,1,DAVID B. MCKINLEY,REP,66
+Marshall,Precinct 61,U.S. House,1,GLEN B GAINER III,DEM,13
+Marshall,Precinct 61,State Senate,1,ROCKY FITZSIMMONS,DEM,33
+Marshall,Precinct 61,State Senate,1,RYAN FERNS,REP,48
+Marshall,Precinct 61,State House,4,DAVE HALL,DEM,35
+Marshall,Precinct 61,State House,4,DAVID A. EVANS,REP,60
+Marshall,Precinct 61,State House,4,MIKE FERRO,DEM,27
+Marshall,Precinct 61,State House,4,RON MORRIS,REP,24
+Marshall,Precinct 61,County Commission/County Council,25,FRED BRUNNER,REP,28
+Marshall,Precinct 61,County Commission/County Council,25,SCOTT VARNER,DEM,52

@@ -1,0 +1,548 @@
+county,precinct,office,district,candidate,party,votes
+Morgan,Precinct 1,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,ANNA L. RIGGLEMAN,DEM,93
+Morgan,Precinct 1,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,SUSAN JONES SCHULTZ,DEM,108
+Morgan,Precinct 1,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JOHN L. PETERSEN,DEM,85
+Morgan,Precinct 1,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,LARRY SCHULTZ,DEM,124
+Morgan,Precinct 1,U.S. Senate,,DAVID B. WAMSLEY,DEM,9
+Morgan,Precinct 1,U.S. Senate,,DENNIS MELTON,DEM,24
+Morgan,Precinct 1,U.S. Senate,,LARRY EUGENE BUTCHER,REP,14
+Morgan,Precinct 1,U.S. Senate,,MATTHEW DODRILL,REP,26
+Morgan,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,119
+Morgan,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,304
+Morgan,Precinct 1,U.S. House,2,ALEX X. MOONEY,REP,92
+Morgan,Precinct 1,U.S. House,2,CHARLOTTE LANE,REP,8
+Morgan,Precinct 1,U.S. House,2,JIM MOSS,REP,0
+Morgan,Precinct 1,U.S. House,2,KEN REED,REP,253
+Morgan,Precinct 1,U.S. House,2,MESHEA L. POORE,DEM,40
+Morgan,Precinct 1,U.S. House,2,NICK CASEY,DEM,91
+Morgan,Precinct 1,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,5
+Morgan,Precinct 1,U.S. House,2,RON WALTERS JR.,REP,4
+Morgan,Precinct 1,U.S. House,2,STEVE HARRISON,REP,1
+Morgan,Precinct 1,State Senate,15,CHARLES S. TRUMP IV,REP,316
+Morgan,Precinct 1,State Senate,15,DONALD H. COOKMAN,DEM,127
+Morgan,Precinct 1,State House,58,DARYL E. COWLES,REP,293
+Morgan,Precinct 1,State House,58,RYAN KEYSER,REP,53
+Morgan,Precinct 1,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,142
+Morgan,Precinct 1,County Commission/County Council,33,JOEL R. TUTTLE,REP,213
+Morgan,Precinct 1,County Commission/County Council,33,MARSHALL YOUNKER,REP,140
+Morgan,Precinct 1,County Commission/County Council,33,STACY ANN DUGAN,DEM,144
+Morgan,Precinct 1,Board Of Education,33,AARON T. CLOSE,,361
+Morgan,Precinct 1,Board Of Education,33,BRENDA HUTCHINSOM,,206
+Morgan,Precinct 1,Board Of Education,33,DANISE EDMISTEN,,78
+Morgan,Precinct 1,Board Of Education,33,DAVID AMBROSE,,314
+Morgan,Precinct 1,Board Of Education,33,"KENT ""BROOKS"" MCCUMBEE",,114
+Morgan,Precinct 1,Board Of Education,33,LAURA SMITH,,297
+Morgan,Precinct 1,Conservation District Supervisor,33,ROBERT LIN DUNHAM,,378
+Morgan,Precinct 1,Democratic State Executive Committee -- Female,15,MARY KAYE STAGGERS,DEM,58
+Morgan,Precinct 1,Democratic State Executive Committee -- Female,15,ROSALIE BERNICK,DEM,110
+Morgan,Precinct 1,Democratic State Executive Committee -- Male,15,DAVID WEBB,DEM,62
+Morgan,Precinct 1,Democratic State Executive Committee -- Male,15,NILES BERNICK,DEM,101
+Morgan,Precinct 1,Republican State Executive Committee -- Female,15,MAXINE M. HOUSEHOLDER,REP,206
+Morgan,Precinct 1,Republican State Executive Committee -- Male,15,GARY G. HOWELL,REP,89
+Morgan,Precinct 1,Republican State Executive Committee -- Male,15,JOHN OVERINGTON,REP,227
+Morgan,Precinct 2,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,ANNA L. RIGGLEMAN,DEM,87
+Morgan,Precinct 2,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,SUSAN JONES SCHULTZ,DEM,75
+Morgan,Precinct 2,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JOHN L. PETERSEN,DEM,68
+Morgan,Precinct 2,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,LARRY SCHULTZ,DEM,96
+Morgan,Precinct 2,U.S. Senate,,DAVID B. WAMSLEY,DEM,22
+Morgan,Precinct 2,U.S. Senate,,DENNIS MELTON,DEM,13
+Morgan,Precinct 2,U.S. Senate,,LARRY EUGENE BUTCHER,REP,13
+Morgan,Precinct 2,U.S. Senate,,MATTHEW DODRILL,REP,38
+Morgan,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,75
+Morgan,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,277
+Morgan,Precinct 2,U.S. House,2,ALEX X. MOONEY,REP,105
+Morgan,Precinct 2,U.S. House,2,CHARLOTTE LANE,REP,12
+Morgan,Precinct 2,U.S. House,2,JIM MOSS,REP,3
+Morgan,Precinct 2,U.S. House,2,KEN REED,REP,217
+Morgan,Precinct 2,U.S. House,2,MESHEA L. POORE,DEM,32
+Morgan,Precinct 2,U.S. House,2,NICK CASEY,DEM,69
+Morgan,Precinct 2,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,5
+Morgan,Precinct 2,U.S. House,2,RON WALTERS JR.,REP,1
+Morgan,Precinct 2,U.S. House,2,STEVE HARRISON,REP,1
+Morgan,Precinct 2,State Senate,15,CHARLES S. TRUMP IV,REP,312
+Morgan,Precinct 2,State Senate,15,DONALD H. COOKMAN,DEM,94
+Morgan,Precinct 2,State House,58,DARYL E. COWLES,REP,265
+Morgan,Precinct 2,State House,58,RYAN KEYSER,REP,62
+Morgan,Precinct 2,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,96
+Morgan,Precinct 2,County Commission/County Council,33,JOEL R. TUTTLE,REP,198
+Morgan,Precinct 2,County Commission/County Council,33,MARSHALL YOUNKER,REP,136
+Morgan,Precinct 2,County Commission/County Council,33,STACY ANN DUGAN,DEM,117
+Morgan,Precinct 2,Board Of Education,33,AARON T. CLOSE,,292
+Morgan,Precinct 2,Board Of Education,33,BRENDA HUTCHINSOM,,202
+Morgan,Precinct 2,Board Of Education,33,DANISE EDMISTEN,,79
+Morgan,Precinct 2,Board Of Education,33,DAVID AMBROSE,,255
+Morgan,Precinct 2,Board Of Education,33,"KENT ""BROOKS"" MCCUMBEE",,99
+Morgan,Precinct 2,Board Of Education,33,LAURA SMITH,,263
+Morgan,Precinct 2,Conservation District Supervisor,33,ROBERT LIN DUNHAM,,327
+Morgan,Precinct 2,Democratic State Executive Committee -- Female,15,MARY KAYE STAGGERS,DEM,46
+Morgan,Precinct 2,Democratic State Executive Committee -- Female,15,ROSALIE BERNICK,DEM,77
+Morgan,Precinct 2,Democratic State Executive Committee -- Male,15,DAVID WEBB,DEM,41
+Morgan,Precinct 2,Democratic State Executive Committee -- Male,15,NILES BERNICK,DEM,72
+Morgan,Precinct 2,Republican State Executive Committee -- Female,15,MAXINE M. HOUSEHOLDER,REP,198
+Morgan,Precinct 2,Republican State Executive Committee -- Male,15,GARY G. HOWELL,REP,93
+Morgan,Precinct 2,Republican State Executive Committee -- Male,15,JOHN OVERINGTON,REP,192
+Morgan,Precinct 4,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,CONNIE L. PERRY,DEM,45
+Morgan,Precinct 4,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,HAZEL MAY WAUGH,DEM,31
+Morgan,Precinct 4,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JACK KELLY,DEM,28
+Morgan,Precinct 4,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JEREMIAH CLARK,DEM,37
+Morgan,Precinct 4,U.S. Senate,,DAVID B. WAMSLEY,DEM,3
+Morgan,Precinct 4,U.S. Senate,,DENNIS MELTON,DEM,13
+Morgan,Precinct 4,U.S. Senate,,LARRY EUGENE BUTCHER,REP,8
+Morgan,Precinct 4,U.S. Senate,,MATTHEW DODRILL,REP,16
+Morgan,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,34
+Morgan,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,127
+Morgan,Precinct 4,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,33,TRICIA LYNN STRADER,REP,96
+Morgan,Precinct 4,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,33,FRANK STRADER,REP,94
+Morgan,Precinct 4,U.S. House,2,ALEX X. MOONEY,REP,34
+Morgan,Precinct 4,U.S. House,2,CHARLOTTE LANE,REP,0
+Morgan,Precinct 4,U.S. House,2,JIM MOSS,REP,1
+Morgan,Precinct 4,U.S. House,2,KEN REED,REP,121
+Morgan,Precinct 4,U.S. House,2,MESHEA L. POORE,DEM,15
+Morgan,Precinct 4,U.S. House,2,NICK CASEY,DEM,29
+Morgan,Precinct 4,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,1
+Morgan,Precinct 4,U.S. House,2,RON WALTERS JR.,REP,1
+Morgan,Precinct 4,U.S. House,2,STEVE HARRISON,REP,2
+Morgan,Precinct 4,State Senate,15,CHARLES S. TRUMP IV,REP,150
+Morgan,Precinct 4,State Senate,15,DONALD H. COOKMAN,DEM,48
+Morgan,Precinct 4,State House,58,DARYL E. COWLES,REP,125
+Morgan,Precinct 4,State House,58,RYAN KEYSER,REP,35
+Morgan,Precinct 4,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,44
+Morgan,Precinct 4,County Commission/County Council,33,JOEL R. TUTTLE,REP,88
+Morgan,Precinct 4,County Commission/County Council,33,MARSHALL YOUNKER,REP,68
+Morgan,Precinct 4,County Commission/County Council,33,STACY ANN DUGAN,DEM,58
+Morgan,Precinct 4,Board Of Education,33,AARON T. CLOSE,,140
+Morgan,Precinct 4,Board Of Education,33,BRENDA HUTCHINSOM,,84
+Morgan,Precinct 4,Board Of Education,33,DANISE EDMISTEN,,29
+Morgan,Precinct 4,Board Of Education,33,DAVID AMBROSE,,114
+Morgan,Precinct 4,Board Of Education,33,"KENT ""BROOKS"" MCCUMBEE",,40
+Morgan,Precinct 4,Board Of Education,33,LAURA SMITH,,108
+Morgan,Precinct 4,Conservation District Supervisor,33,ROBERT LIN DUNHAM,,154
+Morgan,Precinct 4,Democratic State Executive Committee -- Female,15,MARY KAYE STAGGERS,DEM,22
+Morgan,Precinct 4,Democratic State Executive Committee -- Female,15,ROSALIE BERNICK,DEM,28
+Morgan,Precinct 4,Democratic State Executive Committee -- Male,15,DAVID WEBB,DEM,20
+Morgan,Precinct 4,Democratic State Executive Committee -- Male,15,NILES BERNICK,DEM,23
+Morgan,Precinct 4,Republican State Executive Committee -- Female,15,MAXINE M. HOUSEHOLDER,REP,99
+Morgan,Precinct 4,Republican State Executive Committee -- Male,15,GARY G. HOWELL,REP,44
+Morgan,Precinct 4,Republican State Executive Committee -- Male,15,JOHN OVERINGTON,REP,92
+Morgan,Precinct 5,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,CONNIE L. PERRY,DEM,53
+Morgan,Precinct 5,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,HAZEL MAY WAUGH,DEM,40
+Morgan,Precinct 5,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JACK KELLY,DEM,40
+Morgan,Precinct 5,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JEREMIAH CLARK,DEM,44
+Morgan,Precinct 5,U.S. Senate,,DAVID B. WAMSLEY,DEM,6
+Morgan,Precinct 5,U.S. Senate,,DENNIS MELTON,DEM,13
+Morgan,Precinct 5,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Morgan,Precinct 5,U.S. Senate,,MATTHEW DODRILL,REP,8
+Morgan,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,53
+Morgan,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,110
+Morgan,Precinct 5,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,33,TRICIA LYNN STRADER,REP,75
+Morgan,Precinct 5,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,33,FRANK STRADER,REP,68
+Morgan,Precinct 5,U.S. House,2,ALEX X. MOONEY,REP,14
+Morgan,Precinct 5,U.S. House,2,CHARLOTTE LANE,REP,9
+Morgan,Precinct 5,U.S. House,2,JIM MOSS,REP,0
+Morgan,Precinct 5,U.S. House,2,KEN REED,REP,103
+Morgan,Precinct 5,U.S. House,2,MESHEA L. POORE,DEM,23
+Morgan,Precinct 5,U.S. House,2,NICK CASEY,DEM,34
+Morgan,Precinct 5,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,1
+Morgan,Precinct 5,U.S. House,2,RON WALTERS JR.,REP,1
+Morgan,Precinct 5,U.S. House,2,STEVE HARRISON,REP,0
+Morgan,Precinct 5,State Senate,15,CHARLES S. TRUMP IV,REP,117
+Morgan,Precinct 5,State Senate,15,DONALD H. COOKMAN,DEM,54
+Morgan,Precinct 5,State House,58,DARYL E. COWLES,REP,92
+Morgan,Precinct 5,State House,58,RYAN KEYSER,REP,26
+Morgan,Precinct 5,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,60
+Morgan,Precinct 5,County Commission/County Council,33,JOEL R. TUTTLE,REP,61
+Morgan,Precinct 5,County Commission/County Council,33,MARSHALL YOUNKER,REP,60
+Morgan,Precinct 5,County Commission/County Council,33,STACY ANN DUGAN,DEM,69
+Morgan,Precinct 5,Board Of Education,33,AARON T. CLOSE,,143
+Morgan,Precinct 5,Board Of Education,33,BRENDA HUTCHINSOM,,81
+Morgan,Precinct 5,Board Of Education,33,DANISE EDMISTEN,,20
+Morgan,Precinct 5,Board Of Education,33,DAVID AMBROSE,,132
+Morgan,Precinct 5,Board Of Education,33,"KENT ""BROOKS"" MCCUMBEE",,42
+Morgan,Precinct 5,Board Of Education,33,LAURA SMITH,,134
+Morgan,Precinct 5,Conservation District Supervisor,33,ROBERT LIN DUNHAM,,150
+Morgan,Precinct 5,Democratic State Executive Committee -- Female,15,MARY KAYE STAGGERS,DEM,33
+Morgan,Precinct 5,Democratic State Executive Committee -- Female,15,ROSALIE BERNICK,DEM,37
+Morgan,Precinct 5,Democratic State Executive Committee -- Male,15,DAVID WEBB,DEM,26
+Morgan,Precinct 5,Democratic State Executive Committee -- Male,15,NILES BERNICK,DEM,40
+Morgan,Precinct 5,Republican State Executive Committee -- Female,15,MAXINE M. HOUSEHOLDER,REP,74
+Morgan,Precinct 5,Republican State Executive Committee -- Male,15,GARY G. HOWELL,REP,23
+Morgan,Precinct 5,Republican State Executive Committee -- Male,15,JOHN OVERINGTON,REP,77
+Morgan,Precinct 6,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,MARY ELLEN LARGENT,DEM,78
+Morgan,Precinct 6,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,SALLY BERMAN,DEM,32
+Morgan,Precinct 6,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JERRY BERMAN,DEM,45
+Morgan,Precinct 6,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JIM HOYT,DEM,64
+Morgan,Precinct 6,U.S. Senate,,DAVID B. WAMSLEY,DEM,11
+Morgan,Precinct 6,U.S. Senate,,DENNIS MELTON,DEM,14
+Morgan,Precinct 6,U.S. Senate,,LARRY EUGENE BUTCHER,REP,8
+Morgan,Precinct 6,U.S. Senate,,MATTHEW DODRILL,REP,19
+Morgan,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,58
+Morgan,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,150
+Morgan,Precinct 6,U.S. House,2,ALEX X. MOONEY,REP,28
+Morgan,Precinct 6,U.S. House,2,CHARLOTTE LANE,REP,11
+Morgan,Precinct 6,U.S. House,2,JIM MOSS,REP,5
+Morgan,Precinct 6,U.S. House,2,KEN REED,REP,138
+Morgan,Precinct 6,U.S. House,2,MESHEA L. POORE,DEM,37
+Morgan,Precinct 6,U.S. House,2,NICK CASEY,DEM,42
+Morgan,Precinct 6,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,3
+Morgan,Precinct 6,U.S. House,2,RON WALTERS JR.,REP,0
+Morgan,Precinct 6,U.S. House,2,STEVE HARRISON,REP,1
+Morgan,Precinct 6,State Senate,15,CHARLES S. TRUMP IV,REP,160
+Morgan,Precinct 6,State Senate,15,DONALD H. COOKMAN,DEM,71
+Morgan,Precinct 6,State House,58,DARYL E. COWLES,REP,134
+Morgan,Precinct 6,State House,58,RYAN KEYSER,REP,42
+Morgan,Precinct 6,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,77
+Morgan,Precinct 6,County Commission/County Council,33,JOEL R. TUTTLE,REP,107
+Morgan,Precinct 6,County Commission/County Council,33,MARSHALL YOUNKER,REP,73
+Morgan,Precinct 6,County Commission/County Council,33,STACY ANN DUGAN,DEM,86
+Morgan,Precinct 6,Board Of Education,33,AARON T. CLOSE,,168
+Morgan,Precinct 6,Board Of Education,33,BRENDA HUTCHINSOM,,121
+Morgan,Precinct 6,Board Of Education,33,DANISE EDMISTEN,,31
+Morgan,Precinct 6,Board Of Education,33,DAVID AMBROSE,,132
+Morgan,Precinct 6,Board Of Education,33,"KENT ""BROOKS"" MCCUMBEE",,57
+Morgan,Precinct 6,Board Of Education,33,LAURA SMITH,,159
+Morgan,Precinct 6,Conservation District Supervisor,33,ROBERT LIN DUNHAM,,183
+Morgan,Precinct 6,Democratic State Executive Committee -- Female,15,MARY KAYE STAGGERS,DEM,33
+Morgan,Precinct 6,Democratic State Executive Committee -- Female,15,ROSALIE BERNICK,DEM,64
+Morgan,Precinct 6,Democratic State Executive Committee -- Male,15,DAVID WEBB,DEM,34
+Morgan,Precinct 6,Democratic State Executive Committee -- Male,15,NILES BERNICK,DEM,57
+Morgan,Precinct 6,Republican State Executive Committee -- Female,15,MAXINE M. HOUSEHOLDER,REP,105
+Morgan,Precinct 6,Republican State Executive Committee -- Male,15,GARY G. HOWELL,REP,52
+Morgan,Precinct 6,Republican State Executive Committee -- Male,15,JOHN OVERINGTON,REP,112
+Morgan,Precinct 7,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,MARY ELLEN LARGENT,DEM,73
+Morgan,Precinct 7,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,SALLY BERMAN,DEM,39
+Morgan,Precinct 7,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JERRY BERMAN,DEM,45
+Morgan,Precinct 7,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JIM HOYT,DEM,54
+Morgan,Precinct 7,U.S. Senate,,DAVID B. WAMSLEY,DEM,6
+Morgan,Precinct 7,U.S. Senate,,DENNIS MELTON,DEM,12
+Morgan,Precinct 7,U.S. Senate,,LARRY EUGENE BUTCHER,REP,6
+Morgan,Precinct 7,U.S. Senate,,MATTHEW DODRILL,REP,9
+Morgan,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,58
+Morgan,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,75
+Morgan,Precinct 7,U.S. House,2,ALEX X. MOONEY,REP,16
+Morgan,Precinct 7,U.S. House,2,CHARLOTTE LANE,REP,7
+Morgan,Precinct 7,U.S. House,2,JIM MOSS,REP,0
+Morgan,Precinct 7,U.S. House,2,KEN REED,REP,68
+Morgan,Precinct 7,U.S. House,2,MESHEA L. POORE,DEM,28
+Morgan,Precinct 7,U.S. House,2,NICK CASEY,DEM,35
+Morgan,Precinct 7,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,1
+Morgan,Precinct 7,U.S. House,2,RON WALTERS JR.,REP,1
+Morgan,Precinct 7,U.S. House,2,STEVE HARRISON,REP,2
+Morgan,Precinct 7,State Senate,15,CHARLES S. TRUMP IV,REP,91
+Morgan,Precinct 7,State Senate,15,DONALD H. COOKMAN,DEM,61
+Morgan,Precinct 7,State House,58,DARYL E. COWLES,REP,78
+Morgan,Precinct 7,State House,58,RYAN KEYSER,REP,13
+Morgan,Precinct 7,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,67
+Morgan,Precinct 7,County Commission/County Council,33,JOEL R. TUTTLE,REP,47
+Morgan,Precinct 7,County Commission/County Council,33,MARSHALL YOUNKER,REP,45
+Morgan,Precinct 7,County Commission/County Council,33,STACY ANN DUGAN,DEM,77
+Morgan,Precinct 7,Board Of Education,33,AARON T. CLOSE,,124
+Morgan,Precinct 7,Board Of Education,33,BRENDA HUTCHINSOM,,80
+Morgan,Precinct 7,Board Of Education,33,DANISE EDMISTEN,,29
+Morgan,Precinct 7,Board Of Education,33,DAVID AMBROSE,,121
+Morgan,Precinct 7,Board Of Education,33,"KENT ""BROOKS"" MCCUMBEE",,20
+Morgan,Precinct 7,Board Of Education,33,LAURA SMITH,,124
+Morgan,Precinct 7,Conservation District Supervisor,33,ROBERT LIN DUNHAM,,131
+Morgan,Precinct 7,Democratic State Executive Committee -- Female,15,MARY KAYE STAGGERS,DEM,35
+Morgan,Precinct 7,Democratic State Executive Committee -- Female,15,ROSALIE BERNICK,DEM,54
+Morgan,Precinct 7,Democratic State Executive Committee -- Male,15,DAVID WEBB,DEM,35
+Morgan,Precinct 7,Democratic State Executive Committee -- Male,15,NILES BERNICK,DEM,50
+Morgan,Precinct 7,Republican State Executive Committee -- Female,15,MAXINE M. HOUSEHOLDER,REP,48
+Morgan,Precinct 7,Republican State Executive Committee -- Male,15,GARY G. HOWELL,REP,25
+Morgan,Precinct 7,Republican State Executive Committee -- Male,15,JOHN OVERINGTON,REP,45
+Morgan,Precinct 8,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,CONNIE L. PERRY,DEM,117
+Morgan,Precinct 8,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,HAZEL MAY WAUGH,DEM,86
+Morgan,Precinct 8,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JACK KELLY,DEM,94
+Morgan,Precinct 8,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JEREMIAH CLARK,DEM,93
+Morgan,Precinct 8,U.S. Senate,,DAVID B. WAMSLEY,DEM,12
+Morgan,Precinct 8,U.S. Senate,,DENNIS MELTON,DEM,32
+Morgan,Precinct 8,U.S. Senate,,LARRY EUGENE BUTCHER,REP,8
+Morgan,Precinct 8,U.S. Senate,,MATTHEW DODRILL,REP,16
+Morgan,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,103
+Morgan,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,216
+Morgan,Precinct 8,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,33,TRICIA LYNN STRADER,REP,168
+Morgan,Precinct 8,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,33,FRANK STRADER,REP,162
+Morgan,Precinct 8,U.S. House,2,ALEX X. MOONEY,REP,57
+Morgan,Precinct 8,U.S. House,2,CHARLOTTE LANE,REP,13
+Morgan,Precinct 8,U.S. House,2,JIM MOSS,REP,1
+Morgan,Precinct 8,U.S. House,2,KEN REED,REP,177
+Morgan,Precinct 8,U.S. House,2,MESHEA L. POORE,DEM,46
+Morgan,Precinct 8,U.S. House,2,NICK CASEY,DEM,76
+Morgan,Precinct 8,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,3
+Morgan,Precinct 8,U.S. House,2,RON WALTERS JR.,REP,1
+Morgan,Precinct 8,U.S. House,2,STEVE HARRISON,REP,2
+Morgan,Precinct 8,State Senate,15,CHARLES S. TRUMP IV,REP,223
+Morgan,Precinct 8,State Senate,15,DONALD H. COOKMAN,DEM,123
+Morgan,Precinct 8,State House,58,DARYL E. COWLES,REP,201
+Morgan,Precinct 8,State House,58,RYAN KEYSER,REP,39
+Morgan,Precinct 8,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,126
+Morgan,Precinct 8,County Commission/County Council,33,JOEL R. TUTTLE,REP,163
+Morgan,Precinct 8,County Commission/County Council,33,MARSHALL YOUNKER,REP,86
+Morgan,Precinct 8,County Commission/County Council,33,STACY ANN DUGAN,DEM,149
+Morgan,Precinct 8,Board Of Education,33,AARON T. CLOSE,,275
+Morgan,Precinct 8,Board Of Education,33,BRENDA HUTCHINSOM,,160
+Morgan,Precinct 8,Board Of Education,33,DANISE EDMISTEN,,43
+Morgan,Precinct 8,Board Of Education,33,DAVID AMBROSE,,231
+Morgan,Precinct 8,Board Of Education,33,"KENT ""BROOKS"" MCCUMBEE",,61
+Morgan,Precinct 8,Board Of Education,33,LAURA SMITH,,249
+Morgan,Precinct 8,Conservation District Supervisor,33,ROBERT LIN DUNHAM,,318
+Morgan,Precinct 8,Democratic State Executive Committee -- Female,15,MARY KAYE STAGGERS,DEM,67
+Morgan,Precinct 8,Democratic State Executive Committee -- Female,15,ROSALIE BERNICK,DEM,84
+Morgan,Precinct 8,Democratic State Executive Committee -- Male,15,DAVID WEBB,DEM,58
+Morgan,Precinct 8,Democratic State Executive Committee -- Male,15,NILES BERNICK,DEM,87
+Morgan,Precinct 8,Republican State Executive Committee -- Female,15,MAXINE M. HOUSEHOLDER,REP,146
+Morgan,Precinct 8,Republican State Executive Committee -- Male,15,GARY G. HOWELL,REP,59
+Morgan,Precinct 8,Republican State Executive Committee -- Male,15,JOHN OVERINGTON,REP,149
+Morgan,Precinct 13,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,MARY ELLEN LARGENT,DEM,57
+Morgan,Precinct 13,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,SALLY BERMAN,DEM,81
+Morgan,Precinct 13,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JERRY BERMAN,DEM,73
+Morgan,Precinct 13,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JIM HOYT,DEM,73
+Morgan,Precinct 13,U.S. Senate,,DAVID B. WAMSLEY,DEM,12
+Morgan,Precinct 13,U.S. Senate,,DENNIS MELTON,DEM,25
+Morgan,Precinct 13,U.S. Senate,,LARRY EUGENE BUTCHER,REP,8
+Morgan,Precinct 13,U.S. Senate,,MATTHEW DODRILL,REP,28
+Morgan,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,68
+Morgan,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,222
+Morgan,Precinct 13,U.S. House,2,ALEX X. MOONEY,REP,95
+Morgan,Precinct 13,U.S. House,2,CHARLOTTE LANE,REP,10
+Morgan,Precinct 13,U.S. House,2,JIM MOSS,REP,2
+Morgan,Precinct 13,U.S. House,2,KEN REED,REP,157
+Morgan,Precinct 13,U.S. House,2,MESHEA L. POORE,DEM,45
+Morgan,Precinct 13,U.S. House,2,NICK CASEY,DEM,48
+Morgan,Precinct 13,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Morgan,Precinct 13,U.S. House,2,RON WALTERS JR.,REP,0
+Morgan,Precinct 13,U.S. House,2,STEVE HARRISON,REP,5
+Morgan,Precinct 13,State Senate,15,CHARLES S. TRUMP IV,REP,235
+Morgan,Precinct 13,State Senate,15,DONALD H. COOKMAN,DEM,90
+Morgan,Precinct 13,State House,58,DARYL E. COWLES,REP,186
+Morgan,Precinct 13,State House,58,RYAN KEYSER,REP,65
+Morgan,Precinct 13,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,88
+Morgan,Precinct 13,County Commission/County Council,33,JOEL R. TUTTLE,REP,171
+Morgan,Precinct 13,County Commission/County Council,33,MARSHALL YOUNKER,REP,94
+Morgan,Precinct 13,County Commission/County Council,33,STACY ANN DUGAN,DEM,88
+Morgan,Precinct 13,Board Of Education,33,AARON T. CLOSE,,183
+Morgan,Precinct 13,Board Of Education,33,BRENDA HUTCHINSOM,,196
+Morgan,Precinct 13,Board Of Education,33,DANISE EDMISTEN,,56
+Morgan,Precinct 13,Board Of Education,33,DAVID AMBROSE,,169
+Morgan,Precinct 13,Board Of Education,33,"KENT ""BROOKS"" MCCUMBEE",,79
+Morgan,Precinct 13,Board Of Education,33,LAURA SMITH,,177
+Morgan,Precinct 13,Conservation District Supervisor,33,ROBERT LIN DUNHAM,,251
+Morgan,Precinct 13,Democratic State Executive Committee -- Female,15,MARY KAYE STAGGERS,DEM,42
+Morgan,Precinct 13,Democratic State Executive Committee -- Female,15,ROSALIE BERNICK,DEM,73
+Morgan,Precinct 13,Democratic State Executive Committee -- Male,15,DAVID WEBB,DEM,37
+Morgan,Precinct 13,Democratic State Executive Committee -- Male,15,NILES BERNICK,DEM,71
+Morgan,Precinct 13,Republican State Executive Committee -- Female,15,MAXINE M. HOUSEHOLDER,REP,155
+Morgan,Precinct 13,Republican State Executive Committee -- Male,15,GARY G. HOWELL,REP,81
+Morgan,Precinct 13,Republican State Executive Committee -- Male,15,JOHN OVERINGTON,REP,141
+Morgan,Precinct 18,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,MARY ELLEN LARGENT,DEM,47
+Morgan,Precinct 18,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,SALLY BERMAN,DEM,38
+Morgan,Precinct 18,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JERRY BERMAN,DEM,35
+Morgan,Precinct 18,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JIM HOYT,DEM,51
+Morgan,Precinct 18,U.S. Senate,,DAVID B. WAMSLEY,DEM,7
+Morgan,Precinct 18,U.S. Senate,,DENNIS MELTON,DEM,15
+Morgan,Precinct 18,U.S. Senate,,LARRY EUGENE BUTCHER,REP,6
+Morgan,Precinct 18,U.S. Senate,,MATTHEW DODRILL,REP,18
+Morgan,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,46
+Morgan,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,107
+Morgan,Precinct 18,U.S. House,2,ALEX X. MOONEY,REP,37
+Morgan,Precinct 18,U.S. House,2,CHARLOTTE LANE,REP,4
+Morgan,Precinct 18,U.S. House,2,JIM MOSS,REP,7
+Morgan,Precinct 18,U.S. House,2,KEN REED,REP,78
+Morgan,Precinct 18,U.S. House,2,MESHEA L. POORE,DEM,21
+Morgan,Precinct 18,U.S. House,2,NICK CASEY,DEM,38
+Morgan,Precinct 18,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Morgan,Precinct 18,U.S. House,2,RON WALTERS JR.,REP,4
+Morgan,Precinct 18,U.S. House,2,STEVE HARRISON,REP,1
+Morgan,Precinct 18,State Senate,15,CHARLES S. TRUMP IV,REP,113
+Morgan,Precinct 18,State Senate,15,DONALD H. COOKMAN,DEM,66
+Morgan,Precinct 18,State House,58,DARYL E. COWLES,REP,80
+Morgan,Precinct 18,State House,58,RYAN KEYSER,REP,46
+Morgan,Precinct 18,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,59
+Morgan,Precinct 18,County Commission/County Council,33,JOEL R. TUTTLE,REP,60
+Morgan,Precinct 18,County Commission/County Council,33,MARSHALL YOUNKER,REP,65
+Morgan,Precinct 18,County Commission/County Council,33,STACY ANN DUGAN,DEM,65
+Morgan,Precinct 18,Board Of Education,33,AARON T. CLOSE,,69
+Morgan,Precinct 18,Board Of Education,33,BRENDA HUTCHINSOM,,160
+Morgan,Precinct 18,Board Of Education,33,DANISE EDMISTEN,,30
+Morgan,Precinct 18,Board Of Education,33,DAVID AMBROSE,,94
+Morgan,Precinct 18,Board Of Education,33,"KENT ""BROOKS"" MCCUMBEE",,38
+Morgan,Precinct 18,Board Of Education,33,LAURA SMITH,,70
+Morgan,Precinct 18,Conservation District Supervisor,33,ROBERT LIN DUNHAM,,142
+Morgan,Precinct 18,Democratic State Executive Committee -- Female,15,MARY KAYE STAGGERS,DEM,50
+Morgan,Precinct 18,Democratic State Executive Committee -- Female,15,ROSALIE BERNICK,DEM,38
+Morgan,Precinct 18,Democratic State Executive Committee -- Male,15,DAVID WEBB,DEM,40
+Morgan,Precinct 18,Democratic State Executive Committee -- Male,15,NILES BERNICK,DEM,36
+Morgan,Precinct 18,Republican State Executive Committee -- Female,15,MAXINE M. HOUSEHOLDER,REP,78
+Morgan,Precinct 18,Republican State Executive Committee -- Male,15,GARY G. HOWELL,REP,53
+Morgan,Precinct 18,Republican State Executive Committee -- Male,15,JOHN OVERINGTON,REP,62
+Morgan,Precinct 21,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,CONNIE L. PERRY,DEM,122
+Morgan,Precinct 21,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,HAZEL MAY WAUGH,DEM,68
+Morgan,Precinct 21,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JACK KELLY,DEM,87
+Morgan,Precinct 21,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JEREMIAH CLARK,DEM,80
+Morgan,Precinct 21,U.S. Senate,,DAVID B. WAMSLEY,DEM,8
+Morgan,Precinct 21,U.S. Senate,,DENNIS MELTON,DEM,33
+Morgan,Precinct 21,U.S. Senate,,LARRY EUGENE BUTCHER,REP,11
+Morgan,Precinct 21,U.S. Senate,,MATTHEW DODRILL,REP,27
+Morgan,Precinct 21,U.S. Senate,,NATALIE TENNANT,DEM,100
+Morgan,Precinct 21,U.S. Senate,,SHELLEY MOORE CAPITO,REP,207
+Morgan,Precinct 21,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,33,TRICIA LYNN STRADER,REP,179
+Morgan,Precinct 21,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,33,FRANK STRADER,REP,166
+Morgan,Precinct 21,U.S. House,2,ALEX X. MOONEY,REP,53
+Morgan,Precinct 21,U.S. House,2,CHARLOTTE LANE,REP,10
+Morgan,Precinct 21,U.S. House,2,JIM MOSS,REP,1
+Morgan,Precinct 21,U.S. House,2,KEN REED,REP,189
+Morgan,Precinct 21,U.S. House,2,MESHEA L. POORE,DEM,37
+Morgan,Precinct 21,U.S. House,2,NICK CASEY,DEM,84
+Morgan,Precinct 21,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,2
+Morgan,Precinct 21,U.S. House,2,RON WALTERS JR.,REP,2
+Morgan,Precinct 21,U.S. House,2,STEVE HARRISON,REP,1
+Morgan,Precinct 21,State Senate,15,CHARLES S. TRUMP IV,REP,226
+Morgan,Precinct 21,State Senate,15,DONALD H. COOKMAN,DEM,92
+Morgan,Precinct 21,State House,59,LARRY D. KUMP,REP,112
+Morgan,Precinct 21,State House,59,LAYNE DIEHL,DEM,93
+Morgan,Precinct 21,State House,59,SAIRA BLAIR,REP,95
+Morgan,Precinct 21,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,106
+Morgan,Precinct 21,County Commission/County Council,33,JOEL R. TUTTLE,REP,140
+Morgan,Precinct 21,County Commission/County Council,33,MARSHALL YOUNKER,REP,106
+Morgan,Precinct 21,County Commission/County Council,33,STACY ANN DUGAN,DEM,134
+Morgan,Precinct 21,Board Of Education,33,AARON T. CLOSE,,227
+Morgan,Precinct 21,Board Of Education,33,BRENDA HUTCHINSOM,,173
+Morgan,Precinct 21,Board Of Education,33,DANISE EDMISTEN,,62
+Morgan,Precinct 21,Board Of Education,33,DAVID AMBROSE,,222
+Morgan,Precinct 21,Board Of Education,33,"KENT ""BROOKS"" MCCUMBEE",,93
+Morgan,Precinct 21,Board Of Education,33,LAURA SMITH,,233
+Morgan,Precinct 21,Conservation District Supervisor,33,ROBERT LIN DUNHAM,,285
+Morgan,Precinct 21,Democratic State Executive Committee -- Female,15,MARY KAYE STAGGERS,DEM,64
+Morgan,Precinct 21,Democratic State Executive Committee -- Female,15,ROSALIE BERNICK,DEM,84
+Morgan,Precinct 21,Democratic State Executive Committee -- Male,15,DAVID WEBB,DEM,53
+Morgan,Precinct 21,Democratic State Executive Committee -- Male,15,NILES BERNICK,DEM,77
+Morgan,Precinct 21,Republican State Executive Committee -- Female,15,MAXINE M. HOUSEHOLDER,REP,171
+Morgan,Precinct 21,Republican State Executive Committee -- Male,15,GARY G. HOWELL,REP,75
+Morgan,Precinct 21,Republican State Executive Committee -- Male,15,JOHN OVERINGTON,REP,161
+Morgan,Precinct 23,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,ANNA L. RIGGLEMAN,DEM,46
+Morgan,Precinct 23,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,SUSAN JONES SCHULTZ,DEM,50
+Morgan,Precinct 23,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JOHN L. PETERSEN,DEM,44
+Morgan,Precinct 23,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,LARRY SCHULTZ,DEM,54
+Morgan,Precinct 23,U.S. Senate,,DAVID B. WAMSLEY,DEM,8
+Morgan,Precinct 23,U.S. Senate,,DENNIS MELTON,DEM,20
+Morgan,Precinct 23,U.S. Senate,,LARRY EUGENE BUTCHER,REP,18
+Morgan,Precinct 23,U.S. Senate,,MATTHEW DODRILL,REP,17
+Morgan,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,54
+Morgan,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,217
+Morgan,Precinct 23,U.S. House,2,ALEX X. MOONEY,REP,92
+Morgan,Precinct 23,U.S. House,2,CHARLOTTE LANE,REP,8
+Morgan,Precinct 23,U.S. House,2,JIM MOSS,REP,4
+Morgan,Precinct 23,U.S. House,2,KEN REED,REP,151
+Morgan,Precinct 23,U.S. House,2,MESHEA L. POORE,DEM,29
+Morgan,Precinct 23,U.S. House,2,NICK CASEY,DEM,46
+Morgan,Precinct 23,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,3
+Morgan,Precinct 23,U.S. House,2,RON WALTERS JR.,REP,2
+Morgan,Precinct 23,U.S. House,2,STEVE HARRISON,REP,0
+Morgan,Precinct 23,State Senate,15,CHARLES S. TRUMP IV,REP,234
+Morgan,Precinct 23,State Senate,15,DONALD H. COOKMAN,DEM,66
+Morgan,Precinct 23,State House,59,LARRY D. KUMP,REP,113
+Morgan,Precinct 23,State House,59,LAYNE DIEHL,DEM,68
+Morgan,Precinct 23,State House,59,SAIRA BLAIR,REP,126
+Morgan,Precinct 23,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,75
+Morgan,Precinct 23,County Commission/County Council,33,JOEL R. TUTTLE,REP,134
+Morgan,Precinct 23,County Commission/County Council,33,MARSHALL YOUNKER,REP,112
+Morgan,Precinct 23,County Commission/County Council,33,STACY ANN DUGAN,DEM,80
+Morgan,Precinct 23,Board Of Education,33,AARON T. CLOSE,,171
+Morgan,Precinct 23,Board Of Education,33,BRENDA HUTCHINSOM,,146
+Morgan,Precinct 23,Board Of Education,33,DANISE EDMISTEN,,52
+Morgan,Precinct 23,Board Of Education,33,DAVID AMBROSE,,168
+Morgan,Precinct 23,Board Of Education,33,"KENT ""BROOKS"" MCCUMBEE",,102
+Morgan,Precinct 23,Board Of Education,33,LAURA SMITH,,157
+Morgan,Precinct 23,Conservation District Supervisor,33,ROBERT LIN DUNHAM,,250
+Morgan,Precinct 23,Democratic State Executive Committee -- Female,15,MARY KAYE STAGGERS,DEM,27
+Morgan,Precinct 23,Democratic State Executive Committee -- Female,15,ROSALIE BERNICK,DEM,69
+Morgan,Precinct 23,Democratic State Executive Committee -- Male,15,DAVID WEBB,DEM,26
+Morgan,Precinct 23,Democratic State Executive Committee -- Male,15,NILES BERNICK,DEM,60
+Morgan,Precinct 23,Republican State Executive Committee -- Female,15,MAXINE M. HOUSEHOLDER,REP,184
+Morgan,Precinct 23,Republican State Executive Committee -- Male,15,GARY G. HOWELL,REP,70
+Morgan,Precinct 23,Republican State Executive Committee -- Male,15,JOHN OVERINGTON,REP,187
+Morgan,Precinct 24,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,CONNIE L. PERRY,DEM,126
+Morgan,Precinct 24,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,HAZEL MAY WAUGH,DEM,96
+Morgan,Precinct 24,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JACK KELLY,DEM,111
+Morgan,Precinct 24,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JEREMIAH CLARK,DEM,109
+Morgan,Precinct 24,U.S. Senate,,DAVID B. WAMSLEY,DEM,19
+Morgan,Precinct 24,U.S. Senate,,DENNIS MELTON,DEM,33
+Morgan,Precinct 24,U.S. Senate,,LARRY EUGENE BUTCHER,REP,27
+Morgan,Precinct 24,U.S. Senate,,MATTHEW DODRILL,REP,38
+Morgan,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,110
+Morgan,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,228
+Morgan,Precinct 24,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,33,TRICIA LYNN STRADER,REP,201
+Morgan,Precinct 24,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,33,FRANK STRADER,REP,202
+Morgan,Precinct 24,U.S. House,2,ALEX X. MOONEY,REP,86
+Morgan,Precinct 24,U.S. House,2,CHARLOTTE LANE,REP,15
+Morgan,Precinct 24,U.S. House,2,JIM MOSS,REP,3
+Morgan,Precinct 24,U.S. House,2,KEN REED,REP,196
+Morgan,Precinct 24,U.S. House,2,MESHEA L. POORE,DEM,51
+Morgan,Precinct 24,U.S. House,2,NICK CASEY,DEM,88
+Morgan,Precinct 24,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,4
+Morgan,Precinct 24,U.S. House,2,RON WALTERS JR.,REP,2
+Morgan,Precinct 24,U.S. House,2,STEVE HARRISON,REP,3
+Morgan,Precinct 24,State Senate,15,CHARLES S. TRUMP IV,REP,260
+Morgan,Precinct 24,State Senate,15,DONALD H. COOKMAN,DEM,128
+Morgan,Precinct 24,State House,59,LARRY D. KUMP,REP,141
+Morgan,Precinct 24,State House,59,LAYNE DIEHL,DEM,114
+Morgan,Precinct 24,State House,59,SAIRA BLAIR,REP,113
+Morgan,Precinct 24,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,131
+Morgan,Precinct 24,County Commission/County Council,33,JOEL R. TUTTLE,REP,179
+Morgan,Precinct 24,County Commission/County Council,33,MARSHALL YOUNKER,REP,120
+Morgan,Precinct 24,County Commission/County Council,33,STACY ANN DUGAN,DEM,148
+Morgan,Precinct 24,Board Of Education,33,AARON T. CLOSE,,262
+Morgan,Precinct 24,Board Of Education,33,BRENDA HUTCHINSOM,,236
+Morgan,Precinct 24,Board Of Education,33,DANISE EDMISTEN,,94
+Morgan,Precinct 24,Board Of Education,33,DAVID AMBROSE,,268
+Morgan,Precinct 24,Board Of Education,33,"KENT ""BROOKS"" MCCUMBEE",,136
+Morgan,Precinct 24,Board Of Education,33,LAURA SMITH,,251
+Morgan,Precinct 24,Conservation District Supervisor,33,ROBERT LIN DUNHAM,,359
+Morgan,Precinct 24,Democratic State Executive Committee -- Female,15,MARY KAYE STAGGERS,DEM,80
+Morgan,Precinct 24,Democratic State Executive Committee -- Female,15,ROSALIE BERNICK,DEM,110
+Morgan,Precinct 24,Democratic State Executive Committee -- Male,15,DAVID WEBB,DEM,75
+Morgan,Precinct 24,Democratic State Executive Committee -- Male,15,NILES BERNICK,DEM,97
+Morgan,Precinct 24,Republican State Executive Committee -- Female,15,MAXINE M. HOUSEHOLDER,REP,188
+Morgan,Precinct 24,Republican State Executive Committee -- Male,15,GARY G. HOWELL,REP,90
+Morgan,Precinct 24,Republican State Executive Committee -- Male,15,JOHN OVERINGTON,REP,173
+Morgan,Precinct 25,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,MARY ELLEN LARGENT,DEM,86
+Morgan,Precinct 25,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,33,SALLY BERMAN,DEM,44
+Morgan,Precinct 25,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JERRY BERMAN,DEM,52
+Morgan,Precinct 25,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,33,JIM HOYT,DEM,67
+Morgan,Precinct 25,U.S. Senate,,DAVID B. WAMSLEY,DEM,6
+Morgan,Precinct 25,U.S. Senate,,DENNIS MELTON,DEM,15
+Morgan,Precinct 25,U.S. Senate,,LARRY EUGENE BUTCHER,REP,9
+Morgan,Precinct 25,U.S. Senate,,MATTHEW DODRILL,REP,21
+Morgan,Precinct 25,U.S. Senate,,NATALIE TENNANT,DEM,72
+Morgan,Precinct 25,U.S. Senate,,SHELLEY MOORE CAPITO,REP,149
+Morgan,Precinct 25,U.S. House,2,ALEX X. MOONEY,REP,52
+Morgan,Precinct 25,U.S. House,2,CHARLOTTE LANE,REP,8
+Morgan,Precinct 25,U.S. House,2,JIM MOSS,REP,1
+Morgan,Precinct 25,U.S. House,2,KEN REED,REP,123
+Morgan,Precinct 25,U.S. House,2,MESHEA L. POORE,DEM,23
+Morgan,Precinct 25,U.S. House,2,NICK CASEY,DEM,54
+Morgan,Precinct 25,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,3
+Morgan,Precinct 25,U.S. House,2,RON WALTERS JR.,REP,0
+Morgan,Precinct 25,U.S. House,2,STEVE HARRISON,REP,2
+Morgan,Precinct 25,State Senate,15,CHARLES S. TRUMP IV,REP,169
+Morgan,Precinct 25,State Senate,15,DONALD H. COOKMAN,DEM,71
+Morgan,Precinct 25,State House,59,LARRY D. KUMP,REP,53
+Morgan,Precinct 25,State House,59,LAYNE DIEHL,DEM,72
+Morgan,Precinct 25,State House,59,SAIRA BLAIR,REP,92
+Morgan,Precinct 25,Circuit Judge - Unexpired Term,23,MICHAEL D. LORENSEN,DEM,78
+Morgan,Precinct 25,County Commission/County Council,33,JOEL R. TUTTLE,REP,125
+Morgan,Precinct 25,County Commission/County Council,33,MARSHALL YOUNKER,REP,62
+Morgan,Precinct 25,County Commission/County Council,33,STACY ANN DUGAN,DEM,98
+Morgan,Precinct 25,Board Of Education,33,AARON T. CLOSE,,169
+Morgan,Precinct 25,Board Of Education,33,BRENDA HUTCHINSOM,,131
+Morgan,Precinct 25,Board Of Education,33,DANISE EDMISTEN,,53
+Morgan,Precinct 25,Board Of Education,33,DAVID AMBROSE,,151
+Morgan,Precinct 25,Board Of Education,33,"KENT ""BROOKS"" MCCUMBEE",,80
+Morgan,Precinct 25,Board Of Education,33,LAURA SMITH,,152
+Morgan,Precinct 25,Conservation District Supervisor,33,ROBERT LIN DUNHAM,,221
+Morgan,Precinct 25,Democratic State Executive Committee -- Female,15,MARY KAYE STAGGERS,DEM,49
+Morgan,Precinct 25,Democratic State Executive Committee -- Female,15,ROSALIE BERNICK,DEM,66
+Morgan,Precinct 25,Democratic State Executive Committee -- Male,15,DAVID WEBB,DEM,46
+Morgan,Precinct 25,Democratic State Executive Committee -- Male,15,NILES BERNICK,DEM,60
+Morgan,Precinct 25,Republican State Executive Committee -- Female,15,MAXINE M. HOUSEHOLDER,REP,123
+Morgan,Precinct 25,Republican State Executive Committee -- Male,15,GARY G. HOWELL,REP,73
+Morgan,Precinct 25,Republican State Executive Committee -- Male,15,JOHN OVERINGTON,REP,105

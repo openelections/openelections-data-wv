@@ -1,0 +1,205 @@
+county,precinct,office,district,candidate,party,votes
+Pendleton,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,2
+Pendleton,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Pendleton,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,16
+Pendleton,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,0
+Pendleton,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,68
+Pendleton,Precinct 1,U.S. House,2,ALEX X. MOONEY,REP,50
+Pendleton,Precinct 1,U.S. House,2,DAVY JONES,LIB,2
+Pendleton,Precinct 1,U.S. House,2,ED RABEL,IND,2
+Pendleton,Precinct 1,U.S. House,2,NICK CASEY,DEM,28
+Pendleton,Precinct 1,State Senate,11,GREGORY A. TUCKER,DEM,32
+Pendleton,Precinct 1,State Senate,11,ROBERT L. KARNES,REP,51
+Pendleton,Precinct 1,State House,55,ISAAC SPONAUGLE,DEM,37
+Pendleton,Precinct 1,State House,55,STEVEN L. DAVIS,REP,50
+Pendleton,Precinct 1,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,43
+Pendleton,Precinct 1,County Commission/County Council,36,CARL HEVENER,DEM,55
+Pendleton,Precinct 1,County Commission/County Council,36,JAMES TURNER,REP,30
+Pendleton,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,2
+Pendleton,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Pendleton,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,39
+Pendleton,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,1
+Pendleton,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,134
+Pendleton,Precinct 2,U.S. House,2,ALEX X. MOONEY,REP,95
+Pendleton,Precinct 2,U.S. House,2,DAVY JONES,LIB,11
+Pendleton,Precinct 2,U.S. House,2,ED RABEL,IND,3
+Pendleton,Precinct 2,U.S. House,2,NICK CASEY,DEM,61
+Pendleton,Precinct 2,State Senate,11,GREGORY A. TUCKER,DEM,66
+Pendleton,Precinct 2,State Senate,11,ROBERT L. KARNES,REP,108
+Pendleton,Precinct 2,State House,55,ISAAC SPONAUGLE,DEM,106
+Pendleton,Precinct 2,State House,55,STEVEN L. DAVIS,REP,77
+Pendleton,Precinct 2,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,101
+Pendleton,Precinct 2,County Commission/County Council,36,CARL HEVENER,DEM,110
+Pendleton,Precinct 2,County Commission/County Council,36,JAMES TURNER,REP,73
+Pendleton,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,1
+Pendleton,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Pendleton,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,35
+Pendleton,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,1
+Pendleton,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,112
+Pendleton,Precinct 3,U.S. House,2,ALEX X. MOONEY,REP,89
+Pendleton,Precinct 3,U.S. House,2,DAVY JONES,LIB,3
+Pendleton,Precinct 3,U.S. House,2,ED RABEL,IND,2
+Pendleton,Precinct 3,U.S. House,2,NICK CASEY,DEM,45
+Pendleton,Precinct 3,State Senate,11,GREGORY A. TUCKER,DEM,53
+Pendleton,Precinct 3,State Senate,11,ROBERT L. KARNES,REP,90
+Pendleton,Precinct 3,State House,54,ALLEN V. EVANS,REP,102
+Pendleton,Precinct 3,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,76
+Pendleton,Precinct 3,County Commission/County Council,36,CARL HEVENER,DEM,81
+Pendleton,Precinct 3,County Commission/County Council,36,JAMES TURNER,REP,68
+Pendleton,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,3
+Pendleton,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Pendleton,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,51
+Pendleton,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,0
+Pendleton,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,128
+Pendleton,Precinct 5,U.S. House,2,ALEX X. MOONEY,REP,89
+Pendleton,Precinct 5,U.S. House,2,DAVY JONES,LIB,5
+Pendleton,Precinct 5,U.S. House,2,ED RABEL,IND,4
+Pendleton,Precinct 5,U.S. House,2,NICK CASEY,DEM,75
+Pendleton,Precinct 5,State Senate,11,GREGORY A. TUCKER,DEM,86
+Pendleton,Precinct 5,State Senate,11,ROBERT L. KARNES,REP,87
+Pendleton,Precinct 5,State House,55,ISAAC SPONAUGLE,DEM,126
+Pendleton,Precinct 5,State House,55,STEVEN L. DAVIS,REP,57
+Pendleton,Precinct 5,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,122
+Pendleton,Precinct 5,County Commission/County Council,36,CARL HEVENER,DEM,113
+Pendleton,Precinct 5,County Commission/County Council,36,JAMES TURNER,REP,70
+Pendleton,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,1
+Pendleton,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Pendleton,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,88
+Pendleton,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,1
+Pendleton,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,168
+Pendleton,Precinct 6,U.S. House,2,ALEX X. MOONEY,REP,126
+Pendleton,Precinct 6,U.S. House,2,DAVY JONES,LIB,10
+Pendleton,Precinct 6,U.S. House,2,ED RABEL,IND,5
+Pendleton,Precinct 6,U.S. House,2,NICK CASEY,DEM,108
+Pendleton,Precinct 6,State Senate,11,GREGORY A. TUCKER,DEM,118
+Pendleton,Precinct 6,State Senate,11,ROBERT L. KARNES,REP,132
+Pendleton,Precinct 6,State House,55,ISAAC SPONAUGLE,DEM,169
+Pendleton,Precinct 6,State House,55,STEVEN L. DAVIS,REP,89
+Pendleton,Precinct 6,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,176
+Pendleton,Precinct 6,County Commission/County Council,36,CARL HEVENER,DEM,180
+Pendleton,Precinct 6,County Commission/County Council,36,JAMES TURNER,REP,70
+Pendleton,Precinct 7A,U.S. Senate,,BOB HENRY BABER,MTN,1
+Pendleton,Precinct 7A,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Pendleton,Precinct 7A,U.S. Senate,,NATALIE TENNANT,DEM,65
+Pendleton,Precinct 7A,U.S. Senate,,PHIL HUDOK,CST,1
+Pendleton,Precinct 7A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,156
+Pendleton,Precinct 7A,U.S. House,2,ALEX X. MOONEY,REP,123
+Pendleton,Precinct 7A,U.S. House,2,DAVY JONES,LIB,10
+Pendleton,Precinct 7A,U.S. House,2,ED RABEL,IND,4
+Pendleton,Precinct 7A,U.S. House,2,NICK CASEY,DEM,86
+Pendleton,Precinct 7A,State Senate,11,GREGORY A. TUCKER,DEM,93
+Pendleton,Precinct 7A,State Senate,11,ROBERT L. KARNES,REP,132
+Pendleton,Precinct 7A,State House,55,ISAAC SPONAUGLE,DEM,144
+Pendleton,Precinct 7A,State House,55,STEVEN L. DAVIS,REP,83
+Pendleton,Precinct 7A,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,139
+Pendleton,Precinct 7A,County Commission/County Council,36,CARL HEVENER,DEM,146
+Pendleton,Precinct 7A,County Commission/County Council,36,JAMES TURNER,REP,83
+Pendleton,Precinct 7B,U.S. Senate,,BOB HENRY BABER,MTN,0
+Pendleton,Precinct 7B,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Pendleton,Precinct 7B,U.S. Senate,,NATALIE TENNANT,DEM,49
+Pendleton,Precinct 7B,U.S. Senate,,PHIL HUDOK,CST,0
+Pendleton,Precinct 7B,U.S. Senate,,SHELLEY MOORE CAPITO,REP,89
+Pendleton,Precinct 7B,U.S. House,2,ALEX X. MOONEY,REP,66
+Pendleton,Precinct 7B,U.S. House,2,DAVY JONES,LIB,3
+Pendleton,Precinct 7B,U.S. House,2,ED RABEL,IND,1
+Pendleton,Precinct 7B,U.S. House,2,NICK CASEY,DEM,56
+Pendleton,Precinct 7B,State Senate,11,GREGORY A. TUCKER,DEM,58
+Pendleton,Precinct 7B,State Senate,11,ROBERT L. KARNES,REP,69
+Pendleton,Precinct 7B,State House,55,ISAAC SPONAUGLE,DEM,93
+Pendleton,Precinct 7B,State House,55,STEVEN L. DAVIS,REP,47
+Pendleton,Precinct 7B,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,83
+Pendleton,Precinct 7B,County Commission/County Council,36,CARL HEVENER,DEM,84
+Pendleton,Precinct 7B,County Commission/County Council,36,JAMES TURNER,REP,51
+Pendleton,Precinct 8,U.S. Senate,,BOB HENRY BABER,MTN,1
+Pendleton,Precinct 8,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Pendleton,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,27
+Pendleton,Precinct 8,U.S. Senate,,PHIL HUDOK,CST,0
+Pendleton,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,110
+Pendleton,Precinct 8,U.S. House,2,ALEX X. MOONEY,REP,102
+Pendleton,Precinct 8,U.S. House,2,DAVY JONES,LIB,4
+Pendleton,Precinct 8,U.S. House,2,ED RABEL,IND,2
+Pendleton,Precinct 8,U.S. House,2,NICK CASEY,DEM,27
+Pendleton,Precinct 8,State Senate,11,GREGORY A. TUCKER,DEM,34
+Pendleton,Precinct 8,State Senate,11,ROBERT L. KARNES,REP,97
+Pendleton,Precinct 8,State House,54,ALLEN V. EVANS,REP,120
+Pendleton,Precinct 8,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,61
+Pendleton,Precinct 8,County Commission/County Council,36,CARL HEVENER,DEM,60
+Pendleton,Precinct 8,County Commission/County Council,36,JAMES TURNER,REP,77
+Pendleton,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,0
+Pendleton,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Pendleton,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,52
+Pendleton,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,0
+Pendleton,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,170
+Pendleton,Precinct 9,U.S. House,2,ALEX X. MOONEY,REP,119
+Pendleton,Precinct 9,U.S. House,2,DAVY JONES,LIB,6
+Pendleton,Precinct 9,U.S. House,2,ED RABEL,IND,3
+Pendleton,Precinct 9,U.S. House,2,NICK CASEY,DEM,78
+Pendleton,Precinct 9,State Senate,11,GREGORY A. TUCKER,DEM,85
+Pendleton,Precinct 9,State Senate,11,ROBERT L. KARNES,REP,125
+Pendleton,Precinct 9,State House,55,ISAAC SPONAUGLE,DEM,133
+Pendleton,Precinct 9,State House,55,STEVEN L. DAVIS,REP,91
+Pendleton,Precinct 9,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,120
+Pendleton,Precinct 9,County Commission/County Council,36,CARL HEVENER,DEM,130
+Pendleton,Precinct 9,County Commission/County Council,36,JAMES TURNER,REP,96
+Pendleton,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,0
+Pendleton,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Pendleton,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,31
+Pendleton,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,0
+Pendleton,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,112
+Pendleton,Precinct 11,U.S. House,2,ALEX X. MOONEY,REP,86
+Pendleton,Precinct 11,U.S. House,2,DAVY JONES,LIB,5
+Pendleton,Precinct 11,U.S. House,2,ED RABEL,IND,1
+Pendleton,Precinct 11,U.S. House,2,NICK CASEY,DEM,40
+Pendleton,Precinct 11,State Senate,11,GREGORY A. TUCKER,DEM,47
+Pendleton,Precinct 11,State Senate,11,ROBERT L. KARNES,REP,79
+Pendleton,Precinct 11,State House,55,ISAAC SPONAUGLE,DEM,83
+Pendleton,Precinct 11,State House,55,STEVEN L. DAVIS,REP,56
+Pendleton,Precinct 11,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,75
+Pendleton,Precinct 11,County Commission/County Council,36,CARL HEVENER,DEM,76
+Pendleton,Precinct 11,County Commission/County Council,36,JAMES TURNER,REP,64
+Pendleton,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,0
+Pendleton,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Pendleton,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,29
+Pendleton,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,0
+Pendleton,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,75
+Pendleton,Precinct 12,U.S. House,2,ALEX X. MOONEY,REP,56
+Pendleton,Precinct 12,U.S. House,2,DAVY JONES,LIB,0
+Pendleton,Precinct 12,U.S. House,2,ED RABEL,IND,0
+Pendleton,Precinct 12,U.S. House,2,NICK CASEY,DEM,43
+Pendleton,Precinct 12,State Senate,11,GREGORY A. TUCKER,DEM,45
+Pendleton,Precinct 12,State Senate,11,ROBERT L. KARNES,REP,52
+Pendleton,Precinct 12,State House,55,ISAAC SPONAUGLE,DEM,67
+Pendleton,Precinct 12,State House,55,STEVEN L. DAVIS,REP,33
+Pendleton,Precinct 12,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,63
+Pendleton,Precinct 12,County Commission/County Council,36,CARL HEVENER,DEM,65
+Pendleton,Precinct 12,County Commission/County Council,36,JAMES TURNER,REP,38
+Pendleton,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,0
+Pendleton,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Pendleton,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,16
+Pendleton,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,0
+Pendleton,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,126
+Pendleton,Precinct 13,U.S. House,2,ALEX X. MOONEY,REP,106
+Pendleton,Precinct 13,U.S. House,2,DAVY JONES,LIB,9
+Pendleton,Precinct 13,U.S. House,2,ED RABEL,IND,1
+Pendleton,Precinct 13,U.S. House,2,NICK CASEY,DEM,25
+Pendleton,Precinct 13,State Senate,11,GREGORY A. TUCKER,DEM,29
+Pendleton,Precinct 13,State Senate,11,ROBERT L. KARNES,REP,107
+Pendleton,Precinct 13,State House,54,ALLEN V. EVANS,REP,122
+Pendleton,Precinct 13,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,61
+Pendleton,Precinct 13,County Commission/County Council,36,CARL HEVENER,DEM,59
+Pendleton,Precinct 13,County Commission/County Council,36,JAMES TURNER,REP,85
+Pendleton,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,0
+Pendleton,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Pendleton,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,17
+Pendleton,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,0
+Pendleton,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,109
+Pendleton,Precinct 14,U.S. House,2,ALEX X. MOONEY,REP,86
+Pendleton,Precinct 14,U.S. House,2,DAVY JONES,LIB,7
+Pendleton,Precinct 14,U.S. House,2,ED RABEL,IND,3
+Pendleton,Precinct 14,U.S. House,2,NICK CASEY,DEM,29
+Pendleton,Precinct 14,State Senate,11,GREGORY A. TUCKER,DEM,34
+Pendleton,Precinct 14,State Senate,11,ROBERT L. KARNES,REP,92
+Pendleton,Precinct 14,State House,54,ALLEN V. EVANS,REP,122
+Pendleton,Precinct 14,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,56
+Pendleton,Precinct 14,County Commission/County Council,36,CARL HEVENER,DEM,40
+Pendleton,Precinct 14,County Commission/County Council,36,JAMES TURNER,REP,86

@@ -1,0 +1,340 @@
+county,precinct,office,district,candidate,party,votes
+Wyoming,Precinct 101,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wyoming,Precinct 101,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Wyoming,Precinct 101,U.S. Senate,,NATALIE TENNANT,DEM,62
+Wyoming,Precinct 101,U.S. Senate,,PHIL HUDOK,CST,0
+Wyoming,Precinct 101,U.S. Senate,,SHELLEY MOORE CAPITO,REP,81
+Wyoming,Precinct 101,U.S. House,3,EVAN JENKINS,REP,84
+Wyoming,Precinct 101,U.S. House,3,NICK J. RAHALL II,DEM,60
+Wyoming,Precinct 101,State Senate,9,JEFF MULLINS,REP,84
+Wyoming,Precinct 101,State Senate,9,MIKE GREEN,DEM,63
+Wyoming,Precinct 101,State House,25,LINDA GOODE PHILLIPS,DEM,80
+Wyoming,Precinct 101,State House,25,SUE CLINE,REP,58
+Wyoming,Precinct 101,County Commission/County Council,55,JASON MULLINS,DEM,120
+Wyoming,Precinct 101,Prosecuting Attorney,55,MIKE COCHRANE,DEM,108
+Wyoming,Precinct 102,U.S. Senate,,BOB HENRY BABER,MTN,0
+Wyoming,Precinct 102,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Wyoming,Precinct 102,U.S. Senate,,NATALIE TENNANT,DEM,24
+Wyoming,Precinct 102,U.S. Senate,,PHIL HUDOK,CST,2
+Wyoming,Precinct 102,U.S. Senate,,SHELLEY MOORE CAPITO,REP,59
+Wyoming,Precinct 102,U.S. House,3,EVAN JENKINS,REP,44
+Wyoming,Precinct 102,U.S. House,3,NICK J. RAHALL II,DEM,35
+Wyoming,Precinct 102,State Senate,9,JEFF MULLINS,REP,52
+Wyoming,Precinct 102,State Senate,9,MIKE GREEN,DEM,33
+Wyoming,Precinct 102,State House,31,CLYDE D. MCKNIGHT JR.,DEM,35
+Wyoming,Precinct 102,State House,31,LYNNE ARVON,REP,45
+Wyoming,Precinct 102,County Commission/County Council,55,JASON MULLINS,DEM,72
+Wyoming,Precinct 102,Prosecuting Attorney,55,MIKE COCHRANE,DEM,59
+Wyoming,Precinct 103,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wyoming,Precinct 103,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Wyoming,Precinct 103,U.S. Senate,,NATALIE TENNANT,DEM,55
+Wyoming,Precinct 103,U.S. Senate,,PHIL HUDOK,CST,1
+Wyoming,Precinct 103,U.S. Senate,,SHELLEY MOORE CAPITO,REP,115
+Wyoming,Precinct 103,U.S. House,3,EVAN JENKINS,REP,90
+Wyoming,Precinct 103,U.S. House,3,NICK J. RAHALL II,DEM,70
+Wyoming,Precinct 103,State Senate,9,JEFF MULLINS,REP,116
+Wyoming,Precinct 103,State Senate,9,MIKE GREEN,DEM,56
+Wyoming,Precinct 103,State House,25,LINDA GOODE PHILLIPS,DEM,100
+Wyoming,Precinct 103,State House,25,SUE CLINE,REP,65
+Wyoming,Precinct 103,County Commission/County Council,55,JASON MULLINS,DEM,147
+Wyoming,Precinct 103,Prosecuting Attorney,55,MIKE COCHRANE,DEM,135
+Wyoming,Precinct 104,U.S. Senate,,BOB HENRY BABER,MTN,2
+Wyoming,Precinct 104,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Wyoming,Precinct 104,U.S. Senate,,NATALIE TENNANT,DEM,33
+Wyoming,Precinct 104,U.S. Senate,,PHIL HUDOK,CST,0
+Wyoming,Precinct 104,U.S. Senate,,SHELLEY MOORE CAPITO,REP,47
+Wyoming,Precinct 104,U.S. House,3,EVAN JENKINS,REP,43
+Wyoming,Precinct 104,U.S. House,3,NICK J. RAHALL II,DEM,36
+Wyoming,Precinct 104,State Senate,9,JEFF MULLINS,REP,42
+Wyoming,Precinct 104,State Senate,9,MIKE GREEN,DEM,41
+Wyoming,Precinct 104,State House,25,LINDA GOODE PHILLIPS,DEM,52
+Wyoming,Precinct 104,State House,25,SUE CLINE,REP,29
+Wyoming,Precinct 104,County Commission/County Council,55,JASON MULLINS,DEM,67
+Wyoming,Precinct 104,Prosecuting Attorney,55,MIKE COCHRANE,DEM,63
+Wyoming,Precinct 105,U.S. Senate,,BOB HENRY BABER,MTN,0
+Wyoming,Precinct 105,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Wyoming,Precinct 105,U.S. Senate,,NATALIE TENNANT,DEM,12
+Wyoming,Precinct 105,U.S. Senate,,PHIL HUDOK,CST,0
+Wyoming,Precinct 105,U.S. Senate,,SHELLEY MOORE CAPITO,REP,64
+Wyoming,Precinct 105,U.S. House,3,EVAN JENKINS,REP,54
+Wyoming,Precinct 105,U.S. House,3,NICK J. RAHALL II,DEM,21
+Wyoming,Precinct 105,State Senate,9,JEFF MULLINS,REP,65
+Wyoming,Precinct 105,State Senate,9,MIKE GREEN,DEM,14
+Wyoming,Precinct 105,State House,25,LINDA GOODE PHILLIPS,DEM,31
+Wyoming,Precinct 105,State House,25,SUE CLINE,REP,45
+Wyoming,Precinct 105,County Commission/County Council,55,JASON MULLINS,DEM,57
+Wyoming,Precinct 105,Prosecuting Attorney,55,MIKE COCHRANE,DEM,53
+Wyoming,Precinct 106,U.S. Senate,,BOB HENRY BABER,MTN,2
+Wyoming,Precinct 106,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Wyoming,Precinct 106,U.S. Senate,,NATALIE TENNANT,DEM,113
+Wyoming,Precinct 106,U.S. Senate,,PHIL HUDOK,CST,1
+Wyoming,Precinct 106,U.S. Senate,,SHELLEY MOORE CAPITO,REP,157
+Wyoming,Precinct 106,U.S. House,3,EVAN JENKINS,REP,133
+Wyoming,Precinct 106,U.S. House,3,NICK J. RAHALL II,DEM,130
+Wyoming,Precinct 106,State Senate,9,JEFF MULLINS,REP,175
+Wyoming,Precinct 106,State Senate,9,MIKE GREEN,DEM,106
+Wyoming,Precinct 106,State House,25,LINDA GOODE PHILLIPS,DEM,175
+Wyoming,Precinct 106,State House,25,SUE CLINE,REP,88
+Wyoming,Precinct 106,County Commission/County Council,55,JASON MULLINS,DEM,246
+Wyoming,Precinct 106,Prosecuting Attorney,55,MIKE COCHRANE,DEM,228
+Wyoming,Precinct 107,U.S. Senate,,BOB HENRY BABER,MTN,6
+Wyoming,Precinct 107,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Wyoming,Precinct 107,U.S. Senate,,NATALIE TENNANT,DEM,110
+Wyoming,Precinct 107,U.S. Senate,,PHIL HUDOK,CST,0
+Wyoming,Precinct 107,U.S. Senate,,SHELLEY MOORE CAPITO,REP,180
+Wyoming,Precinct 107,U.S. House,3,EVAN JENKINS,REP,156
+Wyoming,Precinct 107,U.S. House,3,NICK J. RAHALL II,DEM,124
+Wyoming,Precinct 107,State Senate,9,JEFF MULLINS,REP,203
+Wyoming,Precinct 107,State Senate,9,MIKE GREEN,DEM,93
+Wyoming,Precinct 107,State House,25,LINDA GOODE PHILLIPS,DEM,170
+Wyoming,Precinct 107,State House,25,SUE CLINE,REP,123
+Wyoming,Precinct 107,County Commission/County Council,55,JASON MULLINS,DEM,254
+Wyoming,Precinct 107,Prosecuting Attorney,55,MIKE COCHRANE,DEM,249
+Wyoming,Precinct 108,U.S. Senate,,BOB HENRY BABER,MTN,2
+Wyoming,Precinct 108,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Wyoming,Precinct 108,U.S. Senate,,NATALIE TENNANT,DEM,87
+Wyoming,Precinct 108,U.S. Senate,,PHIL HUDOK,CST,1
+Wyoming,Precinct 108,U.S. Senate,,SHELLEY MOORE CAPITO,REP,155
+Wyoming,Precinct 108,U.S. House,3,EVAN JENKINS,REP,135
+Wyoming,Precinct 108,U.S. House,3,NICK J. RAHALL II,DEM,98
+Wyoming,Precinct 108,State Senate,9,JEFF MULLINS,REP,170
+Wyoming,Precinct 108,State Senate,9,MIKE GREEN,DEM,76
+Wyoming,Precinct 108,State House,25,LINDA GOODE PHILLIPS,DEM,127
+Wyoming,Precinct 108,State House,25,SUE CLINE,REP,109
+Wyoming,Precinct 108,County Commission/County Council,55,JASON MULLINS,DEM,201
+Wyoming,Precinct 108,Prosecuting Attorney,55,MIKE COCHRANE,DEM,174
+Wyoming,Precinct 109,U.S. Senate,,BOB HENRY BABER,MTN,3
+Wyoming,Precinct 109,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Wyoming,Precinct 109,U.S. Senate,,NATALIE TENNANT,DEM,51
+Wyoming,Precinct 109,U.S. Senate,,PHIL HUDOK,CST,2
+Wyoming,Precinct 109,U.S. Senate,,SHELLEY MOORE CAPITO,REP,124
+Wyoming,Precinct 109,U.S. House,3,EVAN JENKINS,REP,107
+Wyoming,Precinct 109,U.S. House,3,NICK J. RAHALL II,DEM,60
+Wyoming,Precinct 109,State Senate,9,JEFF MULLINS,REP,124
+Wyoming,Precinct 109,State Senate,9,MIKE GREEN,DEM,53
+Wyoming,Precinct 109,State House,25,LINDA GOODE PHILLIPS,DEM,88
+Wyoming,Precinct 109,State House,25,SUE CLINE,REP,85
+Wyoming,Precinct 109,County Commission/County Council,55,JASON MULLINS,DEM,125
+Wyoming,Precinct 109,Prosecuting Attorney,55,MIKE COCHRANE,DEM,119
+Wyoming,Precinct 110,U.S. Senate,,BOB HENRY BABER,MTN,0
+Wyoming,Precinct 110,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Wyoming,Precinct 110,U.S. Senate,,NATALIE TENNANT,DEM,14
+Wyoming,Precinct 110,U.S. Senate,,PHIL HUDOK,CST,0
+Wyoming,Precinct 110,U.S. Senate,,SHELLEY MOORE CAPITO,REP,38
+Wyoming,Precinct 110,U.S. House,3,EVAN JENKINS,REP,35
+Wyoming,Precinct 110,U.S. House,3,NICK J. RAHALL II,DEM,13
+Wyoming,Precinct 110,State Senate,9,JEFF MULLINS,REP,39
+Wyoming,Precinct 110,State Senate,9,MIKE GREEN,DEM,13
+Wyoming,Precinct 110,State House,25,LINDA GOODE PHILLIPS,DEM,26
+Wyoming,Precinct 110,State House,25,SUE CLINE,REP,25
+Wyoming,Precinct 110,County Commission/County Council,55,JASON MULLINS,DEM,43
+Wyoming,Precinct 110,Prosecuting Attorney,55,MIKE COCHRANE,DEM,36
+Wyoming,Precinct 201,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wyoming,Precinct 201,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Wyoming,Precinct 201,U.S. Senate,,NATALIE TENNANT,DEM,21
+Wyoming,Precinct 201,U.S. Senate,,PHIL HUDOK,CST,1
+Wyoming,Precinct 201,U.S. Senate,,SHELLEY MOORE CAPITO,REP,57
+Wyoming,Precinct 201,U.S. House,3,EVAN JENKINS,REP,50
+Wyoming,Precinct 201,U.S. House,3,NICK J. RAHALL II,DEM,23
+Wyoming,Precinct 201,State Senate,9,JEFF MULLINS,REP,42
+Wyoming,Precinct 201,State Senate,9,MIKE GREEN,DEM,36
+Wyoming,Precinct 201,State House,21,HARRY KEITH WHITE,DEM,38
+Wyoming,Precinct 201,State House,21,MARK DEAN,REP,35
+Wyoming,Precinct 201,County Commission/County Council,55,JASON MULLINS,DEM,53
+Wyoming,Precinct 201,Prosecuting Attorney,55,MIKE COCHRANE,DEM,50
+Wyoming,Precinct 202,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wyoming,Precinct 202,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Wyoming,Precinct 202,U.S. Senate,,NATALIE TENNANT,DEM,95
+Wyoming,Precinct 202,U.S. Senate,,PHIL HUDOK,CST,0
+Wyoming,Precinct 202,U.S. Senate,,SHELLEY MOORE CAPITO,REP,189
+Wyoming,Precinct 202,U.S. House,3,EVAN JENKINS,REP,160
+Wyoming,Precinct 202,U.S. House,3,NICK J. RAHALL II,DEM,115
+Wyoming,Precinct 202,State Senate,9,JEFF MULLINS,REP,146
+Wyoming,Precinct 202,State Senate,9,MIKE GREEN,DEM,130
+Wyoming,Precinct 202,State House,21,HARRY KEITH WHITE,DEM,179
+Wyoming,Precinct 202,State House,21,MARK DEAN,REP,101
+Wyoming,Precinct 202,County Commission/County Council,55,JASON MULLINS,DEM,201
+Wyoming,Precinct 202,Prosecuting Attorney,55,MIKE COCHRANE,DEM,214
+Wyoming,Precinct 203,U.S. Senate,,BOB HENRY BABER,MTN,3
+Wyoming,Precinct 203,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Wyoming,Precinct 203,U.S. Senate,,NATALIE TENNANT,DEM,120
+Wyoming,Precinct 203,U.S. Senate,,PHIL HUDOK,CST,1
+Wyoming,Precinct 203,U.S. Senate,,SHELLEY MOORE CAPITO,REP,224
+Wyoming,Precinct 203,U.S. House,3,EVAN JENKINS,REP,180
+Wyoming,Precinct 203,U.S. House,3,NICK J. RAHALL II,DEM,147
+Wyoming,Precinct 203,State Senate,9,JEFF MULLINS,REP,189
+Wyoming,Precinct 203,State Senate,9,MIKE GREEN,DEM,156
+Wyoming,Precinct 203,State House,25,LINDA GOODE PHILLIPS,DEM,129
+Wyoming,Precinct 203,State House,25,SUE CLINE,REP,214
+Wyoming,Precinct 203,County Commission/County Council,55,JASON MULLINS,DEM,268
+Wyoming,Precinct 203,Prosecuting Attorney,55,MIKE COCHRANE,DEM,254
+Wyoming,Precinct 204,U.S. Senate,,BOB HENRY BABER,MTN,2
+Wyoming,Precinct 204,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Wyoming,Precinct 204,U.S. Senate,,NATALIE TENNANT,DEM,44
+Wyoming,Precinct 204,U.S. Senate,,PHIL HUDOK,CST,0
+Wyoming,Precinct 204,U.S. Senate,,SHELLEY MOORE CAPITO,REP,96
+Wyoming,Precinct 204,U.S. House,3,EVAN JENKINS,REP,82
+Wyoming,Precinct 204,U.S. House,3,NICK J. RAHALL II,DEM,55
+Wyoming,Precinct 204,State Senate,9,JEFF MULLINS,REP,94
+Wyoming,Precinct 204,State Senate,9,MIKE GREEN,DEM,49
+Wyoming,Precinct 204,State House,25,LINDA GOODE PHILLIPS,DEM,53
+Wyoming,Precinct 204,State House,25,SUE CLINE,REP,90
+Wyoming,Precinct 204,County Commission/County Council,55,JASON MULLINS,DEM,99
+Wyoming,Precinct 204,Prosecuting Attorney,55,MIKE COCHRANE,DEM,102
+Wyoming,Precinct 205,U.S. Senate,,BOB HENRY BABER,MTN,4
+Wyoming,Precinct 205,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Wyoming,Precinct 205,U.S. Senate,,NATALIE TENNANT,DEM,155
+Wyoming,Precinct 205,U.S. Senate,,PHIL HUDOK,CST,2
+Wyoming,Precinct 205,U.S. Senate,,SHELLEY MOORE CAPITO,REP,223
+Wyoming,Precinct 205,U.S. House,3,EVAN JENKINS,REP,173
+Wyoming,Precinct 205,U.S. House,3,NICK J. RAHALL II,DEM,199
+Wyoming,Precinct 205,State Senate,9,JEFF MULLINS,REP,222
+Wyoming,Precinct 205,State Senate,9,MIKE GREEN,DEM,161
+Wyoming,Precinct 205,State House,25,LINDA GOODE PHILLIPS,DEM,250
+Wyoming,Precinct 205,State House,25,SUE CLINE,REP,140
+Wyoming,Precinct 205,County Commission/County Council,55,JASON MULLINS,DEM,318
+Wyoming,Precinct 205,Prosecuting Attorney,55,MIKE COCHRANE,DEM,307
+Wyoming,Precinct 207,U.S. Senate,,BOB HENRY BABER,MTN,7
+Wyoming,Precinct 207,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Wyoming,Precinct 207,U.S. Senate,,NATALIE TENNANT,DEM,148
+Wyoming,Precinct 207,U.S. Senate,,PHIL HUDOK,CST,0
+Wyoming,Precinct 207,U.S. Senate,,SHELLEY MOORE CAPITO,REP,246
+Wyoming,Precinct 207,U.S. House,3,EVAN JENKINS,REP,214
+Wyoming,Precinct 207,U.S. House,3,NICK J. RAHALL II,DEM,174
+Wyoming,Precinct 207,State Senate,9,JEFF MULLINS,REP,243
+Wyoming,Precinct 207,State Senate,9,MIKE GREEN,DEM,155
+Wyoming,Precinct 207,State House,25,LINDA GOODE PHILLIPS,DEM,222
+Wyoming,Precinct 207,State House,25,SUE CLINE,REP,174
+Wyoming,Precinct 207,County Commission/County Council,55,JASON MULLINS,DEM,333
+Wyoming,Precinct 207,Prosecuting Attorney,55,MIKE COCHRANE,DEM,319
+Wyoming,Precinct 301,U.S. Senate,,BOB HENRY BABER,MTN,3
+Wyoming,Precinct 301,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Wyoming,Precinct 301,U.S. Senate,,NATALIE TENNANT,DEM,84
+Wyoming,Precinct 301,U.S. Senate,,PHIL HUDOK,CST,1
+Wyoming,Precinct 301,U.S. Senate,,SHELLEY MOORE CAPITO,REP,147
+Wyoming,Precinct 301,U.S. House,3,EVAN JENKINS,REP,124
+Wyoming,Precinct 301,U.S. House,3,NICK J. RAHALL II,DEM,97
+Wyoming,Precinct 301,State Senate,9,JEFF MULLINS,REP,132
+Wyoming,Precinct 301,State Senate,9,MIKE GREEN,DEM,101
+Wyoming,Precinct 301,State House,25,LINDA GOODE PHILLIPS,DEM,111
+Wyoming,Precinct 301,State House,25,SUE CLINE,REP,117
+Wyoming,Precinct 301,County Commission/County Council,55,JASON MULLINS,DEM,173
+Wyoming,Precinct 301,Prosecuting Attorney,55,MIKE COCHRANE,DEM,159
+Wyoming,Precinct 302,U.S. Senate,,BOB HENRY BABER,MTN,4
+Wyoming,Precinct 302,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Wyoming,Precinct 302,U.S. Senate,,NATALIE TENNANT,DEM,86
+Wyoming,Precinct 302,U.S. Senate,,PHIL HUDOK,CST,1
+Wyoming,Precinct 302,U.S. Senate,,SHELLEY MOORE CAPITO,REP,150
+Wyoming,Precinct 302,U.S. House,3,EVAN JENKINS,REP,106
+Wyoming,Precinct 302,U.S. House,3,NICK J. RAHALL II,DEM,117
+Wyoming,Precinct 302,State Senate,9,JEFF MULLINS,REP,105
+Wyoming,Precinct 302,State Senate,9,MIKE GREEN,DEM,134
+Wyoming,Precinct 302,State House,31,CLYDE D. MCKNIGHT JR.,DEM,122
+Wyoming,Precinct 302,State House,31,LYNNE ARVON,REP,106
+Wyoming,Precinct 302,County Commission/County Council,55,JASON MULLINS,DEM,193
+Wyoming,Precinct 302,Prosecuting Attorney,55,MIKE COCHRANE,DEM,196
+Wyoming,Precinct 303,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wyoming,Precinct 303,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Wyoming,Precinct 303,U.S. Senate,,NATALIE TENNANT,DEM,75
+Wyoming,Precinct 303,U.S. Senate,,PHIL HUDOK,CST,0
+Wyoming,Precinct 303,U.S. Senate,,SHELLEY MOORE CAPITO,REP,106
+Wyoming,Precinct 303,U.S. House,3,EVAN JENKINS,REP,99
+Wyoming,Precinct 303,U.S. House,3,NICK J. RAHALL II,DEM,82
+Wyoming,Precinct 303,State Senate,9,JEFF MULLINS,REP,91
+Wyoming,Precinct 303,State Senate,9,MIKE GREEN,DEM,96
+Wyoming,Precinct 303,State House,31,CLYDE D. MCKNIGHT JR.,DEM,89
+Wyoming,Precinct 303,State House,31,LYNNE ARVON,REP,90
+Wyoming,Precinct 303,County Commission/County Council,55,JASON MULLINS,DEM,144
+Wyoming,Precinct 303,Prosecuting Attorney,55,MIKE COCHRANE,DEM,142
+Wyoming,Precinct 304,U.S. Senate,,BOB HENRY BABER,MTN,4
+Wyoming,Precinct 304,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Wyoming,Precinct 304,U.S. Senate,,NATALIE TENNANT,DEM,97
+Wyoming,Precinct 304,U.S. Senate,,PHIL HUDOK,CST,5
+Wyoming,Precinct 304,U.S. Senate,,SHELLEY MOORE CAPITO,REP,141
+Wyoming,Precinct 304,U.S. House,3,EVAN JENKINS,REP,105
+Wyoming,Precinct 304,U.S. House,3,NICK J. RAHALL II,DEM,126
+Wyoming,Precinct 304,State Senate,9,JEFF MULLINS,REP,119
+Wyoming,Precinct 304,State Senate,9,MIKE GREEN,DEM,124
+Wyoming,Precinct 304,State House,31,CLYDE D. MCKNIGHT JR.,DEM,122
+Wyoming,Precinct 304,State House,31,LYNNE ARVON,REP,110
+Wyoming,Precinct 304,County Commission/County Council,55,JASON MULLINS,DEM,190
+Wyoming,Precinct 304,Prosecuting Attorney,55,MIKE COCHRANE,DEM,190
+Wyoming,Precinct 305,U.S. Senate,,BOB HENRY BABER,MTN,0
+Wyoming,Precinct 305,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Wyoming,Precinct 305,U.S. Senate,,NATALIE TENNANT,DEM,42
+Wyoming,Precinct 305,U.S. Senate,,PHIL HUDOK,CST,1
+Wyoming,Precinct 305,U.S. Senate,,SHELLEY MOORE CAPITO,REP,176
+Wyoming,Precinct 305,U.S. House,3,EVAN JENKINS,REP,147
+Wyoming,Precinct 305,U.S. House,3,NICK J. RAHALL II,DEM,66
+Wyoming,Precinct 305,State Senate,9,JEFF MULLINS,REP,134
+Wyoming,Precinct 305,State Senate,9,MIKE GREEN,DEM,85
+Wyoming,Precinct 305,State House,24,LARRY E. ROGERS,IND,27
+Wyoming,Precinct 305,State House,24,RALPH RODIGHIERO,DEM,68
+Wyoming,Precinct 305,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,135
+Wyoming,Precinct 305,County Commission/County Council,55,JASON MULLINS,DEM,146
+Wyoming,Precinct 305,Prosecuting Attorney,55,MIKE COCHRANE,DEM,142
+Wyoming,Precinct 306,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wyoming,Precinct 306,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Wyoming,Precinct 306,U.S. Senate,,NATALIE TENNANT,DEM,9
+Wyoming,Precinct 306,U.S. Senate,,PHIL HUDOK,CST,0
+Wyoming,Precinct 306,U.S. Senate,,SHELLEY MOORE CAPITO,REP,25
+Wyoming,Precinct 306,U.S. House,3,EVAN JENKINS,REP,19
+Wyoming,Precinct 306,U.S. House,3,NICK J. RAHALL II,DEM,12
+Wyoming,Precinct 306,State Senate,9,JEFF MULLINS,REP,18
+Wyoming,Precinct 306,State Senate,9,MIKE GREEN,DEM,15
+Wyoming,Precinct 306,State House,25,LINDA GOODE PHILLIPS,DEM,19
+Wyoming,Precinct 306,State House,25,SUE CLINE,REP,14
+Wyoming,Precinct 306,County Commission/County Council,55,JASON MULLINS,DEM,27
+Wyoming,Precinct 306,Prosecuting Attorney,55,MIKE COCHRANE,DEM,26
+Wyoming,Precinct 307,U.S. Senate,,BOB HENRY BABER,MTN,7
+Wyoming,Precinct 307,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Wyoming,Precinct 307,U.S. Senate,,NATALIE TENNANT,DEM,77
+Wyoming,Precinct 307,U.S. Senate,,PHIL HUDOK,CST,1
+Wyoming,Precinct 307,U.S. Senate,,SHELLEY MOORE CAPITO,REP,139
+Wyoming,Precinct 307,U.S. House,3,EVAN JENKINS,REP,110
+Wyoming,Precinct 307,U.S. House,3,NICK J. RAHALL II,DEM,107
+Wyoming,Precinct 307,State Senate,9,JEFF MULLINS,REP,102
+Wyoming,Precinct 307,State Senate,9,MIKE GREEN,DEM,123
+Wyoming,Precinct 307,State House,25,LINDA GOODE PHILLIPS,DEM,111
+Wyoming,Precinct 307,State House,25,SUE CLINE,REP,112
+Wyoming,Precinct 307,County Commission/County Council,55,JASON MULLINS,DEM,175
+Wyoming,Precinct 307,Prosecuting Attorney,55,MIKE COCHRANE,DEM,163
+Wyoming,Precinct 308,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wyoming,Precinct 308,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Wyoming,Precinct 308,U.S. Senate,,NATALIE TENNANT,DEM,65
+Wyoming,Precinct 308,U.S. Senate,,PHIL HUDOK,CST,1
+Wyoming,Precinct 308,U.S. Senate,,SHELLEY MOORE CAPITO,REP,104
+Wyoming,Precinct 308,U.S. House,3,EVAN JENKINS,REP,96
+Wyoming,Precinct 308,U.S. House,3,NICK J. RAHALL II,DEM,67
+Wyoming,Precinct 308,State Senate,9,JEFF MULLINS,REP,93
+Wyoming,Precinct 308,State Senate,9,MIKE GREEN,DEM,78
+Wyoming,Precinct 308,State House,21,HARRY KEITH WHITE,DEM,75
+Wyoming,Precinct 308,State House,21,MARK DEAN,REP,85
+Wyoming,Precinct 308,County Commission/County Council,55,JASON MULLINS,DEM,122
+Wyoming,Precinct 308,Prosecuting Attorney,55,MIKE COCHRANE,DEM,114
+Wyoming,Precinct 309,U.S. Senate,,BOB HENRY BABER,MTN,0
+Wyoming,Precinct 309,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Wyoming,Precinct 309,U.S. Senate,,NATALIE TENNANT,DEM,13
+Wyoming,Precinct 309,U.S. Senate,,PHIL HUDOK,CST,0
+Wyoming,Precinct 309,U.S. Senate,,SHELLEY MOORE CAPITO,REP,39
+Wyoming,Precinct 309,U.S. House,3,EVAN JENKINS,REP,38
+Wyoming,Precinct 309,U.S. House,3,NICK J. RAHALL II,DEM,14
+Wyoming,Precinct 309,State Senate,9,JEFF MULLINS,REP,29
+Wyoming,Precinct 309,State Senate,9,MIKE GREEN,DEM,24
+Wyoming,Precinct 309,State House,21,HARRY KEITH WHITE,DEM,27
+Wyoming,Precinct 309,State House,21,MARK DEAN,REP,20
+Wyoming,Precinct 309,County Commission/County Council,55,JASON MULLINS,DEM,27
+Wyoming,Precinct 309,Prosecuting Attorney,55,MIKE COCHRANE,DEM,28
+Wyoming,Precinct 310,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wyoming,Precinct 310,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Wyoming,Precinct 310,U.S. Senate,,NATALIE TENNANT,DEM,20
+Wyoming,Precinct 310,U.S. Senate,,PHIL HUDOK,CST,0
+Wyoming,Precinct 310,U.S. Senate,,SHELLEY MOORE CAPITO,REP,70
+Wyoming,Precinct 310,U.S. House,3,EVAN JENKINS,REP,64
+Wyoming,Precinct 310,U.S. House,3,NICK J. RAHALL II,DEM,20
+Wyoming,Precinct 310,State Senate,9,JEFF MULLINS,REP,60
+Wyoming,Precinct 310,State Senate,9,MIKE GREEN,DEM,25
+Wyoming,Precinct 310,State House,21,HARRY KEITH WHITE,DEM,36
+Wyoming,Precinct 310,State House,21,MARK DEAN,REP,49
+Wyoming,Precinct 310,County Commission/County Council,55,JASON MULLINS,DEM,53
+Wyoming,Precinct 310,Prosecuting Attorney,55,MIKE COCHRANE,DEM,52

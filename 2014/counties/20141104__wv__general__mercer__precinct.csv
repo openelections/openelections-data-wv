@@ -1,0 +1,756 @@
+county,precinct,office,district,candidate,party,votes
+Mercer,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mercer,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Mercer,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,19
+Mercer,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,0
+Mercer,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,75
+Mercer,Precinct 1,U.S. House,3,EVAN JENKINS,REP,65
+Mercer,Precinct 1,U.S. House,3,NICK J. RAHALL II,DEM,26
+Mercer,Precinct 1,State Senate,6,H. TRUMAN CHAFIN,DEM,32
+Mercer,Precinct 1,State Senate,6,MARK R. MAYNARD,REP,62
+Mercer,Precinct 1,State House,27,CAROL B. BAILEY,DEM,23
+Mercer,Precinct 1,State House,27,JOE C. ELLINGTON JR.,REP,59
+Mercer,Precinct 1,State House,27,JOHN H. SHOTT,REP,79
+Mercer,Precinct 1,State House,27,KAREN WHITE,MTN,12
+Mercer,Precinct 1,State House,27,MARTY GEARHEART,REP,69
+Mercer,Precinct 1,County Commission/County Council,28,GREG PUCKETT,REP,67
+Mercer,Precinct 1,County Commission/County Council,28,TERRY BASHAM,DEM,28
+Mercer,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mercer,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mercer,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,50
+Mercer,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,2
+Mercer,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,139
+Mercer,Precinct 2,U.S. House,3,EVAN JENKINS,REP,128
+Mercer,Precinct 2,U.S. House,3,NICK J. RAHALL II,DEM,59
+Mercer,Precinct 2,State Senate,6,H. TRUMAN CHAFIN,DEM,84
+Mercer,Precinct 2,State Senate,6,MARK R. MAYNARD,REP,105
+Mercer,Precinct 2,State House,26,CLIF MOORE,DEM,85
+Mercer,Precinct 2,County Commission/County Council,28,GREG PUCKETT,REP,126
+Mercer,Precinct 2,County Commission/County Council,28,TERRY BASHAM,DEM,67
+Mercer,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mercer,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,9
+Mercer,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,81
+Mercer,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,228
+Mercer,Precinct 3,U.S. House,3,EVAN JENKINS,REP,210
+Mercer,Precinct 3,U.S. House,3,NICK J. RAHALL II,DEM,98
+Mercer,Precinct 3,State Senate,6,H. TRUMAN CHAFIN,DEM,125
+Mercer,Precinct 3,State Senate,6,MARK R. MAYNARD,REP,184
+Mercer,Precinct 3,State House,27,CAROL B. BAILEY,DEM,94
+Mercer,Precinct 3,State House,27,JOE C. ELLINGTON JR.,REP,194
+Mercer,Precinct 3,State House,27,JOHN H. SHOTT,REP,245
+Mercer,Precinct 3,State House,27,KAREN WHITE,MTN,24
+Mercer,Precinct 3,State House,27,MARTY GEARHEART,REP,221
+Mercer,Precinct 3,County Commission/County Council,28,GREG PUCKETT,REP,206
+Mercer,Precinct 3,County Commission/County Council,28,TERRY BASHAM,DEM,110
+Mercer,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mercer,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Mercer,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,119
+Mercer,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,7
+Mercer,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,293
+Mercer,Precinct 4,U.S. House,3,EVAN JENKINS,REP,267
+Mercer,Precinct 4,U.S. House,3,NICK J. RAHALL II,DEM,146
+Mercer,Precinct 4,State Senate,6,H. TRUMAN CHAFIN,DEM,169
+Mercer,Precinct 4,State Senate,6,MARK R. MAYNARD,REP,230
+Mercer,Precinct 4,State House,27,CAROL B. BAILEY,DEM,134
+Mercer,Precinct 4,State House,27,JOE C. ELLINGTON JR.,REP,232
+Mercer,Precinct 4,State House,27,JOHN H. SHOTT,REP,327
+Mercer,Precinct 4,State House,27,KAREN WHITE,MTN,33
+Mercer,Precinct 4,State House,27,MARTY GEARHEART,REP,301
+Mercer,Precinct 4,County Commission/County Council,28,GREG PUCKETT,REP,277
+Mercer,Precinct 4,County Commission/County Council,28,TERRY BASHAM,DEM,138
+Mercer,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mercer,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Mercer,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,150
+Mercer,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,0
+Mercer,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,13
+Mercer,Precinct 14,U.S. House,3,EVAN JENKINS,REP,9
+Mercer,Precinct 14,U.S. House,3,NICK J. RAHALL II,DEM,155
+Mercer,Precinct 14,State Senate,6,H. TRUMAN CHAFIN,DEM,156
+Mercer,Precinct 14,State Senate,6,MARK R. MAYNARD,REP,9
+Mercer,Precinct 14,State House,27,CAROL B. BAILEY,DEM,146
+Mercer,Precinct 14,State House,27,JOE C. ELLINGTON JR.,REP,11
+Mercer,Precinct 14,State House,27,JOHN H. SHOTT,REP,40
+Mercer,Precinct 14,State House,27,KAREN WHITE,MTN,10
+Mercer,Precinct 14,State House,27,MARTY GEARHEART,REP,32
+Mercer,Precinct 14,County Commission/County Council,28,GREG PUCKETT,REP,21
+Mercer,Precinct 14,County Commission/County Council,28,TERRY BASHAM,DEM,147
+Mercer,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mercer,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mercer,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,52
+Mercer,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,0
+Mercer,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,58
+Mercer,Precinct 15,U.S. House,3,EVAN JENKINS,REP,61
+Mercer,Precinct 15,U.S. House,3,NICK J. RAHALL II,DEM,52
+Mercer,Precinct 15,State Senate,6,H. TRUMAN CHAFIN,DEM,57
+Mercer,Precinct 15,State Senate,6,MARK R. MAYNARD,REP,52
+Mercer,Precinct 15,State House,27,CAROL B. BAILEY,DEM,52
+Mercer,Precinct 15,State House,27,JOE C. ELLINGTON JR.,REP,56
+Mercer,Precinct 15,State House,27,JOHN H. SHOTT,REP,75
+Mercer,Precinct 15,State House,27,KAREN WHITE,MTN,10
+Mercer,Precinct 15,State House,27,MARTY GEARHEART,REP,67
+Mercer,Precinct 15,County Commission/County Council,28,GREG PUCKETT,REP,67
+Mercer,Precinct 15,County Commission/County Council,28,TERRY BASHAM,DEM,46
+Mercer,Precinct 20,U.S. Senate,,BOB HENRY BABER,MTN,7
+Mercer,Precinct 20,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mercer,Precinct 20,U.S. Senate,,NATALIE TENNANT,DEM,94
+Mercer,Precinct 20,U.S. Senate,,PHIL HUDOK,CST,3
+Mercer,Precinct 20,U.S. Senate,,SHELLEY MOORE CAPITO,REP,71
+Mercer,Precinct 20,U.S. House,3,EVAN JENKINS,REP,68
+Mercer,Precinct 20,U.S. House,3,NICK J. RAHALL II,DEM,99
+Mercer,Precinct 20,State Senate,6,H. TRUMAN CHAFIN,DEM,107
+Mercer,Precinct 20,State Senate,6,MARK R. MAYNARD,REP,60
+Mercer,Precinct 20,State House,27,CAROL B. BAILEY,DEM,90
+Mercer,Precinct 20,State House,27,JOE C. ELLINGTON JR.,REP,63
+Mercer,Precinct 20,State House,27,JOHN H. SHOTT,REP,104
+Mercer,Precinct 20,State House,27,KAREN WHITE,MTN,19
+Mercer,Precinct 20,State House,27,MARTY GEARHEART,REP,84
+Mercer,Precinct 20,County Commission/County Council,28,GREG PUCKETT,REP,78
+Mercer,Precinct 20,County Commission/County Council,28,TERRY BASHAM,DEM,94
+Mercer,Precinct 27,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mercer,Precinct 27,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mercer,Precinct 27,U.S. Senate,,NATALIE TENNANT,DEM,113
+Mercer,Precinct 27,U.S. Senate,,PHIL HUDOK,CST,0
+Mercer,Precinct 27,U.S. Senate,,SHELLEY MOORE CAPITO,REP,205
+Mercer,Precinct 27,U.S. House,3,EVAN JENKINS,REP,201
+Mercer,Precinct 27,U.S. House,3,NICK J. RAHALL II,DEM,118
+Mercer,Precinct 27,State Senate,6,H. TRUMAN CHAFIN,DEM,158
+Mercer,Precinct 27,State Senate,6,MARK R. MAYNARD,REP,148
+Mercer,Precinct 27,State House,27,CAROL B. BAILEY,DEM,112
+Mercer,Precinct 27,State House,27,JOE C. ELLINGTON JR.,REP,169
+Mercer,Precinct 27,State House,27,JOHN H. SHOTT,REP,245
+Mercer,Precinct 27,State House,27,KAREN WHITE,MTN,18
+Mercer,Precinct 27,State House,27,MARTY GEARHEART,REP,221
+Mercer,Precinct 27,County Commission/County Council,28,GREG PUCKETT,REP,175
+Mercer,Precinct 27,County Commission/County Council,28,TERRY BASHAM,DEM,134
+Mercer,Precinct 28,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mercer,Precinct 28,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Mercer,Precinct 28,U.S. Senate,,NATALIE TENNANT,DEM,96
+Mercer,Precinct 28,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 28,U.S. Senate,,SHELLEY MOORE CAPITO,REP,205
+Mercer,Precinct 28,U.S. House,3,EVAN JENKINS,REP,180
+Mercer,Precinct 28,U.S. House,3,NICK J. RAHALL II,DEM,124
+Mercer,Precinct 28,State Senate,6,H. TRUMAN CHAFIN,DEM,133
+Mercer,Precinct 28,State Senate,6,MARK R. MAYNARD,REP,157
+Mercer,Precinct 28,State House,27,CAROL B. BAILEY,DEM,97
+Mercer,Precinct 28,State House,27,JOE C. ELLINGTON JR.,REP,173
+Mercer,Precinct 28,State House,27,JOHN H. SHOTT,REP,238
+Mercer,Precinct 28,State House,27,KAREN WHITE,MTN,19
+Mercer,Precinct 28,State House,27,MARTY GEARHEART,REP,212
+Mercer,Precinct 28,County Commission/County Council,28,GREG PUCKETT,REP,204
+Mercer,Precinct 28,County Commission/County Council,28,TERRY BASHAM,DEM,100
+Mercer,Precinct 31,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mercer,Precinct 31,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Mercer,Precinct 31,U.S. Senate,,NATALIE TENNANT,DEM,95
+Mercer,Precinct 31,U.S. Senate,,PHIL HUDOK,CST,0
+Mercer,Precinct 31,U.S. Senate,,SHELLEY MOORE CAPITO,REP,181
+Mercer,Precinct 31,U.S. House,3,EVAN JENKINS,REP,160
+Mercer,Precinct 31,U.S. House,3,NICK J. RAHALL II,DEM,120
+Mercer,Precinct 31,State Senate,6,H. TRUMAN CHAFIN,DEM,127
+Mercer,Precinct 31,State Senate,6,MARK R. MAYNARD,REP,151
+Mercer,Precinct 31,State House,27,CAROL B. BAILEY,DEM,107
+Mercer,Precinct 31,State House,27,JOE C. ELLINGTON JR.,REP,161
+Mercer,Precinct 31,State House,27,JOHN H. SHOTT,REP,210
+Mercer,Precinct 31,State House,27,KAREN WHITE,MTN,20
+Mercer,Precinct 31,State House,27,MARTY GEARHEART,REP,197
+Mercer,Precinct 31,County Commission/County Council,28,GREG PUCKETT,REP,182
+Mercer,Precinct 31,County Commission/County Council,28,TERRY BASHAM,DEM,93
+Mercer,Precinct 32,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mercer,Precinct 32,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Mercer,Precinct 32,U.S. Senate,,NATALIE TENNANT,DEM,95
+Mercer,Precinct 32,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 32,U.S. Senate,,SHELLEY MOORE CAPITO,REP,198
+Mercer,Precinct 32,U.S. House,3,EVAN JENKINS,REP,188
+Mercer,Precinct 32,U.S. House,3,NICK J. RAHALL II,DEM,109
+Mercer,Precinct 32,State Senate,6,H. TRUMAN CHAFIN,DEM,137
+Mercer,Precinct 32,State Senate,6,MARK R. MAYNARD,REP,156
+Mercer,Precinct 32,State House,27,CAROL B. BAILEY,DEM,100
+Mercer,Precinct 32,State House,27,JOE C. ELLINGTON JR.,REP,164
+Mercer,Precinct 32,State House,27,JOHN H. SHOTT,REP,237
+Mercer,Precinct 32,State House,27,KAREN WHITE,MTN,21
+Mercer,Precinct 32,State House,27,MARTY GEARHEART,REP,218
+Mercer,Precinct 32,County Commission/County Council,28,GREG PUCKETT,REP,187
+Mercer,Precinct 32,County Commission/County Council,28,TERRY BASHAM,DEM,109
+Mercer,Precinct 36,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mercer,Precinct 36,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mercer,Precinct 36,U.S. Senate,,NATALIE TENNANT,DEM,142
+Mercer,Precinct 36,U.S. Senate,,PHIL HUDOK,CST,2
+Mercer,Precinct 36,U.S. Senate,,SHELLEY MOORE CAPITO,REP,429
+Mercer,Precinct 36,U.S. House,3,EVAN JENKINS,REP,396
+Mercer,Precinct 36,U.S. House,3,NICK J. RAHALL II,DEM,183
+Mercer,Precinct 36,State Senate,6,H. TRUMAN CHAFIN,DEM,209
+Mercer,Precinct 36,State Senate,6,MARK R. MAYNARD,REP,337
+Mercer,Precinct 36,State House,27,CAROL B. BAILEY,DEM,158
+Mercer,Precinct 36,State House,27,JOE C. ELLINGTON JR.,REP,347
+Mercer,Precinct 36,State House,27,JOHN H. SHOTT,REP,480
+Mercer,Precinct 36,State House,27,KAREN WHITE,MTN,35
+Mercer,Precinct 36,State House,27,MARTY GEARHEART,REP,419
+Mercer,Precinct 36,County Commission/County Council,28,GREG PUCKETT,REP,395
+Mercer,Precinct 36,County Commission/County Council,28,TERRY BASHAM,DEM,165
+Mercer,Precinct 44,U.S. Senate,,BOB HENRY BABER,MTN,4
+Mercer,Precinct 44,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Mercer,Precinct 44,U.S. Senate,,NATALIE TENNANT,DEM,86
+Mercer,Precinct 44,U.S. Senate,,PHIL HUDOK,CST,2
+Mercer,Precinct 44,U.S. Senate,,SHELLEY MOORE CAPITO,REP,200
+Mercer,Precinct 44,U.S. House,3,EVAN JENKINS,REP,197
+Mercer,Precinct 44,U.S. House,3,NICK J. RAHALL II,DEM,96
+Mercer,Precinct 44,State Senate,6,H. TRUMAN CHAFIN,DEM,92
+Mercer,Precinct 44,State Senate,6,MARK R. MAYNARD,REP,191
+Mercer,Precinct 44,State House,27,CAROL B. BAILEY,DEM,106
+Mercer,Precinct 44,State House,27,JOE C. ELLINGTON JR.,REP,194
+Mercer,Precinct 44,State House,27,JOHN H. SHOTT,REP,200
+Mercer,Precinct 44,State House,27,KAREN WHITE,MTN,34
+Mercer,Precinct 44,State House,27,MARTY GEARHEART,REP,174
+Mercer,Precinct 44,County Commission/County Council,28,GREG PUCKETT,REP,197
+Mercer,Precinct 44,County Commission/County Council,28,TERRY BASHAM,DEM,102
+Mercer,Precinct 46,U.S. Senate,,BOB HENRY BABER,MTN,4
+Mercer,Precinct 46,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mercer,Precinct 46,U.S. Senate,,NATALIE TENNANT,DEM,42
+Mercer,Precinct 46,U.S. Senate,,PHIL HUDOK,CST,0
+Mercer,Precinct 46,U.S. Senate,,SHELLEY MOORE CAPITO,REP,64
+Mercer,Precinct 46,U.S. House,3,EVAN JENKINS,REP,63
+Mercer,Precinct 46,U.S. House,3,NICK J. RAHALL II,DEM,48
+Mercer,Precinct 46,State Senate,6,H. TRUMAN CHAFIN,DEM,59
+Mercer,Precinct 46,State Senate,6,MARK R. MAYNARD,REP,49
+Mercer,Precinct 46,State House,27,CAROL B. BAILEY,DEM,53
+Mercer,Precinct 46,State House,27,JOE C. ELLINGTON JR.,REP,59
+Mercer,Precinct 46,State House,27,JOHN H. SHOTT,REP,67
+Mercer,Precinct 46,State House,27,KAREN WHITE,MTN,13
+Mercer,Precinct 46,State House,27,MARTY GEARHEART,REP,55
+Mercer,Precinct 46,County Commission/County Council,28,GREG PUCKETT,REP,51
+Mercer,Precinct 46,County Commission/County Council,28,TERRY BASHAM,DEM,62
+Mercer,Precinct 47,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mercer,Precinct 47,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Mercer,Precinct 47,U.S. Senate,,NATALIE TENNANT,DEM,49
+Mercer,Precinct 47,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 47,U.S. Senate,,SHELLEY MOORE CAPITO,REP,189
+Mercer,Precinct 47,U.S. House,3,EVAN JENKINS,REP,182
+Mercer,Precinct 47,U.S. House,3,NICK J. RAHALL II,DEM,61
+Mercer,Precinct 47,State Senate,6,H. TRUMAN CHAFIN,DEM,70
+Mercer,Precinct 47,State Senate,6,MARK R. MAYNARD,REP,160
+Mercer,Precinct 47,State House,27,CAROL B. BAILEY,DEM,87
+Mercer,Precinct 47,State House,27,JOE C. ELLINGTON JR.,REP,174
+Mercer,Precinct 47,State House,27,JOHN H. SHOTT,REP,180
+Mercer,Precinct 47,State House,27,KAREN WHITE,MTN,15
+Mercer,Precinct 47,State House,27,MARTY GEARHEART,REP,157
+Mercer,Precinct 47,County Commission/County Council,28,GREG PUCKETT,REP,180
+Mercer,Precinct 47,County Commission/County Council,28,TERRY BASHAM,DEM,61
+Mercer,Precinct 48,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mercer,Precinct 48,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mercer,Precinct 48,U.S. Senate,,NATALIE TENNANT,DEM,13
+Mercer,Precinct 48,U.S. Senate,,PHIL HUDOK,CST,0
+Mercer,Precinct 48,U.S. Senate,,SHELLEY MOORE CAPITO,REP,52
+Mercer,Precinct 48,U.S. House,3,EVAN JENKINS,REP,51
+Mercer,Precinct 48,U.S. House,3,NICK J. RAHALL II,DEM,17
+Mercer,Precinct 48,State Senate,6,H. TRUMAN CHAFIN,DEM,17
+Mercer,Precinct 48,State Senate,6,MARK R. MAYNARD,REP,50
+Mercer,Precinct 48,State House,27,CAROL B. BAILEY,DEM,22
+Mercer,Precinct 48,State House,27,JOE C. ELLINGTON JR.,REP,43
+Mercer,Precinct 48,State House,27,JOHN H. SHOTT,REP,51
+Mercer,Precinct 48,State House,27,KAREN WHITE,MTN,3
+Mercer,Precinct 48,State House,27,MARTY GEARHEART,REP,49
+Mercer,Precinct 48,County Commission/County Council,28,GREG PUCKETT,REP,53
+Mercer,Precinct 48,County Commission/County Council,28,TERRY BASHAM,DEM,15
+Mercer,Precinct 49,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mercer,Precinct 49,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mercer,Precinct 49,U.S. Senate,,NATALIE TENNANT,DEM,43
+Mercer,Precinct 49,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 49,U.S. Senate,,SHELLEY MOORE CAPITO,REP,132
+Mercer,Precinct 49,U.S. House,3,EVAN JENKINS,REP,116
+Mercer,Precinct 49,U.S. House,3,NICK J. RAHALL II,DEM,56
+Mercer,Precinct 49,State Senate,6,H. TRUMAN CHAFIN,DEM,70
+Mercer,Precinct 49,State Senate,6,MARK R. MAYNARD,REP,97
+Mercer,Precinct 49,State House,25,LINDA GOODE PHILLIPS,DEM,63
+Mercer,Precinct 49,State House,25,SUE CLINE,REP,104
+Mercer,Precinct 49,County Commission/County Council,28,GREG PUCKETT,REP,61
+Mercer,Precinct 49,County Commission/County Council,28,TERRY BASHAM,DEM,110
+Mercer,Precinct 52,U.S. Senate,,BOB HENRY BABER,MTN,5
+Mercer,Precinct 52,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mercer,Precinct 52,U.S. Senate,,NATALIE TENNANT,DEM,41
+Mercer,Precinct 52,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 52,U.S. Senate,,SHELLEY MOORE CAPITO,REP,117
+Mercer,Precinct 52,U.S. House,3,EVAN JENKINS,REP,117
+Mercer,Precinct 52,U.S. House,3,NICK J. RAHALL II,DEM,47
+Mercer,Precinct 52,State Senate,6,H. TRUMAN CHAFIN,DEM,55
+Mercer,Precinct 52,State Senate,6,MARK R. MAYNARD,REP,101
+Mercer,Precinct 52,State House,25,LINDA GOODE PHILLIPS,DEM,57
+Mercer,Precinct 52,State House,25,SUE CLINE,REP,100
+Mercer,Precinct 52,County Commission/County Council,28,GREG PUCKETT,REP,98
+Mercer,Precinct 52,County Commission/County Council,28,TERRY BASHAM,DEM,68
+Mercer,Precinct 53,U.S. Senate,,BOB HENRY BABER,MTN,7
+Mercer,Precinct 53,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Mercer,Precinct 53,U.S. Senate,,NATALIE TENNANT,DEM,53
+Mercer,Precinct 53,U.S. Senate,,PHIL HUDOK,CST,3
+Mercer,Precinct 53,U.S. Senate,,SHELLEY MOORE CAPITO,REP,170
+Mercer,Precinct 53,U.S. House,3,EVAN JENKINS,REP,169
+Mercer,Precinct 53,U.S. House,3,NICK J. RAHALL II,DEM,64
+Mercer,Precinct 53,State Senate,6,H. TRUMAN CHAFIN,DEM,84
+Mercer,Precinct 53,State Senate,6,MARK R. MAYNARD,REP,137
+Mercer,Precinct 53,State House,27,CAROL B. BAILEY,DEM,97
+Mercer,Precinct 53,State House,27,JOE C. ELLINGTON JR.,REP,155
+Mercer,Precinct 53,State House,27,JOHN H. SHOTT,REP,139
+Mercer,Precinct 53,State House,27,KAREN WHITE,MTN,44
+Mercer,Precinct 53,State House,27,MARTY GEARHEART,REP,127
+Mercer,Precinct 53,County Commission/County Council,28,GREG PUCKETT,REP,140
+Mercer,Precinct 53,County Commission/County Council,28,TERRY BASHAM,DEM,98
+Mercer,Precinct 54,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mercer,Precinct 54,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mercer,Precinct 54,U.S. Senate,,NATALIE TENNANT,DEM,60
+Mercer,Precinct 54,U.S. Senate,,PHIL HUDOK,CST,3
+Mercer,Precinct 54,U.S. Senate,,SHELLEY MOORE CAPITO,REP,204
+Mercer,Precinct 54,U.S. House,3,EVAN JENKINS,REP,191
+Mercer,Precinct 54,U.S. House,3,NICK J. RAHALL II,DEM,71
+Mercer,Precinct 54,State Senate,6,H. TRUMAN CHAFIN,DEM,85
+Mercer,Precinct 54,State Senate,6,MARK R. MAYNARD,REP,172
+Mercer,Precinct 54,State House,25,LINDA GOODE PHILLIPS,DEM,65
+Mercer,Precinct 54,State House,25,SUE CLINE,REP,178
+Mercer,Precinct 54,County Commission/County Council,28,GREG PUCKETT,REP,194
+Mercer,Precinct 54,County Commission/County Council,28,TERRY BASHAM,DEM,71
+Mercer,Precinct 56,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mercer,Precinct 56,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mercer,Precinct 56,U.S. Senate,,NATALIE TENNANT,DEM,86
+Mercer,Precinct 56,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 56,U.S. Senate,,SHELLEY MOORE CAPITO,REP,134
+Mercer,Precinct 56,U.S. House,3,EVAN JENKINS,REP,129
+Mercer,Precinct 56,U.S. House,3,NICK J. RAHALL II,DEM,92
+Mercer,Precinct 56,State Senate,6,H. TRUMAN CHAFIN,DEM,96
+Mercer,Precinct 56,State Senate,6,MARK R. MAYNARD,REP,113
+Mercer,Precinct 56,State House,27,CAROL B. BAILEY,DEM,102
+Mercer,Precinct 56,State House,27,JOE C. ELLINGTON JR.,REP,135
+Mercer,Precinct 56,State House,27,JOHN H. SHOTT,REP,143
+Mercer,Precinct 56,State House,27,KAREN WHITE,MTN,25
+Mercer,Precinct 56,State House,27,MARTY GEARHEART,REP,136
+Mercer,Precinct 56,County Commission/County Council,28,GREG PUCKETT,REP,158
+Mercer,Precinct 56,County Commission/County Council,28,TERRY BASHAM,DEM,62
+Mercer,Precinct 57,U.S. Senate,,BOB HENRY BABER,MTN,9
+Mercer,Precinct 57,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Mercer,Precinct 57,U.S. Senate,,NATALIE TENNANT,DEM,155
+Mercer,Precinct 57,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 57,U.S. Senate,,SHELLEY MOORE CAPITO,REP,239
+Mercer,Precinct 57,U.S. House,3,EVAN JENKINS,REP,229
+Mercer,Precinct 57,U.S. House,3,NICK J. RAHALL II,DEM,177
+Mercer,Precinct 57,State Senate,6,H. TRUMAN CHAFIN,DEM,216
+Mercer,Precinct 57,State Senate,6,MARK R. MAYNARD,REP,168
+Mercer,Precinct 57,State House,27,CAROL B. BAILEY,DEM,241
+Mercer,Precinct 57,State House,27,JOE C. ELLINGTON JR.,REP,239
+Mercer,Precinct 57,State House,27,JOHN H. SHOTT,REP,203
+Mercer,Precinct 57,State House,27,KAREN WHITE,MTN,63
+Mercer,Precinct 57,State House,27,MARTY GEARHEART,REP,205
+Mercer,Precinct 57,County Commission/County Council,28,GREG PUCKETT,REP,225
+Mercer,Precinct 57,County Commission/County Council,28,TERRY BASHAM,DEM,183
+Mercer,Precinct 58,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mercer,Precinct 58,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Mercer,Precinct 58,U.S. Senate,,NATALIE TENNANT,DEM,112
+Mercer,Precinct 58,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 58,U.S. Senate,,SHELLEY MOORE CAPITO,REP,296
+Mercer,Precinct 58,U.S. House,3,EVAN JENKINS,REP,273
+Mercer,Precinct 58,U.S. House,3,NICK J. RAHALL II,DEM,127
+Mercer,Precinct 58,State Senate,6,H. TRUMAN CHAFIN,DEM,156
+Mercer,Precinct 58,State Senate,6,MARK R. MAYNARD,REP,229
+Mercer,Precinct 58,State House,27,CAROL B. BAILEY,DEM,159
+Mercer,Precinct 58,State House,27,JOE C. ELLINGTON JR.,REP,257
+Mercer,Precinct 58,State House,27,JOHN H. SHOTT,REP,269
+Mercer,Precinct 58,State House,27,KAREN WHITE,MTN,55
+Mercer,Precinct 58,State House,27,MARTY GEARHEART,REP,249
+Mercer,Precinct 58,County Commission/County Council,28,GREG PUCKETT,REP,196
+Mercer,Precinct 58,County Commission/County Council,28,TERRY BASHAM,DEM,217
+Mercer,Precinct 59,U.S. Senate,,BOB HENRY BABER,MTN,5
+Mercer,Precinct 59,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mercer,Precinct 59,U.S. Senate,,NATALIE TENNANT,DEM,45
+Mercer,Precinct 59,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 59,U.S. Senate,,SHELLEY MOORE CAPITO,REP,151
+Mercer,Precinct 59,U.S. House,3,EVAN JENKINS,REP,137
+Mercer,Precinct 59,U.S. House,3,NICK J. RAHALL II,DEM,61
+Mercer,Precinct 59,State Senate,6,H. TRUMAN CHAFIN,DEM,60
+Mercer,Precinct 59,State Senate,6,MARK R. MAYNARD,REP,135
+Mercer,Precinct 59,State House,27,CAROL B. BAILEY,DEM,62
+Mercer,Precinct 59,State House,27,JOE C. ELLINGTON JR.,REP,142
+Mercer,Precinct 59,State House,27,JOHN H. SHOTT,REP,132
+Mercer,Precinct 59,State House,27,KAREN WHITE,MTN,22
+Mercer,Precinct 59,State House,27,MARTY GEARHEART,REP,126
+Mercer,Precinct 59,County Commission/County Council,28,GREG PUCKETT,REP,136
+Mercer,Precinct 59,County Commission/County Council,28,TERRY BASHAM,DEM,70
+Mercer,Precinct 60,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mercer,Precinct 60,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mercer,Precinct 60,U.S. Senate,,NATALIE TENNANT,DEM,14
+Mercer,Precinct 60,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 60,U.S. Senate,,SHELLEY MOORE CAPITO,REP,28
+Mercer,Precinct 60,U.S. House,3,EVAN JENKINS,REP,28
+Mercer,Precinct 60,U.S. House,3,NICK J. RAHALL II,DEM,17
+Mercer,Precinct 60,State Senate,6,H. TRUMAN CHAFIN,DEM,19
+Mercer,Precinct 60,State Senate,6,MARK R. MAYNARD,REP,22
+Mercer,Precinct 60,State House,26,CLIF MOORE,DEM,29
+Mercer,Precinct 60,County Commission/County Council,28,GREG PUCKETT,REP,22
+Mercer,Precinct 60,County Commission/County Council,28,TERRY BASHAM,DEM,22
+Mercer,Precinct 62,U.S. Senate,,BOB HENRY BABER,MTN,5
+Mercer,Precinct 62,U.S. Senate,,JOHN S. BUCKLEY,LIB,11
+Mercer,Precinct 62,U.S. Senate,,NATALIE TENNANT,DEM,117
+Mercer,Precinct 62,U.S. Senate,,PHIL HUDOK,CST,3
+Mercer,Precinct 62,U.S. Senate,,SHELLEY MOORE CAPITO,REP,417
+Mercer,Precinct 62,U.S. House,3,EVAN JENKINS,REP,405
+Mercer,Precinct 62,U.S. House,3,NICK J. RAHALL II,DEM,143
+Mercer,Precinct 62,State Senate,6,H. TRUMAN CHAFIN,DEM,167
+Mercer,Precinct 62,State Senate,6,MARK R. MAYNARD,REP,354
+Mercer,Precinct 62,State House,27,CAROL B. BAILEY,DEM,178
+Mercer,Precinct 62,State House,27,JOE C. ELLINGTON JR.,REP,386
+Mercer,Precinct 62,State House,27,JOHN H. SHOTT,REP,366
+Mercer,Precinct 62,State House,27,KAREN WHITE,MTN,60
+Mercer,Precinct 62,State House,27,MARTY GEARHEART,REP,345
+Mercer,Precinct 62,County Commission/County Council,28,GREG PUCKETT,REP,396
+Mercer,Precinct 62,County Commission/County Council,28,TERRY BASHAM,DEM,150
+Mercer,Precinct 64,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mercer,Precinct 64,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Mercer,Precinct 64,U.S. Senate,,NATALIE TENNANT,DEM,56
+Mercer,Precinct 64,U.S. Senate,,PHIL HUDOK,CST,0
+Mercer,Precinct 64,U.S. Senate,,SHELLEY MOORE CAPITO,REP,168
+Mercer,Precinct 64,U.S. House,3,EVAN JENKINS,REP,148
+Mercer,Precinct 64,U.S. House,3,NICK J. RAHALL II,DEM,77
+Mercer,Precinct 64,State Senate,6,H. TRUMAN CHAFIN,DEM,62
+Mercer,Precinct 64,State Senate,6,MARK R. MAYNARD,REP,151
+Mercer,Precinct 64,State House,27,CAROL B. BAILEY,DEM,70
+Mercer,Precinct 64,State House,27,JOE C. ELLINGTON JR.,REP,142
+Mercer,Precinct 64,State House,27,JOHN H. SHOTT,REP,139
+Mercer,Precinct 64,State House,27,KAREN WHITE,MTN,44
+Mercer,Precinct 64,State House,27,MARTY GEARHEART,REP,146
+Mercer,Precinct 64,County Commission/County Council,28,GREG PUCKETT,REP,149
+Mercer,Precinct 64,County Commission/County Council,28,TERRY BASHAM,DEM,70
+Mercer,Precinct 65,U.S. Senate,,BOB HENRY BABER,MTN,6
+Mercer,Precinct 65,U.S. Senate,,JOHN S. BUCKLEY,LIB,10
+Mercer,Precinct 65,U.S. Senate,,NATALIE TENNANT,DEM,197
+Mercer,Precinct 65,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 65,U.S. Senate,,SHELLEY MOORE CAPITO,REP,494
+Mercer,Precinct 65,U.S. House,3,EVAN JENKINS,REP,464
+Mercer,Precinct 65,U.S. House,3,NICK J. RAHALL II,DEM,234
+Mercer,Precinct 65,State Senate,6,H. TRUMAN CHAFIN,DEM,272
+Mercer,Precinct 65,State Senate,6,MARK R. MAYNARD,REP,399
+Mercer,Precinct 65,State House,27,CAROL B. BAILEY,DEM,283
+Mercer,Precinct 65,State House,27,JOE C. ELLINGTON JR.,REP,474
+Mercer,Precinct 65,State House,27,JOHN H. SHOTT,REP,469
+Mercer,Precinct 65,State House,27,KAREN WHITE,MTN,73
+Mercer,Precinct 65,State House,27,MARTY GEARHEART,REP,417
+Mercer,Precinct 65,County Commission/County Council,28,GREG PUCKETT,REP,476
+Mercer,Precinct 65,County Commission/County Council,28,TERRY BASHAM,DEM,229
+Mercer,Precinct 66,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mercer,Precinct 66,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mercer,Precinct 66,U.S. Senate,,NATALIE TENNANT,DEM,59
+Mercer,Precinct 66,U.S. Senate,,PHIL HUDOK,CST,2
+Mercer,Precinct 66,U.S. Senate,,SHELLEY MOORE CAPITO,REP,136
+Mercer,Precinct 66,U.S. House,3,EVAN JENKINS,REP,120
+Mercer,Precinct 66,U.S. House,3,NICK J. RAHALL II,DEM,73
+Mercer,Precinct 66,State Senate,6,H. TRUMAN CHAFIN,DEM,83
+Mercer,Precinct 66,State Senate,6,MARK R. MAYNARD,REP,111
+Mercer,Precinct 66,State House,26,CLIF MOORE,DEM,72
+Mercer,Precinct 66,County Commission/County Council,28,GREG PUCKETT,REP,125
+Mercer,Precinct 66,County Commission/County Council,28,TERRY BASHAM,DEM,72
+Mercer,Precinct 67,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mercer,Precinct 67,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mercer,Precinct 67,U.S. Senate,,NATALIE TENNANT,DEM,74
+Mercer,Precinct 67,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 67,U.S. Senate,,SHELLEY MOORE CAPITO,REP,79
+Mercer,Precinct 67,U.S. House,3,EVAN JENKINS,REP,76
+Mercer,Precinct 67,U.S. House,3,NICK J. RAHALL II,DEM,78
+Mercer,Precinct 67,State Senate,6,H. TRUMAN CHAFIN,DEM,80
+Mercer,Precinct 67,State Senate,6,MARK R. MAYNARD,REP,67
+Mercer,Precinct 67,State House,26,CLIF MOORE,DEM,73
+Mercer,Precinct 67,County Commission/County Council,28,GREG PUCKETT,REP,66
+Mercer,Precinct 67,County Commission/County Council,28,TERRY BASHAM,DEM,87
+Mercer,Precinct 68,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mercer,Precinct 68,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mercer,Precinct 68,U.S. Senate,,NATALIE TENNANT,DEM,21
+Mercer,Precinct 68,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 68,U.S. Senate,,SHELLEY MOORE CAPITO,REP,27
+Mercer,Precinct 68,U.S. House,3,EVAN JENKINS,REP,26
+Mercer,Precinct 68,U.S. House,3,NICK J. RAHALL II,DEM,26
+Mercer,Precinct 68,State Senate,6,H. TRUMAN CHAFIN,DEM,28
+Mercer,Precinct 68,State Senate,6,MARK R. MAYNARD,REP,20
+Mercer,Precinct 68,State House,26,CLIF MOORE,DEM,32
+Mercer,Precinct 68,County Commission/County Council,28,GREG PUCKETT,REP,21
+Mercer,Precinct 68,County Commission/County Council,28,TERRY BASHAM,DEM,31
+Mercer,Precinct 69,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mercer,Precinct 69,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mercer,Precinct 69,U.S. Senate,,NATALIE TENNANT,DEM,84
+Mercer,Precinct 69,U.S. Senate,,PHIL HUDOK,CST,0
+Mercer,Precinct 69,U.S. Senate,,SHELLEY MOORE CAPITO,REP,166
+Mercer,Precinct 69,U.S. House,3,EVAN JENKINS,REP,151
+Mercer,Precinct 69,U.S. House,3,NICK J. RAHALL II,DEM,94
+Mercer,Precinct 69,State Senate,6,H. TRUMAN CHAFIN,DEM,118
+Mercer,Precinct 69,State Senate,6,MARK R. MAYNARD,REP,128
+Mercer,Precinct 69,State House,27,CAROL B. BAILEY,DEM,96
+Mercer,Precinct 69,State House,27,JOE C. ELLINGTON JR.,REP,147
+Mercer,Precinct 69,State House,27,JOHN H. SHOTT,REP,166
+Mercer,Precinct 69,State House,27,KAREN WHITE,MTN,24
+Mercer,Precinct 69,State House,27,MARTY GEARHEART,REP,151
+Mercer,Precinct 69,County Commission/County Council,28,GREG PUCKETT,REP,133
+Mercer,Precinct 69,County Commission/County Council,28,TERRY BASHAM,DEM,123
+Mercer,Precinct 71,U.S. Senate,,BOB HENRY BABER,MTN,7
+Mercer,Precinct 71,U.S. Senate,,JOHN S. BUCKLEY,LIB,10
+Mercer,Precinct 71,U.S. Senate,,NATALIE TENNANT,DEM,147
+Mercer,Precinct 71,U.S. Senate,,PHIL HUDOK,CST,3
+Mercer,Precinct 71,U.S. Senate,,SHELLEY MOORE CAPITO,REP,394
+Mercer,Precinct 71,U.S. House,3,EVAN JENKINS,REP,361
+Mercer,Precinct 71,U.S. House,3,NICK J. RAHALL II,DEM,183
+Mercer,Precinct 71,State Senate,6,H. TRUMAN CHAFIN,DEM,221
+Mercer,Precinct 71,State Senate,6,MARK R. MAYNARD,REP,317
+Mercer,Precinct 71,State House,27,CAROL B. BAILEY,DEM,245
+Mercer,Precinct 71,State House,27,JOE C. ELLINGTON JR.,REP,378
+Mercer,Precinct 71,State House,27,JOHN H. SHOTT,REP,398
+Mercer,Precinct 71,State House,27,KAREN WHITE,MTN,57
+Mercer,Precinct 71,State House,27,MARTY GEARHEART,REP,338
+Mercer,Precinct 71,County Commission/County Council,28,GREG PUCKETT,REP,376
+Mercer,Precinct 71,County Commission/County Council,28,TERRY BASHAM,DEM,180
+Mercer,Precinct 72,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mercer,Precinct 72,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Mercer,Precinct 72,U.S. Senate,,NATALIE TENNANT,DEM,95
+Mercer,Precinct 72,U.S. Senate,,PHIL HUDOK,CST,2
+Mercer,Precinct 72,U.S. Senate,,SHELLEY MOORE CAPITO,REP,203
+Mercer,Precinct 72,U.S. House,3,EVAN JENKINS,REP,199
+Mercer,Precinct 72,U.S. House,3,NICK J. RAHALL II,DEM,109
+Mercer,Precinct 72,State Senate,6,H. TRUMAN CHAFIN,DEM,124
+Mercer,Precinct 72,State Senate,6,MARK R. MAYNARD,REP,172
+Mercer,Precinct 72,State House,27,CAROL B. BAILEY,DEM,115
+Mercer,Precinct 72,State House,27,JOE C. ELLINGTON JR.,REP,201
+Mercer,Precinct 72,State House,27,JOHN H. SHOTT,REP,231
+Mercer,Precinct 72,State House,27,KAREN WHITE,MTN,22
+Mercer,Precinct 72,State House,27,MARTY GEARHEART,REP,198
+Mercer,Precinct 72,County Commission/County Council,28,GREG PUCKETT,REP,209
+Mercer,Precinct 72,County Commission/County Council,28,TERRY BASHAM,DEM,95
+Mercer,Precinct 73,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mercer,Precinct 73,U.S. Senate,,JOHN S. BUCKLEY,LIB,10
+Mercer,Precinct 73,U.S. Senate,,NATALIE TENNANT,DEM,101
+Mercer,Precinct 73,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 73,U.S. Senate,,SHELLEY MOORE CAPITO,REP,284
+Mercer,Precinct 73,U.S. House,3,EVAN JENKINS,REP,267
+Mercer,Precinct 73,U.S. House,3,NICK J. RAHALL II,DEM,130
+Mercer,Precinct 73,State Senate,6,H. TRUMAN CHAFIN,DEM,147
+Mercer,Precinct 73,State Senate,6,MARK R. MAYNARD,REP,221
+Mercer,Precinct 73,State House,27,CAROL B. BAILEY,DEM,161
+Mercer,Precinct 73,State House,27,JOE C. ELLINGTON JR.,REP,268
+Mercer,Precinct 73,State House,27,JOHN H. SHOTT,REP,264
+Mercer,Precinct 73,State House,27,KAREN WHITE,MTN,31
+Mercer,Precinct 73,State House,27,MARTY GEARHEART,REP,237
+Mercer,Precinct 73,County Commission/County Council,28,GREG PUCKETT,REP,292
+Mercer,Precinct 73,County Commission/County Council,28,TERRY BASHAM,DEM,105
+Mercer,Precinct 74,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mercer,Precinct 74,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Mercer,Precinct 74,U.S. Senate,,NATALIE TENNANT,DEM,142
+Mercer,Precinct 74,U.S. Senate,,PHIL HUDOK,CST,3
+Mercer,Precinct 74,U.S. Senate,,SHELLEY MOORE CAPITO,REP,316
+Mercer,Precinct 74,U.S. House,3,EVAN JENKINS,REP,297
+Mercer,Precinct 74,U.S. House,3,NICK J. RAHALL II,DEM,163
+Mercer,Precinct 74,State Senate,6,H. TRUMAN CHAFIN,DEM,179
+Mercer,Precinct 74,State Senate,6,MARK R. MAYNARD,REP,259
+Mercer,Precinct 74,State House,27,CAROL B. BAILEY,DEM,199
+Mercer,Precinct 74,State House,27,JOE C. ELLINGTON JR.,REP,327
+Mercer,Precinct 74,State House,27,JOHN H. SHOTT,REP,307
+Mercer,Precinct 74,State House,27,KAREN WHITE,MTN,30
+Mercer,Precinct 74,State House,27,MARTY GEARHEART,REP,285
+Mercer,Precinct 74,County Commission/County Council,28,GREG PUCKETT,REP,320
+Mercer,Precinct 74,County Commission/County Council,28,TERRY BASHAM,DEM,155
+Mercer,Precinct 75,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mercer,Precinct 75,U.S. Senate,,JOHN S. BUCKLEY,LIB,11
+Mercer,Precinct 75,U.S. Senate,,NATALIE TENNANT,DEM,191
+Mercer,Precinct 75,U.S. Senate,,PHIL HUDOK,CST,0
+Mercer,Precinct 75,U.S. Senate,,SHELLEY MOORE CAPITO,REP,461
+Mercer,Precinct 75,U.S. House,3,EVAN JENKINS,REP,429
+Mercer,Precinct 75,U.S. House,3,NICK J. RAHALL II,DEM,229
+Mercer,Precinct 75,State Senate,6,H. TRUMAN CHAFIN,DEM,258
+Mercer,Precinct 75,State Senate,6,MARK R. MAYNARD,REP,372
+Mercer,Precinct 75,State House,27,CAROL B. BAILEY,DEM,297
+Mercer,Precinct 75,State House,27,JOE C. ELLINGTON JR.,REP,444
+Mercer,Precinct 75,State House,27,JOHN H. SHOTT,REP,444
+Mercer,Precinct 75,State House,27,KAREN WHITE,MTN,47
+Mercer,Precinct 75,State House,27,MARTY GEARHEART,REP,385
+Mercer,Precinct 75,County Commission/County Council,28,GREG PUCKETT,REP,472
+Mercer,Precinct 75,County Commission/County Council,28,TERRY BASHAM,DEM,184
+Mercer,Precinct 78,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mercer,Precinct 78,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Mercer,Precinct 78,U.S. Senate,,NATALIE TENNANT,DEM,132
+Mercer,Precinct 78,U.S. Senate,,PHIL HUDOK,CST,5
+Mercer,Precinct 78,U.S. Senate,,SHELLEY MOORE CAPITO,REP,135
+Mercer,Precinct 78,U.S. House,3,EVAN JENKINS,REP,135
+Mercer,Precinct 78,U.S. House,3,NICK J. RAHALL II,DEM,136
+Mercer,Precinct 78,State Senate,6,H. TRUMAN CHAFIN,DEM,150
+Mercer,Precinct 78,State Senate,6,MARK R. MAYNARD,REP,112
+Mercer,Precinct 78,State House,27,CAROL B. BAILEY,DEM,143
+Mercer,Precinct 78,State House,27,JOE C. ELLINGTON JR.,REP,156
+Mercer,Precinct 78,State House,27,JOHN H. SHOTT,REP,139
+Mercer,Precinct 78,State House,27,KAREN WHITE,MTN,29
+Mercer,Precinct 78,State House,27,MARTY GEARHEART,REP,132
+Mercer,Precinct 78,County Commission/County Council,28,GREG PUCKETT,REP,164
+Mercer,Precinct 78,County Commission/County Council,28,TERRY BASHAM,DEM,117
+Mercer,Precinct 79,U.S. Senate,,BOB HENRY BABER,MTN,4
+Mercer,Precinct 79,U.S. Senate,,JOHN S. BUCKLEY,LIB,10
+Mercer,Precinct 79,U.S. Senate,,NATALIE TENNANT,DEM,71
+Mercer,Precinct 79,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 79,U.S. Senate,,SHELLEY MOORE CAPITO,REP,217
+Mercer,Precinct 79,U.S. House,3,EVAN JENKINS,REP,205
+Mercer,Precinct 79,U.S. House,3,NICK J. RAHALL II,DEM,90
+Mercer,Precinct 79,State Senate,6,H. TRUMAN CHAFIN,DEM,106
+Mercer,Precinct 79,State Senate,6,MARK R. MAYNARD,REP,175
+Mercer,Precinct 79,State House,27,CAROL B. BAILEY,DEM,79
+Mercer,Precinct 79,State House,27,JOE C. ELLINGTON JR.,REP,191
+Mercer,Precinct 79,State House,27,JOHN H. SHOTT,REP,222
+Mercer,Precinct 79,State House,27,KAREN WHITE,MTN,35
+Mercer,Precinct 79,State House,27,MARTY GEARHEART,REP,200
+Mercer,Precinct 79,County Commission/County Council,28,GREG PUCKETT,REP,208
+Mercer,Precinct 79,County Commission/County Council,28,TERRY BASHAM,DEM,86
+Mercer,Precinct 80,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mercer,Precinct 80,U.S. Senate,,JOHN S. BUCKLEY,LIB,10
+Mercer,Precinct 80,U.S. Senate,,NATALIE TENNANT,DEM,118
+Mercer,Precinct 80,U.S. Senate,,PHIL HUDOK,CST,2
+Mercer,Precinct 80,U.S. Senate,,SHELLEY MOORE CAPITO,REP,188
+Mercer,Precinct 80,U.S. House,3,EVAN JENKINS,REP,183
+Mercer,Precinct 80,U.S. House,3,NICK J. RAHALL II,DEM,132
+Mercer,Precinct 80,State Senate,6,H. TRUMAN CHAFIN,DEM,143
+Mercer,Precinct 80,State Senate,6,MARK R. MAYNARD,REP,160
+Mercer,Precinct 80,State House,27,CAROL B. BAILEY,DEM,150
+Mercer,Precinct 80,State House,27,JOE C. ELLINGTON JR.,REP,187
+Mercer,Precinct 80,State House,27,JOHN H. SHOTT,REP,199
+Mercer,Precinct 80,State House,27,KAREN WHITE,MTN,27
+Mercer,Precinct 80,State House,27,MARTY GEARHEART,REP,169
+Mercer,Precinct 80,County Commission/County Council,28,GREG PUCKETT,REP,174
+Mercer,Precinct 80,County Commission/County Council,28,TERRY BASHAM,DEM,148
+Mercer,Precinct 81,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mercer,Precinct 81,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Mercer,Precinct 81,U.S. Senate,,NATALIE TENNANT,DEM,108
+Mercer,Precinct 81,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 81,U.S. Senate,,SHELLEY MOORE CAPITO,REP,218
+Mercer,Precinct 81,U.S. House,3,EVAN JENKINS,REP,195
+Mercer,Precinct 81,U.S. House,3,NICK J. RAHALL II,DEM,124
+Mercer,Precinct 81,State Senate,6,H. TRUMAN CHAFIN,DEM,130
+Mercer,Precinct 81,State Senate,6,MARK R. MAYNARD,REP,184
+Mercer,Precinct 81,State House,27,CAROL B. BAILEY,DEM,144
+Mercer,Precinct 81,State House,27,JOE C. ELLINGTON JR.,REP,227
+Mercer,Precinct 81,State House,27,JOHN H. SHOTT,REP,224
+Mercer,Precinct 81,State House,27,KAREN WHITE,MTN,17
+Mercer,Precinct 81,State House,27,MARTY GEARHEART,REP,203
+Mercer,Precinct 81,County Commission/County Council,28,GREG PUCKETT,REP,249
+Mercer,Precinct 81,County Commission/County Council,28,TERRY BASHAM,DEM,82
+Mercer,Precinct 82,U.S. Senate,,BOB HENRY BABER,MTN,6
+Mercer,Precinct 82,U.S. Senate,,JOHN S. BUCKLEY,LIB,10
+Mercer,Precinct 82,U.S. Senate,,NATALIE TENNANT,DEM,160
+Mercer,Precinct 82,U.S. Senate,,PHIL HUDOK,CST,4
+Mercer,Precinct 82,U.S. Senate,,SHELLEY MOORE CAPITO,REP,283
+Mercer,Precinct 82,U.S. House,3,EVAN JENKINS,REP,263
+Mercer,Precinct 82,U.S. House,3,NICK J. RAHALL II,DEM,181
+Mercer,Precinct 82,State Senate,6,H. TRUMAN CHAFIN,DEM,198
+Mercer,Precinct 82,State Senate,6,MARK R. MAYNARD,REP,226
+Mercer,Precinct 82,State House,27,CAROL B. BAILEY,DEM,219
+Mercer,Precinct 82,State House,27,JOE C. ELLINGTON JR.,REP,287
+Mercer,Precinct 82,State House,27,JOHN H. SHOTT,REP,282
+Mercer,Precinct 82,State House,27,KAREN WHITE,MTN,55
+Mercer,Precinct 82,State House,27,MARTY GEARHEART,REP,237
+Mercer,Precinct 82,County Commission/County Council,28,GREG PUCKETT,REP,299
+Mercer,Precinct 82,County Commission/County Council,28,TERRY BASHAM,DEM,158
+Mercer,Precinct 85,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mercer,Precinct 85,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Mercer,Precinct 85,U.S. Senate,,NATALIE TENNANT,DEM,39
+Mercer,Precinct 85,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 85,U.S. Senate,,SHELLEY MOORE CAPITO,REP,61
+Mercer,Precinct 85,U.S. House,3,EVAN JENKINS,REP,60
+Mercer,Precinct 85,U.S. House,3,NICK J. RAHALL II,DEM,39
+Mercer,Precinct 85,State Senate,6,H. TRUMAN CHAFIN,DEM,45
+Mercer,Precinct 85,State Senate,6,MARK R. MAYNARD,REP,49
+Mercer,Precinct 85,State House,27,CAROL B. BAILEY,DEM,47
+Mercer,Precinct 85,State House,27,JOE C. ELLINGTON JR.,REP,56
+Mercer,Precinct 85,State House,27,JOHN H. SHOTT,REP,62
+Mercer,Precinct 85,State House,27,KAREN WHITE,MTN,12
+Mercer,Precinct 85,State House,27,MARTY GEARHEART,REP,48
+Mercer,Precinct 85,County Commission/County Council,28,GREG PUCKETT,REP,63
+Mercer,Precinct 85,County Commission/County Council,28,TERRY BASHAM,DEM,37
+Mercer,Precinct 86,U.S. Senate,,BOB HENRY BABER,MTN,6
+Mercer,Precinct 86,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Mercer,Precinct 86,U.S. Senate,,NATALIE TENNANT,DEM,117
+Mercer,Precinct 86,U.S. Senate,,PHIL HUDOK,CST,4
+Mercer,Precinct 86,U.S. Senate,,SHELLEY MOORE CAPITO,REP,213
+Mercer,Precinct 86,U.S. House,3,EVAN JENKINS,REP,189
+Mercer,Precinct 86,U.S. House,3,NICK J. RAHALL II,DEM,144
+Mercer,Precinct 86,State Senate,6,H. TRUMAN CHAFIN,DEM,156
+Mercer,Precinct 86,State Senate,6,MARK R. MAYNARD,REP,163
+Mercer,Precinct 86,State House,27,CAROL B. BAILEY,DEM,163
+Mercer,Precinct 86,State House,27,JOE C. ELLINGTON JR.,REP,214
+Mercer,Precinct 86,State House,27,JOHN H. SHOTT,REP,198
+Mercer,Precinct 86,State House,27,KAREN WHITE,MTN,24
+Mercer,Precinct 86,State House,27,MARTY GEARHEART,REP,182
+Mercer,Precinct 86,County Commission/County Council,28,GREG PUCKETT,REP,222
+Mercer,Precinct 86,County Commission/County Council,28,TERRY BASHAM,DEM,119
+Mercer,Precinct 88,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mercer,Precinct 88,U.S. Senate,,JOHN S. BUCKLEY,LIB,11
+Mercer,Precinct 88,U.S. Senate,,NATALIE TENNANT,DEM,178
+Mercer,Precinct 88,U.S. Senate,,PHIL HUDOK,CST,2
+Mercer,Precinct 88,U.S. Senate,,SHELLEY MOORE CAPITO,REP,479
+Mercer,Precinct 88,U.S. House,3,EVAN JENKINS,REP,444
+Mercer,Precinct 88,U.S. House,3,NICK J. RAHALL II,DEM,208
+Mercer,Precinct 88,State Senate,6,H. TRUMAN CHAFIN,DEM,236
+Mercer,Precinct 88,State Senate,6,MARK R. MAYNARD,REP,392
+Mercer,Precinct 88,State House,27,CAROL B. BAILEY,DEM,261
+Mercer,Precinct 88,State House,27,JOE C. ELLINGTON JR.,REP,463
+Mercer,Precinct 88,State House,27,JOHN H. SHOTT,REP,447
+Mercer,Precinct 88,State House,27,KAREN WHITE,MTN,48
+Mercer,Precinct 88,State House,27,MARTY GEARHEART,REP,407
+Mercer,Precinct 88,County Commission/County Council,28,GREG PUCKETT,REP,468
+Mercer,Precinct 88,County Commission/County Council,28,TERRY BASHAM,DEM,199
+Mercer,Precinct 89,U.S. Senate,,BOB HENRY BABER,MTN,4
+Mercer,Precinct 89,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mercer,Precinct 89,U.S. Senate,,NATALIE TENNANT,DEM,34
+Mercer,Precinct 89,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 89,U.S. Senate,,SHELLEY MOORE CAPITO,REP,85
+Mercer,Precinct 89,U.S. House,3,EVAN JENKINS,REP,84
+Mercer,Precinct 89,U.S. House,3,NICK J. RAHALL II,DEM,42
+Mercer,Precinct 89,State Senate,6,H. TRUMAN CHAFIN,DEM,56
+Mercer,Precinct 89,State Senate,6,MARK R. MAYNARD,REP,62
+Mercer,Precinct 89,State House,27,CAROL B. BAILEY,DEM,49
+Mercer,Precinct 89,State House,27,JOE C. ELLINGTON JR.,REP,82
+Mercer,Precinct 89,State House,27,JOHN H. SHOTT,REP,82
+Mercer,Precinct 89,State House,27,KAREN WHITE,MTN,13
+Mercer,Precinct 89,State House,27,MARTY GEARHEART,REP,65
+Mercer,Precinct 89,County Commission/County Council,28,GREG PUCKETT,REP,93
+Mercer,Precinct 89,County Commission/County Council,28,TERRY BASHAM,DEM,33
+Mercer,Precinct 95,U.S. Senate,,BOB HENRY BABER,MTN,5
+Mercer,Precinct 95,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mercer,Precinct 95,U.S. Senate,,NATALIE TENNANT,DEM,68
+Mercer,Precinct 95,U.S. Senate,,PHIL HUDOK,CST,2
+Mercer,Precinct 95,U.S. Senate,,SHELLEY MOORE CAPITO,REP,149
+Mercer,Precinct 95,U.S. House,3,EVAN JENKINS,REP,145
+Mercer,Precinct 95,U.S. House,3,NICK J. RAHALL II,DEM,74
+Mercer,Precinct 95,State Senate,6,H. TRUMAN CHAFIN,DEM,90
+Mercer,Precinct 95,State Senate,6,MARK R. MAYNARD,REP,126
+Mercer,Precinct 95,State House,27,CAROL B. BAILEY,DEM,104
+Mercer,Precinct 95,State House,27,JOE C. ELLINGTON JR.,REP,144
+Mercer,Precinct 95,State House,27,JOHN H. SHOTT,REP,133
+Mercer,Precinct 95,State House,27,KAREN WHITE,MTN,30
+Mercer,Precinct 95,State House,27,MARTY GEARHEART,REP,126
+Mercer,Precinct 95,County Commission/County Council,28,GREG PUCKETT,REP,152
+Mercer,Precinct 95,County Commission/County Council,28,TERRY BASHAM,DEM,75
+Mercer,Precinct 96,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mercer,Precinct 96,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mercer,Precinct 96,U.S. Senate,,NATALIE TENNANT,DEM,41
+Mercer,Precinct 96,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 96,U.S. Senate,,SHELLEY MOORE CAPITO,REP,131
+Mercer,Precinct 96,U.S. House,3,EVAN JENKINS,REP,116
+Mercer,Precinct 96,U.S. House,3,NICK J. RAHALL II,DEM,54
+Mercer,Precinct 96,State Senate,6,H. TRUMAN CHAFIN,DEM,61
+Mercer,Precinct 96,State Senate,6,MARK R. MAYNARD,REP,102
+Mercer,Precinct 96,State House,27,CAROL B. BAILEY,DEM,64
+Mercer,Precinct 96,State House,27,JOE C. ELLINGTON JR.,REP,106
+Mercer,Precinct 96,State House,27,JOHN H. SHOTT,REP,122
+Mercer,Precinct 96,State House,27,KAREN WHITE,MTN,14
+Mercer,Precinct 96,State House,27,MARTY GEARHEART,REP,108
+Mercer,Precinct 96,County Commission/County Council,28,GREG PUCKETT,REP,110
+Mercer,Precinct 96,County Commission/County Council,28,TERRY BASHAM,DEM,66
+Mercer,Precinct 98,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mercer,Precinct 98,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Mercer,Precinct 98,U.S. Senate,,NATALIE TENNANT,DEM,101
+Mercer,Precinct 98,U.S. Senate,,PHIL HUDOK,CST,1
+Mercer,Precinct 98,U.S. Senate,,SHELLEY MOORE CAPITO,REP,293
+Mercer,Precinct 98,U.S. House,3,EVAN JENKINS,REP,281
+Mercer,Precinct 98,U.S. House,3,NICK J. RAHALL II,DEM,117
+Mercer,Precinct 98,State Senate,6,H. TRUMAN CHAFIN,DEM,138
+Mercer,Precinct 98,State Senate,6,MARK R. MAYNARD,REP,245
+Mercer,Precinct 98,State House,27,CAROL B. BAILEY,DEM,140
+Mercer,Precinct 98,State House,27,JOE C. ELLINGTON JR.,REP,269
+Mercer,Precinct 98,State House,27,JOHN H. SHOTT,REP,284
+Mercer,Precinct 98,State House,27,KAREN WHITE,MTN,24
+Mercer,Precinct 98,State House,27,MARTY GEARHEART,REP,232
+Mercer,Precinct 98,County Commission/County Council,28,GREG PUCKETT,REP,293
+Mercer,Precinct 98,County Commission/County Council,28,TERRY BASHAM,DEM,103

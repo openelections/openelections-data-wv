@@ -1,0 +1,703 @@
+county,precinct,office,district,candidate,party,votes
+Fayette,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,5
+Fayette,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Fayette,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,196
+Fayette,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,0
+Fayette,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,196
+Fayette,Precinct 1,U.S. House,3,EVAN JENKINS,REP,179
+Fayette,Precinct 1,U.S. House,3,NICK J. RAHALL II,DEM,208
+Fayette,Precinct 1,State Senate,10,DUANE ZOBRIST,REP,153
+Fayette,Precinct 1,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,225
+Fayette,Precinct 1,State House,32,DAVE PERRY,DEM,181
+Fayette,Precinct 1,State House,32,JOHN PINO,DEM,138
+Fayette,Precinct 1,State House,32,KAYLA KESSINGER,REP,140
+Fayette,Precinct 1,State House,32,MARGARET ANNE STAGGERS,DEM,158
+Fayette,Precinct 1,State House,32,TIGHE BULLOCK,MTN,18
+Fayette,Precinct 1,State House,32,TOM FAST,REP,201
+Fayette,Precinct 1,State House,32,TOM LOUISOS,IND,138
+Fayette,Precinct 1,State House,32,WILLIAM F. HUGHES,REP,90
+Fayette,Precinct 1,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,281
+Fayette,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,6
+Fayette,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Fayette,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,135
+Fayette,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,3
+Fayette,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,262
+Fayette,Precinct 4,U.S. House,3,EVAN JENKINS,REP,257
+Fayette,Precinct 4,U.S. House,3,NICK J. RAHALL II,DEM,144
+Fayette,Precinct 4,State Senate,10,DUANE ZOBRIST,REP,245
+Fayette,Precinct 4,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,154
+Fayette,Precinct 4,State House,32,DAVE PERRY,DEM,122
+Fayette,Precinct 4,State House,32,JOHN PINO,DEM,112
+Fayette,Precinct 4,State House,32,KAYLA KESSINGER,REP,194
+Fayette,Precinct 4,State House,32,MARGARET ANNE STAGGERS,DEM,124
+Fayette,Precinct 4,State House,32,TIGHE BULLOCK,MTN,19
+Fayette,Precinct 4,State House,32,TOM FAST,REP,267
+Fayette,Precinct 4,State House,32,TOM LOUISOS,IND,96
+Fayette,Precinct 4,State House,32,WILLIAM F. HUGHES,REP,127
+Fayette,Precinct 4,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,256
+Fayette,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,4
+Fayette,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Fayette,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,99
+Fayette,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,116
+Fayette,Precinct 5,U.S. House,3,EVAN JENKINS,REP,109
+Fayette,Precinct 5,U.S. House,3,NICK J. RAHALL II,DEM,109
+Fayette,Precinct 5,State Senate,10,DUANE ZOBRIST,REP,99
+Fayette,Precinct 5,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,111
+Fayette,Precinct 5,State House,32,DAVE PERRY,DEM,104
+Fayette,Precinct 5,State House,32,JOHN PINO,DEM,68
+Fayette,Precinct 5,State House,32,KAYLA KESSINGER,REP,89
+Fayette,Precinct 5,State House,32,MARGARET ANNE STAGGERS,DEM,83
+Fayette,Precinct 5,State House,32,TIGHE BULLOCK,MTN,12
+Fayette,Precinct 5,State House,32,TOM FAST,REP,98
+Fayette,Precinct 5,State House,32,TOM LOUISOS,IND,80
+Fayette,Precinct 5,State House,32,WILLIAM F. HUGHES,REP,54
+Fayette,Precinct 5,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,165
+Fayette,Precinct 8,U.S. Senate,,BOB HENRY BABER,MTN,4
+Fayette,Precinct 8,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Fayette,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,131
+Fayette,Precinct 8,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,193
+Fayette,Precinct 8,U.S. House,3,EVAN JENKINS,REP,180
+Fayette,Precinct 8,U.S. House,3,NICK J. RAHALL II,DEM,145
+Fayette,Precinct 8,State Senate,10,DUANE ZOBRIST,REP,167
+Fayette,Precinct 8,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,142
+Fayette,Precinct 8,State House,32,DAVE PERRY,DEM,172
+Fayette,Precinct 8,State House,32,JOHN PINO,DEM,103
+Fayette,Precinct 8,State House,32,KAYLA KESSINGER,REP,126
+Fayette,Precinct 8,State House,32,MARGARET ANNE STAGGERS,DEM,94
+Fayette,Precinct 8,State House,32,TIGHE BULLOCK,MTN,18
+Fayette,Precinct 8,State House,32,TOM FAST,REP,184
+Fayette,Precinct 8,State House,32,TOM LOUISOS,IND,115
+Fayette,Precinct 8,State House,32,WILLIAM F. HUGHES,REP,65
+Fayette,Precinct 8,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,230
+Fayette,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,9
+Fayette,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Fayette,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,96
+Fayette,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,0
+Fayette,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,111
+Fayette,Precinct 9,U.S. House,3,EVAN JENKINS,REP,111
+Fayette,Precinct 9,U.S. House,3,NICK J. RAHALL II,DEM,104
+Fayette,Precinct 9,State Senate,10,DUANE ZOBRIST,REP,104
+Fayette,Precinct 9,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,107
+Fayette,Precinct 9,State House,32,DAVE PERRY,DEM,88
+Fayette,Precinct 9,State House,32,JOHN PINO,DEM,74
+Fayette,Precinct 9,State House,32,KAYLA KESSINGER,REP,65
+Fayette,Precinct 9,State House,32,MARGARET ANNE STAGGERS,DEM,75
+Fayette,Precinct 9,State House,32,TIGHE BULLOCK,MTN,15
+Fayette,Precinct 9,State House,32,TOM FAST,REP,107
+Fayette,Precinct 9,State House,32,TOM LOUISOS,IND,80
+Fayette,Precinct 9,State House,32,WILLIAM F. HUGHES,REP,49
+Fayette,Precinct 9,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,157
+Fayette,Precinct 10,U.S. Senate,,BOB HENRY BABER,MTN,7
+Fayette,Precinct 10,U.S. Senate,,JOHN S. BUCKLEY,LIB,10
+Fayette,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,134
+Fayette,Precinct 10,U.S. Senate,,PHIL HUDOK,CST,2
+Fayette,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,170
+Fayette,Precinct 10,U.S. House,3,EVAN JENKINS,REP,146
+Fayette,Precinct 10,U.S. House,3,NICK J. RAHALL II,DEM,169
+Fayette,Precinct 10,State Senate,10,DUANE ZOBRIST,REP,149
+Fayette,Precinct 10,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,159
+Fayette,Precinct 10,State House,32,DAVE PERRY,DEM,141
+Fayette,Precinct 10,State House,32,JOHN PINO,DEM,97
+Fayette,Precinct 10,State House,32,KAYLA KESSINGER,REP,108
+Fayette,Precinct 10,State House,32,MARGARET ANNE STAGGERS,DEM,107
+Fayette,Precinct 10,State House,32,TIGHE BULLOCK,MTN,22
+Fayette,Precinct 10,State House,32,TOM FAST,REP,167
+Fayette,Precinct 10,State House,32,TOM LOUISOS,IND,123
+Fayette,Precinct 10,State House,32,WILLIAM F. HUGHES,REP,62
+Fayette,Precinct 10,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,226
+Fayette,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,6
+Fayette,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Fayette,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,130
+Fayette,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,3
+Fayette,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,215
+Fayette,Precinct 11,U.S. House,3,EVAN JENKINS,REP,203
+Fayette,Precinct 11,U.S. House,3,NICK J. RAHALL II,DEM,143
+Fayette,Precinct 11,State Senate,10,DUANE ZOBRIST,REP,183
+Fayette,Precinct 11,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,150
+Fayette,Precinct 11,State House,32,DAVE PERRY,DEM,152
+Fayette,Precinct 11,State House,32,JOHN PINO,DEM,106
+Fayette,Precinct 11,State House,32,KAYLA KESSINGER,REP,142
+Fayette,Precinct 11,State House,32,MARGARET ANNE STAGGERS,DEM,105
+Fayette,Precinct 11,State House,32,TIGHE BULLOCK,MTN,17
+Fayette,Precinct 11,State House,32,TOM FAST,REP,209
+Fayette,Precinct 11,State House,32,TOM LOUISOS,IND,128
+Fayette,Precinct 11,State House,32,WILLIAM F. HUGHES,REP,78
+Fayette,Precinct 11,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,229
+Fayette,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,5
+Fayette,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,14
+Fayette,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,184
+Fayette,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,0
+Fayette,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,210
+Fayette,Precinct 12,U.S. House,3,EVAN JENKINS,REP,184
+Fayette,Precinct 12,U.S. House,3,NICK J. RAHALL II,DEM,213
+Fayette,Precinct 12,State Senate,10,DUANE ZOBRIST,REP,174
+Fayette,Precinct 12,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,215
+Fayette,Precinct 12,State House,32,DAVE PERRY,DEM,182
+Fayette,Precinct 12,State House,32,JOHN PINO,DEM,132
+Fayette,Precinct 12,State House,32,KAYLA KESSINGER,REP,145
+Fayette,Precinct 12,State House,32,MARGARET ANNE STAGGERS,DEM,135
+Fayette,Precinct 12,State House,32,TIGHE BULLOCK,MTN,31
+Fayette,Precinct 12,State House,32,TOM FAST,REP,187
+Fayette,Precinct 12,State House,32,TOM LOUISOS,IND,149
+Fayette,Precinct 12,State House,32,WILLIAM F. HUGHES,REP,82
+Fayette,Precinct 12,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,310
+Fayette,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,9
+Fayette,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Fayette,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,106
+Fayette,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,183
+Fayette,Precinct 13,U.S. House,3,EVAN JENKINS,REP,177
+Fayette,Precinct 13,U.S. House,3,NICK J. RAHALL II,DEM,121
+Fayette,Precinct 13,State Senate,10,DUANE ZOBRIST,REP,167
+Fayette,Precinct 13,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,125
+Fayette,Precinct 13,State House,32,DAVE PERRY,DEM,123
+Fayette,Precinct 13,State House,32,JOHN PINO,DEM,77
+Fayette,Precinct 13,State House,32,KAYLA KESSINGER,REP,137
+Fayette,Precinct 13,State House,32,MARGARET ANNE STAGGERS,DEM,92
+Fayette,Precinct 13,State House,32,TIGHE BULLOCK,MTN,20
+Fayette,Precinct 13,State House,32,TOM FAST,REP,178
+Fayette,Precinct 13,State House,32,TOM LOUISOS,IND,101
+Fayette,Precinct 13,State House,32,WILLIAM F. HUGHES,REP,83
+Fayette,Precinct 13,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,201
+Fayette,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,3
+Fayette,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Fayette,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,154
+Fayette,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,156
+Fayette,Precinct 15,U.S. House,3,EVAN JENKINS,REP,147
+Fayette,Precinct 15,U.S. House,3,NICK J. RAHALL II,DEM,166
+Fayette,Precinct 15,State Senate,10,DUANE ZOBRIST,REP,137
+Fayette,Precinct 15,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,170
+Fayette,Precinct 15,State House,32,DAVE PERRY,DEM,166
+Fayette,Precinct 15,State House,32,JOHN PINO,DEM,110
+Fayette,Precinct 15,State House,32,KAYLA KESSINGER,REP,108
+Fayette,Precinct 15,State House,32,MARGARET ANNE STAGGERS,DEM,130
+Fayette,Precinct 15,State House,32,TIGHE BULLOCK,MTN,19
+Fayette,Precinct 15,State House,32,TOM FAST,REP,143
+Fayette,Precinct 15,State House,32,TOM LOUISOS,IND,106
+Fayette,Precinct 15,State House,32,WILLIAM F. HUGHES,REP,65
+Fayette,Precinct 15,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,239
+Fayette,Precinct 17,U.S. Senate,,BOB HENRY BABER,MTN,3
+Fayette,Precinct 17,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Fayette,Precinct 17,U.S. Senate,,NATALIE TENNANT,DEM,69
+Fayette,Precinct 17,U.S. Senate,,PHIL HUDOK,CST,5
+Fayette,Precinct 17,U.S. Senate,,SHELLEY MOORE CAPITO,REP,144
+Fayette,Precinct 17,U.S. House,3,EVAN JENKINS,REP,147
+Fayette,Precinct 17,U.S. House,3,NICK J. RAHALL II,DEM,69
+Fayette,Precinct 17,State Senate,10,DUANE ZOBRIST,REP,138
+Fayette,Precinct 17,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,71
+Fayette,Precinct 17,State House,32,DAVE PERRY,DEM,62
+Fayette,Precinct 17,State House,32,JOHN PINO,DEM,65
+Fayette,Precinct 17,State House,32,KAYLA KESSINGER,REP,123
+Fayette,Precinct 17,State House,32,MARGARET ANNE STAGGERS,DEM,57
+Fayette,Precinct 17,State House,32,TIGHE BULLOCK,MTN,7
+Fayette,Precinct 17,State House,32,TOM FAST,REP,100
+Fayette,Precinct 17,State House,32,TOM LOUISOS,IND,39
+Fayette,Precinct 17,State House,32,WILLIAM F. HUGHES,REP,120
+Fayette,Precinct 17,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,136
+Fayette,Precinct 18,U.S. Senate,,BOB HENRY BABER,MTN,1
+Fayette,Precinct 18,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Fayette,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,59
+Fayette,Precinct 18,U.S. Senate,,PHIL HUDOK,CST,0
+Fayette,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,109
+Fayette,Precinct 18,U.S. House,3,EVAN JENKINS,REP,98
+Fayette,Precinct 18,U.S. House,3,NICK J. RAHALL II,DEM,68
+Fayette,Precinct 18,State Senate,10,DUANE ZOBRIST,REP,93
+Fayette,Precinct 18,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,68
+Fayette,Precinct 18,State House,32,DAVE PERRY,DEM,60
+Fayette,Precinct 18,State House,32,JOHN PINO,DEM,45
+Fayette,Precinct 18,State House,32,KAYLA KESSINGER,REP,74
+Fayette,Precinct 18,State House,32,MARGARET ANNE STAGGERS,DEM,47
+Fayette,Precinct 18,State House,32,TIGHE BULLOCK,MTN,4
+Fayette,Precinct 18,State House,32,TOM FAST,REP,79
+Fayette,Precinct 18,State House,32,TOM LOUISOS,IND,61
+Fayette,Precinct 18,State House,32,WILLIAM F. HUGHES,REP,66
+Fayette,Precinct 18,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,93
+Fayette,Precinct 19,U.S. Senate,,BOB HENRY BABER,MTN,6
+Fayette,Precinct 19,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Fayette,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,171
+Fayette,Precinct 19,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,156
+Fayette,Precinct 19,U.S. House,3,EVAN JENKINS,REP,145
+Fayette,Precinct 19,U.S. House,3,NICK J. RAHALL II,DEM,183
+Fayette,Precinct 19,State Senate,10,DUANE ZOBRIST,REP,131
+Fayette,Precinct 19,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,182
+Fayette,Precinct 19,State House,32,DAVE PERRY,DEM,150
+Fayette,Precinct 19,State House,32,JOHN PINO,DEM,134
+Fayette,Precinct 19,State House,32,KAYLA KESSINGER,REP,126
+Fayette,Precinct 19,State House,32,MARGARET ANNE STAGGERS,DEM,143
+Fayette,Precinct 19,State House,32,TIGHE BULLOCK,MTN,29
+Fayette,Precinct 19,State House,32,TOM FAST,REP,124
+Fayette,Precinct 19,State House,32,TOM LOUISOS,IND,105
+Fayette,Precinct 19,State House,32,WILLIAM F. HUGHES,REP,77
+Fayette,Precinct 19,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,225
+Fayette,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,2
+Fayette,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Fayette,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,89
+Fayette,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,119
+Fayette,Precinct 23,U.S. House,3,EVAN JENKINS,REP,104
+Fayette,Precinct 23,U.S. House,3,NICK J. RAHALL II,DEM,108
+Fayette,Precinct 23,State Senate,10,DUANE ZOBRIST,REP,88
+Fayette,Precinct 23,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,115
+Fayette,Precinct 23,State House,32,DAVE PERRY,DEM,99
+Fayette,Precinct 23,State House,32,JOHN PINO,DEM,63
+Fayette,Precinct 23,State House,32,KAYLA KESSINGER,REP,128
+Fayette,Precinct 23,State House,32,MARGARET ANNE STAGGERS,DEM,66
+Fayette,Precinct 23,State House,32,TIGHE BULLOCK,MTN,2
+Fayette,Precinct 23,State House,32,TOM FAST,REP,77
+Fayette,Precinct 23,State House,32,TOM LOUISOS,IND,45
+Fayette,Precinct 23,State House,32,WILLIAM F. HUGHES,REP,63
+Fayette,Precinct 23,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,151
+Fayette,Precinct 24,U.S. Senate,,BOB HENRY BABER,MTN,4
+Fayette,Precinct 24,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Fayette,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,63
+Fayette,Precinct 24,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,96
+Fayette,Precinct 24,U.S. House,3,EVAN JENKINS,REP,90
+Fayette,Precinct 24,U.S. House,3,NICK J. RAHALL II,DEM,72
+Fayette,Precinct 24,State Senate,10,DUANE ZOBRIST,REP,80
+Fayette,Precinct 24,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,80
+Fayette,Precinct 24,State House,32,DAVE PERRY,DEM,65
+Fayette,Precinct 24,State House,32,JOHN PINO,DEM,63
+Fayette,Precinct 24,State House,32,KAYLA KESSINGER,REP,93
+Fayette,Precinct 24,State House,32,MARGARET ANNE STAGGERS,DEM,64
+Fayette,Precinct 24,State House,32,TIGHE BULLOCK,MTN,3
+Fayette,Precinct 24,State House,32,TOM FAST,REP,72
+Fayette,Precinct 24,State House,32,TOM LOUISOS,IND,31
+Fayette,Precinct 24,State House,32,WILLIAM F. HUGHES,REP,44
+Fayette,Precinct 24,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,106
+Fayette,Precinct 26,U.S. Senate,,BOB HENRY BABER,MTN,1
+Fayette,Precinct 26,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Fayette,Precinct 26,U.S. Senate,,NATALIE TENNANT,DEM,60
+Fayette,Precinct 26,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 26,U.S. Senate,,SHELLEY MOORE CAPITO,REP,43
+Fayette,Precinct 26,U.S. House,3,EVAN JENKINS,REP,35
+Fayette,Precinct 26,U.S. House,3,NICK J. RAHALL II,DEM,70
+Fayette,Precinct 26,State Senate,10,DUANE ZOBRIST,REP,36
+Fayette,Precinct 26,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,64
+Fayette,Precinct 26,State House,32,DAVE PERRY,DEM,57
+Fayette,Precinct 26,State House,32,JOHN PINO,DEM,60
+Fayette,Precinct 26,State House,32,KAYLA KESSINGER,REP,25
+Fayette,Precinct 26,State House,32,MARGARET ANNE STAGGERS,DEM,53
+Fayette,Precinct 26,State House,32,TIGHE BULLOCK,MTN,1
+Fayette,Precinct 26,State House,32,TOM FAST,REP,34
+Fayette,Precinct 26,State House,32,TOM LOUISOS,IND,14
+Fayette,Precinct 26,State House,32,WILLIAM F. HUGHES,REP,27
+Fayette,Precinct 26,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,81
+Fayette,Precinct 28,U.S. Senate,,BOB HENRY BABER,MTN,2
+Fayette,Precinct 28,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Fayette,Precinct 28,U.S. Senate,,NATALIE TENNANT,DEM,148
+Fayette,Precinct 28,U.S. Senate,,PHIL HUDOK,CST,0
+Fayette,Precinct 28,U.S. Senate,,SHELLEY MOORE CAPITO,REP,88
+Fayette,Precinct 28,U.S. House,3,EVAN JENKINS,REP,72
+Fayette,Precinct 28,U.S. House,3,NICK J. RAHALL II,DEM,163
+Fayette,Precinct 28,State Senate,10,DUANE ZOBRIST,REP,68
+Fayette,Precinct 28,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,154
+Fayette,Precinct 28,State House,32,DAVE PERRY,DEM,155
+Fayette,Precinct 28,State House,32,JOHN PINO,DEM,137
+Fayette,Precinct 28,State House,32,KAYLA KESSINGER,REP,54
+Fayette,Precinct 28,State House,32,MARGARET ANNE STAGGERS,DEM,121
+Fayette,Precinct 28,State House,32,TIGHE BULLOCK,MTN,4
+Fayette,Precinct 28,State House,32,TOM FAST,REP,67
+Fayette,Precinct 28,State House,32,TOM LOUISOS,IND,43
+Fayette,Precinct 28,State House,32,WILLIAM F. HUGHES,REP,43
+Fayette,Precinct 28,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,181
+Fayette,Precinct 29,U.S. Senate,,BOB HENRY BABER,MTN,5
+Fayette,Precinct 29,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Fayette,Precinct 29,U.S. Senate,,NATALIE TENNANT,DEM,140
+Fayette,Precinct 29,U.S. Senate,,PHIL HUDOK,CST,2
+Fayette,Precinct 29,U.S. Senate,,SHELLEY MOORE CAPITO,REP,127
+Fayette,Precinct 29,U.S. House,3,EVAN JENKINS,REP,109
+Fayette,Precinct 29,U.S. House,3,NICK J. RAHALL II,DEM,163
+Fayette,Precinct 29,State Senate,10,DUANE ZOBRIST,REP,118
+Fayette,Precinct 29,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,142
+Fayette,Precinct 29,State House,32,DAVE PERRY,DEM,122
+Fayette,Precinct 29,State House,32,JOHN PINO,DEM,127
+Fayette,Precinct 29,State House,32,KAYLA KESSINGER,REP,83
+Fayette,Precinct 29,State House,32,MARGARET ANNE STAGGERS,DEM,131
+Fayette,Precinct 29,State House,32,TIGHE BULLOCK,MTN,12
+Fayette,Precinct 29,State House,32,TOM FAST,REP,110
+Fayette,Precinct 29,State House,32,TOM LOUISOS,IND,67
+Fayette,Precinct 29,State House,32,WILLIAM F. HUGHES,REP,79
+Fayette,Precinct 29,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,199
+Fayette,Precinct 31,U.S. Senate,,BOB HENRY BABER,MTN,1
+Fayette,Precinct 31,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Fayette,Precinct 31,U.S. Senate,,NATALIE TENNANT,DEM,51
+Fayette,Precinct 31,U.S. Senate,,PHIL HUDOK,CST,0
+Fayette,Precinct 31,U.S. Senate,,SHELLEY MOORE CAPITO,REP,35
+Fayette,Precinct 31,U.S. House,3,EVAN JENKINS,REP,22
+Fayette,Precinct 31,U.S. House,3,NICK J. RAHALL II,DEM,64
+Fayette,Precinct 31,State Senate,10,DUANE ZOBRIST,REP,15
+Fayette,Precinct 31,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,66
+Fayette,Precinct 31,State House,32,DAVE PERRY,DEM,67
+Fayette,Precinct 31,State House,32,JOHN PINO,DEM,70
+Fayette,Precinct 31,State House,32,KAYLA KESSINGER,REP,13
+Fayette,Precinct 31,State House,32,MARGARET ANNE STAGGERS,DEM,68
+Fayette,Precinct 31,State House,32,TIGHE BULLOCK,MTN,1
+Fayette,Precinct 31,State House,32,TOM FAST,REP,17
+Fayette,Precinct 31,State House,32,TOM LOUISOS,IND,7
+Fayette,Precinct 31,State House,32,WILLIAM F. HUGHES,REP,9
+Fayette,Precinct 31,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,75
+Fayette,Precinct 32,U.S. Senate,,BOB HENRY BABER,MTN,1
+Fayette,Precinct 32,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Fayette,Precinct 32,U.S. Senate,,NATALIE TENNANT,DEM,28
+Fayette,Precinct 32,U.S. Senate,,PHIL HUDOK,CST,0
+Fayette,Precinct 32,U.S. Senate,,SHELLEY MOORE CAPITO,REP,53
+Fayette,Precinct 32,U.S. House,3,EVAN JENKINS,REP,45
+Fayette,Precinct 32,U.S. House,3,NICK J. RAHALL II,DEM,36
+Fayette,Precinct 32,State Senate,10,DUANE ZOBRIST,REP,40
+Fayette,Precinct 32,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,35
+Fayette,Precinct 32,State House,32,DAVE PERRY,DEM,36
+Fayette,Precinct 32,State House,32,JOHN PINO,DEM,40
+Fayette,Precinct 32,State House,32,KAYLA KESSINGER,REP,30
+Fayette,Precinct 32,State House,32,MARGARET ANNE STAGGERS,DEM,37
+Fayette,Precinct 32,State House,32,TIGHE BULLOCK,MTN,1
+Fayette,Precinct 32,State House,32,TOM FAST,REP,42
+Fayette,Precinct 32,State House,32,TOM LOUISOS,IND,14
+Fayette,Precinct 32,State House,32,WILLIAM F. HUGHES,REP,20
+Fayette,Precinct 32,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,55
+Fayette,Precinct 37,U.S. Senate,,BOB HENRY BABER,MTN,1
+Fayette,Precinct 37,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Fayette,Precinct 37,U.S. Senate,,NATALIE TENNANT,DEM,106
+Fayette,Precinct 37,U.S. Senate,,PHIL HUDOK,CST,0
+Fayette,Precinct 37,U.S. Senate,,SHELLEY MOORE CAPITO,REP,64
+Fayette,Precinct 37,U.S. House,3,EVAN JENKINS,REP,48
+Fayette,Precinct 37,U.S. House,3,NICK J. RAHALL II,DEM,122
+Fayette,Precinct 37,State Senate,10,DUANE ZOBRIST,REP,56
+Fayette,Precinct 37,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,105
+Fayette,Precinct 37,State House,32,DAVE PERRY,DEM,90
+Fayette,Precinct 37,State House,32,JOHN PINO,DEM,98
+Fayette,Precinct 37,State House,32,KAYLA KESSINGER,REP,40
+Fayette,Precinct 37,State House,32,MARGARET ANNE STAGGERS,DEM,95
+Fayette,Precinct 37,State House,32,TIGHE BULLOCK,MTN,2
+Fayette,Precinct 37,State House,32,TOM FAST,REP,59
+Fayette,Precinct 37,State House,32,TOM LOUISOS,IND,35
+Fayette,Precinct 37,State House,32,WILLIAM F. HUGHES,REP,30
+Fayette,Precinct 37,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,129
+Fayette,Precinct 38,U.S. Senate,,BOB HENRY BABER,MTN,1
+Fayette,Precinct 38,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Fayette,Precinct 38,U.S. Senate,,NATALIE TENNANT,DEM,82
+Fayette,Precinct 38,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 38,U.S. Senate,,SHELLEY MOORE CAPITO,REP,61
+Fayette,Precinct 38,U.S. House,3,EVAN JENKINS,REP,59
+Fayette,Precinct 38,U.S. House,3,NICK J. RAHALL II,DEM,85
+Fayette,Precinct 38,State Senate,10,DUANE ZOBRIST,REP,51
+Fayette,Precinct 38,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,83
+Fayette,Precinct 38,State House,32,DAVE PERRY,DEM,64
+Fayette,Precinct 38,State House,32,JOHN PINO,DEM,81
+Fayette,Precinct 38,State House,32,KAYLA KESSINGER,REP,47
+Fayette,Precinct 38,State House,32,MARGARET ANNE STAGGERS,DEM,81
+Fayette,Precinct 38,State House,32,TIGHE BULLOCK,MTN,4
+Fayette,Precinct 38,State House,32,TOM FAST,REP,58
+Fayette,Precinct 38,State House,32,TOM LOUISOS,IND,27
+Fayette,Precinct 38,State House,32,WILLIAM F. HUGHES,REP,29
+Fayette,Precinct 38,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,105
+Fayette,Precinct 41,U.S. Senate,,BOB HENRY BABER,MTN,1
+Fayette,Precinct 41,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Fayette,Precinct 41,U.S. Senate,,NATALIE TENNANT,DEM,91
+Fayette,Precinct 41,U.S. Senate,,PHIL HUDOK,CST,2
+Fayette,Precinct 41,U.S. Senate,,SHELLEY MOORE CAPITO,REP,91
+Fayette,Precinct 41,U.S. House,3,EVAN JENKINS,REP,93
+Fayette,Precinct 41,U.S. House,3,NICK J. RAHALL II,DEM,94
+Fayette,Precinct 41,State Senate,10,DUANE ZOBRIST,REP,82
+Fayette,Precinct 41,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,102
+Fayette,Precinct 41,State House,32,DAVE PERRY,DEM,86
+Fayette,Precinct 41,State House,32,JOHN PINO,DEM,72
+Fayette,Precinct 41,State House,32,KAYLA KESSINGER,REP,60
+Fayette,Precinct 41,State House,32,MARGARET ANNE STAGGERS,DEM,75
+Fayette,Precinct 41,State House,32,TIGHE BULLOCK,MTN,4
+Fayette,Precinct 41,State House,32,TOM FAST,REP,73
+Fayette,Precinct 41,State House,32,TOM LOUISOS,IND,78
+Fayette,Precinct 41,State House,32,WILLIAM F. HUGHES,REP,50
+Fayette,Precinct 41,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,135
+Fayette,Precinct 42,U.S. Senate,,BOB HENRY BABER,MTN,0
+Fayette,Precinct 42,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Fayette,Precinct 42,U.S. Senate,,NATALIE TENNANT,DEM,39
+Fayette,Precinct 42,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 42,U.S. Senate,,SHELLEY MOORE CAPITO,REP,40
+Fayette,Precinct 42,U.S. House,3,EVAN JENKINS,REP,36
+Fayette,Precinct 42,U.S. House,3,NICK J. RAHALL II,DEM,47
+Fayette,Precinct 42,State Senate,10,DUANE ZOBRIST,REP,36
+Fayette,Precinct 42,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,43
+Fayette,Precinct 42,State House,32,DAVE PERRY,DEM,39
+Fayette,Precinct 42,State House,32,JOHN PINO,DEM,35
+Fayette,Precinct 42,State House,32,KAYLA KESSINGER,REP,31
+Fayette,Precinct 42,State House,32,MARGARET ANNE STAGGERS,DEM,36
+Fayette,Precinct 42,State House,32,TIGHE BULLOCK,MTN,2
+Fayette,Precinct 42,State House,32,TOM FAST,REP,36
+Fayette,Precinct 42,State House,32,TOM LOUISOS,IND,24
+Fayette,Precinct 42,State House,32,WILLIAM F. HUGHES,REP,22
+Fayette,Precinct 42,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,59
+Fayette,Precinct 45,U.S. Senate,,BOB HENRY BABER,MTN,0
+Fayette,Precinct 45,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Fayette,Precinct 45,U.S. Senate,,NATALIE TENNANT,DEM,94
+Fayette,Precinct 45,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 45,U.S. Senate,,SHELLEY MOORE CAPITO,REP,39
+Fayette,Precinct 45,U.S. House,3,EVAN JENKINS,REP,35
+Fayette,Precinct 45,U.S. House,3,NICK J. RAHALL II,DEM,99
+Fayette,Precinct 45,State Senate,10,DUANE ZOBRIST,REP,34
+Fayette,Precinct 45,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,99
+Fayette,Precinct 45,State House,32,DAVE PERRY,DEM,92
+Fayette,Precinct 45,State House,32,JOHN PINO,DEM,82
+Fayette,Precinct 45,State House,32,KAYLA KESSINGER,REP,20
+Fayette,Precinct 45,State House,32,MARGARET ANNE STAGGERS,DEM,90
+Fayette,Precinct 45,State House,32,TIGHE BULLOCK,MTN,4
+Fayette,Precinct 45,State House,32,TOM FAST,REP,39
+Fayette,Precinct 45,State House,32,TOM LOUISOS,IND,27
+Fayette,Precinct 45,State House,32,WILLIAM F. HUGHES,REP,26
+Fayette,Precinct 45,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,115
+Fayette,Precinct 46,U.S. Senate,,BOB HENRY BABER,MTN,3
+Fayette,Precinct 46,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Fayette,Precinct 46,U.S. Senate,,NATALIE TENNANT,DEM,195
+Fayette,Precinct 46,U.S. Senate,,PHIL HUDOK,CST,0
+Fayette,Precinct 46,U.S. Senate,,SHELLEY MOORE CAPITO,REP,121
+Fayette,Precinct 46,U.S. House,3,EVAN JENKINS,REP,106
+Fayette,Precinct 46,U.S. House,3,NICK J. RAHALL II,DEM,205
+Fayette,Precinct 46,State Senate,10,DUANE ZOBRIST,REP,101
+Fayette,Precinct 46,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,206
+Fayette,Precinct 46,State House,32,DAVE PERRY,DEM,170
+Fayette,Precinct 46,State House,32,JOHN PINO,DEM,186
+Fayette,Precinct 46,State House,32,KAYLA KESSINGER,REP,73
+Fayette,Precinct 46,State House,32,MARGARET ANNE STAGGERS,DEM,175
+Fayette,Precinct 46,State House,32,TIGHE BULLOCK,MTN,8
+Fayette,Precinct 46,State House,32,TOM FAST,REP,105
+Fayette,Precinct 46,State House,32,TOM LOUISOS,IND,77
+Fayette,Precinct 46,State House,32,WILLIAM F. HUGHES,REP,65
+Fayette,Precinct 46,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,248
+Fayette,Precinct 47,U.S. Senate,,BOB HENRY BABER,MTN,0
+Fayette,Precinct 47,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Fayette,Precinct 47,U.S. Senate,,NATALIE TENNANT,DEM,112
+Fayette,Precinct 47,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 47,U.S. Senate,,SHELLEY MOORE CAPITO,REP,62
+Fayette,Precinct 47,U.S. House,3,EVAN JENKINS,REP,55
+Fayette,Precinct 47,U.S. House,3,NICK J. RAHALL II,DEM,118
+Fayette,Precinct 47,State Senate,10,DUANE ZOBRIST,REP,46
+Fayette,Precinct 47,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,120
+Fayette,Precinct 47,State House,32,DAVE PERRY,DEM,114
+Fayette,Precinct 47,State House,32,JOHN PINO,DEM,111
+Fayette,Precinct 47,State House,32,KAYLA KESSINGER,REP,38
+Fayette,Precinct 47,State House,32,MARGARET ANNE STAGGERS,DEM,107
+Fayette,Precinct 47,State House,32,TIGHE BULLOCK,MTN,5
+Fayette,Precinct 47,State House,32,TOM FAST,REP,47
+Fayette,Precinct 47,State House,32,TOM LOUISOS,IND,28
+Fayette,Precinct 47,State House,32,WILLIAM F. HUGHES,REP,28
+Fayette,Precinct 47,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,136
+Fayette,Precinct 51,U.S. Senate,,BOB HENRY BABER,MTN,5
+Fayette,Precinct 51,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Fayette,Precinct 51,U.S. Senate,,NATALIE TENNANT,DEM,94
+Fayette,Precinct 51,U.S. Senate,,PHIL HUDOK,CST,0
+Fayette,Precinct 51,U.S. Senate,,SHELLEY MOORE CAPITO,REP,200
+Fayette,Precinct 51,U.S. House,3,EVAN JENKINS,REP,182
+Fayette,Precinct 51,U.S. House,3,NICK J. RAHALL II,DEM,112
+Fayette,Precinct 51,State Senate,10,DUANE ZOBRIST,REP,149
+Fayette,Precinct 51,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,142
+Fayette,Precinct 51,State House,32,DAVE PERRY,DEM,96
+Fayette,Precinct 51,State House,32,JOHN PINO,DEM,90
+Fayette,Precinct 51,State House,32,KAYLA KESSINGER,REP,120
+Fayette,Precinct 51,State House,32,MARGARET ANNE STAGGERS,DEM,114
+Fayette,Precinct 51,State House,32,TIGHE BULLOCK,MTN,22
+Fayette,Precinct 51,State House,32,TOM FAST,REP,193
+Fayette,Precinct 51,State House,32,TOM LOUISOS,IND,66
+Fayette,Precinct 51,State House,32,WILLIAM F. HUGHES,REP,90
+Fayette,Precinct 51,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,196
+Fayette,Precinct 52,U.S. Senate,,BOB HENRY BABER,MTN,10
+Fayette,Precinct 52,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Fayette,Precinct 52,U.S. Senate,,NATALIE TENNANT,DEM,129
+Fayette,Precinct 52,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 52,U.S. Senate,,SHELLEY MOORE CAPITO,REP,162
+Fayette,Precinct 52,U.S. House,3,EVAN JENKINS,REP,158
+Fayette,Precinct 52,U.S. House,3,NICK J. RAHALL II,DEM,146
+Fayette,Precinct 52,State Senate,10,DUANE ZOBRIST,REP,145
+Fayette,Precinct 52,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,146
+Fayette,Precinct 52,State House,32,DAVE PERRY,DEM,122
+Fayette,Precinct 52,State House,32,JOHN PINO,DEM,100
+Fayette,Precinct 52,State House,32,KAYLA KESSINGER,REP,117
+Fayette,Precinct 52,State House,32,MARGARET ANNE STAGGERS,DEM,127
+Fayette,Precinct 52,State House,32,TIGHE BULLOCK,MTN,14
+Fayette,Precinct 52,State House,32,TOM FAST,REP,196
+Fayette,Precinct 52,State House,32,TOM LOUISOS,IND,82
+Fayette,Precinct 52,State House,32,WILLIAM F. HUGHES,REP,72
+Fayette,Precinct 52,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,215
+Fayette,Precinct 55,U.S. Senate,,BOB HENRY BABER,MTN,6
+Fayette,Precinct 55,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Fayette,Precinct 55,U.S. Senate,,NATALIE TENNANT,DEM,216
+Fayette,Precinct 55,U.S. Senate,,PHIL HUDOK,CST,2
+Fayette,Precinct 55,U.S. Senate,,SHELLEY MOORE CAPITO,REP,236
+Fayette,Precinct 55,U.S. House,3,EVAN JENKINS,REP,241
+Fayette,Precinct 55,U.S. House,3,NICK J. RAHALL II,DEM,217
+Fayette,Precinct 55,State Senate,10,DUANE ZOBRIST,REP,215
+Fayette,Precinct 55,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,226
+Fayette,Precinct 55,State House,32,DAVE PERRY,DEM,208
+Fayette,Precinct 55,State House,32,JOHN PINO,DEM,175
+Fayette,Precinct 55,State House,32,KAYLA KESSINGER,REP,162
+Fayette,Precinct 55,State House,32,MARGARET ANNE STAGGERS,DEM,175
+Fayette,Precinct 55,State House,32,TIGHE BULLOCK,MTN,40
+Fayette,Precinct 55,State House,32,TOM FAST,REP,260
+Fayette,Precinct 55,State House,32,TOM LOUISOS,IND,111
+Fayette,Precinct 55,State House,32,WILLIAM F. HUGHES,REP,95
+Fayette,Precinct 55,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,329
+Fayette,Precinct 56,U.S. Senate,,BOB HENRY BABER,MTN,20
+Fayette,Precinct 56,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Fayette,Precinct 56,U.S. Senate,,NATALIE TENNANT,DEM,175
+Fayette,Precinct 56,U.S. Senate,,PHIL HUDOK,CST,0
+Fayette,Precinct 56,U.S. Senate,,SHELLEY MOORE CAPITO,REP,232
+Fayette,Precinct 56,U.S. House,3,EVAN JENKINS,REP,212
+Fayette,Precinct 56,U.S. House,3,NICK J. RAHALL II,DEM,216
+Fayette,Precinct 56,State Senate,10,DUANE ZOBRIST,REP,185
+Fayette,Precinct 56,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,218
+Fayette,Precinct 56,State House,32,DAVE PERRY,DEM,159
+Fayette,Precinct 56,State House,32,JOHN PINO,DEM,142
+Fayette,Precinct 56,State House,32,KAYLA KESSINGER,REP,154
+Fayette,Precinct 56,State House,32,MARGARET ANNE STAGGERS,DEM,172
+Fayette,Precinct 56,State House,32,TIGHE BULLOCK,MTN,37
+Fayette,Precinct 56,State House,32,TOM FAST,REP,230
+Fayette,Precinct 56,State House,32,TOM LOUISOS,IND,132
+Fayette,Precinct 56,State House,32,WILLIAM F. HUGHES,REP,96
+Fayette,Precinct 56,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,312
+Fayette,Precinct 58,U.S. Senate,,BOB HENRY BABER,MTN,8
+Fayette,Precinct 58,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Fayette,Precinct 58,U.S. Senate,,NATALIE TENNANT,DEM,124
+Fayette,Precinct 58,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 58,U.S. Senate,,SHELLEY MOORE CAPITO,REP,251
+Fayette,Precinct 58,U.S. House,3,EVAN JENKINS,REP,250
+Fayette,Precinct 58,U.S. House,3,NICK J. RAHALL II,DEM,128
+Fayette,Precinct 58,State Senate,10,DUANE ZOBRIST,REP,215
+Fayette,Precinct 58,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,154
+Fayette,Precinct 58,State House,32,DAVE PERRY,DEM,122
+Fayette,Precinct 58,State House,32,JOHN PINO,DEM,127
+Fayette,Precinct 58,State House,32,KAYLA KESSINGER,REP,176
+Fayette,Precinct 58,State House,32,MARGARET ANNE STAGGERS,DEM,138
+Fayette,Precinct 58,State House,32,TIGHE BULLOCK,MTN,32
+Fayette,Precinct 58,State House,32,TOM FAST,REP,234
+Fayette,Precinct 58,State House,32,TOM LOUISOS,IND,95
+Fayette,Precinct 58,State House,32,WILLIAM F. HUGHES,REP,117
+Fayette,Precinct 58,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,244
+Fayette,Precinct 59,U.S. Senate,,BOB HENRY BABER,MTN,1
+Fayette,Precinct 59,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Fayette,Precinct 59,U.S. Senate,,NATALIE TENNANT,DEM,14
+Fayette,Precinct 59,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 59,U.S. Senate,,SHELLEY MOORE CAPITO,REP,43
+Fayette,Precinct 59,U.S. House,3,EVAN JENKINS,REP,42
+Fayette,Precinct 59,U.S. House,3,NICK J. RAHALL II,DEM,16
+Fayette,Precinct 59,State Senate,10,DUANE ZOBRIST,REP,38
+Fayette,Precinct 59,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,22
+Fayette,Precinct 59,State House,32,DAVE PERRY,DEM,13
+Fayette,Precinct 59,State House,32,JOHN PINO,DEM,12
+Fayette,Precinct 59,State House,32,KAYLA KESSINGER,REP,40
+Fayette,Precinct 59,State House,32,MARGARET ANNE STAGGERS,DEM,16
+Fayette,Precinct 59,State House,32,TIGHE BULLOCK,MTN,3
+Fayette,Precinct 59,State House,32,TOM FAST,REP,44
+Fayette,Precinct 59,State House,32,TOM LOUISOS,IND,13
+Fayette,Precinct 59,State House,32,WILLIAM F. HUGHES,REP,28
+Fayette,Precinct 59,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,36
+Fayette,Precinct 60,U.S. Senate,,BOB HENRY BABER,MTN,8
+Fayette,Precinct 60,U.S. Senate,,JOHN S. BUCKLEY,LIB,13
+Fayette,Precinct 60,U.S. Senate,,NATALIE TENNANT,DEM,182
+Fayette,Precinct 60,U.S. Senate,,PHIL HUDOK,CST,7
+Fayette,Precinct 60,U.S. Senate,,SHELLEY MOORE CAPITO,REP,302
+Fayette,Precinct 60,U.S. House,3,EVAN JENKINS,REP,271
+Fayette,Precinct 60,U.S. House,3,NICK J. RAHALL II,DEM,233
+Fayette,Precinct 60,State Senate,10,DUANE ZOBRIST,REP,248
+Fayette,Precinct 60,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,247
+Fayette,Precinct 60,State House,32,DAVE PERRY,DEM,221
+Fayette,Precinct 60,State House,32,JOHN PINO,DEM,173
+Fayette,Precinct 60,State House,32,KAYLA KESSINGER,REP,205
+Fayette,Precinct 60,State House,32,MARGARET ANNE STAGGERS,DEM,199
+Fayette,Precinct 60,State House,32,TIGHE BULLOCK,MTN,36
+Fayette,Precinct 60,State House,32,TOM FAST,REP,284
+Fayette,Precinct 60,State House,32,TOM LOUISOS,IND,111
+Fayette,Precinct 60,State House,32,WILLIAM F. HUGHES,REP,126
+Fayette,Precinct 60,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,333
+Fayette,Precinct 65,U.S. Senate,,BOB HENRY BABER,MTN,4
+Fayette,Precinct 65,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Fayette,Precinct 65,U.S. Senate,,NATALIE TENNANT,DEM,72
+Fayette,Precinct 65,U.S. Senate,,PHIL HUDOK,CST,0
+Fayette,Precinct 65,U.S. Senate,,SHELLEY MOORE CAPITO,REP,81
+Fayette,Precinct 65,U.S. House,3,EVAN JENKINS,REP,75
+Fayette,Precinct 65,U.S. House,3,NICK J. RAHALL II,DEM,88
+Fayette,Precinct 65,State Senate,10,DUANE ZOBRIST,REP,66
+Fayette,Precinct 65,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,94
+Fayette,Precinct 65,State House,32,DAVE PERRY,DEM,68
+Fayette,Precinct 65,State House,32,JOHN PINO,DEM,63
+Fayette,Precinct 65,State House,32,KAYLA KESSINGER,REP,57
+Fayette,Precinct 65,State House,32,MARGARET ANNE STAGGERS,DEM,79
+Fayette,Precinct 65,State House,32,TIGHE BULLOCK,MTN,21
+Fayette,Precinct 65,State House,32,TOM FAST,REP,70
+Fayette,Precinct 65,State House,32,TOM LOUISOS,IND,45
+Fayette,Precinct 65,State House,32,WILLIAM F. HUGHES,REP,37
+Fayette,Precinct 65,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,112
+Fayette,Precinct 67,U.S. Senate,,BOB HENRY BABER,MTN,9
+Fayette,Precinct 67,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Fayette,Precinct 67,U.S. Senate,,NATALIE TENNANT,DEM,79
+Fayette,Precinct 67,U.S. Senate,,PHIL HUDOK,CST,3
+Fayette,Precinct 67,U.S. Senate,,SHELLEY MOORE CAPITO,REP,123
+Fayette,Precinct 67,U.S. House,3,EVAN JENKINS,REP,118
+Fayette,Precinct 67,U.S. House,3,NICK J. RAHALL II,DEM,96
+Fayette,Precinct 67,State Senate,10,DUANE ZOBRIST,REP,102
+Fayette,Precinct 67,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,102
+Fayette,Precinct 67,State House,32,DAVE PERRY,DEM,85
+Fayette,Precinct 67,State House,32,JOHN PINO,DEM,73
+Fayette,Precinct 67,State House,32,KAYLA KESSINGER,REP,89
+Fayette,Precinct 67,State House,32,MARGARET ANNE STAGGERS,DEM,92
+Fayette,Precinct 67,State House,32,TIGHE BULLOCK,MTN,20
+Fayette,Precinct 67,State House,32,TOM FAST,REP,117
+Fayette,Precinct 67,State House,32,TOM LOUISOS,IND,46
+Fayette,Precinct 67,State House,32,WILLIAM F. HUGHES,REP,63
+Fayette,Precinct 67,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,141
+Fayette,Precinct 68,U.S. Senate,,BOB HENRY BABER,MTN,4
+Fayette,Precinct 68,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Fayette,Precinct 68,U.S. Senate,,NATALIE TENNANT,DEM,119
+Fayette,Precinct 68,U.S. Senate,,PHIL HUDOK,CST,2
+Fayette,Precinct 68,U.S. Senate,,SHELLEY MOORE CAPITO,REP,193
+Fayette,Precinct 68,U.S. House,3,EVAN JENKINS,REP,177
+Fayette,Precinct 68,U.S. House,3,NICK J. RAHALL II,DEM,138
+Fayette,Precinct 68,State Senate,10,DUANE ZOBRIST,REP,138
+Fayette,Precinct 68,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,166
+Fayette,Precinct 68,State House,32,DAVE PERRY,DEM,185
+Fayette,Precinct 68,State House,32,JOHN PINO,DEM,176
+Fayette,Precinct 68,State House,32,KAYLA KESSINGER,REP,101
+Fayette,Precinct 68,State House,32,MARGARET ANNE STAGGERS,DEM,166
+Fayette,Precinct 68,State House,32,TIGHE BULLOCK,MTN,14
+Fayette,Precinct 68,State House,32,TOM FAST,REP,125
+Fayette,Precinct 68,State House,32,TOM LOUISOS,IND,24
+Fayette,Precinct 68,State House,32,WILLIAM F. HUGHES,REP,84
+Fayette,Precinct 68,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,188
+Fayette,Precinct 72,U.S. Senate,,BOB HENRY BABER,MTN,1
+Fayette,Precinct 72,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Fayette,Precinct 72,U.S. Senate,,NATALIE TENNANT,DEM,126
+Fayette,Precinct 72,U.S. Senate,,PHIL HUDOK,CST,3
+Fayette,Precinct 72,U.S. Senate,,SHELLEY MOORE CAPITO,REP,233
+Fayette,Precinct 72,U.S. House,3,EVAN JENKINS,REP,184
+Fayette,Precinct 72,U.S. House,3,NICK J. RAHALL II,DEM,175
+Fayette,Precinct 72,State Senate,10,DUANE ZOBRIST,REP,165
+Fayette,Precinct 72,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,194
+Fayette,Precinct 72,State House,32,DAVE PERRY,DEM,170
+Fayette,Precinct 72,State House,32,JOHN PINO,DEM,174
+Fayette,Precinct 72,State House,32,KAYLA KESSINGER,REP,131
+Fayette,Precinct 72,State House,32,MARGARET ANNE STAGGERS,DEM,176
+Fayette,Precinct 72,State House,32,TIGHE BULLOCK,MTN,11
+Fayette,Precinct 72,State House,32,TOM FAST,REP,170
+Fayette,Precinct 72,State House,32,TOM LOUISOS,IND,57
+Fayette,Precinct 72,State House,32,WILLIAM F. HUGHES,REP,93
+Fayette,Precinct 72,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,236
+Fayette,Precinct 74,U.S. Senate,,BOB HENRY BABER,MTN,5
+Fayette,Precinct 74,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Fayette,Precinct 74,U.S. Senate,,NATALIE TENNANT,DEM,62
+Fayette,Precinct 74,U.S. Senate,,PHIL HUDOK,CST,1
+Fayette,Precinct 74,U.S. Senate,,SHELLEY MOORE CAPITO,REP,157
+Fayette,Precinct 74,U.S. House,3,EVAN JENKINS,REP,150
+Fayette,Precinct 74,U.S. House,3,NICK J. RAHALL II,DEM,77
+Fayette,Precinct 74,State Senate,10,DUANE ZOBRIST,REP,118
+Fayette,Precinct 74,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,104
+Fayette,Precinct 74,State House,32,DAVE PERRY,DEM,74
+Fayette,Precinct 74,State House,32,JOHN PINO,DEM,71
+Fayette,Precinct 74,State House,32,KAYLA KESSINGER,REP,98
+Fayette,Precinct 74,State House,32,MARGARET ANNE STAGGERS,DEM,100
+Fayette,Precinct 74,State House,32,TIGHE BULLOCK,MTN,12
+Fayette,Precinct 74,State House,32,TOM FAST,REP,152
+Fayette,Precinct 74,State House,32,TOM LOUISOS,IND,46
+Fayette,Precinct 74,State House,32,WILLIAM F. HUGHES,REP,69
+Fayette,Precinct 74,County Commission/County Council,10,DENISE ESKEW SCALPH,DEM,139

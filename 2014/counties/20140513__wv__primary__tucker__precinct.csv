@@ -1,0 +1,325 @@
+county,precinct,office,district,candidate,party,votes
+Tucker,Precinct 1,U.S. Senate,,DAVID B. WAMSLEY,DEM,5
+Tucker,Precinct 1,U.S. Senate,,DENNIS MELTON,DEM,4
+Tucker,Precinct 1,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Tucker,Precinct 1,U.S. Senate,,MATTHEW DODRILL,REP,2
+Tucker,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,26
+Tucker,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,31
+Tucker,Precinct 1,U.S. House,1,DAVID B. MCKINLEY,REP,25
+Tucker,Precinct 1,U.S. House,1,GLEN B GAINER III,DEM,29
+Tucker,Precinct 1,State Senate,14,DAVE SYPOLT,REP,28
+Tucker,Precinct 1,State Senate,14,STAN SHAVER,DEM,34
+Tucker,Precinct 1,State House,53,RANDY E. SMITH,REP,22
+Tucker,Precinct 1,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,22
+Tucker,Precinct 1,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,29
+Tucker,Precinct 1,Board Of Education,47,ANDREW MEADOR,,13
+Tucker,Precinct 1,Board Of Education,47,JANET PRESTON,,30
+Tucker,Precinct 1,Board Of Education,47,JUDY B FAIRBANKS,,35
+Tucker,Precinct 1,Board Of Education,47,KEVIN WHITE,,53
+Tucker,Precinct 1,Board Of Education,47,KIM FLANAGAN,,29
+Tucker,Precinct 1,Conservation District Supervisor,47,DAVID BONNER,,40
+Tucker,Precinct 1,Conservation District Supervisor,47,DEBBIE STEVENS,,28
+Tucker,Precinct 1,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,10
+Tucker,Precinct 1,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,6
+Tucker,Precinct 1,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,22
+Tucker,Precinct 1,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,19
+Tucker,Precinct 1,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,25
+Tucker,Precinct 1,Republican State Executive Committee -- Male,14,MAX GROVE,REP,9
+Tucker,Precinct 1,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,18
+Tucker,Precinct 2,U.S. Senate,,DAVID B. WAMSLEY,DEM,16
+Tucker,Precinct 2,U.S. Senate,,DENNIS MELTON,DEM,23
+Tucker,Precinct 2,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Tucker,Precinct 2,U.S. Senate,,MATTHEW DODRILL,REP,7
+Tucker,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,88
+Tucker,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,82
+Tucker,Precinct 2,U.S. House,1,DAVID B. MCKINLEY,REP,79
+Tucker,Precinct 2,U.S. House,1,GLEN B GAINER III,DEM,99
+Tucker,Precinct 2,State Senate,14,DAVE SYPOLT,REP,76
+Tucker,Precinct 2,State Senate,14,STAN SHAVER,DEM,121
+Tucker,Precinct 2,State House,53,RANDY E. SMITH,REP,82
+Tucker,Precinct 2,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,99
+Tucker,Precinct 2,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,77
+Tucker,Precinct 2,Board Of Education,47,ANDREW MEADOR,,36
+Tucker,Precinct 2,Board Of Education,47,JANET PRESTON,,89
+Tucker,Precinct 2,Board Of Education,47,JUDY B FAIRBANKS,,101
+Tucker,Precinct 2,Board Of Education,47,KEVIN WHITE,,189
+Tucker,Precinct 2,Board Of Education,47,KIM FLANAGAN,,63
+Tucker,Precinct 2,Conservation District Supervisor,47,DAVID BONNER,,129
+Tucker,Precinct 2,Conservation District Supervisor,47,DEBBIE STEVENS,,81
+Tucker,Precinct 2,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,28
+Tucker,Precinct 2,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,23
+Tucker,Precinct 2,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,77
+Tucker,Precinct 2,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,52
+Tucker,Precinct 2,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,72
+Tucker,Precinct 2,Republican State Executive Committee -- Male,14,MAX GROVE,REP,45
+Tucker,Precinct 2,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,57
+Tucker,Precinct 3,U.S. Senate,,DAVID B. WAMSLEY,DEM,13
+Tucker,Precinct 3,U.S. Senate,,DENNIS MELTON,DEM,28
+Tucker,Precinct 3,U.S. Senate,,LARRY EUGENE BUTCHER,REP,5
+Tucker,Precinct 3,U.S. Senate,,MATTHEW DODRILL,REP,7
+Tucker,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,59
+Tucker,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,60
+Tucker,Precinct 3,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,47,BRUCE KOLSUN,REP,49
+Tucker,Precinct 3,U.S. House,1,DAVID B. MCKINLEY,REP,60
+Tucker,Precinct 3,U.S. House,1,GLEN B GAINER III,DEM,74
+Tucker,Precinct 3,State Senate,14,DAVE SYPOLT,REP,63
+Tucker,Precinct 3,State Senate,14,STAN SHAVER,DEM,87
+Tucker,Precinct 3,State House,47,CLAYTON D. MOORE,REP,20
+Tucker,Precinct 3,State House,47,DANNY WAGNER,REP,16
+Tucker,Precinct 3,State House,47,DEREK H. HART,REP,7
+Tucker,Precinct 3,State House,47,KEN AUVIL,DEM,54
+Tucker,Precinct 3,State House,47,"ROBERT ""BOB"" PERRINE JR",REP,16
+Tucker,Precinct 3,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,47
+Tucker,Precinct 3,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,66
+Tucker,Precinct 3,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,67
+Tucker,Precinct 3,Board Of Education,47,ANDREW MEADOR,,30
+Tucker,Precinct 3,Board Of Education,47,JANET PRESTON,,63
+Tucker,Precinct 3,Board Of Education,47,JUDY B FAIRBANKS,,93
+Tucker,Precinct 3,Board Of Education,47,KEVIN WHITE,,142
+Tucker,Precinct 3,Board Of Education,47,KIM FLANAGAN,,56
+Tucker,Precinct 3,Conservation District Supervisor,47,DAVID BONNER,,88
+Tucker,Precinct 3,Conservation District Supervisor,47,DEBBIE STEVENS,,85
+Tucker,Precinct 3,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,26
+Tucker,Precinct 3,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,16
+Tucker,Precinct 3,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,63
+Tucker,Precinct 3,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,44
+Tucker,Precinct 3,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,59
+Tucker,Precinct 3,Republican State Executive Committee -- Male,14,MAX GROVE,REP,29
+Tucker,Precinct 3,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,37
+Tucker,Precinct 4,U.S. Senate,,DAVID B. WAMSLEY,DEM,11
+Tucker,Precinct 4,U.S. Senate,,DENNIS MELTON,DEM,16
+Tucker,Precinct 4,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Tucker,Precinct 4,U.S. Senate,,MATTHEW DODRILL,REP,3
+Tucker,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,43
+Tucker,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,44
+Tucker,Precinct 4,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,47,BRUCE KOLSUN,REP,23
+Tucker,Precinct 4,U.S. House,1,DAVID B. MCKINLEY,REP,39
+Tucker,Precinct 4,U.S. House,1,GLEN B GAINER III,DEM,58
+Tucker,Precinct 4,State Senate,14,DAVE SYPOLT,REP,36
+Tucker,Precinct 4,State Senate,14,STAN SHAVER,DEM,64
+Tucker,Precinct 4,State House,47,CLAYTON D. MOORE,REP,15
+Tucker,Precinct 4,State House,47,DANNY WAGNER,REP,5
+Tucker,Precinct 4,State House,47,DEREK H. HART,REP,6
+Tucker,Precinct 4,State House,47,KEN AUVIL,DEM,41
+Tucker,Precinct 4,State House,47,"ROBERT ""BOB"" PERRINE JR",REP,4
+Tucker,Precinct 4,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,29
+Tucker,Precinct 4,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,44
+Tucker,Precinct 4,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,29
+Tucker,Precinct 4,Board Of Education,47,ANDREW MEADOR,,27
+Tucker,Precinct 4,Board Of Education,47,JANET PRESTON,,41
+Tucker,Precinct 4,Board Of Education,47,JUDY B FAIRBANKS,,79
+Tucker,Precinct 4,Board Of Education,47,KEVIN WHITE,,100
+Tucker,Precinct 4,Board Of Education,47,KIM FLANAGAN,,37
+Tucker,Precinct 4,Conservation District Supervisor,47,DAVID BONNER,,63
+Tucker,Precinct 4,Conservation District Supervisor,47,DEBBIE STEVENS,,54
+Tucker,Precinct 4,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,26
+Tucker,Precinct 4,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,16
+Tucker,Precinct 4,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,46
+Tucker,Precinct 4,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,42
+Tucker,Precinct 4,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,39
+Tucker,Precinct 4,Republican State Executive Committee -- Male,14,MAX GROVE,REP,17
+Tucker,Precinct 4,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,18
+Tucker,Precinct 5,U.S. Senate,,DAVID B. WAMSLEY,DEM,12
+Tucker,Precinct 5,U.S. Senate,,DENNIS MELTON,DEM,22
+Tucker,Precinct 5,U.S. Senate,,LARRY EUGENE BUTCHER,REP,4
+Tucker,Precinct 5,U.S. Senate,,MATTHEW DODRILL,REP,5
+Tucker,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,79
+Tucker,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,80
+Tucker,Precinct 5,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,47,BRUCE KOLSUN,REP,55
+Tucker,Precinct 5,U.S. House,1,DAVID B. MCKINLEY,REP,74
+Tucker,Precinct 5,U.S. House,1,GLEN B GAINER III,DEM,83
+Tucker,Precinct 5,State Senate,14,DAVE SYPOLT,REP,77
+Tucker,Precinct 5,State Senate,14,STAN SHAVER,DEM,100
+Tucker,Precinct 5,State House,47,CLAYTON D. MOORE,REP,25
+Tucker,Precinct 5,State House,47,DANNY WAGNER,REP,21
+Tucker,Precinct 5,State House,47,DEREK H. HART,REP,15
+Tucker,Precinct 5,State House,47,KEN AUVIL,DEM,71
+Tucker,Precinct 5,State House,47,"ROBERT ""BOB"" PERRINE JR",REP,14
+Tucker,Precinct 5,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,42
+Tucker,Precinct 5,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,78
+Tucker,Precinct 5,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,81
+Tucker,Precinct 5,Board Of Education,47,ANDREW MEADOR,,43
+Tucker,Precinct 5,Board Of Education,47,JANET PRESTON,,75
+Tucker,Precinct 5,Board Of Education,47,JUDY B FAIRBANKS,,103
+Tucker,Precinct 5,Board Of Education,47,KEVIN WHITE,,164
+Tucker,Precinct 5,Board Of Education,47,KIM FLANAGAN,,68
+Tucker,Precinct 5,Conservation District Supervisor,47,DAVID BONNER,,94
+Tucker,Precinct 5,Conservation District Supervisor,47,DEBBIE STEVENS,,100
+Tucker,Precinct 5,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,24
+Tucker,Precinct 5,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,28
+Tucker,Precinct 5,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,62
+Tucker,Precinct 5,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,47
+Tucker,Precinct 5,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,64
+Tucker,Precinct 5,Republican State Executive Committee -- Male,14,MAX GROVE,REP,47
+Tucker,Precinct 5,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,46
+Tucker,Precinct 10,U.S. Senate,,DAVID B. WAMSLEY,DEM,6
+Tucker,Precinct 10,U.S. Senate,,DENNIS MELTON,DEM,11
+Tucker,Precinct 10,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Tucker,Precinct 10,U.S. Senate,,MATTHEW DODRILL,REP,1
+Tucker,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,22
+Tucker,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,26
+Tucker,Precinct 10,U.S. House,1,DAVID B. MCKINLEY,REP,26
+Tucker,Precinct 10,U.S. House,1,GLEN B GAINER III,DEM,30
+Tucker,Precinct 10,State Senate,14,DAVE SYPOLT,REP,26
+Tucker,Precinct 10,State Senate,14,STAN SHAVER,DEM,35
+Tucker,Precinct 10,State House,47,CLAYTON D. MOORE,REP,7
+Tucker,Precinct 10,State House,47,DANNY WAGNER,REP,15
+Tucker,Precinct 10,State House,47,DEREK H. HART,REP,2
+Tucker,Precinct 10,State House,47,KEN AUVIL,DEM,15
+Tucker,Precinct 10,State House,47,"ROBERT ""BOB"" PERRINE JR",REP,1
+Tucker,Precinct 10,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,21
+Tucker,Precinct 10,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,34
+Tucker,Precinct 10,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,27
+Tucker,Precinct 10,Board Of Education,47,ANDREW MEADOR,,21
+Tucker,Precinct 10,Board Of Education,47,JANET PRESTON,,29
+Tucker,Precinct 10,Board Of Education,47,JUDY B FAIRBANKS,,38
+Tucker,Precinct 10,Board Of Education,47,KEVIN WHITE,,46
+Tucker,Precinct 10,Board Of Education,47,KIM FLANAGAN,,15
+Tucker,Precinct 10,Conservation District Supervisor,47,DAVID BONNER,,41
+Tucker,Precinct 10,Conservation District Supervisor,47,DEBBIE STEVENS,,24
+Tucker,Precinct 10,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,10
+Tucker,Precinct 10,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,6
+Tucker,Precinct 10,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,28
+Tucker,Precinct 10,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,17
+Tucker,Precinct 10,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,33
+Tucker,Precinct 10,Republican State Executive Committee -- Male,14,MAX GROVE,REP,16
+Tucker,Precinct 10,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,12
+Tucker,Precinct 12,U.S. Senate,,DAVID B. WAMSLEY,DEM,4
+Tucker,Precinct 12,U.S. Senate,,DENNIS MELTON,DEM,12
+Tucker,Precinct 12,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Tucker,Precinct 12,U.S. Senate,,MATTHEW DODRILL,REP,3
+Tucker,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,51
+Tucker,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,34
+Tucker,Precinct 12,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,47,FRAN SHUPP,REP,28
+Tucker,Precinct 12,U.S. House,1,DAVID B. MCKINLEY,REP,31
+Tucker,Precinct 12,U.S. House,1,GLEN B GAINER III,DEM,55
+Tucker,Precinct 12,State Senate,14,DAVE SYPOLT,REP,32
+Tucker,Precinct 12,State Senate,14,STAN SHAVER,DEM,58
+Tucker,Precinct 12,State House,53,RANDY E. SMITH,REP,31
+Tucker,Precinct 12,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,55
+Tucker,Precinct 12,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,32
+Tucker,Precinct 12,Board Of Education,47,ANDREW MEADOR,,12
+Tucker,Precinct 12,Board Of Education,47,JANET PRESTON,,81
+Tucker,Precinct 12,Board Of Education,47,JUDY B FAIRBANKS,,34
+Tucker,Precinct 12,Board Of Education,47,KEVIN WHITE,,50
+Tucker,Precinct 12,Board Of Education,47,KIM FLANAGAN,,88
+Tucker,Precinct 12,Conservation District Supervisor,47,DAVID BONNER,,38
+Tucker,Precinct 12,Conservation District Supervisor,47,DEBBIE STEVENS,,70
+Tucker,Precinct 12,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,25
+Tucker,Precinct 12,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,11
+Tucker,Precinct 12,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,51
+Tucker,Precinct 12,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,35
+Tucker,Precinct 12,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,44
+Tucker,Precinct 12,Republican State Executive Committee -- Male,14,MAX GROVE,REP,13
+Tucker,Precinct 12,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,23
+Tucker,Precinct 14,U.S. Senate,,DAVID B. WAMSLEY,DEM,1
+Tucker,Precinct 14,U.S. Senate,,DENNIS MELTON,DEM,4
+Tucker,Precinct 14,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Tucker,Precinct 14,U.S. Senate,,MATTHEW DODRILL,REP,2
+Tucker,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,25
+Tucker,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,28
+Tucker,Precinct 14,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,47,FRAN SHUPP,REP,14
+Tucker,Precinct 14,U.S. House,1,DAVID B. MCKINLEY,REP,27
+Tucker,Precinct 14,U.S. House,1,GLEN B GAINER III,DEM,25
+Tucker,Precinct 14,State Senate,14,DAVE SYPOLT,REP,27
+Tucker,Precinct 14,State Senate,14,STAN SHAVER,DEM,25
+Tucker,Precinct 14,State House,53,RANDY E. SMITH,REP,26
+Tucker,Precinct 14,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,23
+Tucker,Precinct 14,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,25
+Tucker,Precinct 14,Board Of Education,47,ANDREW MEADOR,,9
+Tucker,Precinct 14,Board Of Education,47,JANET PRESTON,,32
+Tucker,Precinct 14,Board Of Education,47,JUDY B FAIRBANKS,,13
+Tucker,Precinct 14,Board Of Education,47,KEVIN WHITE,,30
+Tucker,Precinct 14,Board Of Education,47,KIM FLANAGAN,,33
+Tucker,Precinct 14,Conservation District Supervisor,47,DAVID BONNER,,50
+Tucker,Precinct 14,Conservation District Supervisor,47,DEBBIE STEVENS,,9
+Tucker,Precinct 14,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,8
+Tucker,Precinct 14,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,5
+Tucker,Precinct 14,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,11
+Tucker,Precinct 14,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,8
+Tucker,Precinct 14,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,15
+Tucker,Precinct 14,Republican State Executive Committee -- Male,14,MAX GROVE,REP,7
+Tucker,Precinct 14,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,15
+Tucker,Precinct 15,U.S. Senate,,DAVID B. WAMSLEY,DEM,10
+Tucker,Precinct 15,U.S. Senate,,DENNIS MELTON,DEM,8
+Tucker,Precinct 15,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Tucker,Precinct 15,U.S. Senate,,MATTHEW DODRILL,REP,2
+Tucker,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,69
+Tucker,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,51
+Tucker,Precinct 15,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,47,FRAN SHUPP,REP,36
+Tucker,Precinct 15,U.S. House,1,DAVID B. MCKINLEY,REP,44
+Tucker,Precinct 15,U.S. House,1,GLEN B GAINER III,DEM,67
+Tucker,Precinct 15,State Senate,14,DAVE SYPOLT,REP,43
+Tucker,Precinct 15,State Senate,14,STAN SHAVER,DEM,71
+Tucker,Precinct 15,State House,53,RANDY E. SMITH,REP,44
+Tucker,Precinct 15,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,64
+Tucker,Precinct 15,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,41
+Tucker,Precinct 15,Board Of Education,47,ANDREW MEADOR,,14
+Tucker,Precinct 15,Board Of Education,47,JANET PRESTON,,130
+Tucker,Precinct 15,Board Of Education,47,JUDY B FAIRBANKS,,20
+Tucker,Precinct 15,Board Of Education,47,KEVIN WHITE,,41
+Tucker,Precinct 15,Board Of Education,47,KIM FLANAGAN,,72
+Tucker,Precinct 15,Conservation District Supervisor,47,DAVID BONNER,,72
+Tucker,Precinct 15,Conservation District Supervisor,47,DEBBIE STEVENS,,46
+Tucker,Precinct 15,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,17
+Tucker,Precinct 15,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,20
+Tucker,Precinct 15,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,34
+Tucker,Precinct 15,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,23
+Tucker,Precinct 15,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,59
+Tucker,Precinct 15,Republican State Executive Committee -- Male,14,MAX GROVE,REP,15
+Tucker,Precinct 15,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,29
+Tucker,Precinct 16,U.S. Senate,,DAVID B. WAMSLEY,DEM,9
+Tucker,Precinct 16,U.S. Senate,,DENNIS MELTON,DEM,21
+Tucker,Precinct 16,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Tucker,Precinct 16,U.S. Senate,,MATTHEW DODRILL,REP,1
+Tucker,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,47
+Tucker,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,36
+Tucker,Precinct 16,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,47,FRAN SHUPP,REP,34
+Tucker,Precinct 16,U.S. House,1,DAVID B. MCKINLEY,REP,36
+Tucker,Precinct 16,U.S. House,1,GLEN B GAINER III,DEM,67
+Tucker,Precinct 16,State Senate,14,DAVE SYPOLT,REP,34
+Tucker,Precinct 16,State Senate,14,STAN SHAVER,DEM,72
+Tucker,Precinct 16,State House,53,RANDY E. SMITH,REP,35
+Tucker,Precinct 16,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,67
+Tucker,Precinct 16,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,28
+Tucker,Precinct 16,Board Of Education,47,ANDREW MEADOR,,8
+Tucker,Precinct 16,Board Of Education,47,JANET PRESTON,,77
+Tucker,Precinct 16,Board Of Education,47,JUDY B FAIRBANKS,,30
+Tucker,Precinct 16,Board Of Education,47,KEVIN WHITE,,58
+Tucker,Precinct 16,Board Of Education,47,KIM FLANAGAN,,74
+Tucker,Precinct 16,Conservation District Supervisor,47,DAVID BONNER,,49
+Tucker,Precinct 16,Conservation District Supervisor,47,DEBBIE STEVENS,,55
+Tucker,Precinct 16,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,22
+Tucker,Precinct 16,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,12
+Tucker,Precinct 16,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,43
+Tucker,Precinct 16,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,28
+Tucker,Precinct 16,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,53
+Tucker,Precinct 16,Republican State Executive Committee -- Male,14,MAX GROVE,REP,20
+Tucker,Precinct 16,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,25
+Tucker,Precinct 24,U.S. Senate,,DAVID B. WAMSLEY,DEM,6
+Tucker,Precinct 24,U.S. Senate,,DENNIS MELTON,DEM,18
+Tucker,Precinct 24,U.S. Senate,,LARRY EUGENE BUTCHER,REP,4
+Tucker,Precinct 24,U.S. Senate,,MATTHEW DODRILL,REP,9
+Tucker,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,53
+Tucker,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,59
+Tucker,Precinct 24,U.S. House,1,DAVID B. MCKINLEY,REP,59
+Tucker,Precinct 24,U.S. House,1,GLEN B GAINER III,DEM,64
+Tucker,Precinct 24,State Senate,14,DAVE SYPOLT,REP,60
+Tucker,Precinct 24,State Senate,14,STAN SHAVER,DEM,69
+Tucker,Precinct 24,State House,53,RANDY E. SMITH,REP,58
+Tucker,Precinct 24,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,61
+Tucker,Precinct 24,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,53
+Tucker,Precinct 24,Board Of Education,47,ANDREW MEADOR,,31
+Tucker,Precinct 24,Board Of Education,47,JANET PRESTON,,66
+Tucker,Precinct 24,Board Of Education,47,JUDY B FAIRBANKS,,79
+Tucker,Precinct 24,Board Of Education,47,KEVIN WHITE,,111
+Tucker,Precinct 24,Board Of Education,47,KIM FLANAGAN,,65
+Tucker,Precinct 24,Conservation District Supervisor,47,DAVID BONNER,,77
+Tucker,Precinct 24,Conservation District Supervisor,47,DEBBIE STEVENS,,71
+Tucker,Precinct 24,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,19
+Tucker,Precinct 24,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,12
+Tucker,Precinct 24,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,44
+Tucker,Precinct 24,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,21
+Tucker,Precinct 24,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,49
+Tucker,Precinct 24,Republican State Executive Committee -- Male,14,MAX GROVE,REP,32
+Tucker,Precinct 24,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,46

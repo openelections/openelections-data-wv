@@ -1,0 +1,137 @@
+county,precinct,office,district,candidate,party,votes
+Tucker,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,0
+Tucker,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Tucker,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,33
+Tucker,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,2
+Tucker,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,95
+Tucker,Precinct 1,U.S. House,1,DAVID B. MCKINLEY,REP,80
+Tucker,Precinct 1,U.S. House,1,GLEN B GAINER III,DEM,45
+Tucker,Precinct 1,State Senate,14,DAVE SYPOLT,REP,66
+Tucker,Precinct 1,State Senate,14,STAN SHAVER,DEM,61
+Tucker,Precinct 1,State House,53,RANDY E. SMITH,REP,96
+Tucker,Precinct 1,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,51
+Tucker,Precinct 1,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,80
+Tucker,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,3
+Tucker,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,13
+Tucker,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,93
+Tucker,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,9
+Tucker,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,269
+Tucker,Precinct 2,U.S. House,1,DAVID B. MCKINLEY,REP,235
+Tucker,Precinct 2,U.S. House,1,GLEN B GAINER III,DEM,137
+Tucker,Precinct 2,State Senate,14,DAVE SYPOLT,REP,194
+Tucker,Precinct 2,State Senate,14,STAN SHAVER,DEM,175
+Tucker,Precinct 2,State House,53,RANDY E. SMITH,REP,291
+Tucker,Precinct 2,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,182
+Tucker,Precinct 2,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,201
+Tucker,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,4
+Tucker,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Tucker,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,77
+Tucker,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,12
+Tucker,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,198
+Tucker,Precinct 3,U.S. House,1,DAVID B. MCKINLEY,REP,189
+Tucker,Precinct 3,U.S. House,1,GLEN B GAINER III,DEM,99
+Tucker,Precinct 3,State Senate,14,DAVE SYPOLT,REP,163
+Tucker,Precinct 3,State Senate,14,STAN SHAVER,DEM,127
+Tucker,Precinct 3,State House,47,DANNY WAGNER,REP,166
+Tucker,Precinct 3,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,108
+Tucker,Precinct 3,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,127
+Tucker,Precinct 3,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,173
+Tucker,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,0
+Tucker,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Tucker,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,56
+Tucker,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,4
+Tucker,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,140
+Tucker,Precinct 4,U.S. House,1,DAVID B. MCKINLEY,REP,127
+Tucker,Precinct 4,U.S. House,1,GLEN B GAINER III,DEM,74
+Tucker,Precinct 4,State Senate,14,DAVE SYPOLT,REP,110
+Tucker,Precinct 4,State Senate,14,STAN SHAVER,DEM,94
+Tucker,Precinct 4,State House,47,DANNY WAGNER,REP,114
+Tucker,Precinct 4,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,85
+Tucker,Precinct 4,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,87
+Tucker,Precinct 4,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,120
+Tucker,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,7
+Tucker,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Tucker,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,105
+Tucker,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,9
+Tucker,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,261
+Tucker,Precinct 5,U.S. House,1,DAVID B. MCKINLEY,REP,230
+Tucker,Precinct 5,U.S. House,1,GLEN B GAINER III,DEM,152
+Tucker,Precinct 5,State Senate,14,DAVE SYPOLT,REP,211
+Tucker,Precinct 5,State Senate,14,STAN SHAVER,DEM,177
+Tucker,Precinct 5,State House,47,DANNY WAGNER,REP,223
+Tucker,Precinct 5,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,144
+Tucker,Precinct 5,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,161
+Tucker,Precinct 5,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,229
+Tucker,Precinct 10,U.S. Senate,,BOB HENRY BABER,MTN,0
+Tucker,Precinct 10,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Tucker,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,27
+Tucker,Precinct 10,U.S. Senate,,PHIL HUDOK,CST,3
+Tucker,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,97
+Tucker,Precinct 10,U.S. House,1,DAVID B. MCKINLEY,REP,85
+Tucker,Precinct 10,U.S. House,1,GLEN B GAINER III,DEM,44
+Tucker,Precinct 10,State Senate,14,DAVE SYPOLT,REP,84
+Tucker,Precinct 10,State Senate,14,STAN SHAVER,DEM,44
+Tucker,Precinct 10,State House,47,DANNY WAGNER,REP,84
+Tucker,Precinct 10,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,40
+Tucker,Precinct 10,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,58
+Tucker,Precinct 10,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,72
+Tucker,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,3
+Tucker,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Tucker,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,101
+Tucker,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,4
+Tucker,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,108
+Tucker,Precinct 12,U.S. House,1,DAVID B. MCKINLEY,REP,115
+Tucker,Precinct 12,U.S. House,1,GLEN B GAINER III,DEM,104
+Tucker,Precinct 12,State Senate,14,DAVE SYPOLT,REP,92
+Tucker,Precinct 12,State Senate,14,STAN SHAVER,DEM,126
+Tucker,Precinct 12,State House,53,RANDY E. SMITH,REP,151
+Tucker,Precinct 12,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,143
+Tucker,Precinct 12,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,79
+Tucker,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,0
+Tucker,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Tucker,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,33
+Tucker,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,0
+Tucker,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,84
+Tucker,Precinct 14,U.S. House,1,DAVID B. MCKINLEY,REP,81
+Tucker,Precinct 14,U.S. House,1,GLEN B GAINER III,DEM,37
+Tucker,Precinct 14,State Senate,14,DAVE SYPOLT,REP,82
+Tucker,Precinct 14,State Senate,14,STAN SHAVER,DEM,33
+Tucker,Precinct 14,State House,53,RANDY E. SMITH,REP,90
+Tucker,Precinct 14,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,43
+Tucker,Precinct 14,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,71
+Tucker,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,8
+Tucker,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Tucker,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,129
+Tucker,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,3
+Tucker,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,145
+Tucker,Precinct 15,U.S. House,1,DAVID B. MCKINLEY,REP,130
+Tucker,Precinct 15,U.S. House,1,GLEN B GAINER III,DEM,152
+Tucker,Precinct 15,State Senate,14,DAVE SYPOLT,REP,132
+Tucker,Precinct 15,State Senate,14,STAN SHAVER,DEM,148
+Tucker,Precinct 15,State House,53,RANDY E. SMITH,REP,179
+Tucker,Precinct 15,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,138
+Tucker,Precinct 15,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,144
+Tucker,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,5
+Tucker,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Tucker,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,85
+Tucker,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,3
+Tucker,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,159
+Tucker,Precinct 16,U.S. House,1,DAVID B. MCKINLEY,REP,150
+Tucker,Precinct 16,U.S. House,1,GLEN B GAINER III,DEM,101
+Tucker,Precinct 16,State Senate,14,DAVE SYPOLT,REP,141
+Tucker,Precinct 16,State Senate,14,STAN SHAVER,DEM,113
+Tucker,Precinct 16,State House,53,RANDY E. SMITH,REP,194
+Tucker,Precinct 16,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,126
+Tucker,Precinct 16,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,134
+Tucker,Precinct 24,U.S. Senate,,BOB HENRY BABER,MTN,0
+Tucker,Precinct 24,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Tucker,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,76
+Tucker,Precinct 24,U.S. Senate,,PHIL HUDOK,CST,11
+Tucker,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,185
+Tucker,Precinct 24,U.S. House,1,DAVID B. MCKINLEY,REP,179
+Tucker,Precinct 24,U.S. House,1,GLEN B GAINER III,DEM,96
+Tucker,Precinct 24,State Senate,14,DAVE SYPOLT,REP,169
+Tucker,Precinct 24,State Senate,14,STAN SHAVER,DEM,103
+Tucker,Precinct 24,State House,53,RANDY E. SMITH,REP,199
+Tucker,Precinct 24,County Commission/County Council,47,"MICHAEL ""MIKE"" ROSENAU",DEM,139
+Tucker,Precinct 24,County Commission/County Council,47,PATRICK E. DARLINGTON,REP,141

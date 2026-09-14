@@ -1,0 +1,389 @@
+county,precinct,office,district,candidate,party,votes
+Jackson,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,3
+Jackson,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Jackson,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,54
+Jackson,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,1
+Jackson,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,115
+Jackson,Precinct 1,U.S. House,2,ALEX X. MOONEY,REP,83
+Jackson,Precinct 1,U.S. House,2,DAVY JONES,LIB,9
+Jackson,Precinct 1,U.S. House,2,ED RABEL,IND,2
+Jackson,Precinct 1,U.S. House,2,NICK CASEY,DEM,75
+Jackson,Precinct 1,State Senate,4,MIKE HALL,REP,126
+Jackson,Precinct 1,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,89
+Jackson,Precinct 1,State House,12,STEVE WESTFALL,REP,81
+Jackson,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,1
+Jackson,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Jackson,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,79
+Jackson,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,1
+Jackson,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,120
+Jackson,Precinct 2,U.S. House,2,ALEX X. MOONEY,REP,91
+Jackson,Precinct 2,U.S. House,2,DAVY JONES,LIB,12
+Jackson,Precinct 2,U.S. House,2,ED RABEL,IND,7
+Jackson,Precinct 2,U.S. House,2,NICK CASEY,DEM,83
+Jackson,Precinct 2,State Senate,4,MIKE HALL,REP,140
+Jackson,Precinct 2,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,95
+Jackson,Precinct 2,State House,12,STEVE WESTFALL,REP,103
+Jackson,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,3
+Jackson,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Jackson,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,82
+Jackson,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,1
+Jackson,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,189
+Jackson,Precinct 3,U.S. House,2,ALEX X. MOONEY,REP,148
+Jackson,Precinct 3,U.S. House,2,DAVY JONES,LIB,15
+Jackson,Precinct 3,U.S. House,2,ED RABEL,IND,5
+Jackson,Precinct 3,U.S. House,2,NICK CASEY,DEM,100
+Jackson,Precinct 3,State Senate,4,MIKE HALL,REP,206
+Jackson,Precinct 3,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,125
+Jackson,Precinct 3,State House,12,STEVE WESTFALL,REP,152
+Jackson,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,3
+Jackson,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Jackson,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,71
+Jackson,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,1
+Jackson,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,90
+Jackson,Precinct 4,U.S. House,2,ALEX X. MOONEY,REP,71
+Jackson,Precinct 4,U.S. House,2,DAVY JONES,LIB,8
+Jackson,Precinct 4,U.S. House,2,ED RABEL,IND,4
+Jackson,Precinct 4,U.S. House,2,NICK CASEY,DEM,76
+Jackson,Precinct 4,State Senate,4,MIKE HALL,REP,108
+Jackson,Precinct 4,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,89
+Jackson,Precinct 4,State House,12,STEVE WESTFALL,REP,73
+Jackson,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,1
+Jackson,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Jackson,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,94
+Jackson,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,0
+Jackson,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,118
+Jackson,Precinct 5,U.S. House,2,ALEX X. MOONEY,REP,72
+Jackson,Precinct 5,U.S. House,2,DAVY JONES,LIB,15
+Jackson,Precinct 5,U.S. House,2,ED RABEL,IND,13
+Jackson,Precinct 5,U.S. House,2,NICK CASEY,DEM,107
+Jackson,Precinct 5,State Senate,4,MIKE HALL,REP,149
+Jackson,Precinct 5,State House,13,JOSH MCGRATH,DEM,80
+Jackson,Precinct 5,State House,13,JOSHUA MARTIN,DEM,81
+Jackson,Precinct 5,State House,13,MICHAEL IHLE,REP,110
+Jackson,Precinct 5,State House,13,SCOTT CADLE,REP,99
+Jackson,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,3
+Jackson,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Jackson,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,71
+Jackson,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,0
+Jackson,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,106
+Jackson,Precinct 6,U.S. House,2,ALEX X. MOONEY,REP,68
+Jackson,Precinct 6,U.S. House,2,DAVY JONES,LIB,5
+Jackson,Precinct 6,U.S. House,2,ED RABEL,IND,11
+Jackson,Precinct 6,U.S. House,2,NICK CASEY,DEM,90
+Jackson,Precinct 6,State Senate,4,MIKE HALL,REP,122
+Jackson,Precinct 6,State House,13,JOSH MCGRATH,DEM,69
+Jackson,Precinct 6,State House,13,JOSHUA MARTIN,DEM,57
+Jackson,Precinct 6,State House,13,MICHAEL IHLE,REP,110
+Jackson,Precinct 6,State House,13,SCOTT CADLE,REP,83
+Jackson,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,1
+Jackson,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Jackson,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,83
+Jackson,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,0
+Jackson,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,47
+Jackson,Precinct 7,U.S. House,2,ALEX X. MOONEY,REP,30
+Jackson,Precinct 7,U.S. House,2,DAVY JONES,LIB,6
+Jackson,Precinct 7,U.S. House,2,ED RABEL,IND,7
+Jackson,Precinct 7,U.S. House,2,NICK CASEY,DEM,88
+Jackson,Precinct 7,State Senate,4,MIKE HALL,REP,61
+Jackson,Precinct 7,State House,13,JOSH MCGRATH,DEM,77
+Jackson,Precinct 7,State House,13,JOSHUA MARTIN,DEM,66
+Jackson,Precinct 7,State House,13,MICHAEL IHLE,REP,54
+Jackson,Precinct 7,State House,13,SCOTT CADLE,REP,38
+Jackson,Precinct 8,U.S. Senate,,BOB HENRY BABER,MTN,3
+Jackson,Precinct 8,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Jackson,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,146
+Jackson,Precinct 8,U.S. Senate,,PHIL HUDOK,CST,1
+Jackson,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,214
+Jackson,Precinct 8,U.S. House,2,ALEX X. MOONEY,REP,153
+Jackson,Precinct 8,U.S. House,2,DAVY JONES,LIB,15
+Jackson,Precinct 8,U.S. House,2,ED RABEL,IND,9
+Jackson,Precinct 8,U.S. House,2,NICK CASEY,DEM,182
+Jackson,Precinct 8,State Senate,4,MIKE HALL,REP,245
+Jackson,Precinct 8,State House,13,JOSH MCGRATH,DEM,142
+Jackson,Precinct 8,State House,13,JOSHUA MARTIN,DEM,128
+Jackson,Precinct 8,State House,13,MICHAEL IHLE,REP,210
+Jackson,Precinct 8,State House,13,SCOTT CADLE,REP,170
+Jackson,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,4
+Jackson,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Jackson,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,110
+Jackson,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,0
+Jackson,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,140
+Jackson,Precinct 9,U.S. House,2,ALEX X. MOONEY,REP,100
+Jackson,Precinct 9,U.S. House,2,DAVY JONES,LIB,12
+Jackson,Precinct 9,U.S. House,2,ED RABEL,IND,10
+Jackson,Precinct 9,U.S. House,2,NICK CASEY,DEM,123
+Jackson,Precinct 9,State Senate,4,MIKE HALL,REP,169
+Jackson,Precinct 9,State House,13,JOSH MCGRATH,DEM,95
+Jackson,Precinct 9,State House,13,JOSHUA MARTIN,DEM,94
+Jackson,Precinct 9,State House,13,MICHAEL IHLE,REP,142
+Jackson,Precinct 9,State House,13,SCOTT CADLE,REP,118
+Jackson,Precinct 10,U.S. Senate,,BOB HENRY BABER,MTN,0
+Jackson,Precinct 10,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Jackson,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,32
+Jackson,Precinct 10,U.S. Senate,,PHIL HUDOK,CST,0
+Jackson,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,41
+Jackson,Precinct 10,U.S. House,2,ALEX X. MOONEY,REP,22
+Jackson,Precinct 10,U.S. House,2,DAVY JONES,LIB,6
+Jackson,Precinct 10,U.S. House,2,ED RABEL,IND,3
+Jackson,Precinct 10,U.S. House,2,NICK CASEY,DEM,42
+Jackson,Precinct 10,State Senate,4,MIKE HALL,REP,52
+Jackson,Precinct 10,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,43
+Jackson,Precinct 10,State House,12,STEVE WESTFALL,REP,30
+Jackson,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,7
+Jackson,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Jackson,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,117
+Jackson,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,1
+Jackson,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,242
+Jackson,Precinct 11,U.S. House,2,ALEX X. MOONEY,REP,179
+Jackson,Precinct 11,U.S. House,2,DAVY JONES,LIB,12
+Jackson,Precinct 11,U.S. House,2,ED RABEL,IND,15
+Jackson,Precinct 11,U.S. House,2,NICK CASEY,DEM,153
+Jackson,Precinct 11,State Senate,4,MIKE HALL,REP,268
+Jackson,Precinct 11,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,151
+Jackson,Precinct 11,State House,12,STEVE WESTFALL,REP,211
+Jackson,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,3
+Jackson,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Jackson,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,94
+Jackson,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,0
+Jackson,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,166
+Jackson,Precinct 12,U.S. House,2,ALEX X. MOONEY,REP,131
+Jackson,Precinct 12,U.S. House,2,DAVY JONES,LIB,11
+Jackson,Precinct 12,U.S. House,2,ED RABEL,IND,10
+Jackson,Precinct 12,U.S. House,2,NICK CASEY,DEM,111
+Jackson,Precinct 12,State Senate,4,MIKE HALL,REP,194
+Jackson,Precinct 12,State House,13,JOSH MCGRATH,DEM,63
+Jackson,Precinct 12,State House,13,JOSHUA MARTIN,DEM,65
+Jackson,Precinct 12,State House,13,MICHAEL IHLE,REP,179
+Jackson,Precinct 12,State House,13,SCOTT CADLE,REP,165
+Jackson,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,2
+Jackson,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Jackson,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,102
+Jackson,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,1
+Jackson,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,194
+Jackson,Precinct 13,U.S. House,2,ALEX X. MOONEY,REP,142
+Jackson,Precinct 13,U.S. House,2,DAVY JONES,LIB,19
+Jackson,Precinct 13,U.S. House,2,ED RABEL,IND,10
+Jackson,Precinct 13,U.S. House,2,NICK CASEY,DEM,124
+Jackson,Precinct 13,State Senate,4,MIKE HALL,REP,215
+Jackson,Precinct 13,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,134
+Jackson,Precinct 13,State House,12,STEVE WESTFALL,REP,169
+Jackson,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,3
+Jackson,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Jackson,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,156
+Jackson,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,0
+Jackson,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,237
+Jackson,Precinct 14,U.S. House,2,ALEX X. MOONEY,REP,173
+Jackson,Precinct 14,U.S. House,2,DAVY JONES,LIB,16
+Jackson,Precinct 14,U.S. House,2,ED RABEL,IND,12
+Jackson,Precinct 14,U.S. House,2,NICK CASEY,DEM,182
+Jackson,Precinct 14,State Senate,4,MIKE HALL,REP,288
+Jackson,Precinct 14,State House,13,JOSH MCGRATH,DEM,123
+Jackson,Precinct 14,State House,13,JOSHUA MARTIN,DEM,129
+Jackson,Precinct 14,State House,13,MICHAEL IHLE,REP,222
+Jackson,Precinct 14,State House,13,SCOTT CADLE,REP,222
+Jackson,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,4
+Jackson,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Jackson,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,169
+Jackson,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,3
+Jackson,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,359
+Jackson,Precinct 15,U.S. House,2,ALEX X. MOONEY,REP,252
+Jackson,Precinct 15,U.S. House,2,DAVY JONES,LIB,25
+Jackson,Precinct 15,U.S. House,2,ED RABEL,IND,29
+Jackson,Precinct 15,U.S. House,2,NICK CASEY,DEM,221
+Jackson,Precinct 15,State Senate,4,MIKE HALL,REP,386
+Jackson,Precinct 15,State House,13,JOSH MCGRATH,DEM,146
+Jackson,Precinct 15,State House,13,JOSHUA MARTIN,DEM,158
+Jackson,Precinct 15,State House,13,MICHAEL IHLE,REP,317
+Jackson,Precinct 15,State House,13,SCOTT CADLE,REP,307
+Jackson,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,7
+Jackson,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Jackson,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,147
+Jackson,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,1
+Jackson,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,366
+Jackson,Precinct 16,U.S. House,2,ALEX X. MOONEY,REP,262
+Jackson,Precinct 16,U.S. House,2,DAVY JONES,LIB,19
+Jackson,Precinct 16,U.S. House,2,ED RABEL,IND,31
+Jackson,Precinct 16,U.S. House,2,NICK CASEY,DEM,195
+Jackson,Precinct 16,State Senate,4,MIKE HALL,REP,379
+Jackson,Precinct 16,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,208
+Jackson,Precinct 16,State House,12,STEVE WESTFALL,REP,318
+Jackson,Precinct 17,U.S. Senate,,BOB HENRY BABER,MTN,15
+Jackson,Precinct 17,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Jackson,Precinct 17,U.S. Senate,,NATALIE TENNANT,DEM,185
+Jackson,Precinct 17,U.S. Senate,,PHIL HUDOK,CST,1
+Jackson,Precinct 17,U.S. Senate,,SHELLEY MOORE CAPITO,REP,482
+Jackson,Precinct 17,U.S. House,2,ALEX X. MOONEY,REP,345
+Jackson,Precinct 17,U.S. House,2,DAVY JONES,LIB,34
+Jackson,Precinct 17,U.S. House,2,ED RABEL,IND,41
+Jackson,Precinct 17,U.S. House,2,NICK CASEY,DEM,253
+Jackson,Precinct 17,State Senate,4,MIKE HALL,REP,531
+Jackson,Precinct 17,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,281
+Jackson,Precinct 17,State House,12,STEVE WESTFALL,REP,396
+Jackson,Precinct 18,U.S. Senate,,BOB HENRY BABER,MTN,1
+Jackson,Precinct 18,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Jackson,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,41
+Jackson,Precinct 18,U.S. Senate,,PHIL HUDOK,CST,1
+Jackson,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,90
+Jackson,Precinct 18,U.S. House,2,ALEX X. MOONEY,REP,68
+Jackson,Precinct 18,U.S. House,2,DAVY JONES,LIB,6
+Jackson,Precinct 18,U.S. House,2,ED RABEL,IND,6
+Jackson,Precinct 18,U.S. House,2,NICK CASEY,DEM,50
+Jackson,Precinct 18,State Senate,4,MIKE HALL,REP,96
+Jackson,Precinct 18,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,57
+Jackson,Precinct 18,State House,12,STEVE WESTFALL,REP,77
+Jackson,Precinct 19,U.S. Senate,,BOB HENRY BABER,MTN,1
+Jackson,Precinct 19,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Jackson,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,74
+Jackson,Precinct 19,U.S. Senate,,PHIL HUDOK,CST,2
+Jackson,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,238
+Jackson,Precinct 19,U.S. House,2,ALEX X. MOONEY,REP,171
+Jackson,Precinct 19,U.S. House,2,DAVY JONES,LIB,10
+Jackson,Precinct 19,U.S. House,2,ED RABEL,IND,14
+Jackson,Precinct 19,U.S. House,2,NICK CASEY,DEM,118
+Jackson,Precinct 19,State Senate,4,MIKE HALL,REP,248
+Jackson,Precinct 19,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,123
+Jackson,Precinct 19,State House,12,STEVE WESTFALL,REP,194
+Jackson,Precinct 20,U.S. Senate,,BOB HENRY BABER,MTN,2
+Jackson,Precinct 20,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Jackson,Precinct 20,U.S. Senate,,NATALIE TENNANT,DEM,84
+Jackson,Precinct 20,U.S. Senate,,PHIL HUDOK,CST,0
+Jackson,Precinct 20,U.S. Senate,,SHELLEY MOORE CAPITO,REP,140
+Jackson,Precinct 20,U.S. House,2,ALEX X. MOONEY,REP,100
+Jackson,Precinct 20,U.S. House,2,DAVY JONES,LIB,8
+Jackson,Precinct 20,U.S. House,2,ED RABEL,IND,9
+Jackson,Precinct 20,U.S. House,2,NICK CASEY,DEM,92
+Jackson,Precinct 20,State Senate,4,MIKE HALL,REP,148
+Jackson,Precinct 20,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,103
+Jackson,Precinct 20,State House,12,STEVE WESTFALL,REP,119
+Jackson,Precinct 21,U.S. Senate,,BOB HENRY BABER,MTN,1
+Jackson,Precinct 21,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Jackson,Precinct 21,U.S. Senate,,NATALIE TENNANT,DEM,33
+Jackson,Precinct 21,U.S. Senate,,PHIL HUDOK,CST,2
+Jackson,Precinct 21,U.S. Senate,,SHELLEY MOORE CAPITO,REP,62
+Jackson,Precinct 21,U.S. House,2,ALEX X. MOONEY,REP,41
+Jackson,Precinct 21,U.S. House,2,DAVY JONES,LIB,7
+Jackson,Precinct 21,U.S. House,2,ED RABEL,IND,2
+Jackson,Precinct 21,U.S. House,2,NICK CASEY,DEM,41
+Jackson,Precinct 21,State Senate,4,MIKE HALL,REP,72
+Jackson,Precinct 21,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,39
+Jackson,Precinct 21,State House,12,STEVE WESTFALL,REP,59
+Jackson,Precinct 22,U.S. Senate,,BOB HENRY BABER,MTN,7
+Jackson,Precinct 22,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Jackson,Precinct 22,U.S. Senate,,NATALIE TENNANT,DEM,164
+Jackson,Precinct 22,U.S. Senate,,PHIL HUDOK,CST,0
+Jackson,Precinct 22,U.S. Senate,,SHELLEY MOORE CAPITO,REP,290
+Jackson,Precinct 22,U.S. House,2,ALEX X. MOONEY,REP,218
+Jackson,Precinct 22,U.S. House,2,DAVY JONES,LIB,15
+Jackson,Precinct 22,U.S. House,2,ED RABEL,IND,12
+Jackson,Precinct 22,U.S. House,2,NICK CASEY,DEM,193
+Jackson,Precinct 22,State Senate,4,MIKE HALL,REP,313
+Jackson,Precinct 22,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,177
+Jackson,Precinct 22,State House,12,STEVE WESTFALL,REP,282
+Jackson,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,2
+Jackson,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Jackson,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,75
+Jackson,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,2
+Jackson,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,121
+Jackson,Precinct 23,U.S. House,2,ALEX X. MOONEY,REP,87
+Jackson,Precinct 23,U.S. House,2,DAVY JONES,LIB,5
+Jackson,Precinct 23,U.S. House,2,ED RABEL,IND,12
+Jackson,Precinct 23,U.S. House,2,NICK CASEY,DEM,88
+Jackson,Precinct 23,State Senate,4,MIKE HALL,REP,135
+Jackson,Precinct 23,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,88
+Jackson,Precinct 23,State House,12,STEVE WESTFALL,REP,112
+Jackson,Precinct 24,U.S. Senate,,BOB HENRY BABER,MTN,3
+Jackson,Precinct 24,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Jackson,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,42
+Jackson,Precinct 24,U.S. Senate,,PHIL HUDOK,CST,0
+Jackson,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,62
+Jackson,Precinct 24,U.S. House,2,ALEX X. MOONEY,REP,38
+Jackson,Precinct 24,U.S. House,2,DAVY JONES,LIB,9
+Jackson,Precinct 24,U.S. House,2,ED RABEL,IND,5
+Jackson,Precinct 24,U.S. House,2,NICK CASEY,DEM,52
+Jackson,Precinct 24,State Senate,4,MIKE HALL,REP,68
+Jackson,Precinct 24,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,46
+Jackson,Precinct 24,State House,12,STEVE WESTFALL,REP,61
+Jackson,Precinct 25,U.S. Senate,,BOB HENRY BABER,MTN,0
+Jackson,Precinct 25,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Jackson,Precinct 25,U.S. Senate,,NATALIE TENNANT,DEM,64
+Jackson,Precinct 25,U.S. Senate,,PHIL HUDOK,CST,2
+Jackson,Precinct 25,U.S. Senate,,SHELLEY MOORE CAPITO,REP,111
+Jackson,Precinct 25,U.S. House,2,ALEX X. MOONEY,REP,76
+Jackson,Precinct 25,U.S. House,2,DAVY JONES,LIB,5
+Jackson,Precinct 25,U.S. House,2,ED RABEL,IND,10
+Jackson,Precinct 25,U.S. House,2,NICK CASEY,DEM,79
+Jackson,Precinct 25,State Senate,4,MIKE HALL,REP,115
+Jackson,Precinct 25,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,86
+Jackson,Precinct 25,State House,12,STEVE WESTFALL,REP,86
+Jackson,Precinct 26,U.S. Senate,,BOB HENRY BABER,MTN,0
+Jackson,Precinct 26,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Jackson,Precinct 26,U.S. Senate,,NATALIE TENNANT,DEM,26
+Jackson,Precinct 26,U.S. Senate,,PHIL HUDOK,CST,0
+Jackson,Precinct 26,U.S. Senate,,SHELLEY MOORE CAPITO,REP,77
+Jackson,Precinct 26,U.S. House,2,ALEX X. MOONEY,REP,61
+Jackson,Precinct 26,U.S. House,2,DAVY JONES,LIB,3
+Jackson,Precinct 26,U.S. House,2,ED RABEL,IND,7
+Jackson,Precinct 26,U.S. House,2,NICK CASEY,DEM,32
+Jackson,Precinct 26,State Senate,4,MIKE HALL,REP,82
+Jackson,Precinct 26,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,36
+Jackson,Precinct 26,State House,12,STEVE WESTFALL,REP,70
+Jackson,Precinct 27,U.S. Senate,,BOB HENRY BABER,MTN,3
+Jackson,Precinct 27,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Jackson,Precinct 27,U.S. Senate,,NATALIE TENNANT,DEM,84
+Jackson,Precinct 27,U.S. Senate,,PHIL HUDOK,CST,0
+Jackson,Precinct 27,U.S. Senate,,SHELLEY MOORE CAPITO,REP,223
+Jackson,Precinct 27,U.S. House,2,ALEX X. MOONEY,REP,151
+Jackson,Precinct 27,U.S. House,2,DAVY JONES,LIB,12
+Jackson,Precinct 27,U.S. House,2,ED RABEL,IND,9
+Jackson,Precinct 27,U.S. House,2,NICK CASEY,DEM,127
+Jackson,Precinct 27,State Senate,4,MIKE HALL,REP,229
+Jackson,Precinct 27,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,118
+Jackson,Precinct 27,State House,12,STEVE WESTFALL,REP,187
+Jackson,Precinct 28,U.S. Senate,,BOB HENRY BABER,MTN,1
+Jackson,Precinct 28,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Jackson,Precinct 28,U.S. Senate,,NATALIE TENNANT,DEM,29
+Jackson,Precinct 28,U.S. Senate,,PHIL HUDOK,CST,1
+Jackson,Precinct 28,U.S. Senate,,SHELLEY MOORE CAPITO,REP,105
+Jackson,Precinct 28,U.S. House,2,ALEX X. MOONEY,REP,87
+Jackson,Precinct 28,U.S. House,2,DAVY JONES,LIB,11
+Jackson,Precinct 28,U.S. House,2,ED RABEL,IND,1
+Jackson,Precinct 28,U.S. House,2,NICK CASEY,DEM,35
+Jackson,Precinct 28,State Senate,4,MIKE HALL,REP,108
+Jackson,Precinct 28,State House,12,"MICHAEL ""MIKE"" BRIGHT",DEM,35
+Jackson,Precinct 28,State House,12,STEVE WESTFALL,REP,104
+Jackson,Precinct 29,U.S. Senate,,BOB HENRY BABER,MTN,4
+Jackson,Precinct 29,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Jackson,Precinct 29,U.S. Senate,,NATALIE TENNANT,DEM,88
+Jackson,Precinct 29,U.S. Senate,,PHIL HUDOK,CST,3
+Jackson,Precinct 29,U.S. Senate,,SHELLEY MOORE CAPITO,REP,323
+Jackson,Precinct 29,U.S. House,2,ALEX X. MOONEY,REP,231
+Jackson,Precinct 29,U.S. House,2,DAVY JONES,LIB,14
+Jackson,Precinct 29,U.S. House,2,ED RABEL,IND,25
+Jackson,Precinct 29,U.S. House,2,NICK CASEY,DEM,143
+Jackson,Precinct 29,State Senate,4,MIKE HALL,REP,327
+Jackson,Precinct 29,State House,11,BOB ASHLEY,REP,299
+Jackson,Precinct 29,State House,11,MARK MYERS,MTN,49
+Jackson,Precinct 30,U.S. Senate,,BOB HENRY BABER,MTN,1
+Jackson,Precinct 30,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Jackson,Precinct 30,U.S. Senate,,NATALIE TENNANT,DEM,38
+Jackson,Precinct 30,U.S. Senate,,PHIL HUDOK,CST,0
+Jackson,Precinct 30,U.S. Senate,,SHELLEY MOORE CAPITO,REP,148
+Jackson,Precinct 30,U.S. House,2,ALEX X. MOONEY,REP,116
+Jackson,Precinct 30,U.S. House,2,DAVY JONES,LIB,5
+Jackson,Precinct 30,U.S. House,2,ED RABEL,IND,4
+Jackson,Precinct 30,U.S. House,2,NICK CASEY,DEM,57
+Jackson,Precinct 30,State Senate,4,MIKE HALL,REP,141
+Jackson,Precinct 30,State House,11,BOB ASHLEY,REP,136
+Jackson,Precinct 30,State House,11,MARK MYERS,MTN,12
+Jackson,Precinct 31,U.S. Senate,,BOB HENRY BABER,MTN,7
+Jackson,Precinct 31,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Jackson,Precinct 31,U.S. Senate,,NATALIE TENNANT,DEM,63
+Jackson,Precinct 31,U.S. Senate,,PHIL HUDOK,CST,0
+Jackson,Precinct 31,U.S. Senate,,SHELLEY MOORE CAPITO,REP,258
+Jackson,Precinct 31,U.S. House,2,ALEX X. MOONEY,REP,191
+Jackson,Precinct 31,U.S. House,2,DAVY JONES,LIB,16
+Jackson,Precinct 31,U.S. House,2,ED RABEL,IND,18
+Jackson,Precinct 31,U.S. House,2,NICK CASEY,DEM,90
+Jackson,Precinct 31,State Senate,4,MIKE HALL,REP,249
+Jackson,Precinct 31,State House,11,BOB ASHLEY,REP,245
+Jackson,Precinct 31,State House,11,MARK MYERS,MTN,37

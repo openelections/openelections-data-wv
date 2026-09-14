@@ -1,0 +1,458 @@
+county,precinct,office,district,candidate,party,votes
+Randolph,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,3
+Randolph,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Randolph,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,150
+Randolph,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,6
+Randolph,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,280
+Randolph,Precinct 23,U.S. House,2,ALEX X. MOONEY,REP,180
+Randolph,Precinct 23,U.S. House,2,DAVY JONES,LIB,27
+Randolph,Precinct 23,U.S. House,2,ED RABEL,IND,9
+Randolph,Precinct 23,U.S. House,2,NICK CASEY,DEM,210
+Randolph,Precinct 23,State Senate,11,GREGORY A. TUCKER,DEM,194
+Randolph,Precinct 23,State Senate,11,ROBERT L. KARNES,REP,222
+Randolph,Precinct 23,State House,43,BILL HARTMAN,DEM,245
+Randolph,Precinct 23,State House,43,CHARLES G. KINNISON,REP,177
+Randolph,Precinct 23,State House,43,DENISE L. CAMPBELL,DEM,294
+Randolph,Precinct 23,State House,43,MARY CATHERINE BOLTZ,REP,115
+Randolph,Precinct 23,County Commission/County Council,42,CHRIS SEE,DEM,250
+Randolph,Precinct 23,County Commission/County Council,42,JAMES DEAN,REP,178
+Randolph,Precinct 24,U.S. Senate,,BOB HENRY BABER,MTN,1
+Randolph,Precinct 24,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Randolph,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,57
+Randolph,Precinct 24,U.S. Senate,,PHIL HUDOK,CST,6
+Randolph,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,112
+Randolph,Precinct 24,U.S. House,2,ALEX X. MOONEY,REP,65
+Randolph,Precinct 24,U.S. House,2,DAVY JONES,LIB,3
+Randolph,Precinct 24,U.S. House,2,ED RABEL,IND,4
+Randolph,Precinct 24,U.S. House,2,NICK CASEY,DEM,88
+Randolph,Precinct 24,State Senate,11,GREGORY A. TUCKER,DEM,90
+Randolph,Precinct 24,State Senate,11,ROBERT L. KARNES,REP,69
+Randolph,Precinct 24,State House,43,BILL HARTMAN,DEM,85
+Randolph,Precinct 24,State House,43,CHARLES G. KINNISON,REP,71
+Randolph,Precinct 24,State House,43,DENISE L. CAMPBELL,DEM,112
+Randolph,Precinct 24,State House,43,MARY CATHERINE BOLTZ,REP,37
+Randolph,Precinct 24,County Commission/County Council,42,CHRIS SEE,DEM,119
+Randolph,Precinct 24,County Commission/County Council,42,JAMES DEAN,REP,57
+Randolph,Precinct 25,U.S. Senate,,BOB HENRY BABER,MTN,5
+Randolph,Precinct 25,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Randolph,Precinct 25,U.S. Senate,,NATALIE TENNANT,DEM,174
+Randolph,Precinct 25,U.S. Senate,,PHIL HUDOK,CST,1
+Randolph,Precinct 25,U.S. Senate,,SHELLEY MOORE CAPITO,REP,127
+Randolph,Precinct 25,U.S. House,2,ALEX X. MOONEY,REP,75
+Randolph,Precinct 25,U.S. House,2,DAVY JONES,LIB,12
+Randolph,Precinct 25,U.S. House,2,ED RABEL,IND,7
+Randolph,Precinct 25,U.S. House,2,NICK CASEY,DEM,202
+Randolph,Precinct 25,State Senate,11,GREGORY A. TUCKER,DEM,187
+Randolph,Precinct 25,State Senate,11,ROBERT L. KARNES,REP,100
+Randolph,Precinct 25,State House,43,BILL HARTMAN,DEM,197
+Randolph,Precinct 25,State House,43,CHARLES G. KINNISON,REP,83
+Randolph,Precinct 25,State House,43,DENISE L. CAMPBELL,DEM,237
+Randolph,Precinct 25,State House,43,MARY CATHERINE BOLTZ,REP,41
+Randolph,Precinct 25,County Commission/County Council,42,CHRIS SEE,DEM,215
+Randolph,Precinct 25,County Commission/County Council,42,JAMES DEAN,REP,82
+Randolph,Precinct 27,U.S. Senate,,BOB HENRY BABER,MTN,2
+Randolph,Precinct 27,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Randolph,Precinct 27,U.S. Senate,,NATALIE TENNANT,DEM,60
+Randolph,Precinct 27,U.S. Senate,,PHIL HUDOK,CST,5
+Randolph,Precinct 27,U.S. Senate,,SHELLEY MOORE CAPITO,REP,123
+Randolph,Precinct 27,U.S. House,2,ALEX X. MOONEY,REP,83
+Randolph,Precinct 27,U.S. House,2,DAVY JONES,LIB,8
+Randolph,Precinct 27,U.S. House,2,ED RABEL,IND,4
+Randolph,Precinct 27,U.S. House,2,NICK CASEY,DEM,89
+Randolph,Precinct 27,State Senate,11,GREGORY A. TUCKER,DEM,89
+Randolph,Precinct 27,State Senate,11,ROBERT L. KARNES,REP,88
+Randolph,Precinct 27,State House,43,BILL HARTMAN,DEM,94
+Randolph,Precinct 27,State House,43,CHARLES G. KINNISON,REP,77
+Randolph,Precinct 27,State House,43,DENISE L. CAMPBELL,DEM,125
+Randolph,Precinct 27,State House,43,MARY CATHERINE BOLTZ,REP,41
+Randolph,Precinct 27,County Commission/County Council,42,CHRIS SEE,DEM,123
+Randolph,Precinct 27,County Commission/County Council,42,JAMES DEAN,REP,65
+Randolph,Precinct 28,U.S. Senate,,BOB HENRY BABER,MTN,3
+Randolph,Precinct 28,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Randolph,Precinct 28,U.S. Senate,,NATALIE TENNANT,DEM,79
+Randolph,Precinct 28,U.S. Senate,,PHIL HUDOK,CST,7
+Randolph,Precinct 28,U.S. Senate,,SHELLEY MOORE CAPITO,REP,130
+Randolph,Precinct 28,U.S. House,2,ALEX X. MOONEY,REP,87
+Randolph,Precinct 28,U.S. House,2,DAVY JONES,LIB,15
+Randolph,Precinct 28,U.S. House,2,ED RABEL,IND,6
+Randolph,Precinct 28,U.S. House,2,NICK CASEY,DEM,106
+Randolph,Precinct 28,State Senate,11,GREGORY A. TUCKER,DEM,113
+Randolph,Precinct 28,State Senate,11,ROBERT L. KARNES,REP,93
+Randolph,Precinct 28,State House,43,BILL HARTMAN,DEM,125
+Randolph,Precinct 28,State House,43,CHARLES G. KINNISON,REP,79
+Randolph,Precinct 28,State House,43,DENISE L. CAMPBELL,DEM,149
+Randolph,Precinct 28,State House,43,MARY CATHERINE BOLTZ,REP,47
+Randolph,Precinct 28,County Commission/County Council,42,CHRIS SEE,DEM,138
+Randolph,Precinct 28,County Commission/County Council,42,JAMES DEAN,REP,71
+Randolph,Precinct 28A,U.S. Senate,,BOB HENRY BABER,MTN,1
+Randolph,Precinct 28A,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Randolph,Precinct 28A,U.S. Senate,,NATALIE TENNANT,DEM,41
+Randolph,Precinct 28A,U.S. Senate,,PHIL HUDOK,CST,1
+Randolph,Precinct 28A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,97
+Randolph,Precinct 28A,U.S. House,2,ALEX X. MOONEY,REP,56
+Randolph,Precinct 28A,U.S. House,2,DAVY JONES,LIB,6
+Randolph,Precinct 28A,U.S. House,2,ED RABEL,IND,5
+Randolph,Precinct 28A,U.S. House,2,NICK CASEY,DEM,66
+Randolph,Precinct 28A,State Senate,11,GREGORY A. TUCKER,DEM,70
+Randolph,Precinct 28A,State Senate,11,ROBERT L. KARNES,REP,58
+Randolph,Precinct 28A,State House,43,BILL HARTMAN,DEM,88
+Randolph,Precinct 28A,State House,43,CHARLES G. KINNISON,REP,48
+Randolph,Precinct 28A,State House,43,DENISE L. CAMPBELL,DEM,100
+Randolph,Precinct 28A,State House,43,MARY CATHERINE BOLTZ,REP,23
+Randolph,Precinct 28A,County Commission/County Council,42,CHRIS SEE,DEM,97
+Randolph,Precinct 28A,County Commission/County Council,42,JAMES DEAN,REP,40
+Randolph,Precinct 30,U.S. Senate,,BOB HENRY BABER,MTN,2
+Randolph,Precinct 30,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Randolph,Precinct 30,U.S. Senate,,NATALIE TENNANT,DEM,101
+Randolph,Precinct 30,U.S. Senate,,PHIL HUDOK,CST,3
+Randolph,Precinct 30,U.S. Senate,,SHELLEY MOORE CAPITO,REP,104
+Randolph,Precinct 30,U.S. House,2,ALEX X. MOONEY,REP,64
+Randolph,Precinct 30,U.S. House,2,DAVY JONES,LIB,9
+Randolph,Precinct 30,U.S. House,2,ED RABEL,IND,8
+Randolph,Precinct 30,U.S. House,2,NICK CASEY,DEM,125
+Randolph,Precinct 30,State Senate,11,GREGORY A. TUCKER,DEM,123
+Randolph,Precinct 30,State Senate,11,ROBERT L. KARNES,REP,81
+Randolph,Precinct 30,State House,43,BILL HARTMAN,DEM,115
+Randolph,Precinct 30,State House,43,CHARLES G. KINNISON,REP,74
+Randolph,Precinct 30,State House,43,DENISE L. CAMPBELL,DEM,140
+Randolph,Precinct 30,State House,43,MARY CATHERINE BOLTZ,REP,51
+Randolph,Precinct 30,County Commission/County Council,42,CHRIS SEE,DEM,144
+Randolph,Precinct 30,County Commission/County Council,42,JAMES DEAN,REP,62
+Randolph,Precinct 31,U.S. Senate,,BOB HENRY BABER,MTN,0
+Randolph,Precinct 31,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Randolph,Precinct 31,U.S. Senate,,NATALIE TENNANT,DEM,45
+Randolph,Precinct 31,U.S. Senate,,PHIL HUDOK,CST,2
+Randolph,Precinct 31,U.S. Senate,,SHELLEY MOORE CAPITO,REP,73
+Randolph,Precinct 31,U.S. House,2,ALEX X. MOONEY,REP,32
+Randolph,Precinct 31,U.S. House,2,DAVY JONES,LIB,2
+Randolph,Precinct 31,U.S. House,2,ED RABEL,IND,7
+Randolph,Precinct 31,U.S. House,2,NICK CASEY,DEM,71
+Randolph,Precinct 31,State Senate,11,GREGORY A. TUCKER,DEM,60
+Randolph,Precinct 31,State Senate,11,ROBERT L. KARNES,REP,49
+Randolph,Precinct 31,State House,43,BILL HARTMAN,DEM,64
+Randolph,Precinct 31,State House,43,CHARLES G. KINNISON,REP,37
+Randolph,Precinct 31,State House,43,DENISE L. CAMPBELL,DEM,85
+Randolph,Precinct 31,State House,43,MARY CATHERINE BOLTZ,REP,21
+Randolph,Precinct 31,County Commission/County Council,42,CHRIS SEE,DEM,85
+Randolph,Precinct 31,County Commission/County Council,42,JAMES DEAN,REP,32
+Randolph,Precinct 75,U.S. Senate,,BOB HENRY BABER,MTN,3
+Randolph,Precinct 75,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Randolph,Precinct 75,U.S. Senate,,NATALIE TENNANT,DEM,57
+Randolph,Precinct 75,U.S. Senate,,PHIL HUDOK,CST,2
+Randolph,Precinct 75,U.S. Senate,,SHELLEY MOORE CAPITO,REP,99
+Randolph,Precinct 75,U.S. House,2,ALEX X. MOONEY,REP,61
+Randolph,Precinct 75,U.S. House,2,DAVY JONES,LIB,7
+Randolph,Precinct 75,U.S. House,2,ED RABEL,IND,3
+Randolph,Precinct 75,U.S. House,2,NICK CASEY,DEM,76
+Randolph,Precinct 75,State Senate,11,GREGORY A. TUCKER,DEM,73
+Randolph,Precinct 75,State Senate,11,ROBERT L. KARNES,REP,78
+Randolph,Precinct 75,State House,43,BILL HARTMAN,DEM,94
+Randolph,Precinct 75,State House,43,CHARLES G. KINNISON,REP,63
+Randolph,Precinct 75,State House,43,DENISE L. CAMPBELL,DEM,103
+Randolph,Precinct 75,State House,43,MARY CATHERINE BOLTZ,REP,40
+Randolph,Precinct 75,County Commission/County Council,42,CHRIS SEE,DEM,95
+Randolph,Precinct 75,County Commission/County Council,42,JAMES DEAN,REP,57
+Randolph,Precinct 80,U.S. Senate,,BOB HENRY BABER,MTN,2
+Randolph,Precinct 80,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Randolph,Precinct 80,U.S. Senate,,NATALIE TENNANT,DEM,35
+Randolph,Precinct 80,U.S. Senate,,PHIL HUDOK,CST,7
+Randolph,Precinct 80,U.S. Senate,,SHELLEY MOORE CAPITO,REP,79
+Randolph,Precinct 80,U.S. House,2,ALEX X. MOONEY,REP,53
+Randolph,Precinct 80,U.S. House,2,DAVY JONES,LIB,9
+Randolph,Precinct 80,U.S. House,2,ED RABEL,IND,3
+Randolph,Precinct 80,U.S. House,2,NICK CASEY,DEM,56
+Randolph,Precinct 80,State Senate,11,GREGORY A. TUCKER,DEM,56
+Randolph,Precinct 80,State Senate,11,ROBERT L. KARNES,REP,60
+Randolph,Precinct 80,State House,43,BILL HARTMAN,DEM,55
+Randolph,Precinct 80,State House,43,CHARLES G. KINNISON,REP,59
+Randolph,Precinct 80,State House,43,DENISE L. CAMPBELL,DEM,74
+Randolph,Precinct 80,State House,43,MARY CATHERINE BOLTZ,REP,39
+Randolph,Precinct 80,County Commission/County Council,42,CHRIS SEE,DEM,70
+Randolph,Precinct 80,County Commission/County Council,42,JAMES DEAN,REP,47
+Randolph,Precinct 85,U.S. Senate,,BOB HENRY BABER,MTN,3
+Randolph,Precinct 85,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Randolph,Precinct 85,U.S. Senate,,NATALIE TENNANT,DEM,144
+Randolph,Precinct 85,U.S. Senate,,PHIL HUDOK,CST,12
+Randolph,Precinct 85,U.S. Senate,,SHELLEY MOORE CAPITO,REP,320
+Randolph,Precinct 85,U.S. House,2,ALEX X. MOONEY,REP,209
+Randolph,Precinct 85,U.S. House,2,DAVY JONES,LIB,25
+Randolph,Precinct 85,U.S. House,2,ED RABEL,IND,11
+Randolph,Precinct 85,U.S. House,2,NICK CASEY,DEM,216
+Randolph,Precinct 85,State Senate,11,GREGORY A. TUCKER,DEM,229
+Randolph,Precinct 85,State Senate,11,ROBERT L. KARNES,REP,225
+Randolph,Precinct 85,State House,43,BILL HARTMAN,DEM,236
+Randolph,Precinct 85,State House,43,CHARLES G. KINNISON,REP,223
+Randolph,Precinct 85,State House,43,DENISE L. CAMPBELL,DEM,306
+Randolph,Precinct 85,State House,43,MARY CATHERINE BOLTZ,REP,105
+Randolph,Precinct 85,County Commission/County Council,42,CHRIS SEE,DEM,289
+Randolph,Precinct 85,County Commission/County Council,42,JAMES DEAN,REP,178
+Randolph,Precinct 150,U.S. Senate,,BOB HENRY BABER,MTN,1
+Randolph,Precinct 150,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Randolph,Precinct 150,U.S. Senate,,NATALIE TENNANT,DEM,159
+Randolph,Precinct 150,U.S. Senate,,PHIL HUDOK,CST,15
+Randolph,Precinct 150,U.S. Senate,,SHELLEY MOORE CAPITO,REP,279
+Randolph,Precinct 150,U.S. House,2,ALEX X. MOONEY,REP,151
+Randolph,Precinct 150,U.S. House,2,DAVY JONES,LIB,31
+Randolph,Precinct 150,U.S. House,2,ED RABEL,IND,12
+Randolph,Precinct 150,U.S. House,2,NICK CASEY,DEM,242
+Randolph,Precinct 150,State Senate,11,GREGORY A. TUCKER,DEM,210
+Randolph,Precinct 150,State Senate,11,ROBERT L. KARNES,REP,224
+Randolph,Precinct 150,State House,43,BILL HARTMAN,DEM,247
+Randolph,Precinct 150,State House,43,CHARLES G. KINNISON,REP,153
+Randolph,Precinct 150,State House,43,DENISE L. CAMPBELL,DEM,295
+Randolph,Precinct 150,State House,43,MARY CATHERINE BOLTZ,REP,131
+Randolph,Precinct 150,County Commission/County Council,42,CHRIS SEE,DEM,268
+Randolph,Precinct 150,County Commission/County Council,42,JAMES DEAN,REP,171
+Randolph,Precinct 155,U.S. Senate,,BOB HENRY BABER,MTN,3
+Randolph,Precinct 155,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Randolph,Precinct 155,U.S. Senate,,NATALIE TENNANT,DEM,141
+Randolph,Precinct 155,U.S. Senate,,PHIL HUDOK,CST,14
+Randolph,Precinct 155,U.S. Senate,,SHELLEY MOORE CAPITO,REP,436
+Randolph,Precinct 155,U.S. House,2,ALEX X. MOONEY,REP,293
+Randolph,Precinct 155,U.S. House,2,DAVY JONES,LIB,32
+Randolph,Precinct 155,U.S. House,2,ED RABEL,IND,12
+Randolph,Precinct 155,U.S. House,2,NICK CASEY,DEM,234
+Randolph,Precinct 155,State Senate,11,GREGORY A. TUCKER,DEM,227
+Randolph,Precinct 155,State Senate,11,ROBERT L. KARNES,REP,329
+Randolph,Precinct 155,State House,43,BILL HARTMAN,DEM,270
+Randolph,Precinct 155,State House,43,CHARLES G. KINNISON,REP,265
+Randolph,Precinct 155,State House,43,DENISE L. CAMPBELL,DEM,384
+Randolph,Precinct 155,State House,43,MARY CATHERINE BOLTZ,REP,168
+Randolph,Precinct 155,County Commission/County Council,42,CHRIS SEE,DEM,287
+Randolph,Precinct 155,County Commission/County Council,42,JAMES DEAN,REP,292
+Randolph,Precinct 160,U.S. Senate,,BOB HENRY BABER,MTN,2
+Randolph,Precinct 160,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Randolph,Precinct 160,U.S. Senate,,NATALIE TENNANT,DEM,42
+Randolph,Precinct 160,U.S. Senate,,PHIL HUDOK,CST,3
+Randolph,Precinct 160,U.S. Senate,,SHELLEY MOORE CAPITO,REP,118
+Randolph,Precinct 160,U.S. House,2,ALEX X. MOONEY,REP,65
+Randolph,Precinct 160,U.S. House,2,DAVY JONES,LIB,13
+Randolph,Precinct 160,U.S. House,2,ED RABEL,IND,5
+Randolph,Precinct 160,U.S. House,2,NICK CASEY,DEM,65
+Randolph,Precinct 160,State Senate,11,GREGORY A. TUCKER,DEM,71
+Randolph,Precinct 160,State Senate,11,ROBERT L. KARNES,REP,81
+Randolph,Precinct 160,State House,43,BILL HARTMAN,DEM,90
+Randolph,Precinct 160,State House,43,CHARLES G. KINNISON,REP,63
+Randolph,Precinct 160,State House,43,DENISE L. CAMPBELL,DEM,104
+Randolph,Precinct 160,State House,43,MARY CATHERINE BOLTZ,REP,42
+Randolph,Precinct 160,County Commission/County Council,42,CHRIS SEE,DEM,98
+Randolph,Precinct 160,County Commission/County Council,42,JAMES DEAN,REP,63
+Randolph,Precinct 165,U.S. Senate,,BOB HENRY BABER,MTN,5
+Randolph,Precinct 165,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Randolph,Precinct 165,U.S. Senate,,NATALIE TENNANT,DEM,93
+Randolph,Precinct 165,U.S. Senate,,PHIL HUDOK,CST,15
+Randolph,Precinct 165,U.S. Senate,,SHELLEY MOORE CAPITO,REP,296
+Randolph,Precinct 165,U.S. House,2,ALEX X. MOONEY,REP,212
+Randolph,Precinct 165,U.S. House,2,DAVY JONES,LIB,32
+Randolph,Precinct 165,U.S. House,2,ED RABEL,IND,5
+Randolph,Precinct 165,U.S. House,2,NICK CASEY,DEM,144
+Randolph,Precinct 165,State Senate,11,GREGORY A. TUCKER,DEM,157
+Randolph,Precinct 165,State Senate,11,ROBERT L. KARNES,REP,225
+Randolph,Precinct 165,State House,43,BILL HARTMAN,DEM,199
+Randolph,Precinct 165,State House,43,CHARLES G. KINNISON,REP,184
+Randolph,Precinct 165,State House,43,DENISE L. CAMPBELL,DEM,225
+Randolph,Precinct 165,State House,43,MARY CATHERINE BOLTZ,REP,128
+Randolph,Precinct 165,County Commission/County Council,42,CHRIS SEE,DEM,222
+Randolph,Precinct 165,County Commission/County Council,42,JAMES DEAN,REP,185
+Randolph,Precinct 170,U.S. Senate,,BOB HENRY BABER,MTN,3
+Randolph,Precinct 170,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Randolph,Precinct 170,U.S. Senate,,NATALIE TENNANT,DEM,62
+Randolph,Precinct 170,U.S. Senate,,PHIL HUDOK,CST,5
+Randolph,Precinct 170,U.S. Senate,,SHELLEY MOORE CAPITO,REP,217
+Randolph,Precinct 170,U.S. House,2,ALEX X. MOONEY,REP,137
+Randolph,Precinct 170,U.S. House,2,DAVY JONES,LIB,13
+Randolph,Precinct 170,U.S. House,2,ED RABEL,IND,7
+Randolph,Precinct 170,U.S. House,2,NICK CASEY,DEM,116
+Randolph,Precinct 170,State Senate,11,GREGORY A. TUCKER,DEM,113
+Randolph,Precinct 170,State Senate,11,ROBERT L. KARNES,REP,151
+Randolph,Precinct 170,State House,43,BILL HARTMAN,DEM,148
+Randolph,Precinct 170,State House,43,CHARLES G. KINNISON,REP,128
+Randolph,Precinct 170,State House,43,DENISE L. CAMPBELL,DEM,178
+Randolph,Precinct 170,State House,43,MARY CATHERINE BOLTZ,REP,90
+Randolph,Precinct 170,County Commission/County Council,42,CHRIS SEE,DEM,166
+Randolph,Precinct 170,County Commission/County Council,42,JAMES DEAN,REP,116
+Randolph,Precinct 180,U.S. Senate,,BOB HENRY BABER,MTN,2
+Randolph,Precinct 180,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Randolph,Precinct 180,U.S. Senate,,NATALIE TENNANT,DEM,68
+Randolph,Precinct 180,U.S. Senate,,PHIL HUDOK,CST,3
+Randolph,Precinct 180,U.S. Senate,,SHELLEY MOORE CAPITO,REP,160
+Randolph,Precinct 180,U.S. House,2,ALEX X. MOONEY,REP,100
+Randolph,Precinct 180,U.S. House,2,DAVY JONES,LIB,15
+Randolph,Precinct 180,U.S. House,2,ED RABEL,IND,5
+Randolph,Precinct 180,U.S. House,2,NICK CASEY,DEM,93
+Randolph,Precinct 180,State Senate,11,GREGORY A. TUCKER,DEM,110
+Randolph,Precinct 180,State Senate,11,ROBERT L. KARNES,REP,107
+Randolph,Precinct 180,State House,43,BILL HARTMAN,DEM,132
+Randolph,Precinct 180,State House,43,CHARLES G. KINNISON,REP,83
+Randolph,Precinct 180,State House,43,DENISE L. CAMPBELL,DEM,151
+Randolph,Precinct 180,State House,43,MARY CATHERINE BOLTZ,REP,49
+Randolph,Precinct 180,County Commission/County Council,42,CHRIS SEE,DEM,118
+Randolph,Precinct 180,County Commission/County Council,42,JAMES DEAN,REP,106
+Randolph,Precinct 185,U.S. Senate,,BOB HENRY BABER,MTN,0
+Randolph,Precinct 185,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Randolph,Precinct 185,U.S. Senate,,NATALIE TENNANT,DEM,54
+Randolph,Precinct 185,U.S. Senate,,PHIL HUDOK,CST,2
+Randolph,Precinct 185,U.S. Senate,,SHELLEY MOORE CAPITO,REP,175
+Randolph,Precinct 185,U.S. House,2,ALEX X. MOONEY,REP,122
+Randolph,Precinct 185,U.S. House,2,DAVY JONES,LIB,11
+Randolph,Precinct 185,U.S. House,2,ED RABEL,IND,4
+Randolph,Precinct 185,U.S. House,2,NICK CASEY,DEM,84
+Randolph,Precinct 185,State Senate,11,GREGORY A. TUCKER,DEM,114
+Randolph,Precinct 185,State Senate,11,ROBERT L. KARNES,REP,118
+Randolph,Precinct 185,State House,43,BILL HARTMAN,DEM,123
+Randolph,Precinct 185,State House,43,CHARLES G. KINNISON,REP,89
+Randolph,Precinct 185,State House,43,DENISE L. CAMPBELL,DEM,155
+Randolph,Precinct 185,State House,43,MARY CATHERINE BOLTZ,REP,76
+Randolph,Precinct 185,County Commission/County Council,42,CHRIS SEE,DEM,65
+Randolph,Precinct 185,County Commission/County Council,42,JAMES DEAN,REP,158
+Randolph,Precinct 190,U.S. Senate,,BOB HENRY BABER,MTN,1
+Randolph,Precinct 190,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Randolph,Precinct 190,U.S. Senate,,NATALIE TENNANT,DEM,20
+Randolph,Precinct 190,U.S. Senate,,PHIL HUDOK,CST,0
+Randolph,Precinct 190,U.S. Senate,,SHELLEY MOORE CAPITO,REP,30
+Randolph,Precinct 190,U.S. House,2,ALEX X. MOONEY,REP,16
+Randolph,Precinct 190,U.S. House,2,DAVY JONES,LIB,2
+Randolph,Precinct 190,U.S. House,2,ED RABEL,IND,2
+Randolph,Precinct 190,U.S. House,2,NICK CASEY,DEM,28
+Randolph,Precinct 190,State Senate,11,GREGORY A. TUCKER,DEM,27
+Randolph,Precinct 190,State Senate,11,ROBERT L. KARNES,REP,20
+Randolph,Precinct 190,State House,43,BILL HARTMAN,DEM,34
+Randolph,Precinct 190,State House,43,CHARLES G. KINNISON,REP,16
+Randolph,Precinct 190,State House,43,DENISE L. CAMPBELL,DEM,31
+Randolph,Precinct 190,State House,43,MARY CATHERINE BOLTZ,REP,9
+Randolph,Precinct 190,County Commission/County Council,42,CHRIS SEE,DEM,12
+Randolph,Precinct 190,County Commission/County Council,42,JAMES DEAN,REP,39
+Randolph,Precinct 200,U.S. Senate,,BOB HENRY BABER,MTN,8
+Randolph,Precinct 200,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Randolph,Precinct 200,U.S. Senate,,NATALIE TENNANT,DEM,141
+Randolph,Precinct 200,U.S. Senate,,PHIL HUDOK,CST,11
+Randolph,Precinct 200,U.S. Senate,,SHELLEY MOORE CAPITO,REP,345
+Randolph,Precinct 200,U.S. House,2,ALEX X. MOONEY,REP,218
+Randolph,Precinct 200,U.S. House,2,DAVY JONES,LIB,38
+Randolph,Precinct 200,U.S. House,2,ED RABEL,IND,13
+Randolph,Precinct 200,U.S. House,2,NICK CASEY,DEM,208
+Randolph,Precinct 200,State Senate,11,GREGORY A. TUCKER,DEM,210
+Randolph,Precinct 200,State Senate,11,ROBERT L. KARNES,REP,263
+Randolph,Precinct 200,State House,43,BILL HARTMAN,DEM,253
+Randolph,Precinct 200,State House,43,CHARLES G. KINNISON,REP,205
+Randolph,Precinct 200,State House,43,DENISE L. CAMPBELL,DEM,304
+Randolph,Precinct 200,State House,43,MARY CATHERINE BOLTZ,REP,155
+Randolph,Precinct 200,County Commission/County Council,42,CHRIS SEE,DEM,232
+Randolph,Precinct 200,County Commission/County Council,42,JAMES DEAN,REP,257
+Randolph,Precinct 202,U.S. Senate,,BOB HENRY BABER,MTN,0
+Randolph,Precinct 202,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Randolph,Precinct 202,U.S. Senate,,NATALIE TENNANT,DEM,49
+Randolph,Precinct 202,U.S. Senate,,PHIL HUDOK,CST,4
+Randolph,Precinct 202,U.S. Senate,,SHELLEY MOORE CAPITO,REP,83
+Randolph,Precinct 202,U.S. House,2,ALEX X. MOONEY,REP,46
+Randolph,Precinct 202,U.S. House,2,DAVY JONES,LIB,10
+Randolph,Precinct 202,U.S. House,2,ED RABEL,IND,2
+Randolph,Precinct 202,U.S. House,2,NICK CASEY,DEM,75
+Randolph,Precinct 202,State Senate,11,GREGORY A. TUCKER,DEM,77
+Randolph,Precinct 202,State Senate,11,ROBERT L. KARNES,REP,53
+Randolph,Precinct 202,State House,43,BILL HARTMAN,DEM,70
+Randolph,Precinct 202,State House,43,CHARLES G. KINNISON,REP,44
+Randolph,Precinct 202,State House,43,DENISE L. CAMPBELL,DEM,92
+Randolph,Precinct 202,State House,43,MARY CATHERINE BOLTZ,REP,46
+Randolph,Precinct 202,County Commission/County Council,42,CHRIS SEE,DEM,79
+Randolph,Precinct 202,County Commission/County Council,42,JAMES DEAN,REP,54
+Randolph,Precinct 205,U.S. Senate,,BOB HENRY BABER,MTN,5
+Randolph,Precinct 205,U.S. Senate,,JOHN S. BUCKLEY,LIB,12
+Randolph,Precinct 205,U.S. Senate,,NATALIE TENNANT,DEM,149
+Randolph,Precinct 205,U.S. Senate,,PHIL HUDOK,CST,25
+Randolph,Precinct 205,U.S. Senate,,SHELLEY MOORE CAPITO,REP,314
+Randolph,Precinct 205,U.S. House,2,ALEX X. MOONEY,REP,180
+Randolph,Precinct 205,U.S. House,2,DAVY JONES,LIB,33
+Randolph,Precinct 205,U.S. House,2,ED RABEL,IND,24
+Randolph,Precinct 205,U.S. House,2,NICK CASEY,DEM,235
+Randolph,Precinct 205,State Senate,11,GREGORY A. TUCKER,DEM,224
+Randolph,Precinct 205,State Senate,11,ROBERT L. KARNES,REP,250
+Randolph,Precinct 205,State House,43,BILL HARTMAN,DEM,271
+Randolph,Precinct 205,State House,43,CHARLES G. KINNISON,REP,187
+Randolph,Precinct 205,State House,43,DENISE L. CAMPBELL,DEM,337
+Randolph,Precinct 205,State House,43,MARY CATHERINE BOLTZ,REP,132
+Randolph,Precinct 205,County Commission/County Council,42,CHRIS SEE,DEM,272
+Randolph,Precinct 205,County Commission/County Council,42,JAMES DEAN,REP,225
+Randolph,Precinct 210,U.S. Senate,,BOB HENRY BABER,MTN,1
+Randolph,Precinct 210,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Randolph,Precinct 210,U.S. Senate,,NATALIE TENNANT,DEM,50
+Randolph,Precinct 210,U.S. Senate,,PHIL HUDOK,CST,18
+Randolph,Precinct 210,U.S. Senate,,SHELLEY MOORE CAPITO,REP,115
+Randolph,Precinct 210,U.S. House,2,ALEX X. MOONEY,REP,82
+Randolph,Precinct 210,U.S. House,2,DAVY JONES,LIB,11
+Randolph,Precinct 210,U.S. House,2,ED RABEL,IND,5
+Randolph,Precinct 210,U.S. House,2,NICK CASEY,DEM,80
+Randolph,Precinct 210,State Senate,11,GREGORY A. TUCKER,DEM,75
+Randolph,Precinct 210,State Senate,11,ROBERT L. KARNES,REP,99
+Randolph,Precinct 210,State House,43,BILL HARTMAN,DEM,92
+Randolph,Precinct 210,State House,43,CHARLES G. KINNISON,REP,73
+Randolph,Precinct 210,State House,43,DENISE L. CAMPBELL,DEM,125
+Randolph,Precinct 210,State House,43,MARY CATHERINE BOLTZ,REP,46
+Randolph,Precinct 210,County Commission/County Council,42,CHRIS SEE,DEM,86
+Randolph,Precinct 210,County Commission/County Council,42,JAMES DEAN,REP,100
+Randolph,Precinct 215,U.S. Senate,,BOB HENRY BABER,MTN,2
+Randolph,Precinct 215,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Randolph,Precinct 215,U.S. Senate,,NATALIE TENNANT,DEM,51
+Randolph,Precinct 215,U.S. Senate,,PHIL HUDOK,CST,11
+Randolph,Precinct 215,U.S. Senate,,SHELLEY MOORE CAPITO,REP,115
+Randolph,Precinct 215,U.S. House,2,ALEX X. MOONEY,REP,69
+Randolph,Precinct 215,U.S. House,2,DAVY JONES,LIB,12
+Randolph,Precinct 215,U.S. House,2,ED RABEL,IND,6
+Randolph,Precinct 215,U.S. House,2,NICK CASEY,DEM,84
+Randolph,Precinct 215,State Senate,11,GREGORY A. TUCKER,DEM,101
+Randolph,Precinct 215,State Senate,11,ROBERT L. KARNES,REP,72
+Randolph,Precinct 215,State House,43,BILL HARTMAN,DEM,97
+Randolph,Precinct 215,State House,43,CHARLES G. KINNISON,REP,63
+Randolph,Precinct 215,State House,43,DENISE L. CAMPBELL,DEM,122
+Randolph,Precinct 215,State House,43,MARY CATHERINE BOLTZ,REP,48
+Randolph,Precinct 215,County Commission/County Council,42,CHRIS SEE,DEM,119
+Randolph,Precinct 215,County Commission/County Council,42,JAMES DEAN,REP,58
+Randolph,Precinct 220,U.S. Senate,,BOB HENRY BABER,MTN,0
+Randolph,Precinct 220,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Randolph,Precinct 220,U.S. Senate,,NATALIE TENNANT,DEM,16
+Randolph,Precinct 220,U.S. Senate,,PHIL HUDOK,CST,4
+Randolph,Precinct 220,U.S. Senate,,SHELLEY MOORE CAPITO,REP,70
+Randolph,Precinct 220,U.S. House,2,ALEX X. MOONEY,REP,48
+Randolph,Precinct 220,U.S. House,2,DAVY JONES,LIB,4
+Randolph,Precinct 220,U.S. House,2,ED RABEL,IND,2
+Randolph,Precinct 220,U.S. House,2,NICK CASEY,DEM,28
+Randolph,Precinct 220,State Senate,11,GREGORY A. TUCKER,DEM,20
+Randolph,Precinct 220,State Senate,11,ROBERT L. KARNES,REP,67
+Randolph,Precinct 220,State House,44,DANA L. LYNCH,DEM,43
+Randolph,Precinct 220,State House,44,DUANE BORCHERS SR.,REP,39
+Randolph,Precinct 220,County Commission/County Council,42,CHRIS SEE,DEM,32
+Randolph,Precinct 220,County Commission/County Council,42,JAMES DEAN,REP,54
+Randolph,Precinct 225,U.S. Senate,,BOB HENRY BABER,MTN,2
+Randolph,Precinct 225,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Randolph,Precinct 225,U.S. Senate,,NATALIE TENNANT,DEM,46
+Randolph,Precinct 225,U.S. Senate,,PHIL HUDOK,CST,13
+Randolph,Precinct 225,U.S. Senate,,SHELLEY MOORE CAPITO,REP,113
+Randolph,Precinct 225,U.S. House,2,ALEX X. MOONEY,REP,74
+Randolph,Precinct 225,U.S. House,2,DAVY JONES,LIB,11
+Randolph,Precinct 225,U.S. House,2,ED RABEL,IND,6
+Randolph,Precinct 225,U.S. House,2,NICK CASEY,DEM,78
+Randolph,Precinct 225,State Senate,11,GREGORY A. TUCKER,DEM,68
+Randolph,Precinct 225,State Senate,11,ROBERT L. KARNES,REP,97
+Randolph,Precinct 225,State House,43,BILL HARTMAN,DEM,79
+Randolph,Precinct 225,State House,43,CHARLES G. KINNISON,REP,64
+Randolph,Precinct 225,State House,43,DENISE L. CAMPBELL,DEM,115
+Randolph,Precinct 225,State House,43,MARY CATHERINE BOLTZ,REP,54
+Randolph,Precinct 225,County Commission/County Council,42,CHRIS SEE,DEM,102
+Randolph,Precinct 225,County Commission/County Council,42,JAMES DEAN,REP,74
+Randolph,Precinct 227,U.S. Senate,,BOB HENRY BABER,MTN,0
+Randolph,Precinct 227,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Randolph,Precinct 227,U.S. Senate,,NATALIE TENNANT,DEM,32
+Randolph,Precinct 227,U.S. Senate,,PHIL HUDOK,CST,10
+Randolph,Precinct 227,U.S. Senate,,SHELLEY MOORE CAPITO,REP,89
+Randolph,Precinct 227,U.S. House,2,ALEX X. MOONEY,REP,60
+Randolph,Precinct 227,U.S. House,2,DAVY JONES,LIB,9
+Randolph,Precinct 227,U.S. House,2,ED RABEL,IND,4
+Randolph,Precinct 227,U.S. House,2,NICK CASEY,DEM,53
+Randolph,Precinct 227,State Senate,11,GREGORY A. TUCKER,DEM,56
+Randolph,Precinct 227,State Senate,11,ROBERT L. KARNES,REP,70
+Randolph,Precinct 227,State House,43,BILL HARTMAN,DEM,59
+Randolph,Precinct 227,State House,43,CHARLES G. KINNISON,REP,52
+Randolph,Precinct 227,State House,43,DENISE L. CAMPBELL,DEM,89
+Randolph,Precinct 227,State House,43,MARY CATHERINE BOLTZ,REP,36
+Randolph,Precinct 227,County Commission/County Council,42,CHRIS SEE,DEM,90
+Randolph,Precinct 227,County Commission/County Council,42,JAMES DEAN,REP,42

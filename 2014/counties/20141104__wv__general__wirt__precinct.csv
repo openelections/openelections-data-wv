@@ -1,0 +1,136 @@
+county,precinct,office,district,candidate,party,votes
+Wirt,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,7
+Wirt,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Wirt,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,15
+Wirt,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,0
+Wirt,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,76
+Wirt,Precinct 1,U.S. House,2,ALEX X. MOONEY,REP,57
+Wirt,Precinct 1,U.S. House,2,DAVY JONES,LIB,6
+Wirt,Precinct 1,U.S. House,2,ED RABEL,IND,3
+Wirt,Precinct 1,U.S. House,2,NICK CASEY,DEM,27
+Wirt,Precinct 1,State Senate,3,DAVID C. NOHE,REP,68
+Wirt,Precinct 1,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,23
+Wirt,Precinct 1,State House,9,ANNA BORDER,REP,76
+Wirt,Precinct 1,State House,9,JIM MARION,DEM,21
+Wirt,Precinct 1,County Commission/County Council,53,"ROBERT "" BOB"" GUNNOE",REP,53
+Wirt,Precinct 1,County Commission/County Council,53,ROY COPEN,DEM,44
+Wirt,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,4
+Wirt,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Wirt,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,25
+Wirt,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,0
+Wirt,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,34
+Wirt,Precinct 2,U.S. House,2,ALEX X. MOONEY,REP,33
+Wirt,Precinct 2,U.S. House,2,DAVY JONES,LIB,3
+Wirt,Precinct 2,U.S. House,2,ED RABEL,IND,0
+Wirt,Precinct 2,U.S. House,2,NICK CASEY,DEM,26
+Wirt,Precinct 2,State Senate,3,DAVID C. NOHE,REP,31
+Wirt,Precinct 2,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,29
+Wirt,Precinct 2,State House,9,ANNA BORDER,REP,29
+Wirt,Precinct 2,State House,9,JIM MARION,DEM,33
+Wirt,Precinct 2,County Commission/County Council,53,"ROBERT "" BOB"" GUNNOE",REP,28
+Wirt,Precinct 2,County Commission/County Council,53,ROY COPEN,DEM,37
+Wirt,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,5
+Wirt,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Wirt,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,58
+Wirt,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,1
+Wirt,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,104
+Wirt,Precinct 7,U.S. House,2,ALEX X. MOONEY,REP,71
+Wirt,Precinct 7,U.S. House,2,DAVY JONES,LIB,12
+Wirt,Precinct 7,U.S. House,2,ED RABEL,IND,8
+Wirt,Precinct 7,U.S. House,2,NICK CASEY,DEM,64
+Wirt,Precinct 7,State Senate,3,DAVID C. NOHE,REP,97
+Wirt,Precinct 7,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,63
+Wirt,Precinct 7,State House,9,ANNA BORDER,REP,112
+Wirt,Precinct 7,State House,9,JIM MARION,DEM,54
+Wirt,Precinct 7,County Commission/County Council,53,"ROBERT "" BOB"" GUNNOE",REP,89
+Wirt,Precinct 7,County Commission/County Council,53,ROY COPEN,DEM,79
+Wirt,Precinct 7A,U.S. Senate,,BOB HENRY BABER,MTN,7
+Wirt,Precinct 7A,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Wirt,Precinct 7A,U.S. Senate,,NATALIE TENNANT,DEM,76
+Wirt,Precinct 7A,U.S. Senate,,PHIL HUDOK,CST,2
+Wirt,Precinct 7A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,199
+Wirt,Precinct 7A,U.S. House,2,ALEX X. MOONEY,REP,135
+Wirt,Precinct 7A,U.S. House,2,DAVY JONES,LIB,9
+Wirt,Precinct 7A,U.S. House,2,ED RABEL,IND,11
+Wirt,Precinct 7A,U.S. House,2,NICK CASEY,DEM,116
+Wirt,Precinct 7A,State Senate,3,DAVID C. NOHE,REP,172
+Wirt,Precinct 7A,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,98
+Wirt,Precinct 7A,State House,9,ANNA BORDER,REP,185
+Wirt,Precinct 7A,State House,9,JIM MARION,DEM,97
+Wirt,Precinct 7A,County Commission/County Council,53,"ROBERT "" BOB"" GUNNOE",REP,172
+Wirt,Precinct 7A,County Commission/County Council,53,ROY COPEN,DEM,117
+Wirt,Precinct 8,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wirt,Precinct 8,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Wirt,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,55
+Wirt,Precinct 8,U.S. Senate,,PHIL HUDOK,CST,1
+Wirt,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,141
+Wirt,Precinct 8,U.S. House,2,ALEX X. MOONEY,REP,116
+Wirt,Precinct 8,U.S. House,2,DAVY JONES,LIB,8
+Wirt,Precinct 8,U.S. House,2,ED RABEL,IND,2
+Wirt,Precinct 8,U.S. House,2,NICK CASEY,DEM,60
+Wirt,Precinct 8,State Senate,3,DAVID C. NOHE,REP,113
+Wirt,Precinct 8,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,66
+Wirt,Precinct 8,State House,9,ANNA BORDER,REP,150
+Wirt,Precinct 8,State House,9,JIM MARION,DEM,49
+Wirt,Precinct 8,County Commission/County Council,53,"ROBERT "" BOB"" GUNNOE",REP,120
+Wirt,Precinct 8,County Commission/County Council,53,ROY COPEN,DEM,76
+Wirt,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,3
+Wirt,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Wirt,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,68
+Wirt,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,1
+Wirt,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,207
+Wirt,Precinct 11,U.S. House,2,ALEX X. MOONEY,REP,161
+Wirt,Precinct 11,U.S. House,2,DAVY JONES,LIB,14
+Wirt,Precinct 11,U.S. House,2,ED RABEL,IND,9
+Wirt,Precinct 11,U.S. House,2,NICK CASEY,DEM,81
+Wirt,Precinct 11,State Senate,3,DAVID C. NOHE,REP,196
+Wirt,Precinct 11,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,78
+Wirt,Precinct 11,State House,9,ANNA BORDER,REP,199
+Wirt,Precinct 11,State House,9,JIM MARION,DEM,80
+Wirt,Precinct 11,County Commission/County Council,53,"ROBERT "" BOB"" GUNNOE",REP,193
+Wirt,Precinct 11,County Commission/County Council,53,ROY COPEN,DEM,91
+Wirt,Precinct 11A,U.S. Senate,,BOB HENRY BABER,MTN,1
+Wirt,Precinct 11A,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Wirt,Precinct 11A,U.S. Senate,,NATALIE TENNANT,DEM,20
+Wirt,Precinct 11A,U.S. Senate,,PHIL HUDOK,CST,0
+Wirt,Precinct 11A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,69
+Wirt,Precinct 11A,U.S. House,2,ALEX X. MOONEY,REP,42
+Wirt,Precinct 11A,U.S. House,2,DAVY JONES,LIB,7
+Wirt,Precinct 11A,U.S. House,2,ED RABEL,IND,4
+Wirt,Precinct 11A,U.S. House,2,NICK CASEY,DEM,29
+Wirt,Precinct 11A,State Senate,3,DAVID C. NOHE,REP,63
+Wirt,Precinct 11A,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,24
+Wirt,Precinct 11A,State House,9,ANNA BORDER,REP,66
+Wirt,Precinct 11A,State House,9,JIM MARION,DEM,21
+Wirt,Precinct 11A,County Commission/County Council,53,"ROBERT "" BOB"" GUNNOE",REP,65
+Wirt,Precinct 11A,County Commission/County Council,53,ROY COPEN,DEM,25
+Wirt,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,0
+Wirt,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Wirt,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,24
+Wirt,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,0
+Wirt,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,73
+Wirt,Precinct 12,U.S. House,2,ALEX X. MOONEY,REP,55
+Wirt,Precinct 12,U.S. House,2,DAVY JONES,LIB,5
+Wirt,Precinct 12,U.S. House,2,ED RABEL,IND,1
+Wirt,Precinct 12,U.S. House,2,NICK CASEY,DEM,33
+Wirt,Precinct 12,State Senate,3,DAVID C. NOHE,REP,65
+Wirt,Precinct 12,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,27
+Wirt,Precinct 12,State House,9,ANNA BORDER,REP,72
+Wirt,Precinct 12,State House,9,JIM MARION,DEM,28
+Wirt,Precinct 12,County Commission/County Council,53,"ROBERT "" BOB"" GUNNOE",REP,71
+Wirt,Precinct 12,County Commission/County Council,53,ROY COPEN,DEM,30
+Wirt,Precinct 17,U.S. Senate,,BOB HENRY BABER,MTN,6
+Wirt,Precinct 17,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Wirt,Precinct 17,U.S. Senate,,NATALIE TENNANT,DEM,41
+Wirt,Precinct 17,U.S. Senate,,PHIL HUDOK,CST,2
+Wirt,Precinct 17,U.S. Senate,,SHELLEY MOORE CAPITO,REP,98
+Wirt,Precinct 17,U.S. House,2,ALEX X. MOONEY,REP,76
+Wirt,Precinct 17,U.S. House,2,DAVY JONES,LIB,14
+Wirt,Precinct 17,U.S. House,2,ED RABEL,IND,5
+Wirt,Precinct 17,U.S. House,2,NICK CASEY,DEM,44
+Wirt,Precinct 17,State Senate,3,DAVID C. NOHE,REP,99
+Wirt,Precinct 17,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,45
+Wirt,Precinct 17,State House,9,ANNA BORDER,REP,107
+Wirt,Precinct 17,State House,9,JIM MARION,DEM,37
+Wirt,Precinct 17,County Commission/County Council,53,"ROBERT "" BOB"" GUNNOE",REP,96
+Wirt,Precinct 17,County Commission/County Council,53,ROY COPEN,DEM,48

@@ -1,0 +1,177 @@
+county,precinct,office,district,candidate,party,votes
+Grant,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,1
+Grant,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Grant,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,28
+Grant,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,1
+Grant,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,136
+Grant,Precinct 1,U.S. House,1,DAVID B. MCKINLEY,REP,134
+Grant,Precinct 1,U.S. House,1,GLEN B GAINER III,DEM,24
+Grant,Precinct 1,State Senate,11,GREGORY A. TUCKER,DEM,27
+Grant,Precinct 1,State Senate,11,ROBERT L. KARNES,REP,124
+Grant,Precinct 1,State House,54,ALLEN V. EVANS,REP,141
+Grant,Precinct 1,County Commission/County Council,12,DOUG SWICK,REP,144
+Grant,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,3
+Grant,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Grant,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,47
+Grant,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,0
+Grant,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,253
+Grant,Precinct 2,U.S. House,1,DAVID B. MCKINLEY,REP,237
+Grant,Precinct 2,U.S. House,1,GLEN B GAINER III,DEM,61
+Grant,Precinct 2,State Senate,11,GREGORY A. TUCKER,DEM,63
+Grant,Precinct 2,State Senate,11,ROBERT L. KARNES,REP,223
+Grant,Precinct 2,State House,54,ALLEN V. EVANS,REP,231
+Grant,Precinct 2,County Commission/County Council,12,DOUG SWICK,REP,265
+Grant,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,0
+Grant,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Grant,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,17
+Grant,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,1
+Grant,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,87
+Grant,Precinct 3,U.S. House,1,DAVID B. MCKINLEY,REP,80
+Grant,Precinct 3,U.S. House,1,GLEN B GAINER III,DEM,25
+Grant,Precinct 3,State Senate,11,GREGORY A. TUCKER,DEM,20
+Grant,Precinct 3,State Senate,11,ROBERT L. KARNES,REP,78
+Grant,Precinct 3,State House,54,ALLEN V. EVANS,REP,70
+Grant,Precinct 3,County Commission/County Council,12,DOUG SWICK,REP,86
+Grant,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,1
+Grant,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Grant,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,29
+Grant,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,1
+Grant,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,214
+Grant,Precinct 4,U.S. House,1,DAVID B. MCKINLEY,REP,208
+Grant,Precinct 4,U.S. House,1,GLEN B GAINER III,DEM,34
+Grant,Precinct 4,State Senate,11,GREGORY A. TUCKER,DEM,38
+Grant,Precinct 4,State Senate,11,ROBERT L. KARNES,REP,203
+Grant,Precinct 4,State House,54,ALLEN V. EVANS,REP,219
+Grant,Precinct 4,County Commission/County Council,12,DOUG SWICK,REP,211
+Grant,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,0
+Grant,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Grant,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,8
+Grant,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,0
+Grant,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,64
+Grant,Precinct 5,U.S. House,1,DAVID B. MCKINLEY,REP,62
+Grant,Precinct 5,U.S. House,1,GLEN B GAINER III,DEM,5
+Grant,Precinct 5,State Senate,11,GREGORY A. TUCKER,DEM,5
+Grant,Precinct 5,State Senate,11,ROBERT L. KARNES,REP,63
+Grant,Precinct 5,State House,54,ALLEN V. EVANS,REP,63
+Grant,Precinct 5,County Commission/County Council,12,DOUG SWICK,REP,66
+Grant,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,3
+Grant,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Grant,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,33
+Grant,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,1
+Grant,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,194
+Grant,Precinct 6,U.S. House,1,DAVID B. MCKINLEY,REP,191
+Grant,Precinct 6,U.S. House,1,GLEN B GAINER III,DEM,38
+Grant,Precinct 6,State Senate,11,GREGORY A. TUCKER,DEM,39
+Grant,Precinct 6,State Senate,11,ROBERT L. KARNES,REP,185
+Grant,Precinct 6,State House,54,ALLEN V. EVANS,REP,193
+Grant,Precinct 6,County Commission/County Council,12,DOUG SWICK,REP,203
+Grant,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,1
+Grant,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Grant,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,26
+Grant,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,3
+Grant,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,242
+Grant,Precinct 7,U.S. House,1,DAVID B. MCKINLEY,REP,231
+Grant,Precinct 7,U.S. House,1,GLEN B GAINER III,DEM,28
+Grant,Precinct 7,State Senate,11,GREGORY A. TUCKER,DEM,49
+Grant,Precinct 7,State Senate,11,ROBERT L. KARNES,REP,211
+Grant,Precinct 7,State House,54,ALLEN V. EVANS,REP,232
+Grant,Precinct 7,County Commission/County Council,12,DOUG SWICK,REP,230
+Grant,Precinct 8,U.S. Senate,,BOB HENRY BABER,MTN,1
+Grant,Precinct 8,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Grant,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,11
+Grant,Precinct 8,U.S. Senate,,PHIL HUDOK,CST,2
+Grant,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,106
+Grant,Precinct 8,U.S. House,1,DAVID B. MCKINLEY,REP,106
+Grant,Precinct 8,U.S. House,1,GLEN B GAINER III,DEM,13
+Grant,Precinct 8,State Senate,11,GREGORY A. TUCKER,DEM,12
+Grant,Precinct 8,State Senate,11,ROBERT L. KARNES,REP,106
+Grant,Precinct 8,State House,54,ALLEN V. EVANS,REP,114
+Grant,Precinct 8,County Commission/County Council,12,DOUG SWICK,REP,110
+Grant,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,1
+Grant,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Grant,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,18
+Grant,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,0
+Grant,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,53
+Grant,Precinct 9,U.S. House,1,DAVID B. MCKINLEY,REP,54
+Grant,Precinct 9,U.S. House,1,GLEN B GAINER III,DEM,18
+Grant,Precinct 9,State Senate,14,DAVE SYPOLT,REP,56
+Grant,Precinct 9,State Senate,14,STAN SHAVER,DEM,15
+Grant,Precinct 9,State House,54,ALLEN V. EVANS,REP,64
+Grant,Precinct 9,County Commission/County Council,12,DOUG SWICK,REP,61
+Grant,Precinct 10,U.S. Senate,,BOB HENRY BABER,MTN,1
+Grant,Precinct 10,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Grant,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,13
+Grant,Precinct 10,U.S. Senate,,PHIL HUDOK,CST,1
+Grant,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,49
+Grant,Precinct 10,U.S. House,1,DAVID B. MCKINLEY,REP,47
+Grant,Precinct 10,U.S. House,1,GLEN B GAINER III,DEM,15
+Grant,Precinct 10,State Senate,14,DAVE SYPOLT,REP,51
+Grant,Precinct 10,State Senate,14,STAN SHAVER,DEM,9
+Grant,Precinct 10,State House,54,ALLEN V. EVANS,REP,58
+Grant,Precinct 10,County Commission/County Council,12,DOUG SWICK,REP,55
+Grant,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,1
+Grant,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,9
+Grant,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,14
+Grant,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,0
+Grant,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,184
+Grant,Precinct 11,U.S. House,1,DAVID B. MCKINLEY,REP,188
+Grant,Precinct 11,U.S. House,1,GLEN B GAINER III,DEM,16
+Grant,Precinct 11,State Senate,11,GREGORY A. TUCKER,DEM,13
+Grant,Precinct 11,State Senate,11,ROBERT L. KARNES,REP,190
+Grant,Precinct 11,State House,54,ALLEN V. EVANS,REP,180
+Grant,Precinct 11,County Commission/County Council,12,DOUG SWICK,REP,178
+Grant,Precinct 11A,U.S. Senate,,BOB HENRY BABER,MTN,0
+Grant,Precinct 11A,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Grant,Precinct 11A,U.S. Senate,,NATALIE TENNANT,DEM,12
+Grant,Precinct 11A,U.S. Senate,,PHIL HUDOK,CST,0
+Grant,Precinct 11A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,91
+Grant,Precinct 11A,U.S. House,1,DAVID B. MCKINLEY,REP,89
+Grant,Precinct 11A,U.S. House,1,GLEN B GAINER III,DEM,14
+Grant,Precinct 11A,State Senate,14,DAVE SYPOLT,REP,86
+Grant,Precinct 11A,State Senate,14,STAN SHAVER,DEM,16
+Grant,Precinct 11A,State House,54,ALLEN V. EVANS,REP,92
+Grant,Precinct 11A,County Commission/County Council,12,DOUG SWICK,REP,91
+Grant,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,0
+Grant,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,15
+Grant,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,37
+Grant,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,0
+Grant,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,258
+Grant,Precinct 12,U.S. House,1,DAVID B. MCKINLEY,REP,249
+Grant,Precinct 12,U.S. House,1,GLEN B GAINER III,DEM,50
+Grant,Precinct 12,State Senate,11,GREGORY A. TUCKER,DEM,60
+Grant,Precinct 12,State Senate,11,ROBERT L. KARNES,REP,233
+Grant,Precinct 12,State House,54,ALLEN V. EVANS,REP,253
+Grant,Precinct 12,County Commission/County Council,12,DOUG SWICK,REP,258
+Grant,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,0
+Grant,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Grant,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,19
+Grant,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,0
+Grant,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,117
+Grant,Precinct 13,U.S. House,1,DAVID B. MCKINLEY,REP,116
+Grant,Precinct 13,U.S. House,1,GLEN B GAINER III,DEM,19
+Grant,Precinct 13,State Senate,14,DAVE SYPOLT,REP,119
+Grant,Precinct 13,State Senate,14,STAN SHAVER,DEM,17
+Grant,Precinct 13,State House,54,ALLEN V. EVANS,REP,109
+Grant,Precinct 13,County Commission/County Council,12,DOUG SWICK,REP,117
+Grant,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,0
+Grant,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Grant,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,19
+Grant,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,0
+Grant,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,92
+Grant,Precinct 14,U.S. House,1,DAVID B. MCKINLEY,REP,91
+Grant,Precinct 14,U.S. House,1,GLEN B GAINER III,DEM,22
+Grant,Precinct 14,State Senate,14,DAVE SYPOLT,REP,95
+Grant,Precinct 14,State Senate,14,STAN SHAVER,DEM,17
+Grant,Precinct 14,State House,54,ALLEN V. EVANS,REP,99
+Grant,Precinct 14,County Commission/County Council,12,DOUG SWICK,REP,89
+Grant,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,0
+Grant,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Grant,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,23
+Grant,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,2
+Grant,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,125
+Grant,Precinct 15,U.S. House,1,DAVID B. MCKINLEY,REP,130
+Grant,Precinct 15,U.S. House,1,GLEN B GAINER III,DEM,24
+Grant,Precinct 15,State Senate,14,DAVE SYPOLT,REP,131
+Grant,Precinct 15,State Senate,14,STAN SHAVER,DEM,23
+Grant,Precinct 15,State House,54,ALLEN V. EVANS,REP,126
+Grant,Precinct 15,County Commission/County Council,12,DOUG SWICK,REP,133

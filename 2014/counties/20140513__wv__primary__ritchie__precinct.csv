@@ -1,0 +1,611 @@
+county,precinct,office,district,candidate,party,votes
+Ritchie,Precinct 1,U.S. Senate,,DAVID B. WAMSLEY,DEM,11
+Ritchie,Precinct 1,U.S. Senate,,DENNIS MELTON,DEM,1
+Ritchie,Precinct 1,U.S. Senate,,LARRY EUGENE BUTCHER,REP,12
+Ritchie,Precinct 1,U.S. Senate,,MATTHEW DODRILL,REP,22
+Ritchie,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,23
+Ritchie,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,54
+Ritchie,Precinct 1,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,H. CAROLE ZIDEK,REP,28
+Ritchie,Precinct 1,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,NORMA J DAVIS,REP,59
+Ritchie,Precinct 1,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,DONNIE JONES,REP,55
+Ritchie,Precinct 1,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,PHIL DAVIS,REP,42
+Ritchie,Precinct 1,U.S. House,1,DAVID B. MCKINLEY,REP,62
+Ritchie,Precinct 1,U.S. House,1,GLEN B GAINER III,DEM,29
+Ritchie,Precinct 1,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Female,1,NORMA J DAVIS,REP,64
+Ritchie,Precinct 1,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Male,1,PHIL DAVIS,REP,64
+Ritchie,Precinct 1,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Female,2,NORMA J DAVIS,REP,64
+Ritchie,Precinct 1,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Male,2,PHIL DAVIS,REP,64
+Ritchie,Precinct 1,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,7,NORMA J DAVIS,REP,61
+Ritchie,Precinct 1,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Male,7,PHIL DAVIS,REP,62
+Ritchie,Precinct 1,State Senate,2,KENT LEONHARDT,REP,49
+Ritchie,Precinct 1,State Senate,2,LARRY JOHN EDGELL,DEM,27
+Ritchie,Precinct 1,State House,7,JASON S. HARSHBARGER,REP,44
+Ritchie,Precinct 1,State House,7,"LYNWOOD ""WOODY"" IRELAND",REP,49
+Ritchie,Precinct 1,County Commission/County Council,43,FLOYD M. HODGE SR.,REP,35
+Ritchie,Precinct 1,County Commission/County Council,43,"JOHN W. ""WES"" MOSSOR",REP,27
+Ritchie,Precinct 1,County Commission/County Council,43,JUDY M. WATSON,REP,35
+Ritchie,Precinct 1,County Clerk - Unexpired Term,43,BECKIE TALKINGTON,REP,16
+Ritchie,Precinct 1,County Clerk - Unexpired Term,43,CONNIE L. FREDERICK,REP,13
+Ritchie,Precinct 1,County Clerk - Unexpired Term,43,TRACIE D. MCDONALD,REP,62
+Ritchie,Precinct 1,Board Of Education,43,BRIAN (SCOTT) WALTON,,66
+Ritchie,Precinct 1,Board Of Education,43,CAROLYN SUE BOWIE,,79
+Ritchie,Precinct 1,Board Of Education,43,ED COKELEY,,78
+Ritchie,Precinct 1,Board Of Education,43,TODD SNIDER,,67
+Ritchie,Precinct 1,Conservation District Supervisor,43,MIKE NICHOLS,,87
+Ritchie,Precinct 1,Conservation District Supervisor,43,SHERRY BAILEY,,34
+Ritchie,Precinct 1,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,23
+Ritchie,Precinct 1,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,20
+Ritchie,Precinct 1,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,23
+Ritchie,Precinct 1,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,4
+Ritchie,Precinct 1,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,63
+Ritchie,Precinct 1,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,66
+Ritchie,Precinct 1,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,20
+Ritchie,Precinct 2,U.S. Senate,,DAVID B. WAMSLEY,DEM,10
+Ritchie,Precinct 2,U.S. Senate,,DENNIS MELTON,DEM,3
+Ritchie,Precinct 2,U.S. Senate,,LARRY EUGENE BUTCHER,REP,7
+Ritchie,Precinct 2,U.S. Senate,,MATTHEW DODRILL,REP,12
+Ritchie,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,27
+Ritchie,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,87
+Ritchie,Precinct 2,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,H. CAROLE ZIDEK,REP,47
+Ritchie,Precinct 2,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,NORMA J DAVIS,REP,77
+Ritchie,Precinct 2,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,DONNIE JONES,REP,77
+Ritchie,Precinct 2,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,PHIL DAVIS,REP,67
+Ritchie,Precinct 2,U.S. House,1,DAVID B. MCKINLEY,REP,96
+Ritchie,Precinct 2,U.S. House,1,GLEN B GAINER III,DEM,31
+Ritchie,Precinct 2,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Female,1,NORMA J DAVIS,REP,90
+Ritchie,Precinct 2,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Male,1,PHIL DAVIS,REP,93
+Ritchie,Precinct 2,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Female,2,NORMA J DAVIS,REP,85
+Ritchie,Precinct 2,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Male,2,PHIL DAVIS,REP,85
+Ritchie,Precinct 2,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,7,NORMA J DAVIS,REP,81
+Ritchie,Precinct 2,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Male,7,PHIL DAVIS,REP,83
+Ritchie,Precinct 2,State Senate,2,KENT LEONHARDT,REP,85
+Ritchie,Precinct 2,State Senate,2,LARRY JOHN EDGELL,DEM,32
+Ritchie,Precinct 2,State House,7,JASON S. HARSHBARGER,REP,48
+Ritchie,Precinct 2,State House,7,"LYNWOOD ""WOODY"" IRELAND",REP,67
+Ritchie,Precinct 2,County Commission/County Council,43,FLOYD M. HODGE SR.,REP,37
+Ritchie,Precinct 2,County Commission/County Council,43,"JOHN W. ""WES"" MOSSOR",REP,23
+Ritchie,Precinct 2,County Commission/County Council,43,JUDY M. WATSON,REP,55
+Ritchie,Precinct 2,County Clerk - Unexpired Term,43,BECKIE TALKINGTON,REP,37
+Ritchie,Precinct 2,County Clerk - Unexpired Term,43,CONNIE L. FREDERICK,REP,22
+Ritchie,Precinct 2,County Clerk - Unexpired Term,43,TRACIE D. MCDONALD,REP,55
+Ritchie,Precinct 2,Board Of Education,43,BRIAN (SCOTT) WALTON,,78
+Ritchie,Precinct 2,Board Of Education,43,CAROLYN SUE BOWIE,,110
+Ritchie,Precinct 2,Board Of Education,43,ED COKELEY,,98
+Ritchie,Precinct 2,Board Of Education,43,TODD SNIDER,,66
+Ritchie,Precinct 2,Conservation District Supervisor,43,MIKE NICHOLS,,141
+Ritchie,Precinct 2,Conservation District Supervisor,43,SHERRY BAILEY,,15
+Ritchie,Precinct 2,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,23
+Ritchie,Precinct 2,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,18
+Ritchie,Precinct 2,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,19
+Ritchie,Precinct 2,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,4
+Ritchie,Precinct 2,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,94
+Ritchie,Precinct 2,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,92
+Ritchie,Precinct 2,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,27
+Ritchie,Precinct 3,U.S. Senate,,DAVID B. WAMSLEY,DEM,8
+Ritchie,Precinct 3,U.S. Senate,,DENNIS MELTON,DEM,2
+Ritchie,Precinct 3,U.S. Senate,,LARRY EUGENE BUTCHER,REP,9
+Ritchie,Precinct 3,U.S. Senate,,MATTHEW DODRILL,REP,22
+Ritchie,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,24
+Ritchie,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,82
+Ritchie,Precinct 3,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,H. CAROLE ZIDEK,REP,47
+Ritchie,Precinct 3,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,NORMA J DAVIS,REP,80
+Ritchie,Precinct 3,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,DONNIE JONES,REP,69
+Ritchie,Precinct 3,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,PHIL DAVIS,REP,73
+Ritchie,Precinct 3,U.S. House,1,DAVID B. MCKINLEY,REP,104
+Ritchie,Precinct 3,U.S. House,1,GLEN B GAINER III,DEM,30
+Ritchie,Precinct 3,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Female,1,NORMA J DAVIS,REP,96
+Ritchie,Precinct 3,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Male,1,PHIL DAVIS,REP,98
+Ritchie,Precinct 3,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Female,2,NORMA J DAVIS,REP,91
+Ritchie,Precinct 3,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Male,2,PHIL DAVIS,REP,91
+Ritchie,Precinct 3,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,7,NORMA J DAVIS,REP,89
+Ritchie,Precinct 3,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Male,7,PHIL DAVIS,REP,90
+Ritchie,Precinct 3,State Senate,2,KENT LEONHARDT,REP,82
+Ritchie,Precinct 3,State Senate,2,LARRY JOHN EDGELL,DEM,30
+Ritchie,Precinct 3,State House,7,JASON S. HARSHBARGER,REP,55
+Ritchie,Precinct 3,State House,7,"LYNWOOD ""WOODY"" IRELAND",REP,67
+Ritchie,Precinct 3,County Commission/County Council,43,FLOYD M. HODGE SR.,REP,44
+Ritchie,Precinct 3,County Commission/County Council,43,"JOHN W. ""WES"" MOSSOR",REP,19
+Ritchie,Precinct 3,County Commission/County Council,43,JUDY M. WATSON,REP,59
+Ritchie,Precinct 3,County Clerk - Unexpired Term,43,BECKIE TALKINGTON,REP,20
+Ritchie,Precinct 3,County Clerk - Unexpired Term,43,CONNIE L. FREDERICK,REP,28
+Ritchie,Precinct 3,County Clerk - Unexpired Term,43,TRACIE D. MCDONALD,REP,67
+Ritchie,Precinct 3,Board Of Education,43,BRIAN (SCOTT) WALTON,,72
+Ritchie,Precinct 3,Board Of Education,43,CAROLYN SUE BOWIE,,99
+Ritchie,Precinct 3,Board Of Education,43,ED COKELEY,,92
+Ritchie,Precinct 3,Board Of Education,43,TODD SNIDER,,68
+Ritchie,Precinct 3,Conservation District Supervisor,43,MIKE NICHOLS,,130
+Ritchie,Precinct 3,Conservation District Supervisor,43,SHERRY BAILEY,,13
+Ritchie,Precinct 3,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,25
+Ritchie,Precinct 3,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,18
+Ritchie,Precinct 3,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,21
+Ritchie,Precinct 3,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,9
+Ritchie,Precinct 3,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,98
+Ritchie,Precinct 3,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,100
+Ritchie,Precinct 3,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,30
+Ritchie,Precinct 4,U.S. Senate,,DAVID B. WAMSLEY,DEM,13
+Ritchie,Precinct 4,U.S. Senate,,DENNIS MELTON,DEM,2
+Ritchie,Precinct 4,U.S. Senate,,LARRY EUGENE BUTCHER,REP,14
+Ritchie,Precinct 4,U.S. Senate,,MATTHEW DODRILL,REP,13
+Ritchie,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,26
+Ritchie,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,87
+Ritchie,Precinct 4,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,H. CAROLE ZIDEK,REP,52
+Ritchie,Precinct 4,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,NORMA J DAVIS,REP,76
+Ritchie,Precinct 4,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,DONNIE JONES,REP,81
+Ritchie,Precinct 4,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,PHIL DAVIS,REP,67
+Ritchie,Precinct 4,U.S. House,1,DAVID B. MCKINLEY,REP,95
+Ritchie,Precinct 4,U.S. House,1,GLEN B GAINER III,DEM,38
+Ritchie,Precinct 4,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Female,1,NORMA J DAVIS,REP,97
+Ritchie,Precinct 4,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Male,1,PHIL DAVIS,REP,100
+Ritchie,Precinct 4,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Female,2,NORMA J DAVIS,REP,91
+Ritchie,Precinct 4,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Male,2,PHIL DAVIS,REP,88
+Ritchie,Precinct 4,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,7,NORMA J DAVIS,REP,88
+Ritchie,Precinct 4,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Male,7,PHIL DAVIS,REP,91
+Ritchie,Precinct 4,State Senate,2,KENT LEONHARDT,REP,81
+Ritchie,Precinct 4,State Senate,2,LARRY JOHN EDGELL,DEM,33
+Ritchie,Precinct 4,State House,7,JASON S. HARSHBARGER,REP,48
+Ritchie,Precinct 4,State House,7,"LYNWOOD ""WOODY"" IRELAND",REP,70
+Ritchie,Precinct 4,County Commission/County Council,43,FLOYD M. HODGE SR.,REP,35
+Ritchie,Precinct 4,County Commission/County Council,43,"JOHN W. ""WES"" MOSSOR",REP,13
+Ritchie,Precinct 4,County Commission/County Council,43,JUDY M. WATSON,REP,70
+Ritchie,Precinct 4,County Clerk - Unexpired Term,43,BECKIE TALKINGTON,REP,22
+Ritchie,Precinct 4,County Clerk - Unexpired Term,43,CONNIE L. FREDERICK,REP,25
+Ritchie,Precinct 4,County Clerk - Unexpired Term,43,TRACIE D. MCDONALD,REP,65
+Ritchie,Precinct 4,Board Of Education,43,BRIAN (SCOTT) WALTON,,84
+Ritchie,Precinct 4,Board Of Education,43,CAROLYN SUE BOWIE,,109
+Ritchie,Precinct 4,Board Of Education,43,ED COKELEY,,97
+Ritchie,Precinct 4,Board Of Education,43,TODD SNIDER,,81
+Ritchie,Precinct 4,Conservation District Supervisor,43,MIKE NICHOLS,,144
+Ritchie,Precinct 4,Conservation District Supervisor,43,SHERRY BAILEY,,16
+Ritchie,Precinct 4,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,31
+Ritchie,Precinct 4,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,21
+Ritchie,Precinct 4,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,22
+Ritchie,Precinct 4,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,4
+Ritchie,Precinct 4,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,99
+Ritchie,Precinct 4,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,105
+Ritchie,Precinct 4,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,31
+Ritchie,Precinct 5,U.S. Senate,,DAVID B. WAMSLEY,DEM,4
+Ritchie,Precinct 5,U.S. Senate,,DENNIS MELTON,DEM,3
+Ritchie,Precinct 5,U.S. Senate,,LARRY EUGENE BUTCHER,REP,12
+Ritchie,Precinct 5,U.S. Senate,,MATTHEW DODRILL,REP,13
+Ritchie,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,11
+Ritchie,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,68
+Ritchie,Precinct 5,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,ALICE ANN HOFF,REP,67
+Ritchie,Precinct 5,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,CONNIE L. FREDERICK,REP,47
+Ritchie,Precinct 5,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,JAMES T ROBINSON,REP,67
+Ritchie,Precinct 5,U.S. House,1,DAVID B. MCKINLEY,REP,73
+Ritchie,Precinct 5,U.S. House,1,GLEN B GAINER III,DEM,14
+Ritchie,Precinct 5,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Female,1,NORMA J DAVIS,REP,63
+Ritchie,Precinct 5,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Male,1,PHIL DAVIS,REP,61
+Ritchie,Precinct 5,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Female,2,NORMA J DAVIS,REP,61
+Ritchie,Precinct 5,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Male,2,PHIL DAVIS,REP,59
+Ritchie,Precinct 5,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,7,NORMA J DAVIS,REP,61
+Ritchie,Precinct 5,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Male,7,PHIL DAVIS,REP,59
+Ritchie,Precinct 5,State Senate,2,KENT LEONHARDT,REP,54
+Ritchie,Precinct 5,State Senate,2,LARRY JOHN EDGELL,DEM,17
+Ritchie,Precinct 5,State House,7,JASON S. HARSHBARGER,REP,46
+Ritchie,Precinct 5,State House,7,"LYNWOOD ""WOODY"" IRELAND",REP,50
+Ritchie,Precinct 5,County Commission/County Council,43,FLOYD M. HODGE SR.,REP,40
+Ritchie,Precinct 5,County Commission/County Council,43,"JOHN W. ""WES"" MOSSOR",REP,31
+Ritchie,Precinct 5,County Commission/County Council,43,JUDY M. WATSON,REP,28
+Ritchie,Precinct 5,County Clerk - Unexpired Term,43,BECKIE TALKINGTON,REP,6
+Ritchie,Precinct 5,County Clerk - Unexpired Term,43,CONNIE L. FREDERICK,REP,28
+Ritchie,Precinct 5,County Clerk - Unexpired Term,43,TRACIE D. MCDONALD,REP,56
+Ritchie,Precinct 5,Board Of Education,43,BRIAN (SCOTT) WALTON,,64
+Ritchie,Precinct 5,Board Of Education,43,CAROLYN SUE BOWIE,,58
+Ritchie,Precinct 5,Board Of Education,43,ED COKELEY,,73
+Ritchie,Precinct 5,Board Of Education,43,TODD SNIDER,,54
+Ritchie,Precinct 5,Conservation District Supervisor,43,MIKE NICHOLS,,57
+Ritchie,Precinct 5,Conservation District Supervisor,43,SHERRY BAILEY,,53
+Ritchie,Precinct 5,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,13
+Ritchie,Precinct 5,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,8
+Ritchie,Precinct 5,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,11
+Ritchie,Precinct 5,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,5
+Ritchie,Precinct 5,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,68
+Ritchie,Precinct 5,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,66
+Ritchie,Precinct 5,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,26
+Ritchie,Precinct 6,U.S. Senate,,DAVID B. WAMSLEY,DEM,6
+Ritchie,Precinct 6,U.S. Senate,,DENNIS MELTON,DEM,1
+Ritchie,Precinct 6,U.S. Senate,,LARRY EUGENE BUTCHER,REP,10
+Ritchie,Precinct 6,U.S. Senate,,MATTHEW DODRILL,REP,11
+Ritchie,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,25
+Ritchie,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,47
+Ritchie,Precinct 6,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,ALICE ANN HOFF,REP,62
+Ritchie,Precinct 6,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,CONNIE L. FREDERICK,REP,31
+Ritchie,Precinct 6,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,JAMES T ROBINSON,REP,58
+Ritchie,Precinct 6,U.S. House,1,DAVID B. MCKINLEY,REP,61
+Ritchie,Precinct 6,U.S. House,1,GLEN B GAINER III,DEM,26
+Ritchie,Precinct 6,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Female,1,NORMA J DAVIS,REP,64
+Ritchie,Precinct 6,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Male,1,PHIL DAVIS,REP,63
+Ritchie,Precinct 6,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Female,2,NORMA J DAVIS,REP,61
+Ritchie,Precinct 6,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Male,2,PHIL DAVIS,REP,60
+Ritchie,Precinct 6,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,7,NORMA J DAVIS,REP,61
+Ritchie,Precinct 6,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Male,7,PHIL DAVIS,REP,57
+Ritchie,Precinct 6,State Senate,2,KENT LEONHARDT,REP,55
+Ritchie,Precinct 6,State Senate,2,LARRY JOHN EDGELL,DEM,23
+Ritchie,Precinct 6,State House,7,JASON S. HARSHBARGER,REP,22
+Ritchie,Precinct 6,State House,7,"LYNWOOD ""WOODY"" IRELAND",REP,49
+Ritchie,Precinct 6,County Commission/County Council,43,FLOYD M. HODGE SR.,REP,38
+Ritchie,Precinct 6,County Commission/County Council,43,"JOHN W. ""WES"" MOSSOR",REP,10
+Ritchie,Precinct 6,County Commission/County Council,43,JUDY M. WATSON,REP,26
+Ritchie,Precinct 6,County Clerk - Unexpired Term,43,BECKIE TALKINGTON,REP,14
+Ritchie,Precinct 6,County Clerk - Unexpired Term,43,CONNIE L. FREDERICK,REP,18
+Ritchie,Precinct 6,County Clerk - Unexpired Term,43,TRACIE D. MCDONALD,REP,42
+Ritchie,Precinct 6,Board Of Education,43,BRIAN (SCOTT) WALTON,,71
+Ritchie,Precinct 6,Board Of Education,43,CAROLYN SUE BOWIE,,61
+Ritchie,Precinct 6,Board Of Education,43,ED COKELEY,,49
+Ritchie,Precinct 6,Board Of Education,43,TODD SNIDER,,50
+Ritchie,Precinct 6,Conservation District Supervisor,43,MIKE NICHOLS,,79
+Ritchie,Precinct 6,Conservation District Supervisor,43,SHERRY BAILEY,,22
+Ritchie,Precinct 6,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,22
+Ritchie,Precinct 6,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,11
+Ritchie,Precinct 6,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,19
+Ritchie,Precinct 6,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,2
+Ritchie,Precinct 6,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,64
+Ritchie,Precinct 6,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,64
+Ritchie,Precinct 6,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,18
+Ritchie,Precinct 7,U.S. Senate,,DAVID B. WAMSLEY,DEM,5
+Ritchie,Precinct 7,U.S. Senate,,DENNIS MELTON,DEM,2
+Ritchie,Precinct 7,U.S. Senate,,LARRY EUGENE BUTCHER,REP,5
+Ritchie,Precinct 7,U.S. Senate,,MATTHEW DODRILL,REP,14
+Ritchie,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,9
+Ritchie,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,30
+Ritchie,Precinct 7,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,ALICE ANN HOFF,REP,37
+Ritchie,Precinct 7,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,CONNIE L. FREDERICK,REP,26
+Ritchie,Precinct 7,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,JAMES T ROBINSON,REP,41
+Ritchie,Precinct 7,U.S. House,1,DAVID B. MCKINLEY,REP,43
+Ritchie,Precinct 7,U.S. House,1,GLEN B GAINER III,DEM,15
+Ritchie,Precinct 7,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Female,1,NORMA J DAVIS,REP,42
+Ritchie,Precinct 7,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Male,1,PHIL DAVIS,REP,39
+Ritchie,Precinct 7,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Female,2,NORMA J DAVIS,REP,39
+Ritchie,Precinct 7,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Male,2,PHIL DAVIS,REP,35
+Ritchie,Precinct 7,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,7,NORMA J DAVIS,REP,37
+Ritchie,Precinct 7,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Male,7,PHIL DAVIS,REP,32
+Ritchie,Precinct 7,State Senate,2,KENT LEONHARDT,REP,36
+Ritchie,Precinct 7,State Senate,2,LARRY JOHN EDGELL,DEM,13
+Ritchie,Precinct 7,State House,7,JASON S. HARSHBARGER,REP,29
+Ritchie,Precinct 7,State House,7,"LYNWOOD ""WOODY"" IRELAND",REP,23
+Ritchie,Precinct 7,County Commission/County Council,43,FLOYD M. HODGE SR.,REP,21
+Ritchie,Precinct 7,County Commission/County Council,43,"JOHN W. ""WES"" MOSSOR",REP,12
+Ritchie,Precinct 7,County Commission/County Council,43,JUDY M. WATSON,REP,19
+Ritchie,Precinct 7,County Clerk - Unexpired Term,43,BECKIE TALKINGTON,REP,5
+Ritchie,Precinct 7,County Clerk - Unexpired Term,43,CONNIE L. FREDERICK,REP,10
+Ritchie,Precinct 7,County Clerk - Unexpired Term,43,TRACIE D. MCDONALD,REP,36
+Ritchie,Precinct 7,Board Of Education,43,BRIAN (SCOTT) WALTON,,39
+Ritchie,Precinct 7,Board Of Education,43,CAROLYN SUE BOWIE,,41
+Ritchie,Precinct 7,Board Of Education,43,ED COKELEY,,44
+Ritchie,Precinct 7,Board Of Education,43,TODD SNIDER,,24
+Ritchie,Precinct 7,Conservation District Supervisor,43,MIKE NICHOLS,,28
+Ritchie,Precinct 7,Conservation District Supervisor,43,SHERRY BAILEY,,40
+Ritchie,Precinct 7,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,10
+Ritchie,Precinct 7,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,7
+Ritchie,Precinct 7,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,10
+Ritchie,Precinct 7,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,2
+Ritchie,Precinct 7,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,45
+Ritchie,Precinct 7,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,43
+Ritchie,Precinct 7,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,15
+Ritchie,Precinct 8,U.S. Senate,,DAVID B. WAMSLEY,DEM,7
+Ritchie,Precinct 8,U.S. Senate,,DENNIS MELTON,DEM,2
+Ritchie,Precinct 8,U.S. Senate,,LARRY EUGENE BUTCHER,REP,9
+Ritchie,Precinct 8,U.S. Senate,,MATTHEW DODRILL,REP,23
+Ritchie,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,26
+Ritchie,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,89
+Ritchie,Precinct 8,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,ALICE ANN HOFF,REP,85
+Ritchie,Precinct 8,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,CONNIE L. FREDERICK,REP,75
+Ritchie,Precinct 8,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,JAMES T ROBINSON,REP,102
+Ritchie,Precinct 8,U.S. House,1,DAVID B. MCKINLEY,REP,108
+Ritchie,Precinct 8,U.S. House,1,GLEN B GAINER III,DEM,30
+Ritchie,Precinct 8,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Female,1,NORMA J DAVIS,REP,99
+Ritchie,Precinct 8,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Male,1,PHIL DAVIS,REP,100
+Ritchie,Precinct 8,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Female,2,NORMA J DAVIS,REP,93
+Ritchie,Precinct 8,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Male,2,PHIL DAVIS,REP,93
+Ritchie,Precinct 8,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,7,NORMA J DAVIS,REP,94
+Ritchie,Precinct 8,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Male,7,PHIL DAVIS,REP,95
+Ritchie,Precinct 8,State Senate,2,KENT LEONHARDT,REP,96
+Ritchie,Precinct 8,State Senate,2,LARRY JOHN EDGELL,DEM,30
+Ritchie,Precinct 8,State House,7,JASON S. HARSHBARGER,REP,49
+Ritchie,Precinct 8,State House,7,"LYNWOOD ""WOODY"" IRELAND",REP,79
+Ritchie,Precinct 8,County Commission/County Council,43,FLOYD M. HODGE SR.,REP,49
+Ritchie,Precinct 8,County Commission/County Council,43,"JOHN W. ""WES"" MOSSOR",REP,32
+Ritchie,Precinct 8,County Commission/County Council,43,JUDY M. WATSON,REP,44
+Ritchie,Precinct 8,County Clerk - Unexpired Term,43,BECKIE TALKINGTON,REP,6
+Ritchie,Precinct 8,County Clerk - Unexpired Term,43,CONNIE L. FREDERICK,REP,33
+Ritchie,Precinct 8,County Clerk - Unexpired Term,43,TRACIE D. MCDONALD,REP,87
+Ritchie,Precinct 8,Board Of Education,43,BRIAN (SCOTT) WALTON,,82
+Ritchie,Precinct 8,Board Of Education,43,CAROLYN SUE BOWIE,,71
+Ritchie,Precinct 8,Board Of Education,43,ED COKELEY,,107
+Ritchie,Precinct 8,Board Of Education,43,TODD SNIDER,,108
+Ritchie,Precinct 8,Conservation District Supervisor,43,MIKE NICHOLS,,48
+Ritchie,Precinct 8,Conservation District Supervisor,43,SHERRY BAILEY,,105
+Ritchie,Precinct 8,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,28
+Ritchie,Precinct 8,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,17
+Ritchie,Precinct 8,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,24
+Ritchie,Precinct 8,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,8
+Ritchie,Precinct 8,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,102
+Ritchie,Precinct 8,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,99
+Ritchie,Precinct 8,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,40
+Ritchie,Precinct 9,U.S. Senate,,DAVID B. WAMSLEY,DEM,2
+Ritchie,Precinct 9,U.S. Senate,,DENNIS MELTON,DEM,0
+Ritchie,Precinct 9,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Ritchie,Precinct 9,U.S. Senate,,MATTHEW DODRILL,REP,7
+Ritchie,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,6
+Ritchie,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,45
+Ritchie,Precinct 9,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,ALICE ANN HOFF,REP,30
+Ritchie,Precinct 9,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,CONNIE L. FREDERICK,REP,37
+Ritchie,Precinct 9,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,JAMES T ROBINSON,REP,40
+Ritchie,Precinct 9,U.S. House,1,DAVID B. MCKINLEY,REP,51
+Ritchie,Precinct 9,U.S. House,1,GLEN B GAINER III,DEM,6
+Ritchie,Precinct 9,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Female,1,NORMA J DAVIS,REP,38
+Ritchie,Precinct 9,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Male,1,PHIL DAVIS,REP,35
+Ritchie,Precinct 9,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Female,2,NORMA J DAVIS,REP,31
+Ritchie,Precinct 9,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Male,2,PHIL DAVIS,REP,32
+Ritchie,Precinct 9,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,7,NORMA J DAVIS,REP,34
+Ritchie,Precinct 9,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Male,7,PHIL DAVIS,REP,31
+Ritchie,Precinct 9,State Senate,2,KENT LEONHARDT,REP,38
+Ritchie,Precinct 9,State Senate,2,LARRY JOHN EDGELL,DEM,7
+Ritchie,Precinct 9,State House,7,JASON S. HARSHBARGER,REP,19
+Ritchie,Precinct 9,State House,7,"LYNWOOD ""WOODY"" IRELAND",REP,43
+Ritchie,Precinct 9,County Commission/County Council,43,FLOYD M. HODGE SR.,REP,30
+Ritchie,Precinct 9,County Commission/County Council,43,"JOHN W. ""WES"" MOSSOR",REP,10
+Ritchie,Precinct 9,County Commission/County Council,43,JUDY M. WATSON,REP,21
+Ritchie,Precinct 9,County Clerk - Unexpired Term,43,BECKIE TALKINGTON,REP,0
+Ritchie,Precinct 9,County Clerk - Unexpired Term,43,CONNIE L. FREDERICK,REP,27
+Ritchie,Precinct 9,County Clerk - Unexpired Term,43,TRACIE D. MCDONALD,REP,32
+Ritchie,Precinct 9,Board Of Education,43,BRIAN (SCOTT) WALTON,,24
+Ritchie,Precinct 9,Board Of Education,43,CAROLYN SUE BOWIE,,38
+Ritchie,Precinct 9,Board Of Education,43,ED COKELEY,,50
+Ritchie,Precinct 9,Board Of Education,43,TODD SNIDER,,44
+Ritchie,Precinct 9,Conservation District Supervisor,43,MIKE NICHOLS,,27
+Ritchie,Precinct 9,Conservation District Supervisor,43,SHERRY BAILEY,,38
+Ritchie,Precinct 9,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,7
+Ritchie,Precinct 9,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,4
+Ritchie,Precinct 9,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,7
+Ritchie,Precinct 9,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,1
+Ritchie,Precinct 9,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,43
+Ritchie,Precinct 9,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,41
+Ritchie,Precinct 9,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,12
+Ritchie,Precinct 10,U.S. Senate,,DAVID B. WAMSLEY,DEM,9
+Ritchie,Precinct 10,U.S. Senate,,DENNIS MELTON,DEM,3
+Ritchie,Precinct 10,U.S. Senate,,LARRY EUGENE BUTCHER,REP,15
+Ritchie,Precinct 10,U.S. Senate,,MATTHEW DODRILL,REP,23
+Ritchie,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,32
+Ritchie,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,148
+Ritchie,Precinct 10,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,LINDA B MAZE,REP,155
+Ritchie,Precinct 10,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,PATRICIA JONES,REP,99
+Ritchie,Precinct 10,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,DAVID M SCOTT,REP,156
+Ritchie,Precinct 10,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,"LYNWOOD ""WOODY"" IRELAND",REP,121
+Ritchie,Precinct 10,U.S. House,1,DAVID B. MCKINLEY,REP,151
+Ritchie,Precinct 10,U.S. House,1,GLEN B GAINER III,DEM,34
+Ritchie,Precinct 10,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Female,1,NORMA J DAVIS,REP,128
+Ritchie,Precinct 10,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Male,1,PHIL DAVIS,REP,124
+Ritchie,Precinct 10,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Female,2,NORMA J DAVIS,REP,117
+Ritchie,Precinct 10,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Male,2,PHIL DAVIS,REP,117
+Ritchie,Precinct 10,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,7,NORMA J DAVIS,REP,108
+Ritchie,Precinct 10,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Male,7,PHIL DAVIS,REP,112
+Ritchie,Precinct 10,State Senate,2,KENT LEONHARDT,REP,110
+Ritchie,Precinct 10,State Senate,2,LARRY JOHN EDGELL,DEM,35
+Ritchie,Precinct 10,State House,7,JASON S. HARSHBARGER,REP,71
+Ritchie,Precinct 10,State House,7,"LYNWOOD ""WOODY"" IRELAND",REP,125
+Ritchie,Precinct 10,County Commission/County Council,43,FLOYD M. HODGE SR.,REP,88
+Ritchie,Precinct 10,County Commission/County Council,43,"JOHN W. ""WES"" MOSSOR",REP,40
+Ritchie,Precinct 10,County Commission/County Council,43,JUDY M. WATSON,REP,75
+Ritchie,Precinct 10,County Clerk - Unexpired Term,43,BECKIE TALKINGTON,REP,14
+Ritchie,Precinct 10,County Clerk - Unexpired Term,43,CONNIE L. FREDERICK,REP,50
+Ritchie,Precinct 10,County Clerk - Unexpired Term,43,TRACIE D. MCDONALD,REP,137
+Ritchie,Precinct 10,Board Of Education,43,BRIAN (SCOTT) WALTON,,74
+Ritchie,Precinct 10,Board Of Education,43,CAROLYN SUE BOWIE,,136
+Ritchie,Precinct 10,Board Of Education,43,ED COKELEY,,166
+Ritchie,Precinct 10,Board Of Education,43,TODD SNIDER,,152
+Ritchie,Precinct 10,Conservation District Supervisor,43,MIKE NICHOLS,,121
+Ritchie,Precinct 10,Conservation District Supervisor,43,SHERRY BAILEY,,98
+Ritchie,Precinct 10,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,24
+Ritchie,Precinct 10,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,15
+Ritchie,Precinct 10,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,29
+Ritchie,Precinct 10,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,5
+Ritchie,Precinct 10,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,126
+Ritchie,Precinct 10,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,131
+Ritchie,Precinct 10,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,52
+Ritchie,Precinct 11,U.S. Senate,,DAVID B. WAMSLEY,DEM,3
+Ritchie,Precinct 11,U.S. Senate,,DENNIS MELTON,DEM,1
+Ritchie,Precinct 11,U.S. Senate,,LARRY EUGENE BUTCHER,REP,6
+Ritchie,Precinct 11,U.S. Senate,,MATTHEW DODRILL,REP,14
+Ritchie,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,15
+Ritchie,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,53
+Ritchie,Precinct 11,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,LINDA B MAZE,REP,53
+Ritchie,Precinct 11,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,PATRICIA JONES,REP,32
+Ritchie,Precinct 11,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,DAVID M SCOTT,REP,51
+Ritchie,Precinct 11,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,"LYNWOOD ""WOODY"" IRELAND",REP,44
+Ritchie,Precinct 11,U.S. House,1,DAVID B. MCKINLEY,REP,63
+Ritchie,Precinct 11,U.S. House,1,GLEN B GAINER III,DEM,18
+Ritchie,Precinct 11,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Female,1,NORMA J DAVIS,REP,55
+Ritchie,Precinct 11,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Male,1,PHIL DAVIS,REP,55
+Ritchie,Precinct 11,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Female,2,NORMA J DAVIS,REP,52
+Ritchie,Precinct 11,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Male,2,PHIL DAVIS,REP,53
+Ritchie,Precinct 11,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,7,NORMA J DAVIS,REP,52
+Ritchie,Precinct 11,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Male,7,PHIL DAVIS,REP,49
+Ritchie,Precinct 11,State Senate,2,KENT LEONHARDT,REP,54
+Ritchie,Precinct 11,State Senate,2,LARRY JOHN EDGELL,DEM,17
+Ritchie,Precinct 11,State House,7,JASON S. HARSHBARGER,REP,42
+Ritchie,Precinct 11,State House,7,"LYNWOOD ""WOODY"" IRELAND",REP,35
+Ritchie,Precinct 11,County Commission/County Council,43,FLOYD M. HODGE SR.,REP,36
+Ritchie,Precinct 11,County Commission/County Council,43,"JOHN W. ""WES"" MOSSOR",REP,9
+Ritchie,Precinct 11,County Commission/County Council,43,JUDY M. WATSON,REP,30
+Ritchie,Precinct 11,County Clerk - Unexpired Term,43,BECKIE TALKINGTON,REP,8
+Ritchie,Precinct 11,County Clerk - Unexpired Term,43,CONNIE L. FREDERICK,REP,29
+Ritchie,Precinct 11,County Clerk - Unexpired Term,43,TRACIE D. MCDONALD,REP,38
+Ritchie,Precinct 11,Board Of Education,43,BRIAN (SCOTT) WALTON,,42
+Ritchie,Precinct 11,Board Of Education,43,CAROLYN SUE BOWIE,,46
+Ritchie,Precinct 11,Board Of Education,43,ED COKELEY,,77
+Ritchie,Precinct 11,Board Of Education,43,TODD SNIDER,,53
+Ritchie,Precinct 11,Conservation District Supervisor,43,MIKE NICHOLS,,73
+Ritchie,Precinct 11,Conservation District Supervisor,43,SHERRY BAILEY,,20
+Ritchie,Precinct 11,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,13
+Ritchie,Precinct 11,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,10
+Ritchie,Precinct 11,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,12
+Ritchie,Precinct 11,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,3
+Ritchie,Precinct 11,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,57
+Ritchie,Precinct 11,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,58
+Ritchie,Precinct 11,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,18
+Ritchie,Precinct 12,U.S. Senate,,DAVID B. WAMSLEY,DEM,9
+Ritchie,Precinct 12,U.S. Senate,,DENNIS MELTON,DEM,1
+Ritchie,Precinct 12,U.S. Senate,,LARRY EUGENE BUTCHER,REP,11
+Ritchie,Precinct 12,U.S. Senate,,MATTHEW DODRILL,REP,21
+Ritchie,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,14
+Ritchie,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,98
+Ritchie,Precinct 12,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,LINDA B MAZE,REP,109
+Ritchie,Precinct 12,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,PATRICIA JONES,REP,72
+Ritchie,Precinct 12,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,DAVID M SCOTT,REP,114
+Ritchie,Precinct 12,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,"LYNWOOD ""WOODY"" IRELAND",REP,84
+Ritchie,Precinct 12,U.S. House,1,DAVID B. MCKINLEY,REP,113
+Ritchie,Precinct 12,U.S. House,1,GLEN B GAINER III,DEM,22
+Ritchie,Precinct 12,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Female,1,NORMA J DAVIS,REP,102
+Ritchie,Precinct 12,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Male,1,PHIL DAVIS,REP,105
+Ritchie,Precinct 12,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Female,2,NORMA J DAVIS,REP,94
+Ritchie,Precinct 12,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Male,2,PHIL DAVIS,REP,94
+Ritchie,Precinct 12,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,7,NORMA J DAVIS,REP,94
+Ritchie,Precinct 12,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Male,7,PHIL DAVIS,REP,91
+Ritchie,Precinct 12,State Senate,2,KENT LEONHARDT,REP,100
+Ritchie,Precinct 12,State Senate,2,LARRY JOHN EDGELL,DEM,21
+Ritchie,Precinct 12,State House,7,JASON S. HARSHBARGER,REP,73
+Ritchie,Precinct 12,State House,7,"LYNWOOD ""WOODY"" IRELAND",REP,84
+Ritchie,Precinct 12,County Commission/County Council,43,FLOYD M. HODGE SR.,REP,53
+Ritchie,Precinct 12,County Commission/County Council,43,"JOHN W. ""WES"" MOSSOR",REP,52
+Ritchie,Precinct 12,County Commission/County Council,43,JUDY M. WATSON,REP,49
+Ritchie,Precinct 12,County Clerk - Unexpired Term,43,BECKIE TALKINGTON,REP,7
+Ritchie,Precinct 12,County Clerk - Unexpired Term,43,CONNIE L. FREDERICK,REP,46
+Ritchie,Precinct 12,County Clerk - Unexpired Term,43,TRACIE D. MCDONALD,REP,98
+Ritchie,Precinct 12,Board Of Education,43,BRIAN (SCOTT) WALTON,,48
+Ritchie,Precinct 12,Board Of Education,43,CAROLYN SUE BOWIE,,84
+Ritchie,Precinct 12,Board Of Education,43,ED COKELEY,,116
+Ritchie,Precinct 12,Board Of Education,43,TODD SNIDER,,122
+Ritchie,Precinct 12,Conservation District Supervisor,43,MIKE NICHOLS,,68
+Ritchie,Precinct 12,Conservation District Supervisor,43,SHERRY BAILEY,,79
+Ritchie,Precinct 12,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,14
+Ritchie,Precinct 12,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,11
+Ritchie,Precinct 12,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,21
+Ritchie,Precinct 12,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,2
+Ritchie,Precinct 12,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,105
+Ritchie,Precinct 12,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,100
+Ritchie,Precinct 12,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,47
+Ritchie,Precinct 13,U.S. Senate,,DAVID B. WAMSLEY,DEM,0
+Ritchie,Precinct 13,U.S. Senate,,DENNIS MELTON,DEM,2
+Ritchie,Precinct 13,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Ritchie,Precinct 13,U.S. Senate,,MATTHEW DODRILL,REP,3
+Ritchie,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,7
+Ritchie,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,24
+Ritchie,Precinct 13,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,LINDA B MAZE,REP,24
+Ritchie,Precinct 13,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,PATRICIA JONES,REP,7
+Ritchie,Precinct 13,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,DAVID M SCOTT,REP,18
+Ritchie,Precinct 13,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,"LYNWOOD ""WOODY"" IRELAND",REP,23
+Ritchie,Precinct 13,U.S. House,1,DAVID B. MCKINLEY,REP,27
+Ritchie,Precinct 13,U.S. House,1,GLEN B GAINER III,DEM,8
+Ritchie,Precinct 13,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Female,1,NORMA J DAVIS,REP,21
+Ritchie,Precinct 13,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Male,1,PHIL DAVIS,REP,22
+Ritchie,Precinct 13,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Female,2,NORMA J DAVIS,REP,25
+Ritchie,Precinct 13,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Male,2,PHIL DAVIS,REP,23
+Ritchie,Precinct 13,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,7,NORMA J DAVIS,REP,23
+Ritchie,Precinct 13,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Male,7,PHIL DAVIS,REP,20
+Ritchie,Precinct 13,State Senate,2,KENT LEONHARDT,REP,21
+Ritchie,Precinct 13,State Senate,2,LARRY JOHN EDGELL,DEM,8
+Ritchie,Precinct 13,State House,7,JASON S. HARSHBARGER,REP,9
+Ritchie,Precinct 13,State House,7,"LYNWOOD ""WOODY"" IRELAND",REP,22
+Ritchie,Precinct 13,County Commission/County Council,43,FLOYD M. HODGE SR.,REP,15
+Ritchie,Precinct 13,County Commission/County Council,43,"JOHN W. ""WES"" MOSSOR",REP,4
+Ritchie,Precinct 13,County Commission/County Council,43,JUDY M. WATSON,REP,12
+Ritchie,Precinct 13,County Clerk - Unexpired Term,43,BECKIE TALKINGTON,REP,3
+Ritchie,Precinct 13,County Clerk - Unexpired Term,43,CONNIE L. FREDERICK,REP,9
+Ritchie,Precinct 13,County Clerk - Unexpired Term,43,TRACIE D. MCDONALD,REP,17
+Ritchie,Precinct 13,Board Of Education,43,BRIAN (SCOTT) WALTON,,19
+Ritchie,Precinct 13,Board Of Education,43,CAROLYN SUE BOWIE,,22
+Ritchie,Precinct 13,Board Of Education,43,ED COKELEY,,25
+Ritchie,Precinct 13,Board Of Education,43,TODD SNIDER,,19
+Ritchie,Precinct 13,Conservation District Supervisor,43,MIKE NICHOLS,,12
+Ritchie,Precinct 13,Conservation District Supervisor,43,SHERRY BAILEY,,25
+Ritchie,Precinct 13,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,9
+Ritchie,Precinct 13,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,0
+Ritchie,Precinct 13,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,6
+Ritchie,Precinct 13,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,3
+Ritchie,Precinct 13,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,21
+Ritchie,Precinct 13,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,23
+Ritchie,Precinct 13,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,9
+Ritchie,Precinct 14,U.S. Senate,,DAVID B. WAMSLEY,DEM,7
+Ritchie,Precinct 14,U.S. Senate,,DENNIS MELTON,DEM,1
+Ritchie,Precinct 14,U.S. Senate,,LARRY EUGENE BUTCHER,REP,8
+Ritchie,Precinct 14,U.S. Senate,,MATTHEW DODRILL,REP,13
+Ritchie,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,12
+Ritchie,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,70
+Ritchie,Precinct 14,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,LINDA B MAZE,REP,73
+Ritchie,Precinct 14,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,PATRICIA JONES,REP,48
+Ritchie,Precinct 14,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,DAVID M SCOTT,REP,78
+Ritchie,Precinct 14,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,"LYNWOOD ""WOODY"" IRELAND",REP,54
+Ritchie,Precinct 14,U.S. House,1,DAVID B. MCKINLEY,REP,80
+Ritchie,Precinct 14,U.S. House,1,GLEN B GAINER III,DEM,18
+Ritchie,Precinct 14,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Female,1,NORMA J DAVIS,REP,62
+Ritchie,Precinct 14,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Male,1,PHIL DAVIS,REP,63
+Ritchie,Precinct 14,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Female,2,NORMA J DAVIS,REP,59
+Ritchie,Precinct 14,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Male,2,PHIL DAVIS,REP,57
+Ritchie,Precinct 14,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,7,NORMA J DAVIS,REP,56
+Ritchie,Precinct 14,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Male,7,PHIL DAVIS,REP,59
+Ritchie,Precinct 14,State Senate,2,KENT LEONHARDT,REP,66
+Ritchie,Precinct 14,State Senate,2,LARRY JOHN EDGELL,DEM,17
+Ritchie,Precinct 14,State House,7,JASON S. HARSHBARGER,REP,53
+Ritchie,Precinct 14,State House,7,"LYNWOOD ""WOODY"" IRELAND",REP,47
+Ritchie,Precinct 14,County Commission/County Council,43,FLOYD M. HODGE SR.,REP,42
+Ritchie,Precinct 14,County Commission/County Council,43,"JOHN W. ""WES"" MOSSOR",REP,21
+Ritchie,Precinct 14,County Commission/County Council,43,JUDY M. WATSON,REP,37
+Ritchie,Precinct 14,County Clerk - Unexpired Term,43,BECKIE TALKINGTON,REP,6
+Ritchie,Precinct 14,County Clerk - Unexpired Term,43,CONNIE L. FREDERICK,REP,23
+Ritchie,Precinct 14,County Clerk - Unexpired Term,43,TRACIE D. MCDONALD,REP,69
+Ritchie,Precinct 14,Board Of Education,43,BRIAN (SCOTT) WALTON,,43
+Ritchie,Precinct 14,Board Of Education,43,CAROLYN SUE BOWIE,,57
+Ritchie,Precinct 14,Board Of Education,43,ED COKELEY,,82
+Ritchie,Precinct 14,Board Of Education,43,TODD SNIDER,,79
+Ritchie,Precinct 14,Conservation District Supervisor,43,MIKE NICHOLS,,58
+Ritchie,Precinct 14,Conservation District Supervisor,43,SHERRY BAILEY,,49
+Ritchie,Precinct 14,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,13
+Ritchie,Precinct 14,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,8
+Ritchie,Precinct 14,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,15
+Ritchie,Precinct 14,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,3
+Ritchie,Precinct 14,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,64
+Ritchie,Precinct 14,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,65
+Ritchie,Precinct 14,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,26
+Ritchie,Precinct 15,U.S. Senate,,DAVID B. WAMSLEY,DEM,3
+Ritchie,Precinct 15,U.S. Senate,,DENNIS MELTON,DEM,2
+Ritchie,Precinct 15,U.S. Senate,,LARRY EUGENE BUTCHER,REP,10
+Ritchie,Precinct 15,U.S. Senate,,MATTHEW DODRILL,REP,7
+Ritchie,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,7
+Ritchie,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,33
+Ritchie,Precinct 15,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,LINDA B MAZE,REP,39
+Ritchie,Precinct 15,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,43,PATRICIA JONES,REP,23
+Ritchie,Precinct 15,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,DAVID M SCOTT,REP,28
+Ritchie,Precinct 15,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,43,"LYNWOOD ""WOODY"" IRELAND",REP,43
+Ritchie,Precinct 15,U.S. House,1,DAVID B. MCKINLEY,REP,41
+Ritchie,Precinct 15,U.S. House,1,GLEN B GAINER III,DEM,11
+Ritchie,Precinct 15,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Female,1,NORMA J DAVIS,REP,41
+Ritchie,Precinct 15,FOR CONGRESSIONAL REPUBLICAN EXECUTIVE COMMITTEE - Male,1,PHIL DAVIS,REP,38
+Ritchie,Precinct 15,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Female,2,NORMA J DAVIS,REP,38
+Ritchie,Precinct 15,FOR SENATORIAL REPUBLICAN EXECUTIVE COMMITTEE - Male,2,PHIL DAVIS,REP,37
+Ritchie,Precinct 15,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,7,NORMA J DAVIS,REP,37
+Ritchie,Precinct 15,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Male,7,PHIL DAVIS,REP,36
+Ritchie,Precinct 15,State Senate,2,KENT LEONHARDT,REP,34
+Ritchie,Precinct 15,State Senate,2,LARRY JOHN EDGELL,DEM,10
+Ritchie,Precinct 15,State House,7,JASON S. HARSHBARGER,REP,20
+Ritchie,Precinct 15,State House,7,"LYNWOOD ""WOODY"" IRELAND",REP,38
+Ritchie,Precinct 15,County Commission/County Council,43,FLOYD M. HODGE SR.,REP,26
+Ritchie,Precinct 15,County Commission/County Council,43,"JOHN W. ""WES"" MOSSOR",REP,10
+Ritchie,Precinct 15,County Commission/County Council,43,JUDY M. WATSON,REP,22
+Ritchie,Precinct 15,County Clerk - Unexpired Term,43,BECKIE TALKINGTON,REP,6
+Ritchie,Precinct 15,County Clerk - Unexpired Term,43,CONNIE L. FREDERICK,REP,12
+Ritchie,Precinct 15,County Clerk - Unexpired Term,43,TRACIE D. MCDONALD,REP,37
+Ritchie,Precinct 15,Board Of Education,43,BRIAN (SCOTT) WALTON,,30
+Ritchie,Precinct 15,Board Of Education,43,CAROLYN SUE BOWIE,,41
+Ritchie,Precinct 15,Board Of Education,43,ED COKELEY,,42
+Ritchie,Precinct 15,Board Of Education,43,TODD SNIDER,,40
+Ritchie,Precinct 15,Conservation District Supervisor,43,MIKE NICHOLS,,41
+Ritchie,Precinct 15,Conservation District Supervisor,43,SHERRY BAILEY,,23
+Ritchie,Precinct 15,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,6
+Ritchie,Precinct 15,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,3
+Ritchie,Precinct 15,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,8
+Ritchie,Precinct 15,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,1
+Ritchie,Precinct 15,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,42
+Ritchie,Precinct 15,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,41
+Ritchie,Precinct 15,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,12

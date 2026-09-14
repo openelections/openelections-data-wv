@@ -1,0 +1,211 @@
+county,precinct,office,district,candidate,party,votes
+Summers,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,5
+Summers,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,10
+Summers,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,91
+Summers,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,0
+Summers,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,162
+Summers,Precinct 1,U.S. House,3,EVAN JENKINS,REP,139
+Summers,Precinct 1,U.S. House,3,NICK J. RAHALL II,DEM,113
+Summers,Precinct 1,State Senate,10,DUANE ZOBRIST,REP,115
+Summers,Precinct 1,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,139
+Summers,Precinct 1,State House,28,"JAMES M. ""JIM"" BROWN",DEM,61
+Summers,Precinct 1,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,75
+Summers,Precinct 1,State House,28,JOHN D. O'NEAL IV,REP,170
+Summers,Precinct 1,State House,28,ROY G. COOPER,REP,194
+Summers,Precinct 1,County Commission/County Council,45,BILL LIGHTNER,DEM,174
+Summers,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,3
+Summers,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Summers,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,95
+Summers,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,2
+Summers,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,82
+Summers,Precinct 4,U.S. House,3,EVAN JENKINS,REP,76
+Summers,Precinct 4,U.S. House,3,NICK J. RAHALL II,DEM,114
+Summers,Precinct 4,State Senate,10,DUANE ZOBRIST,REP,57
+Summers,Precinct 4,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,109
+Summers,Precinct 4,State House,28,"JAMES M. ""JIM"" BROWN",DEM,68
+Summers,Precinct 4,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,60
+Summers,Precinct 4,State House,28,JOHN D. O'NEAL IV,REP,106
+Summers,Precinct 4,State House,28,ROY G. COOPER,REP,108
+Summers,Precinct 4,County Commission/County Council,45,BILL LIGHTNER,DEM,132
+Summers,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,2
+Summers,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Summers,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,46
+Summers,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,0
+Summers,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,41
+Summers,Precinct 7,U.S. House,3,EVAN JENKINS,REP,41
+Summers,Precinct 7,U.S. House,3,NICK J. RAHALL II,DEM,48
+Summers,Precinct 7,State Senate,10,DUANE ZOBRIST,REP,32
+Summers,Precinct 7,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,54
+Summers,Precinct 7,State House,28,"JAMES M. ""JIM"" BROWN",DEM,34
+Summers,Precinct 7,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,33
+Summers,Precinct 7,State House,28,JOHN D. O'NEAL IV,REP,54
+Summers,Precinct 7,State House,28,ROY G. COOPER,REP,46
+Summers,Precinct 7,County Commission/County Council,45,BILL LIGHTNER,DEM,65
+Summers,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,2
+Summers,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Summers,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,49
+Summers,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,0
+Summers,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,40
+Summers,Precinct 9,U.S. House,3,EVAN JENKINS,REP,38
+Summers,Precinct 9,U.S. House,3,NICK J. RAHALL II,DEM,52
+Summers,Precinct 9,State Senate,10,DUANE ZOBRIST,REP,27
+Summers,Precinct 9,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,53
+Summers,Precinct 9,State House,28,"JAMES M. ""JIM"" BROWN",DEM,37
+Summers,Precinct 9,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,32
+Summers,Precinct 9,State House,28,JOHN D. O'NEAL IV,REP,47
+Summers,Precinct 9,State House,28,ROY G. COOPER,REP,48
+Summers,Precinct 9,County Commission/County Council,45,BILL LIGHTNER,DEM,68
+Summers,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,4
+Summers,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Summers,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,175
+Summers,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,0
+Summers,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,154
+Summers,Precinct 11,U.S. House,3,EVAN JENKINS,REP,148
+Summers,Precinct 11,U.S. House,3,NICK J. RAHALL II,DEM,194
+Summers,Precinct 11,State Senate,10,DUANE ZOBRIST,REP,109
+Summers,Precinct 11,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,193
+Summers,Precinct 11,State House,28,"JAMES M. ""JIM"" BROWN",DEM,127
+Summers,Precinct 11,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,90
+Summers,Precinct 11,State House,28,JOHN D. O'NEAL IV,REP,223
+Summers,Precinct 11,State House,28,ROY G. COOPER,REP,185
+Summers,Precinct 11,County Commission/County Council,45,BILL LIGHTNER,DEM,204
+Summers,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,4
+Summers,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Summers,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,52
+Summers,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,0
+Summers,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,93
+Summers,Precinct 12,U.S. House,3,EVAN JENKINS,REP,72
+Summers,Precinct 12,U.S. House,3,NICK J. RAHALL II,DEM,78
+Summers,Precinct 12,State Senate,10,DUANE ZOBRIST,REP,65
+Summers,Precinct 12,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,69
+Summers,Precinct 12,State House,28,"JAMES M. ""JIM"" BROWN",DEM,41
+Summers,Precinct 12,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,44
+Summers,Precinct 12,State House,28,JOHN D. O'NEAL IV,REP,81
+Summers,Precinct 12,State House,28,ROY G. COOPER,REP,98
+Summers,Precinct 12,County Commission/County Council,45,BILL LIGHTNER,DEM,106
+Summers,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,5
+Summers,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Summers,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,81
+Summers,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,2
+Summers,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,92
+Summers,Precinct 13,U.S. House,3,EVAN JENKINS,REP,80
+Summers,Precinct 13,U.S. House,3,NICK J. RAHALL II,DEM,102
+Summers,Precinct 13,State Senate,10,DUANE ZOBRIST,REP,76
+Summers,Precinct 13,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,97
+Summers,Precinct 13,State House,28,"JAMES M. ""JIM"" BROWN",DEM,46
+Summers,Precinct 13,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,48
+Summers,Precinct 13,State House,28,JOHN D. O'NEAL IV,REP,113
+Summers,Precinct 13,State House,28,ROY G. COOPER,REP,115
+Summers,Precinct 13,County Commission/County Council,45,BILL LIGHTNER,DEM,132
+Summers,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,4
+Summers,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Summers,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,80
+Summers,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,2
+Summers,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,123
+Summers,Precinct 15,U.S. House,3,EVAN JENKINS,REP,114
+Summers,Precinct 15,U.S. House,3,NICK J. RAHALL II,DEM,95
+Summers,Precinct 15,State Senate,10,DUANE ZOBRIST,REP,101
+Summers,Precinct 15,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,93
+Summers,Precinct 15,State House,28,"JAMES M. ""JIM"" BROWN",DEM,72
+Summers,Precinct 15,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,71
+Summers,Precinct 15,State House,28,JOHN D. O'NEAL IV,REP,114
+Summers,Precinct 15,State House,28,ROY G. COOPER,REP,113
+Summers,Precinct 15,County Commission/County Council,45,BILL LIGHTNER,DEM,125
+Summers,Precinct 17,U.S. Senate,,BOB HENRY BABER,MTN,5
+Summers,Precinct 17,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Summers,Precinct 17,U.S. Senate,,NATALIE TENNANT,DEM,54
+Summers,Precinct 17,U.S. Senate,,PHIL HUDOK,CST,0
+Summers,Precinct 17,U.S. Senate,,SHELLEY MOORE CAPITO,REP,95
+Summers,Precinct 17,U.S. House,3,EVAN JENKINS,REP,88
+Summers,Precinct 17,U.S. House,3,NICK J. RAHALL II,DEM,64
+Summers,Precinct 17,State Senate,10,DUANE ZOBRIST,REP,79
+Summers,Precinct 17,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,69
+Summers,Precinct 17,State House,28,"JAMES M. ""JIM"" BROWN",DEM,39
+Summers,Precinct 17,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,40
+Summers,Precinct 17,State House,28,JOHN D. O'NEAL IV,REP,104
+Summers,Precinct 17,State House,28,ROY G. COOPER,REP,103
+Summers,Precinct 17,County Commission/County Council,45,BILL LIGHTNER,DEM,96
+Summers,Precinct 22,U.S. Senate,,BOB HENRY BABER,MTN,7
+Summers,Precinct 22,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Summers,Precinct 22,U.S. Senate,,NATALIE TENNANT,DEM,81
+Summers,Precinct 22,U.S. Senate,,PHIL HUDOK,CST,2
+Summers,Precinct 22,U.S. Senate,,SHELLEY MOORE CAPITO,REP,175
+Summers,Precinct 22,U.S. House,3,EVAN JENKINS,REP,177
+Summers,Precinct 22,U.S. House,3,NICK J. RAHALL II,DEM,88
+Summers,Precinct 22,State Senate,10,DUANE ZOBRIST,REP,139
+Summers,Precinct 22,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,104
+Summers,Precinct 22,State House,28,"JAMES M. ""JIM"" BROWN",DEM,59
+Summers,Precinct 22,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,57
+Summers,Precinct 22,State House,28,JOHN D. O'NEAL IV,REP,194
+Summers,Precinct 22,State House,28,ROY G. COOPER,REP,195
+Summers,Precinct 22,County Commission/County Council,45,BILL LIGHTNER,DEM,169
+Summers,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,3
+Summers,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Summers,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,89
+Summers,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,0
+Summers,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,167
+Summers,Precinct 23,U.S. House,3,EVAN JENKINS,REP,150
+Summers,Precinct 23,U.S. House,3,NICK J. RAHALL II,DEM,108
+Summers,Precinct 23,State Senate,10,DUANE ZOBRIST,REP,118
+Summers,Precinct 23,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,119
+Summers,Precinct 23,State House,28,"JAMES M. ""JIM"" BROWN",DEM,70
+Summers,Precinct 23,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,65
+Summers,Precinct 23,State House,28,JOHN D. O'NEAL IV,REP,180
+Summers,Precinct 23,State House,28,ROY G. COOPER,REP,167
+Summers,Precinct 23,County Commission/County Council,45,BILL LIGHTNER,DEM,155
+Summers,Precinct 26,U.S. Senate,,BOB HENRY BABER,MTN,1
+Summers,Precinct 26,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Summers,Precinct 26,U.S. Senate,,NATALIE TENNANT,DEM,35
+Summers,Precinct 26,U.S. Senate,,PHIL HUDOK,CST,0
+Summers,Precinct 26,U.S. Senate,,SHELLEY MOORE CAPITO,REP,51
+Summers,Precinct 26,U.S. House,3,EVAN JENKINS,REP,53
+Summers,Precinct 26,U.S. House,3,NICK J. RAHALL II,DEM,38
+Summers,Precinct 26,State Senate,10,DUANE ZOBRIST,REP,40
+Summers,Precinct 26,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,43
+Summers,Precinct 26,State House,28,"JAMES M. ""JIM"" BROWN",DEM,29
+Summers,Precinct 26,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,29
+Summers,Precinct 26,State House,28,JOHN D. O'NEAL IV,REP,56
+Summers,Precinct 26,State House,28,ROY G. COOPER,REP,57
+Summers,Precinct 26,County Commission/County Council,45,BILL LIGHTNER,DEM,59
+Summers,Precinct 27,U.S. Senate,,BOB HENRY BABER,MTN,3
+Summers,Precinct 27,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Summers,Precinct 27,U.S. Senate,,NATALIE TENNANT,DEM,118
+Summers,Precinct 27,U.S. Senate,,PHIL HUDOK,CST,1
+Summers,Precinct 27,U.S. Senate,,SHELLEY MOORE CAPITO,REP,211
+Summers,Precinct 27,U.S. House,3,EVAN JENKINS,REP,185
+Summers,Precinct 27,U.S. House,3,NICK J. RAHALL II,DEM,148
+Summers,Precinct 27,State Senate,10,DUANE ZOBRIST,REP,172
+Summers,Precinct 27,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,141
+Summers,Precinct 27,State House,28,"JAMES M. ""JIM"" BROWN",DEM,91
+Summers,Precinct 27,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,101
+Summers,Precinct 27,State House,28,JOHN D. O'NEAL IV,REP,224
+Summers,Precinct 27,State House,28,ROY G. COOPER,REP,214
+Summers,Precinct 27,County Commission/County Council,45,BILL LIGHTNER,DEM,215
+Summers,Precinct 30,U.S. Senate,,BOB HENRY BABER,MTN,11
+Summers,Precinct 30,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Summers,Precinct 30,U.S. Senate,,NATALIE TENNANT,DEM,142
+Summers,Precinct 30,U.S. Senate,,PHIL HUDOK,CST,0
+Summers,Precinct 30,U.S. Senate,,SHELLEY MOORE CAPITO,REP,196
+Summers,Precinct 30,U.S. House,3,EVAN JENKINS,REP,173
+Summers,Precinct 30,U.S. House,3,NICK J. RAHALL II,DEM,168
+Summers,Precinct 30,State Senate,10,DUANE ZOBRIST,REP,134
+Summers,Precinct 30,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,182
+Summers,Precinct 30,State House,28,"JAMES M. ""JIM"" BROWN",DEM,105
+Summers,Precinct 30,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,109
+Summers,Precinct 30,State House,28,JOHN D. O'NEAL IV,REP,212
+Summers,Precinct 30,State House,28,ROY G. COOPER,REP,210
+Summers,Precinct 30,County Commission/County Council,45,BILL LIGHTNER,DEM,225
+Summers,Precinct 32,U.S. Senate,,BOB HENRY BABER,MTN,4
+Summers,Precinct 32,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Summers,Precinct 32,U.S. Senate,,NATALIE TENNANT,DEM,93
+Summers,Precinct 32,U.S. Senate,,PHIL HUDOK,CST,2
+Summers,Precinct 32,U.S. Senate,,SHELLEY MOORE CAPITO,REP,124
+Summers,Precinct 32,U.S. House,3,EVAN JENKINS,REP,96
+Summers,Precinct 32,U.S. House,3,NICK J. RAHALL II,DEM,125
+Summers,Precinct 32,State Senate,10,DUANE ZOBRIST,REP,86
+Summers,Precinct 32,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,126
+Summers,Precinct 32,State House,42,COURTNEY M. JESSER,DEM,76
+Summers,Precinct 32,State House,42,COY A. FLOWERS,DEM,78
+Summers,Precinct 32,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,121
+Summers,Precinct 32,State House,42,RAY CANTERBURY,REP,124
+Summers,Precinct 32,County Commission/County Council,45,BILL LIGHTNER,DEM,153

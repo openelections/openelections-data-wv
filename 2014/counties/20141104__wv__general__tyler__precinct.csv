@@ -1,0 +1,157 @@
+county,precinct,office,district,candidate,party,votes
+Tyler,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,5
+Tyler,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Tyler,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,28
+Tyler,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,3
+Tyler,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,127
+Tyler,Precinct 1,U.S. House,1,DAVID B. MCKINLEY,REP,128
+Tyler,Precinct 1,U.S. House,1,GLEN B GAINER III,DEM,33
+Tyler,Precinct 1,State Senate,2,JEFFREY FRANK JARRELL,CST,4
+Tyler,Precinct 1,State Senate,2,KENT LEONHARDT,REP,112
+Tyler,Precinct 1,State Senate,2,LARRY JOHN EDGELL,DEM,46
+Tyler,Precinct 1,State House,6,KARL PAUL,DEM,38
+Tyler,Precinct 1,State House,6,WM. ROGER ROMINE,REP,121
+Tyler,Precinct 1,County Commission/County Council,48,JOHN F. STENDER,REP,131
+Tyler,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,6
+Tyler,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Tyler,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,32
+Tyler,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,1
+Tyler,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,128
+Tyler,Precinct 2,U.S. House,1,DAVID B. MCKINLEY,REP,126
+Tyler,Precinct 2,U.S. House,1,GLEN B GAINER III,DEM,32
+Tyler,Precinct 2,State Senate,2,JEFFREY FRANK JARRELL,CST,7
+Tyler,Precinct 2,State Senate,2,KENT LEONHARDT,REP,92
+Tyler,Precinct 2,State Senate,2,LARRY JOHN EDGELL,DEM,68
+Tyler,Precinct 2,State House,6,KARL PAUL,DEM,37
+Tyler,Precinct 2,State House,6,WM. ROGER ROMINE,REP,123
+Tyler,Precinct 2,County Commission/County Council,48,JOHN F. STENDER,REP,128
+Tyler,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,4
+Tyler,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Tyler,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,52
+Tyler,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,3
+Tyler,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,123
+Tyler,Precinct 3,U.S. House,1,DAVID B. MCKINLEY,REP,128
+Tyler,Precinct 3,U.S. House,1,GLEN B GAINER III,DEM,49
+Tyler,Precinct 3,State Senate,2,JEFFREY FRANK JARRELL,CST,4
+Tyler,Precinct 3,State Senate,2,KENT LEONHARDT,REP,100
+Tyler,Precinct 3,State Senate,2,LARRY JOHN EDGELL,DEM,80
+Tyler,Precinct 3,State House,6,KARL PAUL,DEM,46
+Tyler,Precinct 3,State House,6,WM. ROGER ROMINE,REP,130
+Tyler,Precinct 3,County Commission/County Council,48,JOHN F. STENDER,REP,149
+Tyler,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,7
+Tyler,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Tyler,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,55
+Tyler,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,2
+Tyler,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,204
+Tyler,Precinct 4,U.S. House,1,DAVID B. MCKINLEY,REP,210
+Tyler,Precinct 4,U.S. House,1,GLEN B GAINER III,DEM,49
+Tyler,Precinct 4,State Senate,2,JEFFREY FRANK JARRELL,CST,5
+Tyler,Precinct 4,State Senate,2,KENT LEONHARDT,REP,164
+Tyler,Precinct 4,State Senate,2,LARRY JOHN EDGELL,DEM,99
+Tyler,Precinct 4,State House,6,KARL PAUL,DEM,63
+Tyler,Precinct 4,State House,6,WM. ROGER ROMINE,REP,188
+Tyler,Precinct 4,County Commission/County Council,48,JOHN F. STENDER,REP,223
+Tyler,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,5
+Tyler,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Tyler,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,65
+Tyler,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,1
+Tyler,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,223
+Tyler,Precinct 5,U.S. House,1,DAVID B. MCKINLEY,REP,226
+Tyler,Precinct 5,U.S. House,1,GLEN B GAINER III,DEM,61
+Tyler,Precinct 5,State Senate,2,JEFFREY FRANK JARRELL,CST,3
+Tyler,Precinct 5,State Senate,2,KENT LEONHARDT,REP,164
+Tyler,Precinct 5,State Senate,2,LARRY JOHN EDGELL,DEM,120
+Tyler,Precinct 5,State House,6,KARL PAUL,DEM,60
+Tyler,Precinct 5,State House,6,WM. ROGER ROMINE,REP,235
+Tyler,Precinct 5,County Commission/County Council,48,JOHN F. STENDER,REP,268
+Tyler,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,3
+Tyler,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Tyler,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,56
+Tyler,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,1
+Tyler,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,164
+Tyler,Precinct 6,U.S. House,1,DAVID B. MCKINLEY,REP,159
+Tyler,Precinct 6,U.S. House,1,GLEN B GAINER III,DEM,53
+Tyler,Precinct 6,State Senate,2,JEFFREY FRANK JARRELL,CST,5
+Tyler,Precinct 6,State Senate,2,KENT LEONHARDT,REP,126
+Tyler,Precinct 6,State Senate,2,LARRY JOHN EDGELL,DEM,89
+Tyler,Precinct 6,State House,6,KARL PAUL,DEM,47
+Tyler,Precinct 6,State House,6,WM. ROGER ROMINE,REP,164
+Tyler,Precinct 6,County Commission/County Council,48,JOHN F. STENDER,REP,188
+Tyler,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,1
+Tyler,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Tyler,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,18
+Tyler,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,2
+Tyler,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,38
+Tyler,Precinct 7,U.S. House,1,DAVID B. MCKINLEY,REP,37
+Tyler,Precinct 7,U.S. House,1,GLEN B GAINER III,DEM,22
+Tyler,Precinct 7,State Senate,2,JEFFREY FRANK JARRELL,CST,4
+Tyler,Precinct 7,State Senate,2,KENT LEONHARDT,REP,29
+Tyler,Precinct 7,State Senate,2,LARRY JOHN EDGELL,DEM,26
+Tyler,Precinct 7,State House,6,KARL PAUL,DEM,24
+Tyler,Precinct 7,State House,6,WM. ROGER ROMINE,REP,33
+Tyler,Precinct 7,County Commission/County Council,48,JOHN F. STENDER,REP,47
+Tyler,Precinct 8,U.S. Senate,,BOB HENRY BABER,MTN,4
+Tyler,Precinct 8,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Tyler,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,78
+Tyler,Precinct 8,U.S. Senate,,PHIL HUDOK,CST,3
+Tyler,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,160
+Tyler,Precinct 8,U.S. House,1,DAVID B. MCKINLEY,REP,170
+Tyler,Precinct 8,U.S. House,1,GLEN B GAINER III,DEM,69
+Tyler,Precinct 8,State Senate,2,JEFFREY FRANK JARRELL,CST,8
+Tyler,Precinct 8,State Senate,2,KENT LEONHARDT,REP,90
+Tyler,Precinct 8,State Senate,2,LARRY JOHN EDGELL,DEM,148
+Tyler,Precinct 8,State House,6,KARL PAUL,DEM,73
+Tyler,Precinct 8,State House,6,WM. ROGER ROMINE,REP,166
+Tyler,Precinct 8,County Commission/County Council,48,JOHN F. STENDER,REP,209
+Tyler,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,2
+Tyler,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Tyler,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,25
+Tyler,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,2
+Tyler,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,63
+Tyler,Precinct 9,U.S. House,1,DAVID B. MCKINLEY,REP,59
+Tyler,Precinct 9,U.S. House,1,GLEN B GAINER III,DEM,32
+Tyler,Precinct 9,State Senate,2,JEFFREY FRANK JARRELL,CST,3
+Tyler,Precinct 9,State Senate,2,KENT LEONHARDT,REP,55
+Tyler,Precinct 9,State Senate,2,LARRY JOHN EDGELL,DEM,36
+Tyler,Precinct 9,State House,6,KARL PAUL,DEM,32
+Tyler,Precinct 9,State House,6,WM. ROGER ROMINE,REP,60
+Tyler,Precinct 9,County Commission/County Council,48,JOHN F. STENDER,REP,82
+Tyler,Precinct 10,U.S. Senate,,BOB HENRY BABER,MTN,3
+Tyler,Precinct 10,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Tyler,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,23
+Tyler,Precinct 10,U.S. Senate,,PHIL HUDOK,CST,0
+Tyler,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,113
+Tyler,Precinct 10,U.S. House,1,DAVID B. MCKINLEY,REP,110
+Tyler,Precinct 10,U.S. House,1,GLEN B GAINER III,DEM,23
+Tyler,Precinct 10,State Senate,2,JEFFREY FRANK JARRELL,CST,4
+Tyler,Precinct 10,State Senate,2,KENT LEONHARDT,REP,85
+Tyler,Precinct 10,State Senate,2,LARRY JOHN EDGELL,DEM,51
+Tyler,Precinct 10,State House,6,KARL PAUL,DEM,25
+Tyler,Precinct 10,State House,6,WM. ROGER ROMINE,REP,111
+Tyler,Precinct 10,County Commission/County Council,48,JOHN F. STENDER,REP,112
+Tyler,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,6
+Tyler,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Tyler,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,64
+Tyler,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,4
+Tyler,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,137
+Tyler,Precinct 11,U.S. House,1,DAVID B. MCKINLEY,REP,146
+Tyler,Precinct 11,U.S. House,1,GLEN B GAINER III,DEM,66
+Tyler,Precinct 11,State Senate,2,JEFFREY FRANK JARRELL,CST,5
+Tyler,Precinct 11,State Senate,2,KENT LEONHARDT,REP,115
+Tyler,Precinct 11,State Senate,2,LARRY JOHN EDGELL,DEM,91
+Tyler,Precinct 11,State House,6,KARL PAUL,DEM,65
+Tyler,Precinct 11,State House,6,WM. ROGER ROMINE,REP,144
+Tyler,Precinct 11,County Commission/County Council,48,JOHN F. STENDER,REP,180
+Tyler,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,1
+Tyler,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Tyler,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,3
+Tyler,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,2
+Tyler,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,38
+Tyler,Precinct 12,U.S. House,1,DAVID B. MCKINLEY,REP,36
+Tyler,Precinct 12,U.S. House,1,GLEN B GAINER III,DEM,5
+Tyler,Precinct 12,State Senate,2,JEFFREY FRANK JARRELL,CST,1
+Tyler,Precinct 12,State Senate,2,KENT LEONHARDT,REP,37
+Tyler,Precinct 12,State Senate,2,LARRY JOHN EDGELL,DEM,6
+Tyler,Precinct 12,State House,6,KARL PAUL,DEM,10
+Tyler,Precinct 12,State House,6,WM. ROGER ROMINE,REP,35
+Tyler,Precinct 12,County Commission/County Council,48,JOHN F. STENDER,REP,41

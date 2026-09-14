@@ -1,0 +1,1342 @@
+county,precinct,office,district,candidate,party,votes
+Wayne,Precinct 1,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,DONNA J. MAY,DEM,137
+Wayne,Precinct 1,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,"JAMES C. ""DOC"" FRAZIER",DEM,157
+Wayne,Precinct 1,U.S. Senate,,DAVID B. WAMSLEY,DEM,12
+Wayne,Precinct 1,U.S. Senate,,DENNIS MELTON,DEM,21
+Wayne,Precinct 1,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wayne,Precinct 1,U.S. Senate,,MATTHEW DODRILL,REP,1
+Wayne,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,146
+Wayne,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,75
+Wayne,Precinct 1,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,50,"HENRY ""CORBY"" DILLON",REP,52
+Wayne,Precinct 1,U.S. House,3,EVAN JENKINS,REP,51
+Wayne,Precinct 1,U.S. House,3,NICK J. RAHALL II,DEM,141
+Wayne,Precinct 1,U.S. House,3,RICHARD OJEDA II,DEM,59
+Wayne,Precinct 1,State Senate,6,H. TRUMAN CHAFIN,DEM,153
+Wayne,Precinct 1,State Senate,6,MARK R. MAYNARD,REP,55
+Wayne,Precinct 1,State House,19,DON PERDUE,DEM,147
+Wayne,Precinct 1,State House,19,KEN HICKS,DEM,94
+Wayne,Precinct 1,State House,19,RANDY TOMBLIN,REP,31
+Wayne,Precinct 1,State House,19,STEVE MARCUM,REP,45
+Wayne,Precinct 1,State House,19,TIM KINSEY,DEM,52
+Wayne,Precinct 1,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,162
+Wayne,Precinct 1,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,55
+Wayne,Precinct 1,Board Of Education,50,JOHNITA JACKSON,,129
+Wayne,Precinct 1,Board Of Education,50,LOIS (WHITE) LITTLE,,264
+Wayne,Precinct 1,Board Of Education,50,SHAWN D. FRANCISCO,,31
+Wayne,Precinct 1,Board Of Education,50,TINA TURNER SARVER,,38
+Wayne,Precinct 1,Board Of Education,50,TREY MORRONE,,127
+Wayne,Precinct 1,Conservation District Supervisor,50,JOHN BILL PERRY,,200
+Wayne,Precinct 1,Democratic State Executive Committee -- Female,6,ANITA SKEENS CALDWELL,DEM,82
+Wayne,Precinct 1,Democratic State Executive Committee -- Female,6,DORIS MOREFIELD,DEM,71
+Wayne,Precinct 1,Democratic State Executive Committee -- Male,6,BILL MOREFIELD,DEM,38
+Wayne,Precinct 1,Democratic State Executive Committee -- Male,6,CHARLES E. SAMMONS,DEM,190
+Wayne,Precinct 1,Democratic State Executive Committee -- Male,6,MIKE VINCIGUERRA JR.,DEM,21
+Wayne,Precinct 1,Republican State Executive Committee -- Female,6,BRENDA MILLER-MANN,REP,40
+Wayne,Precinct 1,Republican State Executive Committee -- Male,6,JASON CROWDER,REP,17
+Wayne,Precinct 1,Republican State Executive Committee -- Male,6,MARSHALL G. MANN,REP,14
+Wayne,Precinct 1,Republican State Executive Committee -- Male,6,MARTY GEARHEART,REP,17
+Wayne,Precinct 1,Republican State Executive Committee -- Male,6,ROGER STACY,REP,18
+Wayne,Precinct 5,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,DONNA J. MAY,DEM,111
+Wayne,Precinct 5,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,"JAMES C. ""DOC"" FRAZIER",DEM,117
+Wayne,Precinct 5,U.S. Senate,,DAVID B. WAMSLEY,DEM,13
+Wayne,Precinct 5,U.S. Senate,,DENNIS MELTON,DEM,21
+Wayne,Precinct 5,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wayne,Precinct 5,U.S. Senate,,MATTHEW DODRILL,REP,2
+Wayne,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,112
+Wayne,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,47
+Wayne,Precinct 5,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,50,"HENRY ""CORBY"" DILLON",REP,32
+Wayne,Precinct 5,U.S. House,3,EVAN JENKINS,REP,37
+Wayne,Precinct 5,U.S. House,3,NICK J. RAHALL II,DEM,96
+Wayne,Precinct 5,U.S. House,3,RICHARD OJEDA II,DEM,59
+Wayne,Precinct 5,State Senate,6,H. TRUMAN CHAFIN,DEM,96
+Wayne,Precinct 5,State Senate,6,MARK R. MAYNARD,REP,35
+Wayne,Precinct 5,State House,19,DON PERDUE,DEM,104
+Wayne,Precinct 5,State House,19,KEN HICKS,DEM,91
+Wayne,Precinct 5,State House,19,RANDY TOMBLIN,REP,19
+Wayne,Precinct 5,State House,19,STEVE MARCUM,REP,31
+Wayne,Precinct 5,State House,19,TIM KINSEY,DEM,47
+Wayne,Precinct 5,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,119
+Wayne,Precinct 5,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,44
+Wayne,Precinct 5,Board Of Education,50,JOHNITA JACKSON,,82
+Wayne,Precinct 5,Board Of Education,50,LOIS (WHITE) LITTLE,,135
+Wayne,Precinct 5,Board Of Education,50,SHAWN D. FRANCISCO,,24
+Wayne,Precinct 5,Board Of Education,50,TINA TURNER SARVER,,60
+Wayne,Precinct 5,Board Of Education,50,TREY MORRONE,,82
+Wayne,Precinct 5,Conservation District Supervisor,50,JOHN BILL PERRY,,124
+Wayne,Precinct 5,Democratic State Executive Committee -- Female,6,ANITA SKEENS CALDWELL,DEM,65
+Wayne,Precinct 5,Democratic State Executive Committee -- Female,6,DORIS MOREFIELD,DEM,43
+Wayne,Precinct 5,Democratic State Executive Committee -- Male,6,BILL MOREFIELD,DEM,36
+Wayne,Precinct 5,Democratic State Executive Committee -- Male,6,CHARLES E. SAMMONS,DEM,118
+Wayne,Precinct 5,Democratic State Executive Committee -- Male,6,MIKE VINCIGUERRA JR.,DEM,12
+Wayne,Precinct 5,Republican State Executive Committee -- Female,6,BRENDA MILLER-MANN,REP,30
+Wayne,Precinct 5,Republican State Executive Committee -- Male,6,JASON CROWDER,REP,11
+Wayne,Precinct 5,Republican State Executive Committee -- Male,6,MARSHALL G. MANN,REP,14
+Wayne,Precinct 5,Republican State Executive Committee -- Male,6,MARTY GEARHEART,REP,9
+Wayne,Precinct 5,Republican State Executive Committee -- Male,6,ROGER STACY,REP,13
+Wayne,Precinct 6,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,DONNA J. MAY,DEM,37
+Wayne,Precinct 6,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,"JAMES C. ""DOC"" FRAZIER",DEM,50
+Wayne,Precinct 6,U.S. Senate,,DAVID B. WAMSLEY,DEM,6
+Wayne,Precinct 6,U.S. Senate,,DENNIS MELTON,DEM,4
+Wayne,Precinct 6,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wayne,Precinct 6,U.S. Senate,,MATTHEW DODRILL,REP,0
+Wayne,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,41
+Wayne,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,16
+Wayne,Precinct 6,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,50,"HENRY ""CORBY"" DILLON",REP,12
+Wayne,Precinct 6,U.S. House,3,EVAN JENKINS,REP,10
+Wayne,Precinct 6,U.S. House,3,NICK J. RAHALL II,DEM,51
+Wayne,Precinct 6,U.S. House,3,RICHARD OJEDA II,DEM,14
+Wayne,Precinct 6,State Senate,6,H. TRUMAN CHAFIN,DEM,50
+Wayne,Precinct 6,State Senate,6,MARK R. MAYNARD,REP,13
+Wayne,Precinct 6,State House,19,DON PERDUE,DEM,55
+Wayne,Precinct 6,State House,19,KEN HICKS,DEM,31
+Wayne,Precinct 6,State House,19,RANDY TOMBLIN,REP,6
+Wayne,Precinct 6,State House,19,STEVE MARCUM,REP,12
+Wayne,Precinct 6,State House,19,TIM KINSEY,DEM,14
+Wayne,Precinct 6,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,46
+Wayne,Precinct 6,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,13
+Wayne,Precinct 6,Board Of Education,50,JOHNITA JACKSON,,47
+Wayne,Precinct 6,Board Of Education,50,LOIS (WHITE) LITTLE,,76
+Wayne,Precinct 6,Board Of Education,50,SHAWN D. FRANCISCO,,5
+Wayne,Precinct 6,Board Of Education,50,TINA TURNER SARVER,,8
+Wayne,Precinct 6,Board Of Education,50,TREY MORRONE,,60
+Wayne,Precinct 6,Conservation District Supervisor,50,JOHN BILL PERRY,,42
+Wayne,Precinct 6,Democratic State Executive Committee -- Female,6,ANITA SKEENS CALDWELL,DEM,23
+Wayne,Precinct 6,Democratic State Executive Committee -- Female,6,DORIS MOREFIELD,DEM,15
+Wayne,Precinct 6,Democratic State Executive Committee -- Male,6,BILL MOREFIELD,DEM,11
+Wayne,Precinct 6,Democratic State Executive Committee -- Male,6,CHARLES E. SAMMONS,DEM,65
+Wayne,Precinct 6,Democratic State Executive Committee -- Male,6,MIKE VINCIGUERRA JR.,DEM,7
+Wayne,Precinct 6,Republican State Executive Committee -- Female,6,BRENDA MILLER-MANN,REP,9
+Wayne,Precinct 6,Republican State Executive Committee -- Male,6,JASON CROWDER,REP,4
+Wayne,Precinct 6,Republican State Executive Committee -- Male,6,MARSHALL G. MANN,REP,2
+Wayne,Precinct 6,Republican State Executive Committee -- Male,6,MARTY GEARHEART,REP,5
+Wayne,Precinct 6,Republican State Executive Committee -- Male,6,ROGER STACY,REP,0
+Wayne,Precinct 11,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,TAMARA PRITT,DEM,86
+Wayne,Precinct 11,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,TIMOTHY DON BIAS,DEM,99
+Wayne,Precinct 11,U.S. Senate,,DAVID B. WAMSLEY,DEM,12
+Wayne,Precinct 11,U.S. Senate,,DENNIS MELTON,DEM,5
+Wayne,Precinct 11,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wayne,Precinct 11,U.S. Senate,,MATTHEW DODRILL,REP,1
+Wayne,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,79
+Wayne,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,34
+Wayne,Precinct 11,U.S. House,3,EVAN JENKINS,REP,35
+Wayne,Precinct 11,U.S. House,3,NICK J. RAHALL II,DEM,78
+Wayne,Precinct 11,U.S. House,3,RICHARD OJEDA II,DEM,25
+Wayne,Precinct 11,State Senate,5,MIKE WOELFEL,DEM,57
+Wayne,Precinct 11,State Senate,5,ROBERT ALEXANDER,DEM,33
+Wayne,Precinct 11,State Senate,5,VICKI DUNN-MARSHALL,REP,22
+Wayne,Precinct 11,State House,19,DON PERDUE,DEM,61
+Wayne,Precinct 11,State House,19,KEN HICKS,DEM,75
+Wayne,Precinct 11,State House,19,RANDY TOMBLIN,REP,8
+Wayne,Precinct 11,State House,19,STEVE MARCUM,REP,33
+Wayne,Precinct 11,State House,19,TIM KINSEY,DEM,20
+Wayne,Precinct 11,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,89
+Wayne,Precinct 11,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,6
+Wayne,Precinct 11,Board Of Education,50,JOHNITA JACKSON,,19
+Wayne,Precinct 11,Board Of Education,50,LOIS (WHITE) LITTLE,,41
+Wayne,Precinct 11,Board Of Education,50,SHAWN D. FRANCISCO,,55
+Wayne,Precinct 11,Board Of Education,50,TINA TURNER SARVER,,110
+Wayne,Precinct 11,Board Of Education,50,TREY MORRONE,,81
+Wayne,Precinct 11,Conservation District Supervisor,50,JOHN BILL PERRY,,92
+Wayne,Precinct 11,Democratic State Executive Committee -- Female,5,SUSAN HUBBARD,DEM,77
+Wayne,Precinct 11,Democratic State Executive Committee -- Male,5,NICK CICCARELLO,DEM,49
+Wayne,Precinct 11,Democratic State Executive Committee -- Male,5,STEPHEN T REED,DEM,57
+Wayne,Precinct 11,Republican State Executive Committee -- Female,5,T-ANNE SEE,REP,24
+Wayne,Precinct 11,Republican State Executive Committee -- Male,5,DALLAS K. THACKER,REP,27
+Wayne,Precinct 11,Republican State Executive Committee -- Male,5,MATTHEW S. PINSON,REP,12
+Wayne,Precinct 12,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,TAMARA PRITT,DEM,88
+Wayne,Precinct 12,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,TIMOTHY DON BIAS,DEM,111
+Wayne,Precinct 12,U.S. Senate,,DAVID B. WAMSLEY,DEM,5
+Wayne,Precinct 12,U.S. Senate,,DENNIS MELTON,DEM,11
+Wayne,Precinct 12,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wayne,Precinct 12,U.S. Senate,,MATTHEW DODRILL,REP,6
+Wayne,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,97
+Wayne,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,38
+Wayne,Precinct 12,U.S. House,3,EVAN JENKINS,REP,27
+Wayne,Precinct 12,U.S. House,3,NICK J. RAHALL II,DEM,98
+Wayne,Precinct 12,U.S. House,3,RICHARD OJEDA II,DEM,20
+Wayne,Precinct 12,State Senate,5,MIKE WOELFEL,DEM,75
+Wayne,Precinct 12,State Senate,5,ROBERT ALEXANDER,DEM,36
+Wayne,Precinct 12,State Senate,5,VICKI DUNN-MARSHALL,REP,23
+Wayne,Precinct 12,State House,19,DON PERDUE,DEM,71
+Wayne,Precinct 12,State House,19,KEN HICKS,DEM,95
+Wayne,Precinct 12,State House,19,RANDY TOMBLIN,REP,13
+Wayne,Precinct 12,State House,19,STEVE MARCUM,REP,37
+Wayne,Precinct 12,State House,19,TIM KINSEY,DEM,24
+Wayne,Precinct 12,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,101
+Wayne,Precinct 12,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,12
+Wayne,Precinct 12,Board Of Education,50,JOHNITA JACKSON,,29
+Wayne,Precinct 12,Board Of Education,50,LOIS (WHITE) LITTLE,,51
+Wayne,Precinct 12,Board Of Education,50,SHAWN D. FRANCISCO,,63
+Wayne,Precinct 12,Board Of Education,50,TINA TURNER SARVER,,136
+Wayne,Precinct 12,Board Of Education,50,TREY MORRONE,,113
+Wayne,Precinct 12,Conservation District Supervisor,50,JOHN BILL PERRY,,89
+Wayne,Precinct 12,Democratic State Executive Committee -- Female,5,SUSAN HUBBARD,DEM,83
+Wayne,Precinct 12,Democratic State Executive Committee -- Male,5,NICK CICCARELLO,DEM,39
+Wayne,Precinct 12,Democratic State Executive Committee -- Male,5,STEPHEN T REED,DEM,57
+Wayne,Precinct 12,Republican State Executive Committee -- Female,5,T-ANNE SEE,REP,23
+Wayne,Precinct 12,Republican State Executive Committee -- Male,5,DALLAS K. THACKER,REP,24
+Wayne,Precinct 12,Republican State Executive Committee -- Male,5,MATTHEW S. PINSON,REP,21
+Wayne,Precinct 13,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,TAMARA PRITT,DEM,108
+Wayne,Precinct 13,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,TIMOTHY DON BIAS,DEM,154
+Wayne,Precinct 13,U.S. Senate,,DAVID B. WAMSLEY,DEM,11
+Wayne,Precinct 13,U.S. Senate,,DENNIS MELTON,DEM,13
+Wayne,Precinct 13,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Wayne,Precinct 13,U.S. Senate,,MATTHEW DODRILL,REP,3
+Wayne,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,123
+Wayne,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,54
+Wayne,Precinct 13,U.S. House,3,EVAN JENKINS,REP,45
+Wayne,Precinct 13,U.S. House,3,NICK J. RAHALL II,DEM,131
+Wayne,Precinct 13,U.S. House,3,RICHARD OJEDA II,DEM,35
+Wayne,Precinct 13,State Senate,5,MIKE WOELFEL,DEM,100
+Wayne,Precinct 13,State Senate,5,ROBERT ALEXANDER,DEM,37
+Wayne,Precinct 13,State Senate,5,VICKI DUNN-MARSHALL,REP,42
+Wayne,Precinct 13,State House,19,DON PERDUE,DEM,102
+Wayne,Precinct 13,State House,19,KEN HICKS,DEM,121
+Wayne,Precinct 13,State House,19,RANDY TOMBLIN,REP,15
+Wayne,Precinct 13,State House,19,STEVE MARCUM,REP,46
+Wayne,Precinct 13,State House,19,TIM KINSEY,DEM,29
+Wayne,Precinct 13,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,130
+Wayne,Precinct 13,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,15
+Wayne,Precinct 13,Board Of Education,50,JOHNITA JACKSON,,44
+Wayne,Precinct 13,Board Of Education,50,LOIS (WHITE) LITTLE,,64
+Wayne,Precinct 13,Board Of Education,50,SHAWN D. FRANCISCO,,88
+Wayne,Precinct 13,Board Of Education,50,TINA TURNER SARVER,,171
+Wayne,Precinct 13,Board Of Education,50,TREY MORRONE,,126
+Wayne,Precinct 13,Conservation District Supervisor,50,JOHN BILL PERRY,,133
+Wayne,Precinct 13,Democratic State Executive Committee -- Female,5,SUSAN HUBBARD,DEM,112
+Wayne,Precinct 13,Democratic State Executive Committee -- Male,5,NICK CICCARELLO,DEM,65
+Wayne,Precinct 13,Democratic State Executive Committee -- Male,5,STEPHEN T REED,DEM,73
+Wayne,Precinct 13,Republican State Executive Committee -- Female,5,T-ANNE SEE,REP,34
+Wayne,Precinct 13,Republican State Executive Committee -- Male,5,DALLAS K. THACKER,REP,36
+Wayne,Precinct 13,Republican State Executive Committee -- Male,5,MATTHEW S. PINSON,REP,20
+Wayne,Precinct 14,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,TAMARA PRITT,DEM,181
+Wayne,Precinct 14,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,TIMOTHY DON BIAS,DEM,226
+Wayne,Precinct 14,U.S. Senate,,DAVID B. WAMSLEY,DEM,30
+Wayne,Precinct 14,U.S. Senate,,DENNIS MELTON,DEM,24
+Wayne,Precinct 14,U.S. Senate,,LARRY EUGENE BUTCHER,REP,5
+Wayne,Precinct 14,U.S. Senate,,MATTHEW DODRILL,REP,14
+Wayne,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,199
+Wayne,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,111
+Wayne,Precinct 14,U.S. House,3,EVAN JENKINS,REP,106
+Wayne,Precinct 14,U.S. House,3,NICK J. RAHALL II,DEM,186
+Wayne,Precinct 14,U.S. House,3,RICHARD OJEDA II,DEM,92
+Wayne,Precinct 14,State Senate,5,MIKE WOELFEL,DEM,175
+Wayne,Precinct 14,State Senate,5,ROBERT ALEXANDER,DEM,59
+Wayne,Precinct 14,State Senate,5,VICKI DUNN-MARSHALL,REP,83
+Wayne,Precinct 14,State House,19,DON PERDUE,DEM,131
+Wayne,Precinct 14,State House,19,KEN HICKS,DEM,213
+Wayne,Precinct 14,State House,19,RANDY TOMBLIN,REP,46
+Wayne,Precinct 14,State House,19,STEVE MARCUM,REP,96
+Wayne,Precinct 14,State House,19,TIM KINSEY,DEM,66
+Wayne,Precinct 14,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,235
+Wayne,Precinct 14,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,45
+Wayne,Precinct 14,Board Of Education,50,JOHNITA JACKSON,,110
+Wayne,Precinct 14,Board Of Education,50,LOIS (WHITE) LITTLE,,134
+Wayne,Precinct 14,Board Of Education,50,SHAWN D. FRANCISCO,,133
+Wayne,Precinct 14,Board Of Education,50,TINA TURNER SARVER,,227
+Wayne,Precinct 14,Board Of Education,50,TREY MORRONE,,242
+Wayne,Precinct 14,Conservation District Supervisor,50,JOHN BILL PERRY,,231
+Wayne,Precinct 14,Democratic State Executive Committee -- Female,5,SUSAN HUBBARD,DEM,191
+Wayne,Precinct 14,Democratic State Executive Committee -- Male,5,NICK CICCARELLO,DEM,89
+Wayne,Precinct 14,Democratic State Executive Committee -- Male,5,STEPHEN T REED,DEM,137
+Wayne,Precinct 14,Republican State Executive Committee -- Female,5,T-ANNE SEE,REP,81
+Wayne,Precinct 14,Republican State Executive Committee -- Male,5,DALLAS K. THACKER,REP,87
+Wayne,Precinct 14,Republican State Executive Committee -- Male,5,MATTHEW S. PINSON,REP,50
+Wayne,Precinct 16,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,TAMARA PRITT,DEM,69
+Wayne,Precinct 16,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,TIMOTHY DON BIAS,DEM,96
+Wayne,Precinct 16,U.S. Senate,,DAVID B. WAMSLEY,DEM,5
+Wayne,Precinct 16,U.S. Senate,,DENNIS MELTON,DEM,14
+Wayne,Precinct 16,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wayne,Precinct 16,U.S. Senate,,MATTHEW DODRILL,REP,3
+Wayne,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,65
+Wayne,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,34
+Wayne,Precinct 16,U.S. House,3,EVAN JENKINS,REP,30
+Wayne,Precinct 16,U.S. House,3,NICK J. RAHALL II,DEM,73
+Wayne,Precinct 16,U.S. House,3,RICHARD OJEDA II,DEM,28
+Wayne,Precinct 16,State Senate,5,MIKE WOELFEL,DEM,54
+Wayne,Precinct 16,State Senate,5,ROBERT ALEXANDER,DEM,21
+Wayne,Precinct 16,State Senate,5,VICKI DUNN-MARSHALL,REP,24
+Wayne,Precinct 16,State House,19,DON PERDUE,DEM,52
+Wayne,Precinct 16,State House,19,KEN HICKS,DEM,79
+Wayne,Precinct 16,State House,19,RANDY TOMBLIN,REP,16
+Wayne,Precinct 16,State House,19,STEVE MARCUM,REP,31
+Wayne,Precinct 16,State House,19,TIM KINSEY,DEM,11
+Wayne,Precinct 16,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,84
+Wayne,Precinct 16,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,10
+Wayne,Precinct 16,Board Of Education,50,JOHNITA JACKSON,,29
+Wayne,Precinct 16,Board Of Education,50,LOIS (WHITE) LITTLE,,35
+Wayne,Precinct 16,Board Of Education,50,SHAWN D. FRANCISCO,,51
+Wayne,Precinct 16,Board Of Education,50,TINA TURNER SARVER,,108
+Wayne,Precinct 16,Board Of Education,50,TREY MORRONE,,86
+Wayne,Precinct 16,Conservation District Supervisor,50,JOHN BILL PERRY,,87
+Wayne,Precinct 16,Democratic State Executive Committee -- Female,5,SUSAN HUBBARD,DEM,70
+Wayne,Precinct 16,Democratic State Executive Committee -- Male,5,NICK CICCARELLO,DEM,41
+Wayne,Precinct 16,Democratic State Executive Committee -- Male,5,STEPHEN T REED,DEM,42
+Wayne,Precinct 16,Republican State Executive Committee -- Female,5,T-ANNE SEE,REP,17
+Wayne,Precinct 16,Republican State Executive Committee -- Male,5,DALLAS K. THACKER,REP,27
+Wayne,Precinct 16,Republican State Executive Committee -- Male,5,MATTHEW S. PINSON,REP,18
+Wayne,Precinct 17,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,TAMARA PRITT,DEM,99
+Wayne,Precinct 17,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,TIMOTHY DON BIAS,DEM,133
+Wayne,Precinct 17,U.S. Senate,,DAVID B. WAMSLEY,DEM,12
+Wayne,Precinct 17,U.S. Senate,,DENNIS MELTON,DEM,20
+Wayne,Precinct 17,U.S. Senate,,LARRY EUGENE BUTCHER,REP,4
+Wayne,Precinct 17,U.S. Senate,,MATTHEW DODRILL,REP,7
+Wayne,Precinct 17,U.S. Senate,,NATALIE TENNANT,DEM,113
+Wayne,Precinct 17,U.S. Senate,,SHELLEY MOORE CAPITO,REP,56
+Wayne,Precinct 17,U.S. House,3,EVAN JENKINS,REP,57
+Wayne,Precinct 17,U.S. House,3,NICK J. RAHALL II,DEM,119
+Wayne,Precinct 17,U.S. House,3,RICHARD OJEDA II,DEM,36
+Wayne,Precinct 17,State Senate,5,MIKE WOELFEL,DEM,87
+Wayne,Precinct 17,State Senate,5,ROBERT ALEXANDER,DEM,33
+Wayne,Precinct 17,State Senate,5,VICKI DUNN-MARSHALL,REP,40
+Wayne,Precinct 17,State House,19,DON PERDUE,DEM,93
+Wayne,Precinct 17,State House,19,KEN HICKS,DEM,137
+Wayne,Precinct 17,State House,19,RANDY TOMBLIN,REP,29
+Wayne,Precinct 17,State House,19,STEVE MARCUM,REP,47
+Wayne,Precinct 17,State House,19,TIM KINSEY,DEM,35
+Wayne,Precinct 17,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,128
+Wayne,Precinct 17,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,20
+Wayne,Precinct 17,Board Of Education,50,JOHNITA JACKSON,,67
+Wayne,Precinct 17,Board Of Education,50,LOIS (WHITE) LITTLE,,98
+Wayne,Precinct 17,Board Of Education,50,SHAWN D. FRANCISCO,,69
+Wayne,Precinct 17,Board Of Education,50,TINA TURNER SARVER,,124
+Wayne,Precinct 17,Board Of Education,50,TREY MORRONE,,118
+Wayne,Precinct 17,Conservation District Supervisor,50,JOHN BILL PERRY,,125
+Wayne,Precinct 17,Democratic State Executive Committee -- Female,5,SUSAN HUBBARD,DEM,99
+Wayne,Precinct 17,Democratic State Executive Committee -- Male,5,NICK CICCARELLO,DEM,56
+Wayne,Precinct 17,Democratic State Executive Committee -- Male,5,STEPHEN T REED,DEM,80
+Wayne,Precinct 17,Republican State Executive Committee -- Female,5,T-ANNE SEE,REP,40
+Wayne,Precinct 17,Republican State Executive Committee -- Male,5,DALLAS K. THACKER,REP,45
+Wayne,Precinct 17,Republican State Executive Committee -- Male,5,MATTHEW S. PINSON,REP,21
+Wayne,Precinct 18,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,DONNA J. MAY,DEM,107
+Wayne,Precinct 18,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,"JAMES C. ""DOC"" FRAZIER",DEM,95
+Wayne,Precinct 18,U.S. Senate,,DAVID B. WAMSLEY,DEM,12
+Wayne,Precinct 18,U.S. Senate,,DENNIS MELTON,DEM,17
+Wayne,Precinct 18,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wayne,Precinct 18,U.S. Senate,,MATTHEW DODRILL,REP,4
+Wayne,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,97
+Wayne,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,48
+Wayne,Precinct 18,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,50,"HENRY ""CORBY"" DILLON",REP,39
+Wayne,Precinct 18,U.S. House,3,EVAN JENKINS,REP,48
+Wayne,Precinct 18,U.S. House,3,NICK J. RAHALL II,DEM,86
+Wayne,Precinct 18,U.S. House,3,RICHARD OJEDA II,DEM,46
+Wayne,Precinct 18,State Senate,6,H. TRUMAN CHAFIN,DEM,79
+Wayne,Precinct 18,State Senate,6,MARK R. MAYNARD,REP,37
+Wayne,Precinct 18,State House,19,DON PERDUE,DEM,92
+Wayne,Precinct 18,State House,19,KEN HICKS,DEM,74
+Wayne,Precinct 18,State House,19,RANDY TOMBLIN,REP,25
+Wayne,Precinct 18,State House,19,STEVE MARCUM,REP,40
+Wayne,Precinct 18,State House,19,TIM KINSEY,DEM,34
+Wayne,Precinct 18,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,117
+Wayne,Precinct 18,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,33
+Wayne,Precinct 18,Board Of Education,50,JOHNITA JACKSON,,79
+Wayne,Precinct 18,Board Of Education,50,LOIS (WHITE) LITTLE,,102
+Wayne,Precinct 18,Board Of Education,50,SHAWN D. FRANCISCO,,51
+Wayne,Precinct 18,Board Of Education,50,TINA TURNER SARVER,,59
+Wayne,Precinct 18,Board Of Education,50,TREY MORRONE,,81
+Wayne,Precinct 18,Conservation District Supervisor,50,JOHN BILL PERRY,,116
+Wayne,Precinct 18,Democratic State Executive Committee -- Female,6,ANITA SKEENS CALDWELL,DEM,63
+Wayne,Precinct 18,Democratic State Executive Committee -- Female,6,DORIS MOREFIELD,DEM,47
+Wayne,Precinct 18,Democratic State Executive Committee -- Male,6,BILL MOREFIELD,DEM,35
+Wayne,Precinct 18,Democratic State Executive Committee -- Male,6,CHARLES E. SAMMONS,DEM,96
+Wayne,Precinct 18,Democratic State Executive Committee -- Male,6,MIKE VINCIGUERRA JR.,DEM,18
+Wayne,Precinct 18,Republican State Executive Committee -- Female,6,BRENDA MILLER-MANN,REP,33
+Wayne,Precinct 18,Republican State Executive Committee -- Male,6,JASON CROWDER,REP,13
+Wayne,Precinct 18,Republican State Executive Committee -- Male,6,MARSHALL G. MANN,REP,13
+Wayne,Precinct 18,Republican State Executive Committee -- Male,6,MARTY GEARHEART,REP,19
+Wayne,Precinct 18,Republican State Executive Committee -- Male,6,ROGER STACY,REP,14
+Wayne,Precinct 19,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,DONNA J. MAY,DEM,99
+Wayne,Precinct 19,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,"JAMES C. ""DOC"" FRAZIER",DEM,94
+Wayne,Precinct 19,U.S. Senate,,DAVID B. WAMSLEY,DEM,18
+Wayne,Precinct 19,U.S. Senate,,DENNIS MELTON,DEM,13
+Wayne,Precinct 19,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wayne,Precinct 19,U.S. Senate,,MATTHEW DODRILL,REP,5
+Wayne,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,99
+Wayne,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,76
+Wayne,Precinct 19,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,50,"HENRY ""CORBY"" DILLON",REP,51
+Wayne,Precinct 19,U.S. House,3,EVAN JENKINS,REP,72
+Wayne,Precinct 19,U.S. House,3,NICK J. RAHALL II,DEM,90
+Wayne,Precinct 19,U.S. House,3,RICHARD OJEDA II,DEM,51
+Wayne,Precinct 19,State Senate,7,GARY JOHNGRASS,REP,47
+Wayne,Precinct 19,State Senate,7,RON STOLLINGS,DEM,88
+Wayne,Precinct 19,State House,19,DON PERDUE,DEM,69
+Wayne,Precinct 19,State House,19,KEN HICKS,DEM,108
+Wayne,Precinct 19,State House,19,RANDY TOMBLIN,REP,42
+Wayne,Precinct 19,State House,19,STEVE MARCUM,REP,54
+Wayne,Precinct 19,State House,19,TIM KINSEY,DEM,51
+Wayne,Precinct 19,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,105
+Wayne,Precinct 19,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,49
+Wayne,Precinct 19,Board Of Education,50,JOHNITA JACKSON,,108
+Wayne,Precinct 19,Board Of Education,50,LOIS (WHITE) LITTLE,,90
+Wayne,Precinct 19,Board Of Education,50,SHAWN D. FRANCISCO,,58
+Wayne,Precinct 19,Board Of Education,50,TINA TURNER SARVER,,89
+Wayne,Precinct 19,Board Of Education,50,TREY MORRONE,,133
+Wayne,Precinct 19,Conservation District Supervisor,50,JOHN BILL PERRY,,147
+Wayne,Precinct 19,Democratic State Executive Committee -- Female,7,GLORIA R. TRIPLETT,DEM,63
+Wayne,Precinct 19,Democratic State Executive Committee -- Female,7,PHYLLIS M. WHITE,DEM,55
+Wayne,Precinct 19,Democratic State Executive Committee -- Female,7,SUE ANN ZICKEFOOSE,DEM,38
+Wayne,Precinct 19,Democratic State Executive Committee -- Male,7,ED TRIPLETT,DEM,56
+Wayne,Precinct 19,Democratic State Executive Committee -- Male,7,JOSH STOWERS,DEM,35
+Wayne,Precinct 19,Democratic State Executive Committee -- Male,7,ROBBY QUEEN,DEM,62
+Wayne,Precinct 19,Republican State Executive Committee -- Female,7,DONNA LOU GOSNEY,REP,33
+Wayne,Precinct 19,Republican State Executive Committee -- Female,7,JO ANN TURLEY BARRETT,REP,44
+Wayne,Precinct 19,Republican State Executive Committee -- Male,7,CHAD R. STORY,REP,15
+Wayne,Precinct 19,Republican State Executive Committee -- Male,7,MARK NELSON,REP,23
+Wayne,Precinct 19,Republican State Executive Committee -- Male,7,SHERRILL L PORTER,REP,38
+Wayne,Precinct 20,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,TAMARA PRITT,DEM,109
+Wayne,Precinct 20,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,TIMOTHY DON BIAS,DEM,167
+Wayne,Precinct 20,U.S. Senate,,DAVID B. WAMSLEY,DEM,19
+Wayne,Precinct 20,U.S. Senate,,DENNIS MELTON,DEM,12
+Wayne,Precinct 20,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Wayne,Precinct 20,U.S. Senate,,MATTHEW DODRILL,REP,1
+Wayne,Precinct 20,U.S. Senate,,NATALIE TENNANT,DEM,127
+Wayne,Precinct 20,U.S. Senate,,SHELLEY MOORE CAPITO,REP,48
+Wayne,Precinct 20,U.S. House,3,EVAN JENKINS,REP,39
+Wayne,Precinct 20,U.S. House,3,NICK J. RAHALL II,DEM,157
+Wayne,Precinct 20,U.S. House,3,RICHARD OJEDA II,DEM,29
+Wayne,Precinct 20,State Senate,5,MIKE WOELFEL,DEM,121
+Wayne,Precinct 20,State Senate,5,ROBERT ALEXANDER,DEM,30
+Wayne,Precinct 20,State Senate,5,VICKI DUNN-MARSHALL,REP,28
+Wayne,Precinct 20,State House,19,DON PERDUE,DEM,101
+Wayne,Precinct 20,State House,19,KEN HICKS,DEM,145
+Wayne,Precinct 20,State House,19,RANDY TOMBLIN,REP,15
+Wayne,Precinct 20,State House,19,STEVE MARCUM,REP,46
+Wayne,Precinct 20,State House,19,TIM KINSEY,DEM,32
+Wayne,Precinct 20,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,144
+Wayne,Precinct 20,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,13
+Wayne,Precinct 20,Board Of Education,50,JOHNITA JACKSON,,45
+Wayne,Precinct 20,Board Of Education,50,LOIS (WHITE) LITTLE,,63
+Wayne,Precinct 20,Board Of Education,50,SHAWN D. FRANCISCO,,88
+Wayne,Precinct 20,Board Of Education,50,TINA TURNER SARVER,,163
+Wayne,Precinct 20,Board Of Education,50,TREY MORRONE,,155
+Wayne,Precinct 20,Conservation District Supervisor,50,JOHN BILL PERRY,,114
+Wayne,Precinct 20,Democratic State Executive Committee -- Female,5,SUSAN HUBBARD,DEM,113
+Wayne,Precinct 20,Democratic State Executive Committee -- Male,5,NICK CICCARELLO,DEM,65
+Wayne,Precinct 20,Democratic State Executive Committee -- Male,5,STEPHEN T REED,DEM,69
+Wayne,Precinct 20,Republican State Executive Committee -- Female,5,T-ANNE SEE,REP,28
+Wayne,Precinct 20,Republican State Executive Committee -- Male,5,DALLAS K. THACKER,REP,26
+Wayne,Precinct 20,Republican State Executive Committee -- Male,5,MATTHEW S. PINSON,REP,22
+Wayne,Precinct 21,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,TAMARA PRITT,DEM,71
+Wayne,Precinct 21,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,TIMOTHY DON BIAS,DEM,105
+Wayne,Precinct 21,U.S. Senate,,DAVID B. WAMSLEY,DEM,11
+Wayne,Precinct 21,U.S. Senate,,DENNIS MELTON,DEM,7
+Wayne,Precinct 21,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wayne,Precinct 21,U.S. Senate,,MATTHEW DODRILL,REP,2
+Wayne,Precinct 21,U.S. Senate,,NATALIE TENNANT,DEM,76
+Wayne,Precinct 21,U.S. Senate,,SHELLEY MOORE CAPITO,REP,57
+Wayne,Precinct 21,U.S. House,3,EVAN JENKINS,REP,47
+Wayne,Precinct 21,U.S. House,3,NICK J. RAHALL II,DEM,86
+Wayne,Precinct 21,U.S. House,3,RICHARD OJEDA II,DEM,22
+Wayne,Precinct 21,State Senate,5,MIKE WOELFEL,DEM,70
+Wayne,Precinct 21,State Senate,5,ROBERT ALEXANDER,DEM,19
+Wayne,Precinct 21,State Senate,5,VICKI DUNN-MARSHALL,REP,34
+Wayne,Precinct 21,State House,19,DON PERDUE,DEM,65
+Wayne,Precinct 21,State House,19,KEN HICKS,DEM,89
+Wayne,Precinct 21,State House,19,RANDY TOMBLIN,REP,15
+Wayne,Precinct 21,State House,19,STEVE MARCUM,REP,48
+Wayne,Precinct 21,State House,19,TIM KINSEY,DEM,24
+Wayne,Precinct 21,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,85
+Wayne,Precinct 21,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,16
+Wayne,Precinct 21,Board Of Education,50,JOHNITA JACKSON,,28
+Wayne,Precinct 21,Board Of Education,50,LOIS (WHITE) LITTLE,,49
+Wayne,Precinct 21,Board Of Education,50,SHAWN D. FRANCISCO,,61
+Wayne,Precinct 21,Board Of Education,50,TINA TURNER SARVER,,131
+Wayne,Precinct 21,Board Of Education,50,TREY MORRONE,,99
+Wayne,Precinct 21,Conservation District Supervisor,50,JOHN BILL PERRY,,75
+Wayne,Precinct 21,Democratic State Executive Committee -- Female,5,SUSAN HUBBARD,DEM,62
+Wayne,Precinct 21,Democratic State Executive Committee -- Male,5,NICK CICCARELLO,DEM,31
+Wayne,Precinct 21,Democratic State Executive Committee -- Male,5,STEPHEN T REED,DEM,44
+Wayne,Precinct 21,Republican State Executive Committee -- Female,5,T-ANNE SEE,REP,26
+Wayne,Precinct 21,Republican State Executive Committee -- Male,5,DALLAS K. THACKER,REP,34
+Wayne,Precinct 21,Republican State Executive Committee -- Male,5,MATTHEW S. PINSON,REP,19
+Wayne,Precinct 22,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,DONNA J. MAY,DEM,71
+Wayne,Precinct 22,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,"JAMES C. ""DOC"" FRAZIER",DEM,65
+Wayne,Precinct 22,U.S. Senate,,DAVID B. WAMSLEY,DEM,11
+Wayne,Precinct 22,U.S. Senate,,DENNIS MELTON,DEM,13
+Wayne,Precinct 22,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Wayne,Precinct 22,U.S. Senate,,MATTHEW DODRILL,REP,7
+Wayne,Precinct 22,U.S. Senate,,NATALIE TENNANT,DEM,76
+Wayne,Precinct 22,U.S. Senate,,SHELLEY MOORE CAPITO,REP,36
+Wayne,Precinct 22,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,50,"HENRY ""CORBY"" DILLON",REP,24
+Wayne,Precinct 22,U.S. House,3,EVAN JENKINS,REP,33
+Wayne,Precinct 22,U.S. House,3,NICK J. RAHALL II,DEM,67
+Wayne,Precinct 22,U.S. House,3,RICHARD OJEDA II,DEM,45
+Wayne,Precinct 22,State Senate,7,GARY JOHNGRASS,REP,25
+Wayne,Precinct 22,State Senate,7,RON STOLLINGS,DEM,52
+Wayne,Precinct 22,State House,19,DON PERDUE,DEM,55
+Wayne,Precinct 22,State House,19,KEN HICKS,DEM,38
+Wayne,Precinct 22,State House,19,RANDY TOMBLIN,REP,22
+Wayne,Precinct 22,State House,19,STEVE MARCUM,REP,32
+Wayne,Precinct 22,State House,19,TIM KINSEY,DEM,74
+Wayne,Precinct 22,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,82
+Wayne,Precinct 22,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,29
+Wayne,Precinct 22,Board Of Education,50,JOHNITA JACKSON,,107
+Wayne,Precinct 22,Board Of Education,50,LOIS (WHITE) LITTLE,,62
+Wayne,Precinct 22,Board Of Education,50,SHAWN D. FRANCISCO,,26
+Wayne,Precinct 22,Board Of Education,50,TINA TURNER SARVER,,41
+Wayne,Precinct 22,Board Of Education,50,TREY MORRONE,,68
+Wayne,Precinct 22,Conservation District Supervisor,50,JOHN BILL PERRY,,96
+Wayne,Precinct 22,Democratic State Executive Committee -- Female,7,GLORIA R. TRIPLETT,DEM,46
+Wayne,Precinct 22,Democratic State Executive Committee -- Female,7,PHYLLIS M. WHITE,DEM,24
+Wayne,Precinct 22,Democratic State Executive Committee -- Female,7,SUE ANN ZICKEFOOSE,DEM,26
+Wayne,Precinct 22,Democratic State Executive Committee -- Male,7,ED TRIPLETT,DEM,37
+Wayne,Precinct 22,Democratic State Executive Committee -- Male,7,JOSH STOWERS,DEM,31
+Wayne,Precinct 22,Democratic State Executive Committee -- Male,7,ROBBY QUEEN,DEM,31
+Wayne,Precinct 22,Republican State Executive Committee -- Female,7,DONNA LOU GOSNEY,REP,18
+Wayne,Precinct 22,Republican State Executive Committee -- Female,7,JO ANN TURLEY BARRETT,REP,25
+Wayne,Precinct 22,Republican State Executive Committee -- Male,7,CHAD R. STORY,REP,19
+Wayne,Precinct 22,Republican State Executive Committee -- Male,7,MARK NELSON,REP,14
+Wayne,Precinct 22,Republican State Executive Committee -- Male,7,SHERRILL L PORTER,REP,16
+Wayne,Precinct 30,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,MARY ANN MARCUM,DEM,101
+Wayne,Precinct 30,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,HOBERT CRUM,DEM,132
+Wayne,Precinct 30,U.S. Senate,,DAVID B. WAMSLEY,DEM,22
+Wayne,Precinct 30,U.S. Senate,,DENNIS MELTON,DEM,13
+Wayne,Precinct 30,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Wayne,Precinct 30,U.S. Senate,,MATTHEW DODRILL,REP,6
+Wayne,Precinct 30,U.S. Senate,,NATALIE TENNANT,DEM,121
+Wayne,Precinct 30,U.S. Senate,,SHELLEY MOORE CAPITO,REP,59
+Wayne,Precinct 30,U.S. House,3,EVAN JENKINS,REP,38
+Wayne,Precinct 30,U.S. House,3,NICK J. RAHALL II,DEM,132
+Wayne,Precinct 30,U.S. House,3,RICHARD OJEDA II,DEM,55
+Wayne,Precinct 30,State Senate,6,H. TRUMAN CHAFIN,DEM,112
+Wayne,Precinct 30,State Senate,6,MARK R. MAYNARD,REP,67
+Wayne,Precinct 30,State House,19,DON PERDUE,DEM,117
+Wayne,Precinct 30,State House,19,KEN HICKS,DEM,94
+Wayne,Precinct 30,State House,19,RANDY TOMBLIN,REP,23
+Wayne,Precinct 30,State House,19,STEVE MARCUM,REP,29
+Wayne,Precinct 30,State House,19,TIM KINSEY,DEM,63
+Wayne,Precinct 30,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,150
+Wayne,Precinct 30,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,133
+Wayne,Precinct 30,Board Of Education,50,JOHNITA JACKSON,,129
+Wayne,Precinct 30,Board Of Education,50,LOIS (WHITE) LITTLE,,190
+Wayne,Precinct 30,Board Of Education,50,SHAWN D. FRANCISCO,,16
+Wayne,Precinct 30,Board Of Education,50,TINA TURNER SARVER,,39
+Wayne,Precinct 30,Board Of Education,50,TREY MORRONE,,78
+Wayne,Precinct 30,Conservation District Supervisor,50,JOHN BILL PERRY,,193
+Wayne,Precinct 30,Democratic State Executive Committee -- Female,6,ANITA SKEENS CALDWELL,DEM,68
+Wayne,Precinct 30,Democratic State Executive Committee -- Female,6,DORIS MOREFIELD,DEM,52
+Wayne,Precinct 30,Democratic State Executive Committee -- Male,6,BILL MOREFIELD,DEM,39
+Wayne,Precinct 30,Democratic State Executive Committee -- Male,6,CHARLES E. SAMMONS,DEM,141
+Wayne,Precinct 30,Democratic State Executive Committee -- Male,6,MIKE VINCIGUERRA JR.,DEM,18
+Wayne,Precinct 30,Republican State Executive Committee -- Female,6,BRENDA MILLER-MANN,REP,35
+Wayne,Precinct 30,Republican State Executive Committee -- Male,6,JASON CROWDER,REP,15
+Wayne,Precinct 30,Republican State Executive Committee -- Male,6,MARSHALL G. MANN,REP,23
+Wayne,Precinct 30,Republican State Executive Committee -- Male,6,MARTY GEARHEART,REP,17
+Wayne,Precinct 30,Republican State Executive Committee -- Male,6,ROGER STACY,REP,8
+Wayne,Precinct 31,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,MARY ANN MARCUM,DEM,53
+Wayne,Precinct 31,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,HOBERT CRUM,DEM,64
+Wayne,Precinct 31,U.S. Senate,,DAVID B. WAMSLEY,DEM,12
+Wayne,Precinct 31,U.S. Senate,,DENNIS MELTON,DEM,6
+Wayne,Precinct 31,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wayne,Precinct 31,U.S. Senate,,MATTHEW DODRILL,REP,2
+Wayne,Precinct 31,U.S. Senate,,NATALIE TENNANT,DEM,50
+Wayne,Precinct 31,U.S. Senate,,SHELLEY MOORE CAPITO,REP,16
+Wayne,Precinct 31,U.S. House,3,EVAN JENKINS,REP,10
+Wayne,Precinct 31,U.S. House,3,NICK J. RAHALL II,DEM,55
+Wayne,Precinct 31,U.S. House,3,RICHARD OJEDA II,DEM,24
+Wayne,Precinct 31,State Senate,6,H. TRUMAN CHAFIN,DEM,60
+Wayne,Precinct 31,State Senate,6,MARK R. MAYNARD,REP,15
+Wayne,Precinct 31,State House,19,DON PERDUE,DEM,56
+Wayne,Precinct 31,State House,19,KEN HICKS,DEM,28
+Wayne,Precinct 31,State House,19,RANDY TOMBLIN,REP,5
+Wayne,Precinct 31,State House,19,STEVE MARCUM,REP,10
+Wayne,Precinct 31,State House,19,TIM KINSEY,DEM,15
+Wayne,Precinct 31,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,64
+Wayne,Precinct 31,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,26
+Wayne,Precinct 31,Board Of Education,50,JOHNITA JACKSON,,47
+Wayne,Precinct 31,Board Of Education,50,LOIS (WHITE) LITTLE,,85
+Wayne,Precinct 31,Board Of Education,50,SHAWN D. FRANCISCO,,5
+Wayne,Precinct 31,Board Of Education,50,TINA TURNER SARVER,,10
+Wayne,Precinct 31,Board Of Education,50,TREY MORRONE,,40
+Wayne,Precinct 31,Conservation District Supervisor,50,JOHN BILL PERRY,,70
+Wayne,Precinct 31,Democratic State Executive Committee -- Female,6,ANITA SKEENS CALDWELL,DEM,35
+Wayne,Precinct 31,Democratic State Executive Committee -- Female,6,DORIS MOREFIELD,DEM,20
+Wayne,Precinct 31,Democratic State Executive Committee -- Male,6,BILL MOREFIELD,DEM,12
+Wayne,Precinct 31,Democratic State Executive Committee -- Male,6,CHARLES E. SAMMONS,DEM,71
+Wayne,Precinct 31,Democratic State Executive Committee -- Male,6,MIKE VINCIGUERRA JR.,DEM,6
+Wayne,Precinct 31,Republican State Executive Committee -- Female,6,BRENDA MILLER-MANN,REP,9
+Wayne,Precinct 31,Republican State Executive Committee -- Male,6,JASON CROWDER,REP,3
+Wayne,Precinct 31,Republican State Executive Committee -- Male,6,MARSHALL G. MANN,REP,8
+Wayne,Precinct 31,Republican State Executive Committee -- Male,6,MARTY GEARHEART,REP,6
+Wayne,Precinct 31,Republican State Executive Committee -- Male,6,ROGER STACY,REP,5
+Wayne,Precinct 34,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,MARY ANN MARCUM,DEM,138
+Wayne,Precinct 34,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,HOBERT CRUM,DEM,137
+Wayne,Precinct 34,U.S. Senate,,DAVID B. WAMSLEY,DEM,10
+Wayne,Precinct 34,U.S. Senate,,DENNIS MELTON,DEM,12
+Wayne,Precinct 34,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wayne,Precinct 34,U.S. Senate,,MATTHEW DODRILL,REP,4
+Wayne,Precinct 34,U.S. Senate,,NATALIE TENNANT,DEM,112
+Wayne,Precinct 34,U.S. Senate,,SHELLEY MOORE CAPITO,REP,25
+Wayne,Precinct 34,U.S. House,3,EVAN JENKINS,REP,13
+Wayne,Precinct 34,U.S. House,3,NICK J. RAHALL II,DEM,116
+Wayne,Precinct 34,U.S. House,3,RICHARD OJEDA II,DEM,38
+Wayne,Precinct 34,State Senate,6,H. TRUMAN CHAFIN,DEM,126
+Wayne,Precinct 34,State Senate,6,MARK R. MAYNARD,REP,16
+Wayne,Precinct 34,State House,19,DON PERDUE,DEM,135
+Wayne,Precinct 34,State House,19,KEN HICKS,DEM,103
+Wayne,Precinct 34,State House,19,RANDY TOMBLIN,REP,7
+Wayne,Precinct 34,State House,19,STEVE MARCUM,REP,15
+Wayne,Precinct 34,State House,19,TIM KINSEY,DEM,26
+Wayne,Precinct 34,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,101
+Wayne,Precinct 34,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,25
+Wayne,Precinct 34,Board Of Education,50,JOHNITA JACKSON,,40
+Wayne,Precinct 34,Board Of Education,50,LOIS (WHITE) LITTLE,,224
+Wayne,Precinct 34,Board Of Education,50,SHAWN D. FRANCISCO,,4
+Wayne,Precinct 34,Board Of Education,50,TINA TURNER SARVER,,19
+Wayne,Precinct 34,Board Of Education,50,TREY MORRONE,,67
+Wayne,Precinct 34,Conservation District Supervisor,50,JOHN BILL PERRY,,91
+Wayne,Precinct 34,Democratic State Executive Committee -- Female,6,ANITA SKEENS CALDWELL,DEM,45
+Wayne,Precinct 34,Democratic State Executive Committee -- Female,6,DORIS MOREFIELD,DEM,28
+Wayne,Precinct 34,Democratic State Executive Committee -- Male,6,BILL MOREFIELD,DEM,24
+Wayne,Precinct 34,Democratic State Executive Committee -- Male,6,CHARLES E. SAMMONS,DEM,117
+Wayne,Precinct 34,Democratic State Executive Committee -- Male,6,MIKE VINCIGUERRA JR.,DEM,9
+Wayne,Precinct 34,Republican State Executive Committee -- Female,6,BRENDA MILLER-MANN,REP,10
+Wayne,Precinct 34,Republican State Executive Committee -- Male,6,JASON CROWDER,REP,6
+Wayne,Precinct 34,Republican State Executive Committee -- Male,6,MARSHALL G. MANN,REP,6
+Wayne,Precinct 34,Republican State Executive Committee -- Male,6,MARTY GEARHEART,REP,6
+Wayne,Precinct 34,Republican State Executive Committee -- Male,6,ROGER STACY,REP,7
+Wayne,Precinct 36,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,MARY ANN MARCUM,DEM,96
+Wayne,Precinct 36,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,HOBERT CRUM,DEM,138
+Wayne,Precinct 36,U.S. Senate,,DAVID B. WAMSLEY,DEM,6
+Wayne,Precinct 36,U.S. Senate,,DENNIS MELTON,DEM,5
+Wayne,Precinct 36,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wayne,Precinct 36,U.S. Senate,,MATTHEW DODRILL,REP,0
+Wayne,Precinct 36,U.S. Senate,,NATALIE TENNANT,DEM,95
+Wayne,Precinct 36,U.S. Senate,,SHELLEY MOORE CAPITO,REP,43
+Wayne,Precinct 36,U.S. House,3,EVAN JENKINS,REP,21
+Wayne,Precinct 36,U.S. House,3,NICK J. RAHALL II,DEM,102
+Wayne,Precinct 36,U.S. House,3,RICHARD OJEDA II,DEM,40
+Wayne,Precinct 36,State Senate,6,H. TRUMAN CHAFIN,DEM,111
+Wayne,Precinct 36,State Senate,6,MARK R. MAYNARD,REP,33
+Wayne,Precinct 36,State House,19,DON PERDUE,DEM,98
+Wayne,Precinct 36,State House,19,KEN HICKS,DEM,73
+Wayne,Precinct 36,State House,19,RANDY TOMBLIN,REP,14
+Wayne,Precinct 36,State House,19,STEVE MARCUM,REP,20
+Wayne,Precinct 36,State House,19,TIM KINSEY,DEM,44
+Wayne,Precinct 36,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,95
+Wayne,Precinct 36,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,56
+Wayne,Precinct 36,Board Of Education,50,JOHNITA JACKSON,,46
+Wayne,Precinct 36,Board Of Education,50,LOIS (WHITE) LITTLE,,201
+Wayne,Precinct 36,Board Of Education,50,SHAWN D. FRANCISCO,,3
+Wayne,Precinct 36,Board Of Education,50,TINA TURNER SARVER,,13
+Wayne,Precinct 36,Board Of Education,50,TREY MORRONE,,64
+Wayne,Precinct 36,Conservation District Supervisor,50,JOHN BILL PERRY,,109
+Wayne,Precinct 36,Democratic State Executive Committee -- Female,6,ANITA SKEENS CALDWELL,DEM,51
+Wayne,Precinct 36,Democratic State Executive Committee -- Female,6,DORIS MOREFIELD,DEM,39
+Wayne,Precinct 36,Democratic State Executive Committee -- Male,6,BILL MOREFIELD,DEM,24
+Wayne,Precinct 36,Democratic State Executive Committee -- Male,6,CHARLES E. SAMMONS,DEM,105
+Wayne,Precinct 36,Democratic State Executive Committee -- Male,6,MIKE VINCIGUERRA JR.,DEM,11
+Wayne,Precinct 36,Republican State Executive Committee -- Female,6,BRENDA MILLER-MANN,REP,19
+Wayne,Precinct 36,Republican State Executive Committee -- Male,6,JASON CROWDER,REP,4
+Wayne,Precinct 36,Republican State Executive Committee -- Male,6,MARSHALL G. MANN,REP,5
+Wayne,Precinct 36,Republican State Executive Committee -- Male,6,MARTY GEARHEART,REP,9
+Wayne,Precinct 36,Republican State Executive Committee -- Male,6,ROGER STACY,REP,11
+Wayne,Precinct 37,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,MARY ANN MARCUM,DEM,105
+Wayne,Precinct 37,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,HOBERT CRUM,DEM,111
+Wayne,Precinct 37,U.S. Senate,,DAVID B. WAMSLEY,DEM,11
+Wayne,Precinct 37,U.S. Senate,,DENNIS MELTON,DEM,8
+Wayne,Precinct 37,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wayne,Precinct 37,U.S. Senate,,MATTHEW DODRILL,REP,1
+Wayne,Precinct 37,U.S. Senate,,NATALIE TENNANT,DEM,78
+Wayne,Precinct 37,U.S. Senate,,SHELLEY MOORE CAPITO,REP,64
+Wayne,Precinct 37,U.S. House,3,EVAN JENKINS,REP,25
+Wayne,Precinct 37,U.S. House,3,NICK J. RAHALL II,DEM,96
+Wayne,Precinct 37,U.S. House,3,RICHARD OJEDA II,DEM,27
+Wayne,Precinct 37,State Senate,6,H. TRUMAN CHAFIN,DEM,101
+Wayne,Precinct 37,State Senate,6,MARK R. MAYNARD,REP,41
+Wayne,Precinct 37,State House,19,DON PERDUE,DEM,87
+Wayne,Precinct 37,State House,19,KEN HICKS,DEM,61
+Wayne,Precinct 37,State House,19,RANDY TOMBLIN,REP,17
+Wayne,Precinct 37,State House,19,STEVE MARCUM,REP,27
+Wayne,Precinct 37,State House,19,TIM KINSEY,DEM,11
+Wayne,Precinct 37,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,85
+Wayne,Precinct 37,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,14
+Wayne,Precinct 37,Board Of Education,50,JOHNITA JACKSON,,29
+Wayne,Precinct 37,Board Of Education,50,LOIS (WHITE) LITTLE,,213
+Wayne,Precinct 37,Board Of Education,50,SHAWN D. FRANCISCO,,5
+Wayne,Precinct 37,Board Of Education,50,TINA TURNER SARVER,,26
+Wayne,Precinct 37,Board Of Education,50,TREY MORRONE,,65
+Wayne,Precinct 37,Conservation District Supervisor,50,JOHN BILL PERRY,,109
+Wayne,Precinct 37,Democratic State Executive Committee -- Female,6,ANITA SKEENS CALDWELL,DEM,43
+Wayne,Precinct 37,Democratic State Executive Committee -- Female,6,DORIS MOREFIELD,DEM,22
+Wayne,Precinct 37,Democratic State Executive Committee -- Male,6,BILL MOREFIELD,DEM,16
+Wayne,Precinct 37,Democratic State Executive Committee -- Male,6,CHARLES E. SAMMONS,DEM,113
+Wayne,Precinct 37,Democratic State Executive Committee -- Male,6,MIKE VINCIGUERRA JR.,DEM,7
+Wayne,Precinct 37,Republican State Executive Committee -- Female,6,BRENDA MILLER-MANN,REP,29
+Wayne,Precinct 37,Republican State Executive Committee -- Male,6,JASON CROWDER,REP,8
+Wayne,Precinct 37,Republican State Executive Committee -- Male,6,MARSHALL G. MANN,REP,12
+Wayne,Precinct 37,Republican State Executive Committee -- Male,6,MARTY GEARHEART,REP,16
+Wayne,Precinct 37,Republican State Executive Committee -- Male,6,ROGER STACY,REP,6
+Wayne,Precinct 41,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,MARY ANN MARCUM,DEM,38
+Wayne,Precinct 41,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,HOBERT CRUM,DEM,41
+Wayne,Precinct 41,U.S. Senate,,DAVID B. WAMSLEY,DEM,5
+Wayne,Precinct 41,U.S. Senate,,DENNIS MELTON,DEM,7
+Wayne,Precinct 41,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wayne,Precinct 41,U.S. Senate,,MATTHEW DODRILL,REP,2
+Wayne,Precinct 41,U.S. Senate,,NATALIE TENNANT,DEM,51
+Wayne,Precinct 41,U.S. Senate,,SHELLEY MOORE CAPITO,REP,16
+Wayne,Precinct 41,U.S. House,3,EVAN JENKINS,REP,14
+Wayne,Precinct 41,U.S. House,3,NICK J. RAHALL II,DEM,62
+Wayne,Precinct 41,U.S. House,3,RICHARD OJEDA II,DEM,17
+Wayne,Precinct 41,State Senate,7,GARY JOHNGRASS,REP,12
+Wayne,Precinct 41,State Senate,7,RON STOLLINGS,DEM,41
+Wayne,Precinct 41,State House,19,DON PERDUE,DEM,55
+Wayne,Precinct 41,State House,19,KEN HICKS,DEM,39
+Wayne,Precinct 41,State House,19,RANDY TOMBLIN,REP,8
+Wayne,Precinct 41,State House,19,STEVE MARCUM,REP,11
+Wayne,Precinct 41,State House,19,TIM KINSEY,DEM,24
+Wayne,Precinct 41,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,52
+Wayne,Precinct 41,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,52
+Wayne,Precinct 41,Board Of Education,50,JOHNITA JACKSON,,56
+Wayne,Precinct 41,Board Of Education,50,LOIS (WHITE) LITTLE,,40
+Wayne,Precinct 41,Board Of Education,50,SHAWN D. FRANCISCO,,12
+Wayne,Precinct 41,Board Of Education,50,TINA TURNER SARVER,,19
+Wayne,Precinct 41,Board Of Education,50,TREY MORRONE,,32
+Wayne,Precinct 41,Conservation District Supervisor,50,JOHN BILL PERRY,,56
+Wayne,Precinct 41,Democratic State Executive Committee -- Female,7,GLORIA R. TRIPLETT,DEM,40
+Wayne,Precinct 41,Democratic State Executive Committee -- Female,7,PHYLLIS M. WHITE,DEM,14
+Wayne,Precinct 41,Democratic State Executive Committee -- Female,7,SUE ANN ZICKEFOOSE,DEM,11
+Wayne,Precinct 41,Democratic State Executive Committee -- Male,7,ED TRIPLETT,DEM,35
+Wayne,Precinct 41,Democratic State Executive Committee -- Male,7,JOSH STOWERS,DEM,16
+Wayne,Precinct 41,Democratic State Executive Committee -- Male,7,ROBBY QUEEN,DEM,15
+Wayne,Precinct 41,Republican State Executive Committee -- Female,7,DONNA LOU GOSNEY,REP,9
+Wayne,Precinct 41,Republican State Executive Committee -- Female,7,JO ANN TURLEY BARRETT,REP,12
+Wayne,Precinct 41,Republican State Executive Committee -- Male,7,CHAD R. STORY,REP,5
+Wayne,Precinct 41,Republican State Executive Committee -- Male,7,MARK NELSON,REP,7
+Wayne,Precinct 41,Republican State Executive Committee -- Male,7,SHERRILL L PORTER,REP,13
+Wayne,Precinct 42,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,MARY ANN MARCUM,DEM,30
+Wayne,Precinct 42,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,HOBERT CRUM,DEM,32
+Wayne,Precinct 42,U.S. Senate,,DAVID B. WAMSLEY,DEM,4
+Wayne,Precinct 42,U.S. Senate,,DENNIS MELTON,DEM,7
+Wayne,Precinct 42,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wayne,Precinct 42,U.S. Senate,,MATTHEW DODRILL,REP,1
+Wayne,Precinct 42,U.S. Senate,,NATALIE TENNANT,DEM,46
+Wayne,Precinct 42,U.S. Senate,,SHELLEY MOORE CAPITO,REP,6
+Wayne,Precinct 42,U.S. House,3,EVAN JENKINS,REP,5
+Wayne,Precinct 42,U.S. House,3,NICK J. RAHALL II,DEM,47
+Wayne,Precinct 42,U.S. House,3,RICHARD OJEDA II,DEM,15
+Wayne,Precinct 42,State Senate,7,GARY JOHNGRASS,REP,4
+Wayne,Precinct 42,State Senate,7,RON STOLLINGS,DEM,31
+Wayne,Precinct 42,State House,19,DON PERDUE,DEM,30
+Wayne,Precinct 42,State House,19,KEN HICKS,DEM,35
+Wayne,Precinct 42,State House,19,RANDY TOMBLIN,REP,3
+Wayne,Precinct 42,State House,19,STEVE MARCUM,REP,4
+Wayne,Precinct 42,State House,19,TIM KINSEY,DEM,28
+Wayne,Precinct 42,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,45
+Wayne,Precinct 42,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,39
+Wayne,Precinct 42,Board Of Education,50,JOHNITA JACKSON,,48
+Wayne,Precinct 42,Board Of Education,50,LOIS (WHITE) LITTLE,,30
+Wayne,Precinct 42,Board Of Education,50,SHAWN D. FRANCISCO,,3
+Wayne,Precinct 42,Board Of Education,50,TINA TURNER SARVER,,16
+Wayne,Precinct 42,Board Of Education,50,TREY MORRONE,,8
+Wayne,Precinct 42,Conservation District Supervisor,50,JOHN BILL PERRY,,40
+Wayne,Precinct 42,Democratic State Executive Committee -- Female,7,GLORIA R. TRIPLETT,DEM,26
+Wayne,Precinct 42,Democratic State Executive Committee -- Female,7,PHYLLIS M. WHITE,DEM,6
+Wayne,Precinct 42,Democratic State Executive Committee -- Female,7,SUE ANN ZICKEFOOSE,DEM,9
+Wayne,Precinct 42,Democratic State Executive Committee -- Male,7,ED TRIPLETT,DEM,26
+Wayne,Precinct 42,Democratic State Executive Committee -- Male,7,JOSH STOWERS,DEM,9
+Wayne,Precinct 42,Democratic State Executive Committee -- Male,7,ROBBY QUEEN,DEM,11
+Wayne,Precinct 42,Republican State Executive Committee -- Female,7,DONNA LOU GOSNEY,REP,2
+Wayne,Precinct 42,Republican State Executive Committee -- Female,7,JO ANN TURLEY BARRETT,REP,5
+Wayne,Precinct 42,Republican State Executive Committee -- Male,7,CHAD R. STORY,REP,1
+Wayne,Precinct 42,Republican State Executive Committee -- Male,7,MARK NELSON,REP,2
+Wayne,Precinct 42,Republican State Executive Committee -- Male,7,SHERRILL L PORTER,REP,5
+Wayne,Precinct 45,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,MARY ANN MARCUM,DEM,56
+Wayne,Precinct 45,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,HOBERT CRUM,DEM,70
+Wayne,Precinct 45,U.S. Senate,,DAVID B. WAMSLEY,DEM,16
+Wayne,Precinct 45,U.S. Senate,,DENNIS MELTON,DEM,5
+Wayne,Precinct 45,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Wayne,Precinct 45,U.S. Senate,,MATTHEW DODRILL,REP,4
+Wayne,Precinct 45,U.S. Senate,,NATALIE TENNANT,DEM,63
+Wayne,Precinct 45,U.S. Senate,,SHELLEY MOORE CAPITO,REP,20
+Wayne,Precinct 45,U.S. House,3,EVAN JENKINS,REP,20
+Wayne,Precinct 45,U.S. House,3,NICK J. RAHALL II,DEM,70
+Wayne,Precinct 45,U.S. House,3,RICHARD OJEDA II,DEM,29
+Wayne,Precinct 45,State Senate,7,GARY JOHNGRASS,REP,14
+Wayne,Precinct 45,State Senate,7,RON STOLLINGS,DEM,48
+Wayne,Precinct 45,State House,19,DON PERDUE,DEM,61
+Wayne,Precinct 45,State House,19,KEN HICKS,DEM,51
+Wayne,Precinct 45,State House,19,RANDY TOMBLIN,REP,9
+Wayne,Precinct 45,State House,19,STEVE MARCUM,REP,13
+Wayne,Precinct 45,State House,19,TIM KINSEY,DEM,40
+Wayne,Precinct 45,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,74
+Wayne,Precinct 45,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,70
+Wayne,Precinct 45,Board Of Education,50,JOHNITA JACKSON,,99
+Wayne,Precinct 45,Board Of Education,50,LOIS (WHITE) LITTLE,,74
+Wayne,Precinct 45,Board Of Education,50,SHAWN D. FRANCISCO,,5
+Wayne,Precinct 45,Board Of Education,50,TINA TURNER SARVER,,14
+Wayne,Precinct 45,Board Of Education,50,TREY MORRONE,,28
+Wayne,Precinct 45,Conservation District Supervisor,50,JOHN BILL PERRY,,90
+Wayne,Precinct 45,Democratic State Executive Committee -- Female,7,GLORIA R. TRIPLETT,DEM,51
+Wayne,Precinct 45,Democratic State Executive Committee -- Female,7,PHYLLIS M. WHITE,DEM,22
+Wayne,Precinct 45,Democratic State Executive Committee -- Female,7,SUE ANN ZICKEFOOSE,DEM,13
+Wayne,Precinct 45,Democratic State Executive Committee -- Male,7,ED TRIPLETT,DEM,44
+Wayne,Precinct 45,Democratic State Executive Committee -- Male,7,JOSH STOWERS,DEM,10
+Wayne,Precinct 45,Democratic State Executive Committee -- Male,7,ROBBY QUEEN,DEM,34
+Wayne,Precinct 45,Republican State Executive Committee -- Female,7,DONNA LOU GOSNEY,REP,6
+Wayne,Precinct 45,Republican State Executive Committee -- Female,7,JO ANN TURLEY BARRETT,REP,16
+Wayne,Precinct 45,Republican State Executive Committee -- Male,7,CHAD R. STORY,REP,5
+Wayne,Precinct 45,Republican State Executive Committee -- Male,7,MARK NELSON,REP,4
+Wayne,Precinct 45,Republican State Executive Committee -- Male,7,SHERRILL L PORTER,REP,11
+Wayne,Precinct 48,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,TAMMY L. SMITH,DEM,117
+Wayne,Precinct 48,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,KENT MILLS,DEM,91
+Wayne,Precinct 48,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,"THOMAS W. ""TOMMY"" FRY JR",DEM,49
+Wayne,Precinct 48,U.S. Senate,,DAVID B. WAMSLEY,DEM,17
+Wayne,Precinct 48,U.S. Senate,,DENNIS MELTON,DEM,24
+Wayne,Precinct 48,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wayne,Precinct 48,U.S. Senate,,MATTHEW DODRILL,REP,6
+Wayne,Precinct 48,U.S. Senate,,NATALIE TENNANT,DEM,108
+Wayne,Precinct 48,U.S. Senate,,SHELLEY MOORE CAPITO,REP,52
+Wayne,Precinct 48,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,50,DEBBIE CAPRON,REP,47
+Wayne,Precinct 48,U.S. House,3,EVAN JENKINS,REP,52
+Wayne,Precinct 48,U.S. House,3,NICK J. RAHALL II,DEM,111
+Wayne,Precinct 48,U.S. House,3,RICHARD OJEDA II,DEM,58
+Wayne,Precinct 48,State Senate,7,GARY JOHNGRASS,REP,41
+Wayne,Precinct 48,State Senate,7,RON STOLLINGS,DEM,97
+Wayne,Precinct 48,State House,19,DON PERDUE,DEM,85
+Wayne,Precinct 48,State House,19,KEN HICKS,DEM,69
+Wayne,Precinct 48,State House,19,RANDY TOMBLIN,REP,34
+Wayne,Precinct 48,State House,19,STEVE MARCUM,REP,33
+Wayne,Precinct 48,State House,19,TIM KINSEY,DEM,103
+Wayne,Precinct 48,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,134
+Wayne,Precinct 48,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,56
+Wayne,Precinct 48,Board Of Education,50,JOHNITA JACKSON,,156
+Wayne,Precinct 48,Board Of Education,50,LOIS (WHITE) LITTLE,,88
+Wayne,Precinct 48,Board Of Education,50,SHAWN D. FRANCISCO,,28
+Wayne,Precinct 48,Board Of Education,50,TINA TURNER SARVER,,77
+Wayne,Precinct 48,Board Of Education,50,TREY MORRONE,,85
+Wayne,Precinct 48,Conservation District Supervisor,50,JOHN BILL PERRY,,152
+Wayne,Precinct 48,Democratic State Executive Committee -- Female,7,GLORIA R. TRIPLETT,DEM,69
+Wayne,Precinct 48,Democratic State Executive Committee -- Female,7,PHYLLIS M. WHITE,DEM,42
+Wayne,Precinct 48,Democratic State Executive Committee -- Female,7,SUE ANN ZICKEFOOSE,DEM,45
+Wayne,Precinct 48,Democratic State Executive Committee -- Male,7,ED TRIPLETT,DEM,65
+Wayne,Precinct 48,Democratic State Executive Committee -- Male,7,JOSH STOWERS,DEM,39
+Wayne,Precinct 48,Democratic State Executive Committee -- Male,7,ROBBY QUEEN,DEM,57
+Wayne,Precinct 48,Republican State Executive Committee -- Female,7,DONNA LOU GOSNEY,REP,23
+Wayne,Precinct 48,Republican State Executive Committee -- Female,7,JO ANN TURLEY BARRETT,REP,38
+Wayne,Precinct 48,Republican State Executive Committee -- Male,7,CHAD R. STORY,REP,16
+Wayne,Precinct 48,Republican State Executive Committee -- Male,7,MARK NELSON,REP,22
+Wayne,Precinct 48,Republican State Executive Committee -- Male,7,SHERRILL L PORTER,REP,27
+Wayne,Precinct 49,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,TAMMY L. SMITH,DEM,133
+Wayne,Precinct 49,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,KENT MILLS,DEM,109
+Wayne,Precinct 49,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,"THOMAS W. ""TOMMY"" FRY JR",DEM,75
+Wayne,Precinct 49,U.S. Senate,,DAVID B. WAMSLEY,DEM,16
+Wayne,Precinct 49,U.S. Senate,,DENNIS MELTON,DEM,27
+Wayne,Precinct 49,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wayne,Precinct 49,U.S. Senate,,MATTHEW DODRILL,REP,3
+Wayne,Precinct 49,U.S. Senate,,NATALIE TENNANT,DEM,163
+Wayne,Precinct 49,U.S. Senate,,SHELLEY MOORE CAPITO,REP,62
+Wayne,Precinct 49,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,50,DEBBIE CAPRON,REP,45
+Wayne,Precinct 49,U.S. House,3,EVAN JENKINS,REP,52
+Wayne,Precinct 49,U.S. House,3,NICK J. RAHALL II,DEM,127
+Wayne,Precinct 49,U.S. House,3,RICHARD OJEDA II,DEM,85
+Wayne,Precinct 49,State Senate,7,GARY JOHNGRASS,REP,37
+Wayne,Precinct 49,State Senate,7,RON STOLLINGS,DEM,113
+Wayne,Precinct 49,State House,19,DON PERDUE,DEM,117
+Wayne,Precinct 49,State House,19,KEN HICKS,DEM,74
+Wayne,Precinct 49,State House,19,RANDY TOMBLIN,REP,33
+Wayne,Precinct 49,State House,19,STEVE MARCUM,REP,42
+Wayne,Precinct 49,State House,19,TIM KINSEY,DEM,132
+Wayne,Precinct 49,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,167
+Wayne,Precinct 49,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,72
+Wayne,Precinct 49,Board Of Education,50,JOHNITA JACKSON,,177
+Wayne,Precinct 49,Board Of Education,50,LOIS (WHITE) LITTLE,,110
+Wayne,Precinct 49,Board Of Education,50,SHAWN D. FRANCISCO,,32
+Wayne,Precinct 49,Board Of Education,50,TINA TURNER SARVER,,61
+Wayne,Precinct 49,Board Of Education,50,TREY MORRONE,,107
+Wayne,Precinct 49,Conservation District Supervisor,50,JOHN BILL PERRY,,171
+Wayne,Precinct 49,Democratic State Executive Committee -- Female,7,GLORIA R. TRIPLETT,DEM,106
+Wayne,Precinct 49,Democratic State Executive Committee -- Female,7,PHYLLIS M. WHITE,DEM,54
+Wayne,Precinct 49,Democratic State Executive Committee -- Female,7,SUE ANN ZICKEFOOSE,DEM,46
+Wayne,Precinct 49,Democratic State Executive Committee -- Male,7,ED TRIPLETT,DEM,85
+Wayne,Precinct 49,Democratic State Executive Committee -- Male,7,JOSH STOWERS,DEM,58
+Wayne,Precinct 49,Democratic State Executive Committee -- Male,7,ROBBY QUEEN,DEM,66
+Wayne,Precinct 49,Republican State Executive Committee -- Female,7,DONNA LOU GOSNEY,REP,21
+Wayne,Precinct 49,Republican State Executive Committee -- Female,7,JO ANN TURLEY BARRETT,REP,39
+Wayne,Precinct 49,Republican State Executive Committee -- Male,7,CHAD R. STORY,REP,12
+Wayne,Precinct 49,Republican State Executive Committee -- Male,7,MARK NELSON,REP,18
+Wayne,Precinct 49,Republican State Executive Committee -- Male,7,SHERRILL L PORTER,REP,30
+Wayne,Precinct 50,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,TAMMY L. SMITH,DEM,116
+Wayne,Precinct 50,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,KENT MILLS,DEM,115
+Wayne,Precinct 50,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,"THOMAS W. ""TOMMY"" FRY JR",DEM,55
+Wayne,Precinct 50,U.S. Senate,,DAVID B. WAMSLEY,DEM,17
+Wayne,Precinct 50,U.S. Senate,,DENNIS MELTON,DEM,18
+Wayne,Precinct 50,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wayne,Precinct 50,U.S. Senate,,MATTHEW DODRILL,REP,4
+Wayne,Precinct 50,U.S. Senate,,NATALIE TENNANT,DEM,123
+Wayne,Precinct 50,U.S. Senate,,SHELLEY MOORE CAPITO,REP,40
+Wayne,Precinct 50,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,50,DEBBIE CAPRON,REP,30
+Wayne,Precinct 50,U.S. House,3,EVAN JENKINS,REP,35
+Wayne,Precinct 50,U.S. House,3,NICK J. RAHALL II,DEM,116
+Wayne,Precinct 50,U.S. House,3,RICHARD OJEDA II,DEM,63
+Wayne,Precinct 50,State Senate,7,GARY JOHNGRASS,REP,23
+Wayne,Precinct 50,State Senate,7,RON STOLLINGS,DEM,103
+Wayne,Precinct 50,State House,19,DON PERDUE,DEM,108
+Wayne,Precinct 50,State House,19,KEN HICKS,DEM,84
+Wayne,Precinct 50,State House,19,RANDY TOMBLIN,REP,17
+Wayne,Precinct 50,State House,19,STEVE MARCUM,REP,24
+Wayne,Precinct 50,State House,19,TIM KINSEY,DEM,91
+Wayne,Precinct 50,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,152
+Wayne,Precinct 50,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,72
+Wayne,Precinct 50,Board Of Education,50,JOHNITA JACKSON,,192
+Wayne,Precinct 50,Board Of Education,50,LOIS (WHITE) LITTLE,,99
+Wayne,Precinct 50,Board Of Education,50,SHAWN D. FRANCISCO,,19
+Wayne,Precinct 50,Board Of Education,50,TINA TURNER SARVER,,27
+Wayne,Precinct 50,Board Of Education,50,TREY MORRONE,,64
+Wayne,Precinct 50,Conservation District Supervisor,50,JOHN BILL PERRY,,149
+Wayne,Precinct 50,Democratic State Executive Committee -- Female,7,GLORIA R. TRIPLETT,DEM,78
+Wayne,Precinct 50,Democratic State Executive Committee -- Female,7,PHYLLIS M. WHITE,DEM,46
+Wayne,Precinct 50,Democratic State Executive Committee -- Female,7,SUE ANN ZICKEFOOSE,DEM,37
+Wayne,Precinct 50,Democratic State Executive Committee -- Male,7,ED TRIPLETT,DEM,61
+Wayne,Precinct 50,Democratic State Executive Committee -- Male,7,JOSH STOWERS,DEM,44
+Wayne,Precinct 50,Democratic State Executive Committee -- Male,7,ROBBY QUEEN,DEM,57
+Wayne,Precinct 50,Republican State Executive Committee -- Female,7,DONNA LOU GOSNEY,REP,16
+Wayne,Precinct 50,Republican State Executive Committee -- Female,7,JO ANN TURLEY BARRETT,REP,28
+Wayne,Precinct 50,Republican State Executive Committee -- Male,7,CHAD R. STORY,REP,10
+Wayne,Precinct 50,Republican State Executive Committee -- Male,7,MARK NELSON,REP,11
+Wayne,Precinct 50,Republican State Executive Committee -- Male,7,SHERRILL L PORTER,REP,18
+Wayne,Precinct 51,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,TAMMY L. SMITH,DEM,122
+Wayne,Precinct 51,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,KENT MILLS,DEM,104
+Wayne,Precinct 51,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,"THOMAS W. ""TOMMY"" FRY JR",DEM,70
+Wayne,Precinct 51,U.S. Senate,,DAVID B. WAMSLEY,DEM,11
+Wayne,Precinct 51,U.S. Senate,,DENNIS MELTON,DEM,17
+Wayne,Precinct 51,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wayne,Precinct 51,U.S. Senate,,MATTHEW DODRILL,REP,2
+Wayne,Precinct 51,U.S. Senate,,NATALIE TENNANT,DEM,125
+Wayne,Precinct 51,U.S. Senate,,SHELLEY MOORE CAPITO,REP,50
+Wayne,Precinct 51,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,50,DEBBIE CAPRON,REP,31
+Wayne,Precinct 51,U.S. House,3,EVAN JENKINS,REP,46
+Wayne,Precinct 51,U.S. House,3,NICK J. RAHALL II,DEM,116
+Wayne,Precinct 51,U.S. House,3,RICHARD OJEDA II,DEM,68
+Wayne,Precinct 51,State Senate,7,GARY JOHNGRASS,REP,30
+Wayne,Precinct 51,State Senate,7,RON STOLLINGS,DEM,88
+Wayne,Precinct 51,State House,19,DON PERDUE,DEM,95
+Wayne,Precinct 51,State House,19,KEN HICKS,DEM,79
+Wayne,Precinct 51,State House,19,RANDY TOMBLIN,REP,20
+Wayne,Precinct 51,State House,19,STEVE MARCUM,REP,35
+Wayne,Precinct 51,State House,19,TIM KINSEY,DEM,92
+Wayne,Precinct 51,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,146
+Wayne,Precinct 51,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,98
+Wayne,Precinct 51,Board Of Education,50,JOHNITA JACKSON,,175
+Wayne,Precinct 51,Board Of Education,50,LOIS (WHITE) LITTLE,,116
+Wayne,Precinct 51,Board Of Education,50,SHAWN D. FRANCISCO,,16
+Wayne,Precinct 51,Board Of Education,50,TINA TURNER SARVER,,27
+Wayne,Precinct 51,Board Of Education,50,TREY MORRONE,,81
+Wayne,Precinct 51,Conservation District Supervisor,50,JOHN BILL PERRY,,140
+Wayne,Precinct 51,Democratic State Executive Committee -- Female,7,GLORIA R. TRIPLETT,DEM,85
+Wayne,Precinct 51,Democratic State Executive Committee -- Female,7,PHYLLIS M. WHITE,DEM,53
+Wayne,Precinct 51,Democratic State Executive Committee -- Female,7,SUE ANN ZICKEFOOSE,DEM,28
+Wayne,Precinct 51,Democratic State Executive Committee -- Male,7,ED TRIPLETT,DEM,60
+Wayne,Precinct 51,Democratic State Executive Committee -- Male,7,JOSH STOWERS,DEM,42
+Wayne,Precinct 51,Democratic State Executive Committee -- Male,7,ROBBY QUEEN,DEM,55
+Wayne,Precinct 51,Republican State Executive Committee -- Female,7,DONNA LOU GOSNEY,REP,19
+Wayne,Precinct 51,Republican State Executive Committee -- Female,7,JO ANN TURLEY BARRETT,REP,29
+Wayne,Precinct 51,Republican State Executive Committee -- Male,7,CHAD R. STORY,REP,11
+Wayne,Precinct 51,Republican State Executive Committee -- Male,7,MARK NELSON,REP,8
+Wayne,Precinct 51,Republican State Executive Committee -- Male,7,SHERRILL L PORTER,REP,19
+Wayne,Precinct 52,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,TAMMY L. SMITH,DEM,45
+Wayne,Precinct 52,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,KENT MILLS,DEM,44
+Wayne,Precinct 52,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,"THOMAS W. ""TOMMY"" FRY JR",DEM,31
+Wayne,Precinct 52,U.S. Senate,,DAVID B. WAMSLEY,DEM,13
+Wayne,Precinct 52,U.S. Senate,,DENNIS MELTON,DEM,9
+Wayne,Precinct 52,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wayne,Precinct 52,U.S. Senate,,MATTHEW DODRILL,REP,2
+Wayne,Precinct 52,U.S. Senate,,NATALIE TENNANT,DEM,48
+Wayne,Precinct 52,U.S. Senate,,SHELLEY MOORE CAPITO,REP,9
+Wayne,Precinct 52,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,50,DEBBIE CAPRON,REP,10
+Wayne,Precinct 52,U.S. House,3,EVAN JENKINS,REP,10
+Wayne,Precinct 52,U.S. House,3,NICK J. RAHALL II,DEM,54
+Wayne,Precinct 52,U.S. House,3,RICHARD OJEDA II,DEM,35
+Wayne,Precinct 52,State Senate,7,GARY JOHNGRASS,REP,7
+Wayne,Precinct 52,State Senate,7,RON STOLLINGS,DEM,36
+Wayne,Precinct 52,State House,19,DON PERDUE,DEM,40
+Wayne,Precinct 52,State House,19,KEN HICKS,DEM,50
+Wayne,Precinct 52,State House,19,RANDY TOMBLIN,REP,7
+Wayne,Precinct 52,State House,19,STEVE MARCUM,REP,6
+Wayne,Precinct 52,State House,19,TIM KINSEY,DEM,36
+Wayne,Precinct 52,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,48
+Wayne,Precinct 52,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,49
+Wayne,Precinct 52,Board Of Education,50,JOHNITA JACKSON,,86
+Wayne,Precinct 52,Board Of Education,50,LOIS (WHITE) LITTLE,,49
+Wayne,Precinct 52,Board Of Education,50,SHAWN D. FRANCISCO,,7
+Wayne,Precinct 52,Board Of Education,50,TINA TURNER SARVER,,18
+Wayne,Precinct 52,Board Of Education,50,TREY MORRONE,,19
+Wayne,Precinct 52,Conservation District Supervisor,50,JOHN BILL PERRY,,50
+Wayne,Precinct 52,Democratic State Executive Committee -- Female,7,GLORIA R. TRIPLETT,DEM,37
+Wayne,Precinct 52,Democratic State Executive Committee -- Female,7,PHYLLIS M. WHITE,DEM,20
+Wayne,Precinct 52,Democratic State Executive Committee -- Female,7,SUE ANN ZICKEFOOSE,DEM,13
+Wayne,Precinct 52,Democratic State Executive Committee -- Male,7,ED TRIPLETT,DEM,30
+Wayne,Precinct 52,Democratic State Executive Committee -- Male,7,JOSH STOWERS,DEM,18
+Wayne,Precinct 52,Democratic State Executive Committee -- Male,7,ROBBY QUEEN,DEM,27
+Wayne,Precinct 52,Republican State Executive Committee -- Female,7,DONNA LOU GOSNEY,REP,5
+Wayne,Precinct 52,Republican State Executive Committee -- Female,7,JO ANN TURLEY BARRETT,REP,8
+Wayne,Precinct 52,Republican State Executive Committee -- Male,7,CHAD R. STORY,REP,4
+Wayne,Precinct 52,Republican State Executive Committee -- Male,7,MARK NELSON,REP,2
+Wayne,Precinct 52,Republican State Executive Committee -- Male,7,SHERRILL L PORTER,REP,8
+Wayne,Precinct 53,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,TAMMY L. SMITH,DEM,79
+Wayne,Precinct 53,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,KENT MILLS,DEM,81
+Wayne,Precinct 53,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,"THOMAS W. ""TOMMY"" FRY JR",DEM,47
+Wayne,Precinct 53,U.S. Senate,,DAVID B. WAMSLEY,DEM,11
+Wayne,Precinct 53,U.S. Senate,,DENNIS MELTON,DEM,19
+Wayne,Precinct 53,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Wayne,Precinct 53,U.S. Senate,,MATTHEW DODRILL,REP,5
+Wayne,Precinct 53,U.S. Senate,,NATALIE TENNANT,DEM,95
+Wayne,Precinct 53,U.S. Senate,,SHELLEY MOORE CAPITO,REP,35
+Wayne,Precinct 53,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,50,DEBBIE CAPRON,REP,29
+Wayne,Precinct 53,U.S. House,3,EVAN JENKINS,REP,35
+Wayne,Precinct 53,U.S. House,3,NICK J. RAHALL II,DEM,95
+Wayne,Precinct 53,U.S. House,3,RICHARD OJEDA II,DEM,60
+Wayne,Precinct 53,State Senate,7,GARY JOHNGRASS,REP,22
+Wayne,Precinct 53,State Senate,7,RON STOLLINGS,DEM,69
+Wayne,Precinct 53,State House,19,DON PERDUE,DEM,88
+Wayne,Precinct 53,State House,19,KEN HICKS,DEM,72
+Wayne,Precinct 53,State House,19,RANDY TOMBLIN,REP,22
+Wayne,Precinct 53,State House,19,STEVE MARCUM,REP,24
+Wayne,Precinct 53,State House,19,TIM KINSEY,DEM,71
+Wayne,Precinct 53,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,126
+Wayne,Precinct 53,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,68
+Wayne,Precinct 53,Board Of Education,50,JOHNITA JACKSON,,102
+Wayne,Precinct 53,Board Of Education,50,LOIS (WHITE) LITTLE,,107
+Wayne,Precinct 53,Board Of Education,50,SHAWN D. FRANCISCO,,28
+Wayne,Precinct 53,Board Of Education,50,TINA TURNER SARVER,,36
+Wayne,Precinct 53,Board Of Education,50,TREY MORRONE,,69
+Wayne,Precinct 53,Conservation District Supervisor,50,JOHN BILL PERRY,,126
+Wayne,Precinct 53,Democratic State Executive Committee -- Female,7,GLORIA R. TRIPLETT,DEM,61
+Wayne,Precinct 53,Democratic State Executive Committee -- Female,7,PHYLLIS M. WHITE,DEM,29
+Wayne,Precinct 53,Democratic State Executive Committee -- Female,7,SUE ANN ZICKEFOOSE,DEM,24
+Wayne,Precinct 53,Democratic State Executive Committee -- Male,7,ED TRIPLETT,DEM,49
+Wayne,Precinct 53,Democratic State Executive Committee -- Male,7,JOSH STOWERS,DEM,38
+Wayne,Precinct 53,Democratic State Executive Committee -- Male,7,ROBBY QUEEN,DEM,38
+Wayne,Precinct 53,Republican State Executive Committee -- Female,7,DONNA LOU GOSNEY,REP,19
+Wayne,Precinct 53,Republican State Executive Committee -- Female,7,JO ANN TURLEY BARRETT,REP,24
+Wayne,Precinct 53,Republican State Executive Committee -- Male,7,CHAD R. STORY,REP,14
+Wayne,Precinct 53,Republican State Executive Committee -- Male,7,MARK NELSON,REP,12
+Wayne,Precinct 53,Republican State Executive Committee -- Male,7,SHERRILL L PORTER,REP,13
+Wayne,Precinct 54,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,TAMMY L. SMITH,DEM,86
+Wayne,Precinct 54,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,KENT MILLS,DEM,96
+Wayne,Precinct 54,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,"THOMAS W. ""TOMMY"" FRY JR",DEM,49
+Wayne,Precinct 54,U.S. Senate,,DAVID B. WAMSLEY,DEM,8
+Wayne,Precinct 54,U.S. Senate,,DENNIS MELTON,DEM,9
+Wayne,Precinct 54,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wayne,Precinct 54,U.S. Senate,,MATTHEW DODRILL,REP,1
+Wayne,Precinct 54,U.S. Senate,,NATALIE TENNANT,DEM,116
+Wayne,Precinct 54,U.S. Senate,,SHELLEY MOORE CAPITO,REP,30
+Wayne,Precinct 54,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,50,DEBBIE CAPRON,REP,17
+Wayne,Precinct 54,U.S. House,3,EVAN JENKINS,REP,26
+Wayne,Precinct 54,U.S. House,3,NICK J. RAHALL II,DEM,113
+Wayne,Precinct 54,U.S. House,3,RICHARD OJEDA II,DEM,45
+Wayne,Precinct 54,State Senate,7,GARY JOHNGRASS,REP,15
+Wayne,Precinct 54,State Senate,7,RON STOLLINGS,DEM,70
+Wayne,Precinct 54,State House,19,DON PERDUE,DEM,109
+Wayne,Precinct 54,State House,19,KEN HICKS,DEM,92
+Wayne,Precinct 54,State House,19,RANDY TOMBLIN,REP,12
+Wayne,Precinct 54,State House,19,STEVE MARCUM,REP,20
+Wayne,Precinct 54,State House,19,TIM KINSEY,DEM,48
+Wayne,Precinct 54,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,112
+Wayne,Precinct 54,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,62
+Wayne,Precinct 54,Board Of Education,50,JOHNITA JACKSON,,118
+Wayne,Precinct 54,Board Of Education,50,LOIS (WHITE) LITTLE,,113
+Wayne,Precinct 54,Board Of Education,50,SHAWN D. FRANCISCO,,10
+Wayne,Precinct 54,Board Of Education,50,TINA TURNER SARVER,,35
+Wayne,Precinct 54,Board Of Education,50,TREY MORRONE,,53
+Wayne,Precinct 54,Conservation District Supervisor,50,JOHN BILL PERRY,,110
+Wayne,Precinct 54,Democratic State Executive Committee -- Female,7,GLORIA R. TRIPLETT,DEM,66
+Wayne,Precinct 54,Democratic State Executive Committee -- Female,7,PHYLLIS M. WHITE,DEM,30
+Wayne,Precinct 54,Democratic State Executive Committee -- Female,7,SUE ANN ZICKEFOOSE,DEM,22
+Wayne,Precinct 54,Democratic State Executive Committee -- Male,7,ED TRIPLETT,DEM,53
+Wayne,Precinct 54,Democratic State Executive Committee -- Male,7,JOSH STOWERS,DEM,26
+Wayne,Precinct 54,Democratic State Executive Committee -- Male,7,ROBBY QUEEN,DEM,46
+Wayne,Precinct 54,Republican State Executive Committee -- Female,7,DONNA LOU GOSNEY,REP,10
+Wayne,Precinct 54,Republican State Executive Committee -- Female,7,JO ANN TURLEY BARRETT,REP,16
+Wayne,Precinct 54,Republican State Executive Committee -- Male,7,CHAD R. STORY,REP,4
+Wayne,Precinct 54,Republican State Executive Committee -- Male,7,MARK NELSON,REP,7
+Wayne,Precinct 54,Republican State Executive Committee -- Male,7,SHERRILL L PORTER,REP,13
+Wayne,Precinct 56,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,"BETTY J. ""RONK"" DIXON",DEM,63
+Wayne,Precinct 56,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,JOYCE GIBSON,DEM,52
+Wayne,Precinct 56,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,SHERRY RIDDLE BOLING,DEM,21
+Wayne,Precinct 56,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,FRANK DORSEY,DEM,122
+Wayne,Precinct 56,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,ZECHARIAH DIXON,DEM,23
+Wayne,Precinct 56,U.S. Senate,,DAVID B. WAMSLEY,DEM,11
+Wayne,Precinct 56,U.S. Senate,,DENNIS MELTON,DEM,19
+Wayne,Precinct 56,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Wayne,Precinct 56,U.S. Senate,,MATTHEW DODRILL,REP,8
+Wayne,Precinct 56,U.S. Senate,,NATALIE TENNANT,DEM,135
+Wayne,Precinct 56,U.S. Senate,,SHELLEY MOORE CAPITO,REP,107
+Wayne,Precinct 56,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,50,SANDRA EARL PINSON,REP,91
+Wayne,Precinct 56,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,50,JEFF MAYNARD,REP,88
+Wayne,Precinct 56,U.S. House,3,EVAN JENKINS,REP,99
+Wayne,Precinct 56,U.S. House,3,NICK J. RAHALL II,DEM,132
+Wayne,Precinct 56,U.S. House,3,RICHARD OJEDA II,DEM,45
+Wayne,Precinct 56,State Senate,5,MIKE WOELFEL,DEM,100
+Wayne,Precinct 56,State Senate,5,ROBERT ALEXANDER,DEM,53
+Wayne,Precinct 56,State Senate,5,VICKI DUNN-MARSHALL,REP,80
+Wayne,Precinct 56,State House,17,DALE STEPHENS,DEM,119
+Wayne,Precinct 56,State House,17,DOUG REYNOLDS,DEM,121
+Wayne,Precinct 56,State House,17,JOYCE W. HOLLAND,REP,54
+Wayne,Precinct 56,State House,17,MATTHEW ROHRBACH,REP,73
+Wayne,Precinct 56,Greater Huntington Park and Recreation District,4,GENE RANDALL RHOADES,REP,34
+Wayne,Precinct 56,Greater Huntington Park and Recreation District,,SANDRA EARL PINSON,REP,92
+Wayne,Precinct 56,Greater Huntington Park and Recreation District,5,"W.D. ""BILL"" KELLEY",DEM,116
+Wayne,Precinct 56,Greater Huntington Park and Recreation District -- Unexpired Term,3,KENT PERRY,REP,69
+Wayne,Precinct 56,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,139
+Wayne,Precinct 56,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,18
+Wayne,Precinct 56,Board Of Education,50,JOHNITA JACKSON,,92
+Wayne,Precinct 56,Board Of Education,50,LOIS (WHITE) LITTLE,,86
+Wayne,Precinct 56,Board Of Education,50,SHAWN D. FRANCISCO,,115
+Wayne,Precinct 56,Board Of Education,50,TINA TURNER SARVER,,163
+Wayne,Precinct 56,Board Of Education,50,TREY MORRONE,,176
+Wayne,Precinct 56,Conservation District Supervisor,50,JOHN BILL PERRY,,164
+Wayne,Precinct 56,Democratic State Executive Committee -- Female,5,SUSAN HUBBARD,DEM,124
+Wayne,Precinct 56,Democratic State Executive Committee -- Male,5,NICK CICCARELLO,DEM,81
+Wayne,Precinct 56,Democratic State Executive Committee -- Male,5,STEPHEN T REED,DEM,86
+Wayne,Precinct 56,Republican State Executive Committee -- Female,5,T-ANNE SEE,REP,66
+Wayne,Precinct 56,Republican State Executive Committee -- Male,5,DALLAS K. THACKER,REP,74
+Wayne,Precinct 56,Republican State Executive Committee -- Male,5,MATTHEW S. PINSON,REP,62
+Wayne,Precinct 57,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,"BETTY J. ""RONK"" DIXON",DEM,27
+Wayne,Precinct 57,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,JOYCE GIBSON,DEM,43
+Wayne,Precinct 57,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,SHERRY RIDDLE BOLING,DEM,11
+Wayne,Precinct 57,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,FRANK DORSEY,DEM,60
+Wayne,Precinct 57,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,ZECHARIAH DIXON,DEM,19
+Wayne,Precinct 57,U.S. Senate,,DAVID B. WAMSLEY,DEM,8
+Wayne,Precinct 57,U.S. Senate,,DENNIS MELTON,DEM,4
+Wayne,Precinct 57,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wayne,Precinct 57,U.S. Senate,,MATTHEW DODRILL,REP,5
+Wayne,Precinct 57,U.S. Senate,,NATALIE TENNANT,DEM,84
+Wayne,Precinct 57,U.S. Senate,,SHELLEY MOORE CAPITO,REP,39
+Wayne,Precinct 57,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,50,SANDRA EARL PINSON,REP,30
+Wayne,Precinct 57,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,50,JEFF MAYNARD,REP,33
+Wayne,Precinct 57,U.S. House,3,EVAN JENKINS,REP,33
+Wayne,Precinct 57,U.S. House,3,NICK J. RAHALL II,DEM,68
+Wayne,Precinct 57,U.S. House,3,RICHARD OJEDA II,DEM,31
+Wayne,Precinct 57,State Senate,5,MIKE WOELFEL,DEM,62
+Wayne,Precinct 57,State Senate,5,ROBERT ALEXANDER,DEM,28
+Wayne,Precinct 57,State Senate,5,VICKI DUNN-MARSHALL,REP,29
+Wayne,Precinct 57,State House,19,DON PERDUE,DEM,69
+Wayne,Precinct 57,State House,19,KEN HICKS,DEM,60
+Wayne,Precinct 57,State House,19,RANDY TOMBLIN,REP,18
+Wayne,Precinct 57,State House,19,STEVE MARCUM,REP,29
+Wayne,Precinct 57,State House,19,TIM KINSEY,DEM,34
+Wayne,Precinct 57,Greater Huntington Park and Recreation District,4,GENE RANDALL RHOADES,REP,15
+Wayne,Precinct 57,Greater Huntington Park and Recreation District,,SANDRA EARL PINSON,REP,31
+Wayne,Precinct 57,Greater Huntington Park and Recreation District,5,"W.D. ""BILL"" KELLEY",DEM,71
+Wayne,Precinct 57,Greater Huntington Park and Recreation District -- Unexpired Term,3,KENT PERRY,REP,26
+Wayne,Precinct 57,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,85
+Wayne,Precinct 57,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,23
+Wayne,Precinct 57,Board Of Education,50,JOHNITA JACKSON,,54
+Wayne,Precinct 57,Board Of Education,50,LOIS (WHITE) LITTLE,,57
+Wayne,Precinct 57,Board Of Education,50,SHAWN D. FRANCISCO,,36
+Wayne,Precinct 57,Board Of Education,50,TINA TURNER SARVER,,85
+Wayne,Precinct 57,Board Of Education,50,TREY MORRONE,,77
+Wayne,Precinct 57,Conservation District Supervisor,50,JOHN BILL PERRY,,100
+Wayne,Precinct 57,Democratic State Executive Committee -- Female,5,SUSAN HUBBARD,DEM,74
+Wayne,Precinct 57,Democratic State Executive Committee -- Male,5,NICK CICCARELLO,DEM,46
+Wayne,Precinct 57,Democratic State Executive Committee -- Male,5,STEPHEN T REED,DEM,60
+Wayne,Precinct 57,Republican State Executive Committee -- Female,5,T-ANNE SEE,REP,27
+Wayne,Precinct 57,Republican State Executive Committee -- Male,5,DALLAS K. THACKER,REP,35
+Wayne,Precinct 57,Republican State Executive Committee -- Male,5,MATTHEW S. PINSON,REP,19
+Wayne,Precinct 59,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,"BETTY J. ""RONK"" DIXON",DEM,43
+Wayne,Precinct 59,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,JOYCE GIBSON,DEM,39
+Wayne,Precinct 59,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,SHERRY RIDDLE BOLING,DEM,9
+Wayne,Precinct 59,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,FRANK DORSEY,DEM,79
+Wayne,Precinct 59,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,ZECHARIAH DIXON,DEM,16
+Wayne,Precinct 59,U.S. Senate,,DAVID B. WAMSLEY,DEM,8
+Wayne,Precinct 59,U.S. Senate,,DENNIS MELTON,DEM,6
+Wayne,Precinct 59,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Wayne,Precinct 59,U.S. Senate,,MATTHEW DODRILL,REP,1
+Wayne,Precinct 59,U.S. Senate,,NATALIE TENNANT,DEM,79
+Wayne,Precinct 59,U.S. Senate,,SHELLEY MOORE CAPITO,REP,41
+Wayne,Precinct 59,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,50,SANDRA EARL PINSON,REP,32
+Wayne,Precinct 59,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,50,JEFF MAYNARD,REP,39
+Wayne,Precinct 59,U.S. House,3,EVAN JENKINS,REP,44
+Wayne,Precinct 59,U.S. House,3,NICK J. RAHALL II,DEM,74
+Wayne,Precinct 59,U.S. House,3,RICHARD OJEDA II,DEM,26
+Wayne,Precinct 59,State Senate,5,MIKE WOELFEL,DEM,66
+Wayne,Precinct 59,State Senate,5,ROBERT ALEXANDER,DEM,20
+Wayne,Precinct 59,State Senate,5,VICKI DUNN-MARSHALL,REP,26
+Wayne,Precinct 59,State House,17,DALE STEPHENS,DEM,67
+Wayne,Precinct 59,State House,17,DOUG REYNOLDS,DEM,64
+Wayne,Precinct 59,State House,17,JOYCE W. HOLLAND,REP,18
+Wayne,Precinct 59,State House,17,MATTHEW ROHRBACH,REP,23
+Wayne,Precinct 59,Greater Huntington Park and Recreation District,4,GENE RANDALL RHOADES,REP,11
+Wayne,Precinct 59,Greater Huntington Park and Recreation District,,SANDRA EARL PINSON,REP,35
+Wayne,Precinct 59,Greater Huntington Park and Recreation District,5,"W.D. ""BILL"" KELLEY",DEM,67
+Wayne,Precinct 59,Greater Huntington Park and Recreation District -- Unexpired Term,3,KENT PERRY,REP,26
+Wayne,Precinct 59,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,84
+Wayne,Precinct 59,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,20
+Wayne,Precinct 59,Board Of Education,50,JOHNITA JACKSON,,43
+Wayne,Precinct 59,Board Of Education,50,LOIS (WHITE) LITTLE,,30
+Wayne,Precinct 59,Board Of Education,50,SHAWN D. FRANCISCO,,45
+Wayne,Precinct 59,Board Of Education,50,TINA TURNER SARVER,,89
+Wayne,Precinct 59,Board Of Education,50,TREY MORRONE,,93
+Wayne,Precinct 59,Conservation District Supervisor,50,JOHN BILL PERRY,,87
+Wayne,Precinct 59,Democratic State Executive Committee -- Female,5,SUSAN HUBBARD,DEM,80
+Wayne,Precinct 59,Democratic State Executive Committee -- Male,5,NICK CICCARELLO,DEM,40
+Wayne,Precinct 59,Democratic State Executive Committee -- Male,5,STEPHEN T REED,DEM,52
+Wayne,Precinct 59,Republican State Executive Committee -- Female,5,T-ANNE SEE,REP,25
+Wayne,Precinct 59,Republican State Executive Committee -- Male,5,DALLAS K. THACKER,REP,27
+Wayne,Precinct 59,Republican State Executive Committee -- Male,5,MATTHEW S. PINSON,REP,18
+Wayne,Precinct 60,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,"BETTY J. ""RONK"" DIXON",DEM,39
+Wayne,Precinct 60,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,JOYCE GIBSON,DEM,42
+Wayne,Precinct 60,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,SHERRY RIDDLE BOLING,DEM,9
+Wayne,Precinct 60,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,FRANK DORSEY,DEM,74
+Wayne,Precinct 60,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,ZECHARIAH DIXON,DEM,20
+Wayne,Precinct 60,U.S. Senate,,DAVID B. WAMSLEY,DEM,10
+Wayne,Precinct 60,U.S. Senate,,DENNIS MELTON,DEM,13
+Wayne,Precinct 60,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wayne,Precinct 60,U.S. Senate,,MATTHEW DODRILL,REP,2
+Wayne,Precinct 60,U.S. Senate,,NATALIE TENNANT,DEM,77
+Wayne,Precinct 60,U.S. Senate,,SHELLEY MOORE CAPITO,REP,40
+Wayne,Precinct 60,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,50,SANDRA EARL PINSON,REP,37
+Wayne,Precinct 60,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,50,JEFF MAYNARD,REP,30
+Wayne,Precinct 60,U.S. House,3,EVAN JENKINS,REP,37
+Wayne,Precinct 60,U.S. House,3,NICK J. RAHALL II,DEM,75
+Wayne,Precinct 60,U.S. House,3,RICHARD OJEDA II,DEM,37
+Wayne,Precinct 60,State Senate,5,MIKE WOELFEL,DEM,71
+Wayne,Precinct 60,State Senate,5,ROBERT ALEXANDER,DEM,20
+Wayne,Precinct 60,State Senate,5,VICKI DUNN-MARSHALL,REP,25
+Wayne,Precinct 60,State House,17,DALE STEPHENS,DEM,75
+Wayne,Precinct 60,State House,17,DOUG REYNOLDS,DEM,76
+Wayne,Precinct 60,State House,17,JOYCE W. HOLLAND,REP,18
+Wayne,Precinct 60,State House,17,MATTHEW ROHRBACH,REP,33
+Wayne,Precinct 60,Greater Huntington Park and Recreation District,4,GENE RANDALL RHOADES,REP,10
+Wayne,Precinct 60,Greater Huntington Park and Recreation District,,SANDRA EARL PINSON,REP,41
+Wayne,Precinct 60,Greater Huntington Park and Recreation District,5,"W.D. ""BILL"" KELLEY",DEM,74
+Wayne,Precinct 60,Greater Huntington Park and Recreation District -- Unexpired Term,3,KENT PERRY,REP,24
+Wayne,Precinct 60,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,87
+Wayne,Precinct 60,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,10
+Wayne,Precinct 60,Board Of Education,50,JOHNITA JACKSON,,42
+Wayne,Precinct 60,Board Of Education,50,LOIS (WHITE) LITTLE,,42
+Wayne,Precinct 60,Board Of Education,50,SHAWN D. FRANCISCO,,52
+Wayne,Precinct 60,Board Of Education,50,TINA TURNER SARVER,,92
+Wayne,Precinct 60,Board Of Education,50,TREY MORRONE,,92
+Wayne,Precinct 60,Conservation District Supervisor,50,JOHN BILL PERRY,,93
+Wayne,Precinct 60,Democratic State Executive Committee -- Female,5,SUSAN HUBBARD,DEM,82
+Wayne,Precinct 60,Democratic State Executive Committee -- Male,5,NICK CICCARELLO,DEM,49
+Wayne,Precinct 60,Democratic State Executive Committee -- Male,5,STEPHEN T REED,DEM,53
+Wayne,Precinct 60,Republican State Executive Committee -- Female,5,T-ANNE SEE,REP,18
+Wayne,Precinct 60,Republican State Executive Committee -- Male,5,DALLAS K. THACKER,REP,25
+Wayne,Precinct 60,Republican State Executive Committee -- Male,5,MATTHEW S. PINSON,REP,23
+Wayne,Precinct 61,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,"BETTY J. ""RONK"" DIXON",DEM,49
+Wayne,Precinct 61,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,JOYCE GIBSON,DEM,29
+Wayne,Precinct 61,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,SHERRY RIDDLE BOLING,DEM,13
+Wayne,Precinct 61,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,FRANK DORSEY,DEM,69
+Wayne,Precinct 61,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,ZECHARIAH DIXON,DEM,15
+Wayne,Precinct 61,U.S. Senate,,DAVID B. WAMSLEY,DEM,5
+Wayne,Precinct 61,U.S. Senate,,DENNIS MELTON,DEM,7
+Wayne,Precinct 61,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wayne,Precinct 61,U.S. Senate,,MATTHEW DODRILL,REP,7
+Wayne,Precinct 61,U.S. Senate,,NATALIE TENNANT,DEM,75
+Wayne,Precinct 61,U.S. Senate,,SHELLEY MOORE CAPITO,REP,29
+Wayne,Precinct 61,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,50,SANDRA EARL PINSON,REP,31
+Wayne,Precinct 61,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,50,JEFF MAYNARD,REP,26
+Wayne,Precinct 61,U.S. House,3,EVAN JENKINS,REP,29
+Wayne,Precinct 61,U.S. House,3,NICK J. RAHALL II,DEM,63
+Wayne,Precinct 61,U.S. House,3,RICHARD OJEDA II,DEM,31
+Wayne,Precinct 61,State Senate,5,MIKE WOELFEL,DEM,64
+Wayne,Precinct 61,State Senate,5,ROBERT ALEXANDER,DEM,24
+Wayne,Precinct 61,State Senate,5,VICKI DUNN-MARSHALL,REP,20
+Wayne,Precinct 61,State House,17,DALE STEPHENS,DEM,68
+Wayne,Precinct 61,State House,17,DOUG REYNOLDS,DEM,65
+Wayne,Precinct 61,State House,17,JOYCE W. HOLLAND,REP,17
+Wayne,Precinct 61,State House,17,MATTHEW ROHRBACH,REP,26
+Wayne,Precinct 61,Greater Huntington Park and Recreation District,4,GENE RANDALL RHOADES,REP,12
+Wayne,Precinct 61,Greater Huntington Park and Recreation District,,SANDRA EARL PINSON,REP,32
+Wayne,Precinct 61,Greater Huntington Park and Recreation District,5,"W.D. ""BILL"" KELLEY",DEM,65
+Wayne,Precinct 61,Greater Huntington Park and Recreation District -- Unexpired Term,3,KENT PERRY,REP,20
+Wayne,Precinct 61,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,76
+Wayne,Precinct 61,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,12
+Wayne,Precinct 61,Board Of Education,50,JOHNITA JACKSON,,36
+Wayne,Precinct 61,Board Of Education,50,LOIS (WHITE) LITTLE,,33
+Wayne,Precinct 61,Board Of Education,50,SHAWN D. FRANCISCO,,36
+Wayne,Precinct 61,Board Of Education,50,TINA TURNER SARVER,,87
+Wayne,Precinct 61,Board Of Education,50,TREY MORRONE,,87
+Wayne,Precinct 61,Conservation District Supervisor,50,JOHN BILL PERRY,,83
+Wayne,Precinct 61,Democratic State Executive Committee -- Female,5,SUSAN HUBBARD,DEM,76
+Wayne,Precinct 61,Democratic State Executive Committee -- Male,5,NICK CICCARELLO,DEM,46
+Wayne,Precinct 61,Democratic State Executive Committee -- Male,5,STEPHEN T REED,DEM,48
+Wayne,Precinct 61,Republican State Executive Committee -- Female,5,T-ANNE SEE,REP,22
+Wayne,Precinct 61,Republican State Executive Committee -- Male,5,DALLAS K. THACKER,REP,26
+Wayne,Precinct 61,Republican State Executive Committee -- Male,5,MATTHEW S. PINSON,REP,17
+Wayne,Precinct 62,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,"BETTY J. ""RONK"" DIXON",DEM,64
+Wayne,Precinct 62,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,JOYCE GIBSON,DEM,50
+Wayne,Precinct 62,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,SHERRY RIDDLE BOLING,DEM,19
+Wayne,Precinct 62,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,FRANK DORSEY,DEM,120
+Wayne,Precinct 62,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,ZECHARIAH DIXON,DEM,23
+Wayne,Precinct 62,U.S. Senate,,DAVID B. WAMSLEY,DEM,17
+Wayne,Precinct 62,U.S. Senate,,DENNIS MELTON,DEM,17
+Wayne,Precinct 62,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Wayne,Precinct 62,U.S. Senate,,MATTHEW DODRILL,REP,6
+Wayne,Precinct 62,U.S. Senate,,NATALIE TENNANT,DEM,146
+Wayne,Precinct 62,U.S. Senate,,SHELLEY MOORE CAPITO,REP,90
+Wayne,Precinct 62,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,50,SANDRA EARL PINSON,REP,74
+Wayne,Precinct 62,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,50,JEFF MAYNARD,REP,68
+Wayne,Precinct 62,U.S. House,3,EVAN JENKINS,REP,79
+Wayne,Precinct 62,U.S. House,3,NICK J. RAHALL II,DEM,119
+Wayne,Precinct 62,U.S. House,3,RICHARD OJEDA II,DEM,67
+Wayne,Precinct 62,State Senate,5,MIKE WOELFEL,DEM,125
+Wayne,Precinct 62,State Senate,5,ROBERT ALEXANDER,DEM,38
+Wayne,Precinct 62,State Senate,5,VICKI DUNN-MARSHALL,REP,65
+Wayne,Precinct 62,State House,19,DON PERDUE,DEM,94
+Wayne,Precinct 62,State House,19,KEN HICKS,DEM,150
+Wayne,Precinct 62,State House,19,RANDY TOMBLIN,REP,46
+Wayne,Precinct 62,State House,19,STEVE MARCUM,REP,65
+Wayne,Precinct 62,State House,19,TIM KINSEY,DEM,44
+Wayne,Precinct 62,Greater Huntington Park and Recreation District,4,GENE RANDALL RHOADES,REP,28
+Wayne,Precinct 62,Greater Huntington Park and Recreation District,,SANDRA EARL PINSON,REP,80
+Wayne,Precinct 62,Greater Huntington Park and Recreation District,5,"W.D. ""BILL"" KELLEY",DEM,111
+Wayne,Precinct 62,Greater Huntington Park and Recreation District -- Unexpired Term,3,KENT PERRY,REP,58
+Wayne,Precinct 62,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,142
+Wayne,Precinct 62,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,45
+Wayne,Precinct 62,Board Of Education,50,JOHNITA JACKSON,,91
+Wayne,Precinct 62,Board Of Education,50,LOIS (WHITE) LITTLE,,86
+Wayne,Precinct 62,Board Of Education,50,SHAWN D. FRANCISCO,,83
+Wayne,Precinct 62,Board Of Education,50,TINA TURNER SARVER,,142
+Wayne,Precinct 62,Board Of Education,50,TREY MORRONE,,177
+Wayne,Precinct 62,Conservation District Supervisor,50,JOHN BILL PERRY,,170
+Wayne,Precinct 62,Democratic State Executive Committee -- Female,5,SUSAN HUBBARD,DEM,125
+Wayne,Precinct 62,Democratic State Executive Committee -- Male,5,NICK CICCARELLO,DEM,61
+Wayne,Precinct 62,Democratic State Executive Committee -- Male,5,STEPHEN T REED,DEM,98
+Wayne,Precinct 62,Republican State Executive Committee -- Female,5,T-ANNE SEE,REP,56
+Wayne,Precinct 62,Republican State Executive Committee -- Male,5,DALLAS K. THACKER,REP,69
+Wayne,Precinct 62,Republican State Executive Committee -- Male,5,MATTHEW S. PINSON,REP,39
+Wayne,Precinct 63,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,"BETTY J. ""RONK"" DIXON",DEM,33
+Wayne,Precinct 63,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,JOYCE GIBSON,DEM,19
+Wayne,Precinct 63,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,50,SHERRY RIDDLE BOLING,DEM,7
+Wayne,Precinct 63,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,FRANK DORSEY,DEM,47
+Wayne,Precinct 63,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,50,ZECHARIAH DIXON,DEM,12
+Wayne,Precinct 63,U.S. Senate,,DAVID B. WAMSLEY,DEM,3
+Wayne,Precinct 63,U.S. Senate,,DENNIS MELTON,DEM,5
+Wayne,Precinct 63,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wayne,Precinct 63,U.S. Senate,,MATTHEW DODRILL,REP,6
+Wayne,Precinct 63,U.S. Senate,,NATALIE TENNANT,DEM,49
+Wayne,Precinct 63,U.S. Senate,,SHELLEY MOORE CAPITO,REP,31
+Wayne,Precinct 63,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,50,SANDRA EARL PINSON,REP,32
+Wayne,Precinct 63,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,50,JEFF MAYNARD,REP,29
+Wayne,Precinct 63,U.S. House,3,EVAN JENKINS,REP,29
+Wayne,Precinct 63,U.S. House,3,NICK J. RAHALL II,DEM,43
+Wayne,Precinct 63,U.S. House,3,RICHARD OJEDA II,DEM,20
+Wayne,Precinct 63,State Senate,5,MIKE WOELFEL,DEM,37
+Wayne,Precinct 63,State Senate,5,ROBERT ALEXANDER,DEM,16
+Wayne,Precinct 63,State Senate,5,VICKI DUNN-MARSHALL,REP,25
+Wayne,Precinct 63,State House,17,DALE STEPHENS,DEM,50
+Wayne,Precinct 63,State House,17,DOUG REYNOLDS,DEM,38
+Wayne,Precinct 63,State House,17,JOYCE W. HOLLAND,REP,13
+Wayne,Precinct 63,State House,17,MATTHEW ROHRBACH,REP,27
+Wayne,Precinct 63,Greater Huntington Park and Recreation District,4,GENE RANDALL RHOADES,REP,11
+Wayne,Precinct 63,Greater Huntington Park and Recreation District,,SANDRA EARL PINSON,REP,33
+Wayne,Precinct 63,Greater Huntington Park and Recreation District,5,"W.D. ""BILL"" KELLEY",DEM,47
+Wayne,Precinct 63,Greater Huntington Park and Recreation District -- Unexpired Term,3,KENT PERRY,REP,25
+Wayne,Precinct 63,County Commission/County Council,50,"ROBERT E. ""BOB"" PASLEY",DEM,57
+Wayne,Precinct 63,Board Of Education,50,"ALVRA ""JUNIOR"" ADAMS",,15
+Wayne,Precinct 63,Board Of Education,50,JOHNITA JACKSON,,43
+Wayne,Precinct 63,Board Of Education,50,LOIS (WHITE) LITTLE,,40
+Wayne,Precinct 63,Board Of Education,50,SHAWN D. FRANCISCO,,30
+Wayne,Precinct 63,Board Of Education,50,TINA TURNER SARVER,,67
+Wayne,Precinct 63,Board Of Education,50,TREY MORRONE,,49
+Wayne,Precinct 63,Conservation District Supervisor,50,JOHN BILL PERRY,,65
+Wayne,Precinct 63,Democratic State Executive Committee -- Female,5,SUSAN HUBBARD,DEM,53
+Wayne,Precinct 63,Democratic State Executive Committee -- Male,5,NICK CICCARELLO,DEM,27
+Wayne,Precinct 63,Democratic State Executive Committee -- Male,5,STEPHEN T REED,DEM,42
+Wayne,Precinct 63,Republican State Executive Committee -- Female,5,T-ANNE SEE,REP,24
+Wayne,Precinct 63,Republican State Executive Committee -- Male,5,DALLAS K. THACKER,REP,27
+Wayne,Precinct 63,Republican State Executive Committee -- Male,5,MATTHEW S. PINSON,REP,22

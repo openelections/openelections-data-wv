@@ -1,0 +1,320 @@
+county,precinct,office,district,candidate,party,votes
+Tyler,Precinct 1,U.S. Senate,,DAVID B. WAMSLEY,DEM,8
+Tyler,Precinct 1,U.S. Senate,,DENNIS MELTON,DEM,4
+Tyler,Precinct 1,U.S. Senate,,LARRY EUGENE BUTCHER,REP,7
+Tyler,Precinct 1,U.S. Senate,,MATTHEW DODRILL,REP,17
+Tyler,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,17
+Tyler,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,46
+Tyler,Precinct 1,U.S. House,1,DAVID B. MCKINLEY,REP,54
+Tyler,Precinct 1,U.S. House,1,GLEN B GAINER III,DEM,23
+Tyler,Precinct 1,State Senate,2,KENT LEONHARDT,REP,50
+Tyler,Precinct 1,State Senate,2,LARRY JOHN EDGELL,DEM,26
+Tyler,Precinct 1,State House,6,KARL PAUL,DEM,22
+Tyler,Precinct 1,State House,6,WM. ROGER ROMINE,REP,59
+Tyler,Precinct 1,County Commission/County Council,48,JOHN F. STENDER,REP,48
+Tyler,Precinct 1,Board Of Education,48,BONNIE HENTHORN,,50
+Tyler,Precinct 1,Board Of Education,48,JAMES ERIC MASON,,50
+Tyler,Precinct 1,Board Of Education,48,JIMMY WYATT,,59
+Tyler,Precinct 1,Board Of Education,48,KEVIN ROBERTS,,36
+Tyler,Precinct 1,Board Of Education,48,SCOTT W. STRODE,,62
+Tyler,Precinct 1,Conservation District Supervisor,48,WAYNE MCKEEVER,,74
+Tyler,Precinct 1,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,21
+Tyler,Precinct 1,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,18
+Tyler,Precinct 1,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,20
+Tyler,Precinct 1,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,4
+Tyler,Precinct 1,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,50
+Tyler,Precinct 1,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,40
+Tyler,Precinct 1,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,31
+Tyler,Precinct 2,U.S. Senate,,DAVID B. WAMSLEY,DEM,2
+Tyler,Precinct 2,U.S. Senate,,DENNIS MELTON,DEM,2
+Tyler,Precinct 2,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Tyler,Precinct 2,U.S. Senate,,MATTHEW DODRILL,REP,16
+Tyler,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,20
+Tyler,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,49
+Tyler,Precinct 2,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,48,REBECCA (BECKY) WELLS,REP,65
+Tyler,Precinct 2,U.S. House,1,DAVID B. MCKINLEY,REP,65
+Tyler,Precinct 2,U.S. House,1,GLEN B GAINER III,DEM,23
+Tyler,Precinct 2,State Senate,2,KENT LEONHARDT,REP,53
+Tyler,Precinct 2,State Senate,2,LARRY JOHN EDGELL,DEM,22
+Tyler,Precinct 2,State House,6,KARL PAUL,DEM,24
+Tyler,Precinct 2,State House,6,WM. ROGER ROMINE,REP,67
+Tyler,Precinct 2,County Commission/County Council,48,JOHN F. STENDER,REP,63
+Tyler,Precinct 2,Board Of Education,48,BONNIE HENTHORN,,51
+Tyler,Precinct 2,Board Of Education,48,JAMES ERIC MASON,,60
+Tyler,Precinct 2,Board Of Education,48,JIMMY WYATT,,49
+Tyler,Precinct 2,Board Of Education,48,KEVIN ROBERTS,,53
+Tyler,Precinct 2,Board Of Education,48,SCOTT W. STRODE,,80
+Tyler,Precinct 2,Conservation District Supervisor,48,WAYNE MCKEEVER,,85
+Tyler,Precinct 2,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,20
+Tyler,Precinct 2,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,8
+Tyler,Precinct 2,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,17
+Tyler,Precinct 2,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,6
+Tyler,Precinct 2,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,50
+Tyler,Precinct 2,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,27
+Tyler,Precinct 2,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,40
+Tyler,Precinct 3,U.S. Senate,,DAVID B. WAMSLEY,DEM,9
+Tyler,Precinct 3,U.S. Senate,,DENNIS MELTON,DEM,0
+Tyler,Precinct 3,U.S. Senate,,LARRY EUGENE BUTCHER,REP,5
+Tyler,Precinct 3,U.S. Senate,,MATTHEW DODRILL,REP,21
+Tyler,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,34
+Tyler,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,76
+Tyler,Precinct 3,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,48,REBECCA (BECKY) WELLS,REP,76
+Tyler,Precinct 3,U.S. House,1,DAVID B. MCKINLEY,REP,92
+Tyler,Precinct 3,U.S. House,1,GLEN B GAINER III,DEM,39
+Tyler,Precinct 3,State Senate,2,KENT LEONHARDT,REP,69
+Tyler,Precinct 3,State Senate,2,LARRY JOHN EDGELL,DEM,41
+Tyler,Precinct 3,State House,6,KARL PAUL,DEM,37
+Tyler,Precinct 3,State House,6,WM. ROGER ROMINE,REP,97
+Tyler,Precinct 3,County Commission/County Council,48,JOHN F. STENDER,REP,91
+Tyler,Precinct 3,Board Of Education,48,BONNIE HENTHORN,,68
+Tyler,Precinct 3,Board Of Education,48,JAMES ERIC MASON,,64
+Tyler,Precinct 3,Board Of Education,48,JIMMY WYATT,,89
+Tyler,Precinct 3,Board Of Education,48,KEVIN ROBERTS,,57
+Tyler,Precinct 3,Board Of Education,48,SCOTT W. STRODE,,102
+Tyler,Precinct 3,Conservation District Supervisor,48,WAYNE MCKEEVER,,116
+Tyler,Precinct 3,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,35
+Tyler,Precinct 3,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,24
+Tyler,Precinct 3,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,33
+Tyler,Precinct 3,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,5
+Tyler,Precinct 3,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,70
+Tyler,Precinct 3,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,48
+Tyler,Precinct 3,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,64
+Tyler,Precinct 4,U.S. Senate,,DAVID B. WAMSLEY,DEM,14
+Tyler,Precinct 4,U.S. Senate,,DENNIS MELTON,DEM,3
+Tyler,Precinct 4,U.S. Senate,,LARRY EUGENE BUTCHER,REP,9
+Tyler,Precinct 4,U.S. Senate,,MATTHEW DODRILL,REP,19
+Tyler,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,37
+Tyler,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,51
+Tyler,Precinct 4,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,48,MIKE SMITH,REP,71
+Tyler,Precinct 4,U.S. House,1,DAVID B. MCKINLEY,REP,74
+Tyler,Precinct 4,U.S. House,1,GLEN B GAINER III,DEM,45
+Tyler,Precinct 4,State Senate,2,KENT LEONHARDT,REP,56
+Tyler,Precinct 4,State Senate,2,LARRY JOHN EDGELL,DEM,50
+Tyler,Precinct 4,State House,6,KARL PAUL,DEM,44
+Tyler,Precinct 4,State House,6,WM. ROGER ROMINE,REP,71
+Tyler,Precinct 4,County Commission/County Council,48,JOHN F. STENDER,REP,72
+Tyler,Precinct 4,Board Of Education,48,BONNIE HENTHORN,,89
+Tyler,Precinct 4,Board Of Education,48,JAMES ERIC MASON,,66
+Tyler,Precinct 4,Board Of Education,48,JIMMY WYATT,,67
+Tyler,Precinct 4,Board Of Education,48,KEVIN ROBERTS,,74
+Tyler,Precinct 4,Board Of Education,48,SCOTT W. STRODE,,83
+Tyler,Precinct 4,Conservation District Supervisor,48,WAYNE MCKEEVER,,118
+Tyler,Precinct 4,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,39
+Tyler,Precinct 4,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,31
+Tyler,Precinct 4,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,38
+Tyler,Precinct 4,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,9
+Tyler,Precinct 4,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,52
+Tyler,Precinct 4,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,24
+Tyler,Precinct 4,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,55
+Tyler,Precinct 5,U.S. Senate,,DAVID B. WAMSLEY,DEM,12
+Tyler,Precinct 5,U.S. Senate,,DENNIS MELTON,DEM,1
+Tyler,Precinct 5,U.S. Senate,,LARRY EUGENE BUTCHER,REP,4
+Tyler,Precinct 5,U.S. Senate,,MATTHEW DODRILL,REP,10
+Tyler,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,48
+Tyler,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,76
+Tyler,Precinct 5,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,48,JANET HADLEY,REP,90
+Tyler,Precinct 5,U.S. House,1,DAVID B. MCKINLEY,REP,86
+Tyler,Precinct 5,U.S. House,1,GLEN B GAINER III,DEM,57
+Tyler,Precinct 5,State Senate,2,KENT LEONHARDT,REP,73
+Tyler,Precinct 5,State Senate,2,LARRY JOHN EDGELL,DEM,57
+Tyler,Precinct 5,State House,6,KARL PAUL,DEM,50
+Tyler,Precinct 5,State House,6,WM. ROGER ROMINE,REP,90
+Tyler,Precinct 5,County Commission/County Council,48,JOHN F. STENDER,REP,86
+Tyler,Precinct 5,Board Of Education,48,BONNIE HENTHORN,,84
+Tyler,Precinct 5,Board Of Education,48,JAMES ERIC MASON,,66
+Tyler,Precinct 5,Board Of Education,48,JIMMY WYATT,,100
+Tyler,Precinct 5,Board Of Education,48,KEVIN ROBERTS,,58
+Tyler,Precinct 5,Board Of Education,48,SCOTT W. STRODE,,92
+Tyler,Precinct 5,Conservation District Supervisor,48,WAYNE MCKEEVER,,138
+Tyler,Precinct 5,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,42
+Tyler,Precinct 5,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,29
+Tyler,Precinct 5,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,50
+Tyler,Precinct 5,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,8
+Tyler,Precinct 5,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,71
+Tyler,Precinct 5,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,40
+Tyler,Precinct 5,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,69
+Tyler,Precinct 6,U.S. Senate,,DAVID B. WAMSLEY,DEM,11
+Tyler,Precinct 6,U.S. Senate,,DENNIS MELTON,DEM,0
+Tyler,Precinct 6,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Tyler,Precinct 6,U.S. Senate,,MATTHEW DODRILL,REP,7
+Tyler,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,17
+Tyler,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,68
+Tyler,Precinct 6,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,48,JANET HADLEY,REP,72
+Tyler,Precinct 6,U.S. House,1,DAVID B. MCKINLEY,REP,75
+Tyler,Precinct 6,U.S. House,1,GLEN B GAINER III,DEM,26
+Tyler,Precinct 6,State Senate,2,KENT LEONHARDT,REP,64
+Tyler,Precinct 6,State Senate,2,LARRY JOHN EDGELL,DEM,25
+Tyler,Precinct 6,State House,6,KARL PAUL,DEM,26
+Tyler,Precinct 6,State House,6,WM. ROGER ROMINE,REP,73
+Tyler,Precinct 6,County Commission/County Council,48,JOHN F. STENDER,REP,70
+Tyler,Precinct 6,Board Of Education,48,BONNIE HENTHORN,,77
+Tyler,Precinct 6,Board Of Education,48,JAMES ERIC MASON,,63
+Tyler,Precinct 6,Board Of Education,48,JIMMY WYATT,,54
+Tyler,Precinct 6,Board Of Education,48,KEVIN ROBERTS,,46
+Tyler,Precinct 6,Board Of Education,48,SCOTT W. STRODE,,60
+Tyler,Precinct 6,Conservation District Supervisor,48,WAYNE MCKEEVER,,98
+Tyler,Precinct 6,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,24
+Tyler,Precinct 6,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,17
+Tyler,Precinct 6,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,15
+Tyler,Precinct 6,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,5
+Tyler,Precinct 6,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,64
+Tyler,Precinct 6,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,38
+Tyler,Precinct 6,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,59
+Tyler,Precinct 7,U.S. Senate,,DAVID B. WAMSLEY,DEM,4
+Tyler,Precinct 7,U.S. Senate,,DENNIS MELTON,DEM,2
+Tyler,Precinct 7,U.S. Senate,,LARRY EUGENE BUTCHER,REP,4
+Tyler,Precinct 7,U.S. Senate,,MATTHEW DODRILL,REP,5
+Tyler,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,8
+Tyler,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,15
+Tyler,Precinct 7,U.S. House,1,DAVID B. MCKINLEY,REP,21
+Tyler,Precinct 7,U.S. House,1,GLEN B GAINER III,DEM,11
+Tyler,Precinct 7,State Senate,2,KENT LEONHARDT,REP,21
+Tyler,Precinct 7,State Senate,2,LARRY JOHN EDGELL,DEM,14
+Tyler,Precinct 7,State House,6,KARL PAUL,DEM,13
+Tyler,Precinct 7,State House,6,WM. ROGER ROMINE,REP,22
+Tyler,Precinct 7,County Commission/County Council,48,JOHN F. STENDER,REP,22
+Tyler,Precinct 7,Board Of Education,48,BONNIE HENTHORN,,17
+Tyler,Precinct 7,Board Of Education,48,JAMES ERIC MASON,,26
+Tyler,Precinct 7,Board Of Education,48,JIMMY WYATT,,28
+Tyler,Precinct 7,Board Of Education,48,KEVIN ROBERTS,,13
+Tyler,Precinct 7,Board Of Education,48,SCOTT W. STRODE,,26
+Tyler,Precinct 7,Conservation District Supervisor,48,WAYNE MCKEEVER,,33
+Tyler,Precinct 7,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,12
+Tyler,Precinct 7,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,9
+Tyler,Precinct 7,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,7
+Tyler,Precinct 7,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,3
+Tyler,Precinct 7,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,20
+Tyler,Precinct 7,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,16
+Tyler,Precinct 7,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,16
+Tyler,Precinct 8,U.S. Senate,,DAVID B. WAMSLEY,DEM,11
+Tyler,Precinct 8,U.S. Senate,,DENNIS MELTON,DEM,1
+Tyler,Precinct 8,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Tyler,Precinct 8,U.S. Senate,,MATTHEW DODRILL,REP,4
+Tyler,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,36
+Tyler,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,39
+Tyler,Precinct 8,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,48,MIKE SMITH,REP,40
+Tyler,Precinct 8,U.S. House,1,DAVID B. MCKINLEY,REP,39
+Tyler,Precinct 8,U.S. House,1,GLEN B GAINER III,DEM,40
+Tyler,Precinct 8,State Senate,2,KENT LEONHARDT,REP,26
+Tyler,Precinct 8,State Senate,2,LARRY JOHN EDGELL,DEM,42
+Tyler,Precinct 8,State House,6,KARL PAUL,DEM,39
+Tyler,Precinct 8,State House,6,WM. ROGER ROMINE,REP,44
+Tyler,Precinct 8,County Commission/County Council,48,JOHN F. STENDER,REP,43
+Tyler,Precinct 8,Board Of Education,48,BONNIE HENTHORN,,61
+Tyler,Precinct 8,Board Of Education,48,JAMES ERIC MASON,,44
+Tyler,Precinct 8,Board Of Education,48,JIMMY WYATT,,67
+Tyler,Precinct 8,Board Of Education,48,KEVIN ROBERTS,,41
+Tyler,Precinct 8,Board Of Education,48,SCOTT W. STRODE,,50
+Tyler,Precinct 8,Conservation District Supervisor,48,WAYNE MCKEEVER,,85
+Tyler,Precinct 8,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,33
+Tyler,Precinct 8,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,15
+Tyler,Precinct 8,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,39
+Tyler,Precinct 8,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,14
+Tyler,Precinct 8,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,32
+Tyler,Precinct 8,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,18
+Tyler,Precinct 8,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,37
+Tyler,Precinct 9,U.S. Senate,,DAVID B. WAMSLEY,DEM,3
+Tyler,Precinct 9,U.S. Senate,,DENNIS MELTON,DEM,3
+Tyler,Precinct 9,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Tyler,Precinct 9,U.S. Senate,,MATTHEW DODRILL,REP,9
+Tyler,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,14
+Tyler,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,16
+Tyler,Precinct 9,U.S. House,1,DAVID B. MCKINLEY,REP,26
+Tyler,Precinct 9,U.S. House,1,GLEN B GAINER III,DEM,18
+Tyler,Precinct 9,State Senate,2,KENT LEONHARDT,REP,25
+Tyler,Precinct 9,State Senate,2,LARRY JOHN EDGELL,DEM,19
+Tyler,Precinct 9,State House,6,KARL PAUL,DEM,16
+Tyler,Precinct 9,State House,6,WM. ROGER ROMINE,REP,27
+Tyler,Precinct 9,County Commission/County Council,48,JOHN F. STENDER,REP,27
+Tyler,Precinct 9,Board Of Education,48,BONNIE HENTHORN,,35
+Tyler,Precinct 9,Board Of Education,48,JAMES ERIC MASON,,23
+Tyler,Precinct 9,Board Of Education,48,JIMMY WYATT,,31
+Tyler,Precinct 9,Board Of Education,48,KEVIN ROBERTS,,20
+Tyler,Precinct 9,Board Of Education,48,SCOTT W. STRODE,,38
+Tyler,Precinct 9,Conservation District Supervisor,48,WAYNE MCKEEVER,,42
+Tyler,Precinct 9,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,17
+Tyler,Precinct 9,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,11
+Tyler,Precinct 9,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,16
+Tyler,Precinct 9,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,3
+Tyler,Precinct 9,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,22
+Tyler,Precinct 9,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,15
+Tyler,Precinct 9,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,19
+Tyler,Precinct 10,U.S. Senate,,DAVID B. WAMSLEY,DEM,5
+Tyler,Precinct 10,U.S. Senate,,DENNIS MELTON,DEM,2
+Tyler,Precinct 10,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Tyler,Precinct 10,U.S. Senate,,MATTHEW DODRILL,REP,14
+Tyler,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,11
+Tyler,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,55
+Tyler,Precinct 10,U.S. House,1,DAVID B. MCKINLEY,REP,60
+Tyler,Precinct 10,U.S. House,1,GLEN B GAINER III,DEM,19
+Tyler,Precinct 10,State Senate,2,KENT LEONHARDT,REP,55
+Tyler,Precinct 10,State Senate,2,LARRY JOHN EDGELL,DEM,20
+Tyler,Precinct 10,State House,6,KARL PAUL,DEM,16
+Tyler,Precinct 10,State House,6,WM. ROGER ROMINE,REP,71
+Tyler,Precinct 10,County Commission/County Council,48,JOHN F. STENDER,REP,59
+Tyler,Precinct 10,Board Of Education,48,BONNIE HENTHORN,,66
+Tyler,Precinct 10,Board Of Education,48,JAMES ERIC MASON,,60
+Tyler,Precinct 10,Board Of Education,48,JIMMY WYATT,,39
+Tyler,Precinct 10,Board Of Education,48,KEVIN ROBERTS,,59
+Tyler,Precinct 10,Board Of Education,48,SCOTT W. STRODE,,63
+Tyler,Precinct 10,Conservation District Supervisor,48,WAYNE MCKEEVER,,78
+Tyler,Precinct 10,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,9
+Tyler,Precinct 10,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,10
+Tyler,Precinct 10,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,18
+Tyler,Precinct 10,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,2
+Tyler,Precinct 10,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,50
+Tyler,Precinct 10,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,35
+Tyler,Precinct 10,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,36
+Tyler,Precinct 11,U.S. Senate,,DAVID B. WAMSLEY,DEM,10
+Tyler,Precinct 11,U.S. Senate,,DENNIS MELTON,DEM,1
+Tyler,Precinct 11,U.S. Senate,,LARRY EUGENE BUTCHER,REP,7
+Tyler,Precinct 11,U.S. Senate,,MATTHEW DODRILL,REP,21
+Tyler,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,21
+Tyler,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,50
+Tyler,Precinct 11,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,48,REBECCA (BECKY) WELLS,REP,71
+Tyler,Precinct 11,U.S. House,1,DAVID B. MCKINLEY,REP,73
+Tyler,Precinct 11,U.S. House,1,GLEN B GAINER III,DEM,27
+Tyler,Precinct 11,State Senate,2,KENT LEONHARDT,REP,48
+Tyler,Precinct 11,State Senate,2,LARRY JOHN EDGELL,DEM,26
+Tyler,Precinct 11,State House,6,KARL PAUL,DEM,31
+Tyler,Precinct 11,State House,6,WM. ROGER ROMINE,REP,73
+Tyler,Precinct 11,County Commission/County Council,48,JOHN F. STENDER,REP,74
+Tyler,Precinct 11,Board Of Education,48,BONNIE HENTHORN,,64
+Tyler,Precinct 11,Board Of Education,48,JAMES ERIC MASON,,60
+Tyler,Precinct 11,Board Of Education,48,JIMMY WYATT,,61
+Tyler,Precinct 11,Board Of Education,48,KEVIN ROBERTS,,45
+Tyler,Precinct 11,Board Of Education,48,SCOTT W. STRODE,,65
+Tyler,Precinct 11,Conservation District Supervisor,48,WAYNE MCKEEVER,,98
+Tyler,Precinct 11,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,28
+Tyler,Precinct 11,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,15
+Tyler,Precinct 11,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,20
+Tyler,Precinct 11,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,6
+Tyler,Precinct 11,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,58
+Tyler,Precinct 11,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,36
+Tyler,Precinct 11,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,52
+Tyler,Precinct 12,U.S. Senate,,DAVID B. WAMSLEY,DEM,0
+Tyler,Precinct 12,U.S. Senate,,DENNIS MELTON,DEM,1
+Tyler,Precinct 12,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Tyler,Precinct 12,U.S. Senate,,MATTHEW DODRILL,REP,5
+Tyler,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,5
+Tyler,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,20
+Tyler,Precinct 12,U.S. House,1,DAVID B. MCKINLEY,REP,20
+Tyler,Precinct 12,U.S. House,1,GLEN B GAINER III,DEM,6
+Tyler,Precinct 12,State Senate,2,KENT LEONHARDT,REP,22
+Tyler,Precinct 12,State Senate,2,LARRY JOHN EDGELL,DEM,5
+Tyler,Precinct 12,State House,6,KARL PAUL,DEM,5
+Tyler,Precinct 12,State House,6,WM. ROGER ROMINE,REP,28
+Tyler,Precinct 12,County Commission/County Council,48,JOHN F. STENDER,REP,24
+Tyler,Precinct 12,Board Of Education,48,BONNIE HENTHORN,,31
+Tyler,Precinct 12,Board Of Education,48,JAMES ERIC MASON,,20
+Tyler,Precinct 12,Board Of Education,48,JIMMY WYATT,,10
+Tyler,Precinct 12,Board Of Education,48,KEVIN ROBERTS,,14
+Tyler,Precinct 12,Board Of Education,48,SCOTT W. STRODE,,28
+Tyler,Precinct 12,Conservation District Supervisor,48,WAYNE MCKEEVER,,27
+Tyler,Precinct 12,Democratic State Executive Committee -- Female,2,SUSAN REILLY,DEM,6
+Tyler,Precinct 12,Democratic State Executive Committee -- Male,2,H. JOHN ROGERS,DEM,3
+Tyler,Precinct 12,Democratic State Executive Committee -- Male,2,JEFFREY V. KESSLER,DEM,4
+Tyler,Precinct 12,Democratic State Executive Committee -- Male,2,MICHAEL ANGELUCCI II,DEM,2
+Tyler,Precinct 12,Republican State Executive Committee -- Female,2,NORMA J. DAVIS,REP,18
+Tyler,Precinct 12,Republican State Executive Committee -- Male,2,PHIL DAVIS,REP,11
+Tyler,Precinct 12,Republican State Executive Committee -- Male,2,STEVEN NAPIER,REP,17

@@ -1,0 +1,576 @@
+county,precinct,office,district,candidate,party,votes
+Hardy,Precinct 1A,U.S. Senate,,DAVID B. WAMSLEY,DEM,2
+Hardy,Precinct 1A,U.S. Senate,,DENNIS MELTON,DEM,1
+Hardy,Precinct 1A,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Hardy,Precinct 1A,U.S. Senate,,MATTHEW DODRILL,REP,3
+Hardy,Precinct 1A,U.S. Senate,,NATALIE TENNANT,DEM,10
+Hardy,Precinct 1A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,5
+Hardy,Precinct 1A,U.S. House,2,ALEX X. MOONEY,REP,3
+Hardy,Precinct 1A,U.S. House,2,CHARLOTTE LANE,REP,0
+Hardy,Precinct 1A,U.S. House,2,JIM MOSS,REP,0
+Hardy,Precinct 1A,U.S. House,2,KEN REED,REP,4
+Hardy,Precinct 1A,U.S. House,2,MESHEA L. POORE,DEM,6
+Hardy,Precinct 1A,U.S. House,2,NICK CASEY,DEM,6
+Hardy,Precinct 1A,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Hardy,Precinct 1A,U.S. House,2,RON WALTERS JR.,REP,0
+Hardy,Precinct 1A,U.S. House,2,STEVE HARRISON,REP,0
+Hardy,Precinct 1A,State Senate,14,DAVE SYPOLT,REP,4
+Hardy,Precinct 1A,State Senate,14,STAN SHAVER,DEM,9
+Hardy,Precinct 1A,State House,55,ISAAC SPONAUGLE,DEM,13
+Hardy,Precinct 1A,State House,55,STEVEN L. DAVIS,REP,7
+Hardy,Precinct 1A,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,13
+Hardy,Precinct 1A,County Commission/County Council,16,HAROLD MICHAEL,DEM,8
+Hardy,Precinct 1A,County Commission/County Council,16,WENDY MILLER,DEM,6
+Hardy,Precinct 1A,Board Of Education,16,DIXIE BEAN,,15
+Hardy,Precinct 1A,Board Of Education,16,DOUG HINES,,11
+Hardy,Precinct 1A,Board Of Education,16,MARGARET SHRIVER,,13
+Hardy,Precinct 1A,Board Of Education,16,MAX PARK,,7
+Hardy,Precinct 1A,Board Of Education,16,RODNEY BARR,,9
+Hardy,Precinct 1A,Conservation District Supervisor,16,RONALD MILLER,,17
+Hardy,Precinct 1A,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,5
+Hardy,Precinct 1A,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,12
+Hardy,Precinct 1A,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,4
+Hardy,Precinct 1A,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,6
+Hardy,Precinct 1A,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,8
+Hardy,Precinct 1A,Republican State Executive Committee -- Male,14,MAX GROVE,REP,5
+Hardy,Precinct 1A,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,4
+Hardy,Precinct 1B,U.S. Senate,,DAVID B. WAMSLEY,DEM,4
+Hardy,Precinct 1B,U.S. Senate,,DENNIS MELTON,DEM,7
+Hardy,Precinct 1B,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Hardy,Precinct 1B,U.S. Senate,,MATTHEW DODRILL,REP,3
+Hardy,Precinct 1B,U.S. Senate,,NATALIE TENNANT,DEM,22
+Hardy,Precinct 1B,U.S. Senate,,SHELLEY MOORE CAPITO,REP,16
+Hardy,Precinct 1B,U.S. House,2,ALEX X. MOONEY,REP,9
+Hardy,Precinct 1B,U.S. House,2,CHARLOTTE LANE,REP,1
+Hardy,Precinct 1B,U.S. House,2,JIM MOSS,REP,0
+Hardy,Precinct 1B,U.S. House,2,KEN REED,REP,7
+Hardy,Precinct 1B,U.S. House,2,MESHEA L. POORE,DEM,7
+Hardy,Precinct 1B,U.S. House,2,NICK CASEY,DEM,22
+Hardy,Precinct 1B,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,1
+Hardy,Precinct 1B,U.S. House,2,RON WALTERS JR.,REP,1
+Hardy,Precinct 1B,U.S. House,2,STEVE HARRISON,REP,0
+Hardy,Precinct 1B,State Senate,14,DAVE SYPOLT,REP,11
+Hardy,Precinct 1B,State Senate,14,STAN SHAVER,DEM,22
+Hardy,Precinct 1B,State House,55,ISAAC SPONAUGLE,DEM,38
+Hardy,Precinct 1B,State House,55,STEVEN L. DAVIS,REP,18
+Hardy,Precinct 1B,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,26
+Hardy,Precinct 1B,County Commission/County Council,16,HAROLD MICHAEL,DEM,27
+Hardy,Precinct 1B,County Commission/County Council,16,WENDY MILLER,DEM,13
+Hardy,Precinct 1B,Board Of Education,16,DIXIE BEAN,,37
+Hardy,Precinct 1B,Board Of Education,16,DOUG HINES,,33
+Hardy,Precinct 1B,Board Of Education,16,MARGARET SHRIVER,,27
+Hardy,Precinct 1B,Board Of Education,16,MAX PARK,,29
+Hardy,Precinct 1B,Board Of Education,16,RODNEY BARR,,16
+Hardy,Precinct 1B,Conservation District Supervisor,16,RONALD MILLER,,46
+Hardy,Precinct 1B,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,7
+Hardy,Precinct 1B,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,31
+Hardy,Precinct 1B,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,3
+Hardy,Precinct 1B,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,16
+Hardy,Precinct 1B,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,15
+Hardy,Precinct 1B,Republican State Executive Committee -- Male,14,MAX GROVE,REP,7
+Hardy,Precinct 1B,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,9
+Hardy,Precinct 2A,U.S. Senate,,DAVID B. WAMSLEY,DEM,2
+Hardy,Precinct 2A,U.S. Senate,,DENNIS MELTON,DEM,8
+Hardy,Precinct 2A,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Hardy,Precinct 2A,U.S. Senate,,MATTHEW DODRILL,REP,1
+Hardy,Precinct 2A,U.S. Senate,,NATALIE TENNANT,DEM,13
+Hardy,Precinct 2A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,14
+Hardy,Precinct 2A,U.S. House,2,ALEX X. MOONEY,REP,13
+Hardy,Precinct 2A,U.S. House,2,CHARLOTTE LANE,REP,1
+Hardy,Precinct 2A,U.S. House,2,JIM MOSS,REP,0
+Hardy,Precinct 2A,U.S. House,2,KEN REED,REP,2
+Hardy,Precinct 2A,U.S. House,2,MESHEA L. POORE,DEM,8
+Hardy,Precinct 2A,U.S. House,2,NICK CASEY,DEM,12
+Hardy,Precinct 2A,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,1
+Hardy,Precinct 2A,U.S. House,2,RON WALTERS JR.,REP,0
+Hardy,Precinct 2A,U.S. House,2,STEVE HARRISON,REP,0
+Hardy,Precinct 2A,State Senate,14,DAVE SYPOLT,REP,5
+Hardy,Precinct 2A,State Senate,14,STAN SHAVER,DEM,19
+Hardy,Precinct 2A,State House,55,ISAAC SPONAUGLE,DEM,22
+Hardy,Precinct 2A,State House,55,STEVEN L. DAVIS,REP,11
+Hardy,Precinct 2A,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,20
+Hardy,Precinct 2A,County Commission/County Council,16,HAROLD MICHAEL,DEM,11
+Hardy,Precinct 2A,County Commission/County Council,16,WENDY MILLER,DEM,14
+Hardy,Precinct 2A,Board Of Education,16,DIXIE BEAN,,20
+Hardy,Precinct 2A,Board Of Education,16,DOUG HINES,,22
+Hardy,Precinct 2A,Board Of Education,16,MARGARET SHRIVER,,15
+Hardy,Precinct 2A,Board Of Education,16,MAX PARK,,21
+Hardy,Precinct 2A,Board Of Education,16,RODNEY BARR,,12
+Hardy,Precinct 2A,Conservation District Supervisor,16,RONALD MILLER,,34
+Hardy,Precinct 2A,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,7
+Hardy,Precinct 2A,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,23
+Hardy,Precinct 2A,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,6
+Hardy,Precinct 2A,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,14
+Hardy,Precinct 2A,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,15
+Hardy,Precinct 2A,Republican State Executive Committee -- Male,14,MAX GROVE,REP,5
+Hardy,Precinct 2A,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,6
+Hardy,Precinct 2B,U.S. Senate,,DAVID B. WAMSLEY,DEM,9
+Hardy,Precinct 2B,U.S. Senate,,DENNIS MELTON,DEM,27
+Hardy,Precinct 2B,U.S. Senate,,LARRY EUGENE BUTCHER,REP,4
+Hardy,Precinct 2B,U.S. Senate,,MATTHEW DODRILL,REP,1
+Hardy,Precinct 2B,U.S. Senate,,NATALIE TENNANT,DEM,52
+Hardy,Precinct 2B,U.S. Senate,,SHELLEY MOORE CAPITO,REP,50
+Hardy,Precinct 2B,U.S. House,2,ALEX X. MOONEY,REP,28
+Hardy,Precinct 2B,U.S. House,2,CHARLOTTE LANE,REP,3
+Hardy,Precinct 2B,U.S. House,2,JIM MOSS,REP,1
+Hardy,Precinct 2B,U.S. House,2,KEN REED,REP,21
+Hardy,Precinct 2B,U.S. House,2,MESHEA L. POORE,DEM,37
+Hardy,Precinct 2B,U.S. House,2,NICK CASEY,DEM,40
+Hardy,Precinct 2B,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,3
+Hardy,Precinct 2B,U.S. House,2,RON WALTERS JR.,REP,1
+Hardy,Precinct 2B,U.S. House,2,STEVE HARRISON,REP,0
+Hardy,Precinct 2B,State Senate,14,DAVE SYPOLT,REP,25
+Hardy,Precinct 2B,State Senate,14,STAN SHAVER,DEM,65
+Hardy,Precinct 2B,State House,55,ISAAC SPONAUGLE,DEM,87
+Hardy,Precinct 2B,State House,55,STEVEN L. DAVIS,REP,45
+Hardy,Precinct 2B,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,76
+Hardy,Precinct 2B,County Commission/County Council,16,HAROLD MICHAEL,DEM,62
+Hardy,Precinct 2B,County Commission/County Council,16,WENDY MILLER,DEM,45
+Hardy,Precinct 2B,Board Of Education,16,DIXIE BEAN,,100
+Hardy,Precinct 2B,Board Of Education,16,DOUG HINES,,90
+Hardy,Precinct 2B,Board Of Education,16,MARGARET SHRIVER,,66
+Hardy,Precinct 2B,Board Of Education,16,MAX PARK,,79
+Hardy,Precinct 2B,Board Of Education,16,RODNEY BARR,,47
+Hardy,Precinct 2B,Conservation District Supervisor,16,RONALD MILLER,,127
+Hardy,Precinct 2B,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,26
+Hardy,Precinct 2B,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,85
+Hardy,Precinct 2B,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,26
+Hardy,Precinct 2B,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,45
+Hardy,Precinct 2B,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,50
+Hardy,Precinct 2B,Republican State Executive Committee -- Male,14,MAX GROVE,REP,19
+Hardy,Precinct 2B,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,33
+Hardy,Precinct 3,U.S. Senate,,DAVID B. WAMSLEY,DEM,8
+Hardy,Precinct 3,U.S. Senate,,DENNIS MELTON,DEM,19
+Hardy,Precinct 3,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Hardy,Precinct 3,U.S. Senate,,MATTHEW DODRILL,REP,2
+Hardy,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,21
+Hardy,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,35
+Hardy,Precinct 3,U.S. House,2,ALEX X. MOONEY,REP,17
+Hardy,Precinct 3,U.S. House,2,CHARLOTTE LANE,REP,5
+Hardy,Precinct 3,U.S. House,2,JIM MOSS,REP,0
+Hardy,Precinct 3,U.S. House,2,KEN REED,REP,12
+Hardy,Precinct 3,U.S. House,2,MESHEA L. POORE,DEM,14
+Hardy,Precinct 3,U.S. House,2,NICK CASEY,DEM,27
+Hardy,Precinct 3,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,2
+Hardy,Precinct 3,U.S. House,2,RON WALTERS JR.,REP,1
+Hardy,Precinct 3,U.S. House,2,STEVE HARRISON,REP,0
+Hardy,Precinct 3,State Senate,14,DAVE SYPOLT,REP,16
+Hardy,Precinct 3,State Senate,14,STAN SHAVER,DEM,30
+Hardy,Precinct 3,State House,55,ISAAC SPONAUGLE,DEM,43
+Hardy,Precinct 3,State House,55,STEVEN L. DAVIS,REP,28
+Hardy,Precinct 3,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,42
+Hardy,Precinct 3,County Commission/County Council,16,HAROLD MICHAEL,DEM,34
+Hardy,Precinct 3,County Commission/County Council,16,WENDY MILLER,DEM,25
+Hardy,Precinct 3,Board Of Education,16,DIXIE BEAN,,55
+Hardy,Precinct 3,Board Of Education,16,DOUG HINES,,62
+Hardy,Precinct 3,Board Of Education,16,MARGARET SHRIVER,,28
+Hardy,Precinct 3,Board Of Education,16,MAX PARK,,35
+Hardy,Precinct 3,Board Of Education,16,RODNEY BARR,,29
+Hardy,Precinct 3,Conservation District Supervisor,16,RONALD MILLER,,77
+Hardy,Precinct 3,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,9
+Hardy,Precinct 3,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,43
+Hardy,Precinct 3,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,8
+Hardy,Precinct 3,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,19
+Hardy,Precinct 3,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,25
+Hardy,Precinct 3,Republican State Executive Committee -- Male,14,MAX GROVE,REP,15
+Hardy,Precinct 3,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,15
+Hardy,Precinct 5,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,16,SHERLA WILKINS,DEM,103
+Hardy,Precinct 5,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,16,JOHNNY WILKINS,DEM,101
+Hardy,Precinct 5,U.S. Senate,,DAVID B. WAMSLEY,DEM,13
+Hardy,Precinct 5,U.S. Senate,,DENNIS MELTON,DEM,24
+Hardy,Precinct 5,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Hardy,Precinct 5,U.S. Senate,,MATTHEW DODRILL,REP,7
+Hardy,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,73
+Hardy,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,56
+Hardy,Precinct 5,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,16,ANNABELLE VANCE,REP,46
+Hardy,Precinct 5,U.S. House,2,ALEX X. MOONEY,REP,32
+Hardy,Precinct 5,U.S. House,2,CHARLOTTE LANE,REP,3
+Hardy,Precinct 5,U.S. House,2,JIM MOSS,REP,2
+Hardy,Precinct 5,U.S. House,2,KEN REED,REP,18
+Hardy,Precinct 5,U.S. House,2,MESHEA L. POORE,DEM,28
+Hardy,Precinct 5,U.S. House,2,NICK CASEY,DEM,62
+Hardy,Precinct 5,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,3
+Hardy,Precinct 5,U.S. House,2,RON WALTERS JR.,REP,3
+Hardy,Precinct 5,U.S. House,2,STEVE HARRISON,REP,2
+Hardy,Precinct 5,State Senate,14,DAVE SYPOLT,REP,32
+Hardy,Precinct 5,State Senate,14,STAN SHAVER,DEM,74
+Hardy,Precinct 5,State House,55,ISAAC SPONAUGLE,DEM,113
+Hardy,Precinct 5,State House,55,STEVEN L. DAVIS,REP,57
+Hardy,Precinct 5,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,100
+Hardy,Precinct 5,County Commission/County Council,16,HAROLD MICHAEL,DEM,86
+Hardy,Precinct 5,County Commission/County Council,16,WENDY MILLER,DEM,53
+Hardy,Precinct 5,Board Of Education,16,DIXIE BEAN,,114
+Hardy,Precinct 5,Board Of Education,16,DOUG HINES,,116
+Hardy,Precinct 5,Board Of Education,16,MARGARET SHRIVER,,72
+Hardy,Precinct 5,Board Of Education,16,MAX PARK,,79
+Hardy,Precinct 5,Board Of Education,16,RODNEY BARR,,56
+Hardy,Precinct 5,Conservation District Supervisor,16,RONALD MILLER,,159
+Hardy,Precinct 5,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,29
+Hardy,Precinct 5,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,104
+Hardy,Precinct 5,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,18
+Hardy,Precinct 5,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,54
+Hardy,Precinct 5,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,57
+Hardy,Precinct 5,Republican State Executive Committee -- Male,14,MAX GROVE,REP,19
+Hardy,Precinct 5,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,33
+Hardy,Precinct 6,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,16,SHERLA WILKINS,DEM,78
+Hardy,Precinct 6,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,16,JOHNNY WILKINS,DEM,78
+Hardy,Precinct 6,U.S. Senate,,DAVID B. WAMSLEY,DEM,10
+Hardy,Precinct 6,U.S. Senate,,DENNIS MELTON,DEM,22
+Hardy,Precinct 6,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Hardy,Precinct 6,U.S. Senate,,MATTHEW DODRILL,REP,3
+Hardy,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,56
+Hardy,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,57
+Hardy,Precinct 6,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,16,ANNABELLE VANCE,REP,55
+Hardy,Precinct 6,U.S. House,2,ALEX X. MOONEY,REP,31
+Hardy,Precinct 6,U.S. House,2,CHARLOTTE LANE,REP,8
+Hardy,Precinct 6,U.S. House,2,JIM MOSS,REP,2
+Hardy,Precinct 6,U.S. House,2,KEN REED,REP,15
+Hardy,Precinct 6,U.S. House,2,MESHEA L. POORE,DEM,21
+Hardy,Precinct 6,U.S. House,2,NICK CASEY,DEM,52
+Hardy,Precinct 6,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,1
+Hardy,Precinct 6,U.S. House,2,RON WALTERS JR.,REP,1
+Hardy,Precinct 6,U.S. House,2,STEVE HARRISON,REP,0
+Hardy,Precinct 6,State Senate,14,DAVE SYPOLT,REP,38
+Hardy,Precinct 6,State Senate,14,STAN SHAVER,DEM,63
+Hardy,Precinct 6,State House,55,ISAAC SPONAUGLE,DEM,80
+Hardy,Precinct 6,State House,55,STEVEN L. DAVIS,REP,53
+Hardy,Precinct 6,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,75
+Hardy,Precinct 6,County Commission/County Council,16,HAROLD MICHAEL,DEM,72
+Hardy,Precinct 6,County Commission/County Council,16,WENDY MILLER,DEM,25
+Hardy,Precinct 6,Board Of Education,16,DIXIE BEAN,,90
+Hardy,Precinct 6,Board Of Education,16,DOUG HINES,,87
+Hardy,Precinct 6,Board Of Education,16,MARGARET SHRIVER,,65
+Hardy,Precinct 6,Board Of Education,16,MAX PARK,,55
+Hardy,Precinct 6,Board Of Education,16,RODNEY BARR,,52
+Hardy,Precinct 6,Conservation District Supervisor,16,RONALD MILLER,,137
+Hardy,Precinct 6,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,24
+Hardy,Precinct 6,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,72
+Hardy,Precinct 6,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,18
+Hardy,Precinct 6,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,39
+Hardy,Precinct 6,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,44
+Hardy,Precinct 6,Republican State Executive Committee -- Male,14,MAX GROVE,REP,24
+Hardy,Precinct 6,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,31
+Hardy,Precinct 7,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,16,SHERLA WILKINS,DEM,77
+Hardy,Precinct 7,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,16,JOHNNY WILKINS,DEM,71
+Hardy,Precinct 7,U.S. Senate,,DAVID B. WAMSLEY,DEM,7
+Hardy,Precinct 7,U.S. Senate,,DENNIS MELTON,DEM,31
+Hardy,Precinct 7,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Hardy,Precinct 7,U.S. Senate,,MATTHEW DODRILL,REP,7
+Hardy,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,47
+Hardy,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,48
+Hardy,Precinct 7,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,16,ANNABELLE VANCE,REP,47
+Hardy,Precinct 7,U.S. House,2,ALEX X. MOONEY,REP,18
+Hardy,Precinct 7,U.S. House,2,CHARLOTTE LANE,REP,6
+Hardy,Precinct 7,U.S. House,2,JIM MOSS,REP,2
+Hardy,Precinct 7,U.S. House,2,KEN REED,REP,17
+Hardy,Precinct 7,U.S. House,2,MESHEA L. POORE,DEM,27
+Hardy,Precinct 7,U.S. House,2,NICK CASEY,DEM,50
+Hardy,Precinct 7,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,2
+Hardy,Precinct 7,U.S. House,2,RON WALTERS JR.,REP,1
+Hardy,Precinct 7,U.S. House,2,STEVE HARRISON,REP,5
+Hardy,Precinct 7,State Senate,14,DAVE SYPOLT,REP,31
+Hardy,Precinct 7,State Senate,14,STAN SHAVER,DEM,56
+Hardy,Precinct 7,State House,55,ISAAC SPONAUGLE,DEM,75
+Hardy,Precinct 7,State House,55,STEVEN L. DAVIS,REP,49
+Hardy,Precinct 7,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,73
+Hardy,Precinct 7,County Commission/County Council,16,HAROLD MICHAEL,DEM,49
+Hardy,Precinct 7,County Commission/County Council,16,WENDY MILLER,DEM,42
+Hardy,Precinct 7,Board Of Education,16,DIXIE BEAN,,77
+Hardy,Precinct 7,Board Of Education,16,DOUG HINES,,75
+Hardy,Precinct 7,Board Of Education,16,MARGARET SHRIVER,,59
+Hardy,Precinct 7,Board Of Education,16,MAX PARK,,68
+Hardy,Precinct 7,Board Of Education,16,RODNEY BARR,,48
+Hardy,Precinct 7,Conservation District Supervisor,16,RONALD MILLER,,121
+Hardy,Precinct 7,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,23
+Hardy,Precinct 7,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,70
+Hardy,Precinct 7,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,22
+Hardy,Precinct 7,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,45
+Hardy,Precinct 7,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,44
+Hardy,Precinct 7,Republican State Executive Committee -- Male,14,MAX GROVE,REP,21
+Hardy,Precinct 7,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,32
+Hardy,Precinct 12,U.S. Senate,,DAVID B. WAMSLEY,DEM,11
+Hardy,Precinct 12,U.S. Senate,,DENNIS MELTON,DEM,29
+Hardy,Precinct 12,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Hardy,Precinct 12,U.S. Senate,,MATTHEW DODRILL,REP,2
+Hardy,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,93
+Hardy,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,45
+Hardy,Precinct 12,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,16,ELIZABETH SMITH,REP,31
+Hardy,Precinct 12,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,16,STEPHEN SMITH,REP,24
+Hardy,Precinct 12,U.S. House,2,ALEX X. MOONEY,REP,19
+Hardy,Precinct 12,U.S. House,2,CHARLOTTE LANE,REP,5
+Hardy,Precinct 12,U.S. House,2,JIM MOSS,REP,2
+Hardy,Precinct 12,U.S. House,2,KEN REED,REP,11
+Hardy,Precinct 12,U.S. House,2,MESHEA L. POORE,DEM,32
+Hardy,Precinct 12,U.S. House,2,NICK CASEY,DEM,83
+Hardy,Precinct 12,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,4
+Hardy,Precinct 12,U.S. House,2,RON WALTERS JR.,REP,3
+Hardy,Precinct 12,U.S. House,2,STEVE HARRISON,REP,3
+Hardy,Precinct 12,State Senate,14,DAVE SYPOLT,REP,28
+Hardy,Precinct 12,State Senate,14,STAN SHAVER,DEM,90
+Hardy,Precinct 12,State House,55,ISAAC SPONAUGLE,DEM,134
+Hardy,Precinct 12,State House,55,STEVEN L. DAVIS,REP,39
+Hardy,Precinct 12,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,115
+Hardy,Precinct 12,County Commission/County Council,16,HAROLD MICHAEL,DEM,113
+Hardy,Precinct 12,County Commission/County Council,16,WENDY MILLER,DEM,43
+Hardy,Precinct 12,Board Of Education,16,DIXIE BEAN,,146
+Hardy,Precinct 12,Board Of Education,16,DOUG HINES,,170
+Hardy,Precinct 12,Board Of Education,16,MARGARET SHRIVER,,104
+Hardy,Precinct 12,Board Of Education,16,MAX PARK,,50
+Hardy,Precinct 12,Board Of Education,16,RODNEY BARR,,82
+Hardy,Precinct 12,Conservation District Supervisor,16,RONALD MILLER,,142
+Hardy,Precinct 12,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,41
+Hardy,Precinct 12,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,124
+Hardy,Precinct 12,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,23
+Hardy,Precinct 12,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,76
+Hardy,Precinct 12,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,63
+Hardy,Precinct 12,Republican State Executive Committee -- Male,14,MAX GROVE,REP,23
+Hardy,Precinct 12,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,27
+Hardy,Precinct 13,U.S. Senate,,DAVID B. WAMSLEY,DEM,11
+Hardy,Precinct 13,U.S. Senate,,DENNIS MELTON,DEM,36
+Hardy,Precinct 13,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Hardy,Precinct 13,U.S. Senate,,MATTHEW DODRILL,REP,2
+Hardy,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,80
+Hardy,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,41
+Hardy,Precinct 13,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,16,ROGER SAVILLE,REP,31
+Hardy,Precinct 13,U.S. House,2,ALEX X. MOONEY,REP,23
+Hardy,Precinct 13,U.S. House,2,CHARLOTTE LANE,REP,3
+Hardy,Precinct 13,U.S. House,2,JIM MOSS,REP,2
+Hardy,Precinct 13,U.S. House,2,KEN REED,REP,13
+Hardy,Precinct 13,U.S. House,2,MESHEA L. POORE,DEM,29
+Hardy,Precinct 13,U.S. House,2,NICK CASEY,DEM,79
+Hardy,Precinct 13,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,1
+Hardy,Precinct 13,U.S. House,2,RON WALTERS JR.,REP,1
+Hardy,Precinct 13,U.S. House,2,STEVE HARRISON,REP,0
+Hardy,Precinct 13,State Senate,14,DAVE SYPOLT,REP,21
+Hardy,Precinct 13,State Senate,14,STAN SHAVER,DEM,85
+Hardy,Precinct 13,State House,55,ISAAC SPONAUGLE,DEM,131
+Hardy,Precinct 13,State House,55,STEVEN L. DAVIS,REP,43
+Hardy,Precinct 13,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,120
+Hardy,Precinct 13,County Commission/County Council,16,HAROLD MICHAEL,DEM,124
+Hardy,Precinct 13,County Commission/County Council,16,WENDY MILLER,DEM,31
+Hardy,Precinct 13,Board Of Education,16,DIXIE BEAN,,134
+Hardy,Precinct 13,Board Of Education,16,DOUG HINES,,157
+Hardy,Precinct 13,Board Of Education,16,MARGARET SHRIVER,,94
+Hardy,Precinct 13,Board Of Education,16,MAX PARK,,50
+Hardy,Precinct 13,Board Of Education,16,RODNEY BARR,,77
+Hardy,Precinct 13,Conservation District Supervisor,16,RONALD MILLER,,143
+Hardy,Precinct 13,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,42
+Hardy,Precinct 13,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,113
+Hardy,Precinct 13,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,18
+Hardy,Precinct 13,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,66
+Hardy,Precinct 13,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,64
+Hardy,Precinct 13,Republican State Executive Committee -- Male,14,MAX GROVE,REP,12
+Hardy,Precinct 13,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,21
+Hardy,Precinct 14,U.S. Senate,,DAVID B. WAMSLEY,DEM,6
+Hardy,Precinct 14,U.S. Senate,,DENNIS MELTON,DEM,33
+Hardy,Precinct 14,U.S. Senate,,LARRY EUGENE BUTCHER,REP,6
+Hardy,Precinct 14,U.S. Senate,,MATTHEW DODRILL,REP,2
+Hardy,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,65
+Hardy,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,36
+Hardy,Precinct 14,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,16,ROGER SAVILLE,REP,29
+Hardy,Precinct 14,U.S. House,2,ALEX X. MOONEY,REP,22
+Hardy,Precinct 14,U.S. House,2,CHARLOTTE LANE,REP,5
+Hardy,Precinct 14,U.S. House,2,JIM MOSS,REP,2
+Hardy,Precinct 14,U.S. House,2,KEN REED,REP,9
+Hardy,Precinct 14,U.S. House,2,MESHEA L. POORE,DEM,27
+Hardy,Precinct 14,U.S. House,2,NICK CASEY,DEM,60
+Hardy,Precinct 14,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,2
+Hardy,Precinct 14,U.S. House,2,RON WALTERS JR.,REP,2
+Hardy,Precinct 14,U.S. House,2,STEVE HARRISON,REP,1
+Hardy,Precinct 14,State Senate,14,DAVE SYPOLT,REP,22
+Hardy,Precinct 14,State Senate,14,STAN SHAVER,DEM,67
+Hardy,Precinct 14,State House,55,ISAAC SPONAUGLE,DEM,106
+Hardy,Precinct 14,State House,55,STEVEN L. DAVIS,REP,35
+Hardy,Precinct 14,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,88
+Hardy,Precinct 14,County Commission/County Council,16,HAROLD MICHAEL,DEM,97
+Hardy,Precinct 14,County Commission/County Council,16,WENDY MILLER,DEM,38
+Hardy,Precinct 14,Board Of Education,16,DIXIE BEAN,,121
+Hardy,Precinct 14,Board Of Education,16,DOUG HINES,,138
+Hardy,Precinct 14,Board Of Education,16,MARGARET SHRIVER,,84
+Hardy,Precinct 14,Board Of Education,16,MAX PARK,,53
+Hardy,Precinct 14,Board Of Education,16,RODNEY BARR,,72
+Hardy,Precinct 14,Conservation District Supervisor,16,RONALD MILLER,,109
+Hardy,Precinct 14,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,33
+Hardy,Precinct 14,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,87
+Hardy,Precinct 14,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,24
+Hardy,Precinct 14,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,51
+Hardy,Precinct 14,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,51
+Hardy,Precinct 14,Republican State Executive Committee -- Male,14,MAX GROVE,REP,17
+Hardy,Precinct 14,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,20
+Hardy,Precinct 15,U.S. Senate,,DAVID B. WAMSLEY,DEM,5
+Hardy,Precinct 15,U.S. Senate,,DENNIS MELTON,DEM,19
+Hardy,Precinct 15,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Hardy,Precinct 15,U.S. Senate,,MATTHEW DODRILL,REP,2
+Hardy,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,37
+Hardy,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,21
+Hardy,Precinct 15,U.S. House,2,ALEX X. MOONEY,REP,14
+Hardy,Precinct 15,U.S. House,2,CHARLOTTE LANE,REP,4
+Hardy,Precinct 15,U.S. House,2,JIM MOSS,REP,2
+Hardy,Precinct 15,U.S. House,2,KEN REED,REP,7
+Hardy,Precinct 15,U.S. House,2,MESHEA L. POORE,DEM,16
+Hardy,Precinct 15,U.S. House,2,NICK CASEY,DEM,39
+Hardy,Precinct 15,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,1
+Hardy,Precinct 15,U.S. House,2,RON WALTERS JR.,REP,0
+Hardy,Precinct 15,U.S. House,2,STEVE HARRISON,REP,0
+Hardy,Precinct 15,State Senate,14,DAVE SYPOLT,REP,15
+Hardy,Precinct 15,State Senate,14,STAN SHAVER,DEM,41
+Hardy,Precinct 15,State House,55,ISAAC SPONAUGLE,DEM,65
+Hardy,Precinct 15,State House,55,STEVEN L. DAVIS,REP,23
+Hardy,Precinct 15,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,57
+Hardy,Precinct 15,County Commission/County Council,16,HAROLD MICHAEL,DEM,48
+Hardy,Precinct 15,County Commission/County Council,16,WENDY MILLER,DEM,29
+Hardy,Precinct 15,Board Of Education,16,DIXIE BEAN,,60
+Hardy,Precinct 15,Board Of Education,16,DOUG HINES,,78
+Hardy,Precinct 15,Board Of Education,16,MARGARET SHRIVER,,38
+Hardy,Precinct 15,Board Of Education,16,MAX PARK,,30
+Hardy,Precinct 15,Board Of Education,16,RODNEY BARR,,28
+Hardy,Precinct 15,Conservation District Supervisor,16,RONALD MILLER,,83
+Hardy,Precinct 15,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,19
+Hardy,Precinct 15,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,56
+Hardy,Precinct 15,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,13
+Hardy,Precinct 15,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,36
+Hardy,Precinct 15,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,37
+Hardy,Precinct 15,Republican State Executive Committee -- Male,14,MAX GROVE,REP,9
+Hardy,Precinct 15,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,17
+Hardy,Precinct 16,U.S. Senate,,DAVID B. WAMSLEY,DEM,10
+Hardy,Precinct 16,U.S. Senate,,DENNIS MELTON,DEM,58
+Hardy,Precinct 16,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Hardy,Precinct 16,U.S. Senate,,MATTHEW DODRILL,REP,7
+Hardy,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,146
+Hardy,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,88
+Hardy,Precinct 16,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,16,ELIZABETH SMITH,REP,69
+Hardy,Precinct 16,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,16,STEPHEN SMITH,REP,58
+Hardy,Precinct 16,U.S. House,2,ALEX X. MOONEY,REP,39
+Hardy,Precinct 16,U.S. House,2,CHARLOTTE LANE,REP,8
+Hardy,Precinct 16,U.S. House,2,JIM MOSS,REP,6
+Hardy,Precinct 16,U.S. House,2,KEN REED,REP,24
+Hardy,Precinct 16,U.S. House,2,MESHEA L. POORE,DEM,44
+Hardy,Precinct 16,U.S. House,2,NICK CASEY,DEM,129
+Hardy,Precinct 16,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,2
+Hardy,Precinct 16,U.S. House,2,RON WALTERS JR.,REP,1
+Hardy,Precinct 16,U.S. House,2,STEVE HARRISON,REP,3
+Hardy,Precinct 16,State Senate,14,DAVE SYPOLT,REP,50
+Hardy,Precinct 16,State Senate,14,STAN SHAVER,DEM,151
+Hardy,Precinct 16,State House,55,ISAAC SPONAUGLE,DEM,214
+Hardy,Precinct 16,State House,55,STEVEN L. DAVIS,REP,73
+Hardy,Precinct 16,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,200
+Hardy,Precinct 16,County Commission/County Council,16,HAROLD MICHAEL,DEM,197
+Hardy,Precinct 16,County Commission/County Council,16,WENDY MILLER,DEM,58
+Hardy,Precinct 16,Board Of Education,16,DIXIE BEAN,,217
+Hardy,Precinct 16,Board Of Education,16,DOUG HINES,,257
+Hardy,Precinct 16,Board Of Education,16,MARGARET SHRIVER,,186
+Hardy,Precinct 16,Board Of Education,16,MAX PARK,,93
+Hardy,Precinct 16,Board Of Education,16,RODNEY BARR,,130
+Hardy,Precinct 16,Conservation District Supervisor,16,RONALD MILLER,,260
+Hardy,Precinct 16,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,64
+Hardy,Precinct 16,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,176
+Hardy,Precinct 16,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,45
+Hardy,Precinct 16,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,112
+Hardy,Precinct 16,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,114
+Hardy,Precinct 16,Republican State Executive Committee -- Male,14,MAX GROVE,REP,37
+Hardy,Precinct 16,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,40
+Hardy,Precinct 18,U.S. Senate,,DAVID B. WAMSLEY,DEM,9
+Hardy,Precinct 18,U.S. Senate,,DENNIS MELTON,DEM,46
+Hardy,Precinct 18,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Hardy,Precinct 18,U.S. Senate,,MATTHEW DODRILL,REP,2
+Hardy,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,83
+Hardy,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,66
+Hardy,Precinct 18,U.S. House,2,ALEX X. MOONEY,REP,34
+Hardy,Precinct 18,U.S. House,2,CHARLOTTE LANE,REP,7
+Hardy,Precinct 18,U.S. House,2,JIM MOSS,REP,2
+Hardy,Precinct 18,U.S. House,2,KEN REED,REP,18
+Hardy,Precinct 18,U.S. House,2,MESHEA L. POORE,DEM,26
+Hardy,Precinct 18,U.S. House,2,NICK CASEY,DEM,85
+Hardy,Precinct 18,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,4
+Hardy,Precinct 18,U.S. House,2,RON WALTERS JR.,REP,2
+Hardy,Precinct 18,U.S. House,2,STEVE HARRISON,REP,0
+Hardy,Precinct 18,State Senate,14,DAVE SYPOLT,REP,48
+Hardy,Precinct 18,State Senate,14,STAN SHAVER,DEM,83
+Hardy,Precinct 18,State House,55,ISAAC SPONAUGLE,DEM,134
+Hardy,Precinct 18,State House,55,STEVEN L. DAVIS,REP,58
+Hardy,Precinct 18,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,106
+Hardy,Precinct 18,County Commission/County Council,16,HAROLD MICHAEL,DEM,133
+Hardy,Precinct 18,County Commission/County Council,16,WENDY MILLER,DEM,38
+Hardy,Precinct 18,Board Of Education,16,DIXIE BEAN,,142
+Hardy,Precinct 18,Board Of Education,16,DOUG HINES,,194
+Hardy,Precinct 18,Board Of Education,16,MARGARET SHRIVER,,106
+Hardy,Precinct 18,Board Of Education,16,MAX PARK,,63
+Hardy,Precinct 18,Board Of Education,16,RODNEY BARR,,115
+Hardy,Precinct 18,Conservation District Supervisor,16,RONALD MILLER,,159
+Hardy,Precinct 18,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,32
+Hardy,Precinct 18,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,116
+Hardy,Precinct 18,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,21
+Hardy,Precinct 18,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,69
+Hardy,Precinct 18,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,60
+Hardy,Precinct 18,Republican State Executive Committee -- Male,14,MAX GROVE,REP,29
+Hardy,Precinct 18,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,40
+Hardy,Precinct 19,U.S. Senate,,DAVID B. WAMSLEY,DEM,23
+Hardy,Precinct 19,U.S. Senate,,DENNIS MELTON,DEM,47
+Hardy,Precinct 19,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Hardy,Precinct 19,U.S. Senate,,MATTHEW DODRILL,REP,4
+Hardy,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,88
+Hardy,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,69
+Hardy,Precinct 19,U.S. House,2,ALEX X. MOONEY,REP,27
+Hardy,Precinct 19,U.S. House,2,CHARLOTTE LANE,REP,15
+Hardy,Precinct 19,U.S. House,2,JIM MOSS,REP,1
+Hardy,Precinct 19,U.S. House,2,KEN REED,REP,20
+Hardy,Precinct 19,U.S. House,2,MESHEA L. POORE,DEM,29
+Hardy,Precinct 19,U.S. House,2,NICK CASEY,DEM,94
+Hardy,Precinct 19,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,1
+Hardy,Precinct 19,U.S. House,2,RON WALTERS JR.,REP,0
+Hardy,Precinct 19,U.S. House,2,STEVE HARRISON,REP,2
+Hardy,Precinct 19,State Senate,14,DAVE SYPOLT,REP,50
+Hardy,Precinct 19,State Senate,14,STAN SHAVER,DEM,98
+Hardy,Precinct 19,State House,55,ISAAC SPONAUGLE,DEM,162
+Hardy,Precinct 19,State House,55,STEVEN L. DAVIS,REP,59
+Hardy,Precinct 19,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,125
+Hardy,Precinct 19,County Commission/County Council,16,HAROLD MICHAEL,DEM,155
+Hardy,Precinct 19,County Commission/County Council,16,WENDY MILLER,DEM,32
+Hardy,Precinct 19,Board Of Education,16,DIXIE BEAN,,156
+Hardy,Precinct 19,Board Of Education,16,DOUG HINES,,204
+Hardy,Precinct 19,Board Of Education,16,MARGARET SHRIVER,,132
+Hardy,Precinct 19,Board Of Education,16,MAX PARK,,64
+Hardy,Precinct 19,Board Of Education,16,RODNEY BARR,,175
+Hardy,Precinct 19,Conservation District Supervisor,16,RONALD MILLER,,182
+Hardy,Precinct 19,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,49
+Hardy,Precinct 19,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,130
+Hardy,Precinct 19,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,18
+Hardy,Precinct 19,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,73
+Hardy,Precinct 19,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,81
+Hardy,Precinct 19,Republican State Executive Committee -- Male,14,MAX GROVE,REP,26
+Hardy,Precinct 19,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,43
+Hardy,Precinct 20,U.S. Senate,,DAVID B. WAMSLEY,DEM,7
+Hardy,Precinct 20,U.S. Senate,,DENNIS MELTON,DEM,4
+Hardy,Precinct 20,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Hardy,Precinct 20,U.S. Senate,,MATTHEW DODRILL,REP,2
+Hardy,Precinct 20,U.S. Senate,,NATALIE TENNANT,DEM,23
+Hardy,Precinct 20,U.S. Senate,,SHELLEY MOORE CAPITO,REP,17
+Hardy,Precinct 20,U.S. House,2,ALEX X. MOONEY,REP,4
+Hardy,Precinct 20,U.S. House,2,CHARLOTTE LANE,REP,1
+Hardy,Precinct 20,U.S. House,2,JIM MOSS,REP,2
+Hardy,Precinct 20,U.S. House,2,KEN REED,REP,10
+Hardy,Precinct 20,U.S. House,2,MESHEA L. POORE,DEM,7
+Hardy,Precinct 20,U.S. House,2,NICK CASEY,DEM,23
+Hardy,Precinct 20,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Hardy,Precinct 20,U.S. House,2,RON WALTERS JR.,REP,0
+Hardy,Precinct 20,U.S. House,2,STEVE HARRISON,REP,1
+Hardy,Precinct 20,State Senate,14,DAVE SYPOLT,REP,12
+Hardy,Precinct 20,State Senate,14,STAN SHAVER,DEM,25
+Hardy,Precinct 20,State House,55,ISAAC SPONAUGLE,DEM,36
+Hardy,Precinct 20,State House,55,STEVEN L. DAVIS,REP,17
+Hardy,Precinct 20,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,27
+Hardy,Precinct 20,County Commission/County Council,16,HAROLD MICHAEL,DEM,32
+Hardy,Precinct 20,County Commission/County Council,16,WENDY MILLER,DEM,12
+Hardy,Precinct 20,Board Of Education,16,DIXIE BEAN,,40
+Hardy,Precinct 20,Board Of Education,16,DOUG HINES,,50
+Hardy,Precinct 20,Board Of Education,16,MARGARET SHRIVER,,28
+Hardy,Precinct 20,Board Of Education,16,MAX PARK,,16
+Hardy,Precinct 20,Board Of Education,16,RODNEY BARR,,29
+Hardy,Precinct 20,Conservation District Supervisor,16,RONALD MILLER,,46
+Hardy,Precinct 20,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,11
+Hardy,Precinct 20,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,30
+Hardy,Precinct 20,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,9
+Hardy,Precinct 20,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,17
+Hardy,Precinct 20,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,21
+Hardy,Precinct 20,Republican State Executive Committee -- Male,14,MAX GROVE,REP,6
+Hardy,Precinct 20,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,10

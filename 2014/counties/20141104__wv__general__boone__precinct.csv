@@ -1,0 +1,470 @@
+county,precinct,office,district,candidate,party,votes
+Boone,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,1
+Boone,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Boone,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,51
+Boone,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,78
+Boone,Precinct 1,U.S. House,3,EVAN JENKINS,REP,61
+Boone,Precinct 1,U.S. House,3,NICK J. RAHALL II,DEM,66
+Boone,Precinct 1,State Senate,7,GARY JOHNGRASS,REP,31
+Boone,Precinct 1,State Senate,7,RON STOLLINGS,DEM,103
+Boone,Precinct 1,State House,22,GARY MCCALLISTER,DEM,66
+Boone,Precinct 1,State House,22,JEFF ELDRIDGE,DEM,74
+Boone,Precinct 1,State House,22,JUSTIN MULLINS,REP,41
+Boone,Precinct 1,State House,24,LARRY E. ROGERS,IND,166
+Boone,Precinct 1,State House,22,MICHEL G. MOFFATT,REP,36
+Boone,Precinct 1,State House,24,RALPH RODIGHIERO,DEM,530
+Boone,Precinct 1,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,495
+Boone,Precinct 1,County Commission/County Council,3,AARON BOGGS,REP,73
+Boone,Precinct 1,County Commission/County Council,3,EDDIE HENDRICKS,DEM,56
+Boone,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,2
+Boone,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Boone,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,106
+Boone,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,1
+Boone,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,91
+Boone,Precinct 2,U.S. House,3,EVAN JENKINS,REP,73
+Boone,Precinct 2,U.S. House,3,NICK J. RAHALL II,DEM,117
+Boone,Precinct 2,State Senate,7,GARY JOHNGRASS,REP,41
+Boone,Precinct 2,State Senate,7,RON STOLLINGS,DEM,159
+Boone,Precinct 2,County Commission/County Council,3,AARON BOGGS,REP,81
+Boone,Precinct 2,County Commission/County Council,3,EDDIE HENDRICKS,DEM,115
+Boone,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,4
+Boone,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Boone,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,65
+Boone,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,93
+Boone,Precinct 3,U.S. House,3,EVAN JENKINS,REP,73
+Boone,Precinct 3,U.S. House,3,NICK J. RAHALL II,DEM,83
+Boone,Precinct 3,State Senate,7,GARY JOHNGRASS,REP,39
+Boone,Precinct 3,State Senate,7,RON STOLLINGS,DEM,113
+Boone,Precinct 3,State House,22,GARY MCCALLISTER,DEM,65
+Boone,Precinct 3,State House,22,JEFF ELDRIDGE,DEM,94
+Boone,Precinct 3,State House,22,JUSTIN MULLINS,REP,57
+Boone,Precinct 3,State House,22,MICHEL G. MOFFATT,REP,46
+Boone,Precinct 3,County Commission/County Council,3,AARON BOGGS,REP,73
+Boone,Precinct 3,County Commission/County Council,3,EDDIE HENDRICKS,DEM,79
+Boone,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,0
+Boone,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Boone,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,42
+Boone,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,1
+Boone,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,55
+Boone,Precinct 4,U.S. House,3,EVAN JENKINS,REP,44
+Boone,Precinct 4,U.S. House,3,NICK J. RAHALL II,DEM,47
+Boone,Precinct 4,State Senate,7,GARY JOHNGRASS,REP,30
+Boone,Precinct 4,State Senate,7,RON STOLLINGS,DEM,61
+Boone,Precinct 4,County Commission/County Council,3,AARON BOGGS,REP,45
+Boone,Precinct 4,County Commission/County Council,3,EDDIE HENDRICKS,DEM,47
+Boone,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,2
+Boone,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Boone,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,43
+Boone,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,1
+Boone,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,50
+Boone,Precinct 5,U.S. House,3,EVAN JENKINS,REP,43
+Boone,Precinct 5,U.S. House,3,NICK J. RAHALL II,DEM,52
+Boone,Precinct 5,State Senate,7,GARY JOHNGRASS,REP,21
+Boone,Precinct 5,State Senate,7,RON STOLLINGS,DEM,73
+Boone,Precinct 5,County Commission/County Council,3,AARON BOGGS,REP,49
+Boone,Precinct 5,County Commission/County Council,3,EDDIE HENDRICKS,DEM,46
+Boone,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,3
+Boone,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Boone,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,141
+Boone,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,180
+Boone,Precinct 7,U.S. House,3,EVAN JENKINS,REP,157
+Boone,Precinct 7,U.S. House,3,NICK J. RAHALL II,DEM,163
+Boone,Precinct 7,State Senate,7,GARY JOHNGRASS,REP,72
+Boone,Precinct 7,State Senate,7,RON STOLLINGS,DEM,252
+Boone,Precinct 7,County Commission/County Council,3,AARON BOGGS,REP,164
+Boone,Precinct 7,County Commission/County Council,3,EDDIE HENDRICKS,DEM,158
+Boone,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,2
+Boone,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Boone,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,47
+Boone,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,115
+Boone,Precinct 9,U.S. House,3,EVAN JENKINS,REP,88
+Boone,Precinct 9,U.S. House,3,NICK J. RAHALL II,DEM,66
+Boone,Precinct 9,State Senate,7,GARY JOHNGRASS,REP,42
+Boone,Precinct 9,State Senate,7,RON STOLLINGS,DEM,118
+Boone,Precinct 9,County Commission/County Council,3,AARON BOGGS,REP,91
+Boone,Precinct 9,County Commission/County Council,3,EDDIE HENDRICKS,DEM,63
+Boone,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,0
+Boone,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Boone,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,29
+Boone,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,64
+Boone,Precinct 11,U.S. House,3,EVAN JENKINS,REP,48
+Boone,Precinct 11,U.S. House,3,NICK J. RAHALL II,DEM,44
+Boone,Precinct 11,State Senate,7,GARY JOHNGRASS,REP,31
+Boone,Precinct 11,State Senate,7,RON STOLLINGS,DEM,61
+Boone,Precinct 11,State House,22,GARY MCCALLISTER,DEM,24
+Boone,Precinct 11,State House,22,JEFF ELDRIDGE,DEM,47
+Boone,Precinct 11,State House,22,JUSTIN MULLINS,REP,37
+Boone,Precinct 11,State House,22,MICHEL G. MOFFATT,REP,39
+Boone,Precinct 11,County Commission/County Council,3,AARON BOGGS,REP,60
+Boone,Precinct 11,County Commission/County Council,3,EDDIE HENDRICKS,DEM,34
+Boone,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,4
+Boone,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Boone,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,158
+Boone,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,1
+Boone,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,223
+Boone,Precinct 12,U.S. House,3,EVAN JENKINS,REP,176
+Boone,Precinct 12,U.S. House,3,NICK J. RAHALL II,DEM,199
+Boone,Precinct 12,State Senate,7,GARY JOHNGRASS,REP,77
+Boone,Precinct 12,State Senate,7,RON STOLLINGS,DEM,293
+Boone,Precinct 12,State House,23,BARRY L. BROWN,DEM,177
+Boone,Precinct 12,State House,23,DANNY RAY COOK,MTN,12
+Boone,Precinct 12,State House,23,JOSHUA NELSON,REP,192
+Boone,Precinct 12,County Commission/County Council,3,AARON BOGGS,REP,213
+Boone,Precinct 12,County Commission/County Council,3,EDDIE HENDRICKS,DEM,169
+Boone,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,1
+Boone,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,10
+Boone,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,109
+Boone,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,2
+Boone,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,169
+Boone,Precinct 13,U.S. House,3,EVAN JENKINS,REP,136
+Boone,Precinct 13,U.S. House,3,NICK J. RAHALL II,DEM,144
+Boone,Precinct 13,State Senate,7,GARY JOHNGRASS,REP,53
+Boone,Precinct 13,State Senate,7,RON STOLLINGS,DEM,232
+Boone,Precinct 13,State House,23,BARRY L. BROWN,DEM,123
+Boone,Precinct 13,State House,23,DANNY RAY COOK,MTN,13
+Boone,Precinct 13,State House,23,JOSHUA NELSON,REP,146
+Boone,Precinct 13,County Commission/County Council,3,AARON BOGGS,REP,160
+Boone,Precinct 13,County Commission/County Council,3,EDDIE HENDRICKS,DEM,126
+Boone,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,2
+Boone,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Boone,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,121
+Boone,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,2
+Boone,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,175
+Boone,Precinct 14,U.S. House,3,EVAN JENKINS,REP,146
+Boone,Precinct 14,U.S. House,3,NICK J. RAHALL II,DEM,145
+Boone,Precinct 14,State Senate,7,GARY JOHNGRASS,REP,79
+Boone,Precinct 14,State Senate,7,RON STOLLINGS,DEM,215
+Boone,Precinct 14,State House,23,BARRY L. BROWN,DEM,107
+Boone,Precinct 14,State House,23,DANNY RAY COOK,MTN,12
+Boone,Precinct 14,State House,23,JOSHUA NELSON,REP,170
+Boone,Precinct 14,County Commission/County Council,3,AARON BOGGS,REP,170
+Boone,Precinct 14,County Commission/County Council,3,EDDIE HENDRICKS,DEM,128
+Boone,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,4
+Boone,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Boone,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,183
+Boone,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,245
+Boone,Precinct 15,U.S. House,3,EVAN JENKINS,REP,203
+Boone,Precinct 15,U.S. House,3,NICK J. RAHALL II,DEM,207
+Boone,Precinct 15,State Senate,7,GARY JOHNGRASS,REP,95
+Boone,Precinct 15,State Senate,7,RON STOLLINGS,DEM,323
+Boone,Precinct 15,State House,23,BARRY L. BROWN,DEM,183
+Boone,Precinct 15,State House,23,DANNY RAY COOK,MTN,13
+Boone,Precinct 15,State House,23,JOSHUA NELSON,REP,229
+Boone,Precinct 15,County Commission/County Council,3,AARON BOGGS,REP,195
+Boone,Precinct 15,County Commission/County Council,3,EDDIE HENDRICKS,DEM,232
+Boone,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,0
+Boone,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Boone,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,21
+Boone,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,38
+Boone,Precinct 16,U.S. House,3,EVAN JENKINS,REP,31
+Boone,Precinct 16,U.S. House,3,NICK J. RAHALL II,DEM,27
+Boone,Precinct 16,State Senate,7,GARY JOHNGRASS,REP,12
+Boone,Precinct 16,State Senate,7,RON STOLLINGS,DEM,46
+Boone,Precinct 16,State House,23,BARRY L. BROWN,DEM,20
+Boone,Precinct 16,State House,23,DANNY RAY COOK,MTN,4
+Boone,Precinct 16,State House,23,JOSHUA NELSON,REP,33
+Boone,Precinct 16,County Commission/County Council,3,AARON BOGGS,REP,23
+Boone,Precinct 16,County Commission/County Council,3,EDDIE HENDRICKS,DEM,35
+Boone,Precinct 17,U.S. Senate,,BOB HENRY BABER,MTN,1
+Boone,Precinct 17,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Boone,Precinct 17,U.S. Senate,,NATALIE TENNANT,DEM,58
+Boone,Precinct 17,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 17,U.S. Senate,,SHELLEY MOORE CAPITO,REP,126
+Boone,Precinct 17,U.S. House,3,EVAN JENKINS,REP,99
+Boone,Precinct 17,U.S. House,3,NICK J. RAHALL II,DEM,74
+Boone,Precinct 17,State Senate,7,GARY JOHNGRASS,REP,66
+Boone,Precinct 17,State Senate,7,RON STOLLINGS,DEM,110
+Boone,Precinct 17,State House,22,GARY MCCALLISTER,DEM,74
+Boone,Precinct 17,State House,22,JEFF ELDRIDGE,DEM,90
+Boone,Precinct 17,State House,22,JUSTIN MULLINS,REP,65
+Boone,Precinct 17,State House,22,MICHEL G. MOFFATT,REP,71
+Boone,Precinct 17,County Commission/County Council,3,AARON BOGGS,REP,104
+Boone,Precinct 17,County Commission/County Council,3,EDDIE HENDRICKS,DEM,79
+Boone,Precinct 18,U.S. Senate,,BOB HENRY BABER,MTN,0
+Boone,Precinct 18,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Boone,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,35
+Boone,Precinct 18,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,67
+Boone,Precinct 18,U.S. House,3,EVAN JENKINS,REP,59
+Boone,Precinct 18,U.S. House,3,NICK J. RAHALL II,DEM,41
+Boone,Precinct 18,State Senate,7,GARY JOHNGRASS,REP,45
+Boone,Precinct 18,State Senate,7,RON STOLLINGS,DEM,53
+Boone,Precinct 18,State House,22,GARY MCCALLISTER,DEM,39
+Boone,Precinct 18,State House,22,JEFF ELDRIDGE,DEM,45
+Boone,Precinct 18,State House,22,JUSTIN MULLINS,REP,44
+Boone,Precinct 18,State House,22,MICHEL G. MOFFATT,REP,45
+Boone,Precinct 18,County Commission/County Council,3,AARON BOGGS,REP,56
+Boone,Precinct 18,County Commission/County Council,3,EDDIE HENDRICKS,DEM,38
+Boone,Precinct 19,U.S. Senate,,BOB HENRY BABER,MTN,3
+Boone,Precinct 19,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Boone,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,127
+Boone,Precinct 19,U.S. Senate,,PHIL HUDOK,CST,2
+Boone,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,124
+Boone,Precinct 19,U.S. House,3,EVAN JENKINS,REP,114
+Boone,Precinct 19,U.S. House,3,NICK J. RAHALL II,DEM,136
+Boone,Precinct 19,State Senate,7,GARY JOHNGRASS,REP,44
+Boone,Precinct 19,State Senate,7,RON STOLLINGS,DEM,215
+Boone,Precinct 19,State House,23,BARRY L. BROWN,DEM,123
+Boone,Precinct 19,State House,23,DANNY RAY COOK,MTN,15
+Boone,Precinct 19,State House,23,JOSHUA NELSON,REP,120
+Boone,Precinct 19,County Commission/County Council,3,AARON BOGGS,REP,147
+Boone,Precinct 19,County Commission/County Council,3,EDDIE HENDRICKS,DEM,114
+Boone,Precinct 22,U.S. Senate,,BOB HENRY BABER,MTN,4
+Boone,Precinct 22,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Boone,Precinct 22,U.S. Senate,,NATALIE TENNANT,DEM,110
+Boone,Precinct 22,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 22,U.S. Senate,,SHELLEY MOORE CAPITO,REP,166
+Boone,Precinct 22,U.S. House,3,EVAN JENKINS,REP,145
+Boone,Precinct 22,U.S. House,3,NICK J. RAHALL II,DEM,126
+Boone,Precinct 22,State Senate,7,GARY JOHNGRASS,REP,87
+Boone,Precinct 22,State Senate,7,RON STOLLINGS,DEM,190
+Boone,Precinct 22,State House,23,BARRY L. BROWN,DEM,102
+Boone,Precinct 22,State House,23,DANNY RAY COOK,MTN,4
+Boone,Precinct 22,State House,23,JOSHUA NELSON,REP,174
+Boone,Precinct 22,County Commission/County Council,3,AARON BOGGS,REP,106
+Boone,Precinct 22,County Commission/County Council,3,EDDIE HENDRICKS,DEM,172
+Boone,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,2
+Boone,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Boone,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,78
+Boone,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,2
+Boone,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,109
+Boone,Precinct 23,U.S. House,3,EVAN JENKINS,REP,83
+Boone,Precinct 23,U.S. House,3,NICK J. RAHALL II,DEM,102
+Boone,Precinct 23,State Senate,7,GARY JOHNGRASS,REP,51
+Boone,Precinct 23,State Senate,7,RON STOLLINGS,DEM,136
+Boone,Precinct 23,State House,23,BARRY L. BROWN,DEM,77
+Boone,Precinct 23,State House,23,DANNY RAY COOK,MTN,10
+Boone,Precinct 23,State House,23,JOSHUA NELSON,REP,102
+Boone,Precinct 23,County Commission/County Council,3,AARON BOGGS,REP,64
+Boone,Precinct 23,County Commission/County Council,3,EDDIE HENDRICKS,DEM,122
+Boone,Precinct 25,U.S. Senate,,BOB HENRY BABER,MTN,4
+Boone,Precinct 25,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Boone,Precinct 25,U.S. Senate,,NATALIE TENNANT,DEM,146
+Boone,Precinct 25,U.S. Senate,,PHIL HUDOK,CST,2
+Boone,Precinct 25,U.S. Senate,,SHELLEY MOORE CAPITO,REP,164
+Boone,Precinct 25,U.S. House,3,EVAN JENKINS,REP,146
+Boone,Precinct 25,U.S. House,3,NICK J. RAHALL II,DEM,165
+Boone,Precinct 25,State Senate,7,GARY JOHNGRASS,REP,108
+Boone,Precinct 25,State Senate,7,RON STOLLINGS,DEM,199
+Boone,Precinct 25,State House,23,BARRY L. BROWN,DEM,147
+Boone,Precinct 25,State House,23,DANNY RAY COOK,MTN,7
+Boone,Precinct 25,State House,23,JOSHUA NELSON,REP,156
+Boone,Precinct 25,County Commission/County Council,3,AARON BOGGS,REP,119
+Boone,Precinct 25,County Commission/County Council,3,EDDIE HENDRICKS,DEM,186
+Boone,Precinct 30,U.S. Senate,,BOB HENRY BABER,MTN,4
+Boone,Precinct 30,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Boone,Precinct 30,U.S. Senate,,NATALIE TENNANT,DEM,148
+Boone,Precinct 30,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 30,U.S. Senate,,SHELLEY MOORE CAPITO,REP,147
+Boone,Precinct 30,U.S. House,3,EVAN JENKINS,REP,115
+Boone,Precinct 30,U.S. House,3,NICK J. RAHALL II,DEM,178
+Boone,Precinct 30,State Senate,7,GARY JOHNGRASS,REP,69
+Boone,Precinct 30,State Senate,7,RON STOLLINGS,DEM,217
+Boone,Precinct 30,State House,23,BARRY L. BROWN,DEM,132
+Boone,Precinct 30,State House,23,DANNY RAY COOK,MTN,11
+Boone,Precinct 30,State House,23,JOSHUA NELSON,REP,149
+Boone,Precinct 30,County Commission/County Council,3,AARON BOGGS,REP,110
+Boone,Precinct 30,County Commission/County Council,3,EDDIE HENDRICKS,DEM,185
+Boone,Precinct 31,U.S. Senate,,BOB HENRY BABER,MTN,1
+Boone,Precinct 31,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Boone,Precinct 31,U.S. Senate,,NATALIE TENNANT,DEM,57
+Boone,Precinct 31,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 31,U.S. Senate,,SHELLEY MOORE CAPITO,REP,86
+Boone,Precinct 31,U.S. House,3,EVAN JENKINS,REP,75
+Boone,Precinct 31,U.S. House,3,NICK J. RAHALL II,DEM,67
+Boone,Precinct 31,State Senate,7,GARY JOHNGRASS,REP,51
+Boone,Precinct 31,State Senate,7,RON STOLLINGS,DEM,92
+Boone,Precinct 31,State House,23,BARRY L. BROWN,DEM,46
+Boone,Precinct 31,State House,23,DANNY RAY COOK,MTN,5
+Boone,Precinct 31,State House,23,JOSHUA NELSON,REP,98
+Boone,Precinct 31,County Commission/County Council,3,AARON BOGGS,REP,66
+Boone,Precinct 31,County Commission/County Council,3,EDDIE HENDRICKS,DEM,84
+Boone,Precinct 32,U.S. Senate,,BOB HENRY BABER,MTN,3
+Boone,Precinct 32,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Boone,Precinct 32,U.S. Senate,,NATALIE TENNANT,DEM,90
+Boone,Precinct 32,U.S. Senate,,PHIL HUDOK,CST,1
+Boone,Precinct 32,U.S. Senate,,SHELLEY MOORE CAPITO,REP,102
+Boone,Precinct 32,U.S. House,3,EVAN JENKINS,REP,90
+Boone,Precinct 32,U.S. House,3,NICK J. RAHALL II,DEM,105
+Boone,Precinct 32,State Senate,7,GARY JOHNGRASS,REP,64
+Boone,Precinct 32,State Senate,7,RON STOLLINGS,DEM,123
+Boone,Precinct 32,State House,23,BARRY L. BROWN,DEM,76
+Boone,Precinct 32,State House,23,DANNY RAY COOK,MTN,5
+Boone,Precinct 32,State House,23,JOSHUA NELSON,REP,118
+Boone,Precinct 32,County Commission/County Council,3,AARON BOGGS,REP,73
+Boone,Precinct 32,County Commission/County Council,3,EDDIE HENDRICKS,DEM,125
+Boone,Precinct 33,U.S. Senate,,BOB HENRY BABER,MTN,0
+Boone,Precinct 33,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Boone,Precinct 33,U.S. Senate,,NATALIE TENNANT,DEM,86
+Boone,Precinct 33,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 33,U.S. Senate,,SHELLEY MOORE CAPITO,REP,78
+Boone,Precinct 33,U.S. House,3,EVAN JENKINS,REP,63
+Boone,Precinct 33,U.S. House,3,NICK J. RAHALL II,DEM,91
+Boone,Precinct 33,State Senate,7,GARY JOHNGRASS,REP,35
+Boone,Precinct 33,State Senate,7,RON STOLLINGS,DEM,125
+Boone,Precinct 33,State House,23,BARRY L. BROWN,DEM,74
+Boone,Precinct 33,State House,23,DANNY RAY COOK,MTN,2
+Boone,Precinct 33,State House,23,JOSHUA NELSON,REP,87
+Boone,Precinct 33,County Commission/County Council,3,AARON BOGGS,REP,44
+Boone,Precinct 33,County Commission/County Council,3,EDDIE HENDRICKS,DEM,118
+Boone,Precinct 36,U.S. Senate,,BOB HENRY BABER,MTN,0
+Boone,Precinct 36,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Boone,Precinct 36,U.S. Senate,,NATALIE TENNANT,DEM,41
+Boone,Precinct 36,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 36,U.S. Senate,,SHELLEY MOORE CAPITO,REP,70
+Boone,Precinct 36,U.S. House,3,EVAN JENKINS,REP,47
+Boone,Precinct 36,U.S. House,3,NICK J. RAHALL II,DEM,58
+Boone,Precinct 36,State Senate,7,GARY JOHNGRASS,REP,29
+Boone,Precinct 36,State Senate,7,RON STOLLINGS,DEM,76
+Boone,Precinct 36,State House,23,BARRY L. BROWN,DEM,52
+Boone,Precinct 36,State House,23,DANNY RAY COOK,MTN,3
+Boone,Precinct 36,State House,23,JOSHUA NELSON,REP,61
+Boone,Precinct 36,County Commission/County Council,3,AARON BOGGS,REP,28
+Boone,Precinct 36,County Commission/County Council,3,EDDIE HENDRICKS,DEM,86
+Boone,Precinct 38,U.S. Senate,,BOB HENRY BABER,MTN,1
+Boone,Precinct 38,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Boone,Precinct 38,U.S. Senate,,NATALIE TENNANT,DEM,40
+Boone,Precinct 38,U.S. Senate,,PHIL HUDOK,CST,1
+Boone,Precinct 38,U.S. Senate,,SHELLEY MOORE CAPITO,REP,43
+Boone,Precinct 38,U.S. House,3,EVAN JENKINS,REP,36
+Boone,Precinct 38,U.S. House,3,NICK J. RAHALL II,DEM,48
+Boone,Precinct 38,State Senate,7,GARY JOHNGRASS,REP,21
+Boone,Precinct 38,State Senate,7,RON STOLLINGS,DEM,59
+Boone,Precinct 38,State House,23,BARRY L. BROWN,DEM,31
+Boone,Precinct 38,State House,23,DANNY RAY COOK,MTN,3
+Boone,Precinct 38,State House,23,JOSHUA NELSON,REP,50
+Boone,Precinct 38,County Commission/County Council,3,AARON BOGGS,REP,26
+Boone,Precinct 38,County Commission/County Council,3,EDDIE HENDRICKS,DEM,55
+Boone,Precinct 40,U.S. Senate,,BOB HENRY BABER,MTN,2
+Boone,Precinct 40,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Boone,Precinct 40,U.S. Senate,,NATALIE TENNANT,DEM,44
+Boone,Precinct 40,U.S. Senate,,PHIL HUDOK,CST,1
+Boone,Precinct 40,U.S. Senate,,SHELLEY MOORE CAPITO,REP,59
+Boone,Precinct 40,U.S. House,3,EVAN JENKINS,REP,43
+Boone,Precinct 40,U.S. House,3,NICK J. RAHALL II,DEM,58
+Boone,Precinct 40,State Senate,7,GARY JOHNGRASS,REP,26
+Boone,Precinct 40,State Senate,7,RON STOLLINGS,DEM,70
+Boone,Precinct 40,State House,23,BARRY L. BROWN,DEM,40
+Boone,Precinct 40,State House,23,DANNY RAY COOK,MTN,0
+Boone,Precinct 40,State House,23,JOSHUA NELSON,REP,61
+Boone,Precinct 40,County Commission/County Council,3,AARON BOGGS,REP,28
+Boone,Precinct 40,County Commission/County Council,3,EDDIE HENDRICKS,DEM,70
+Boone,Precinct 41,U.S. Senate,,BOB HENRY BABER,MTN,2
+Boone,Precinct 41,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Boone,Precinct 41,U.S. Senate,,NATALIE TENNANT,DEM,68
+Boone,Precinct 41,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 41,U.S. Senate,,SHELLEY MOORE CAPITO,REP,66
+Boone,Precinct 41,U.S. House,3,EVAN JENKINS,REP,54
+Boone,Precinct 41,U.S. House,3,NICK J. RAHALL II,DEM,77
+Boone,Precinct 41,State Senate,7,GARY JOHNGRASS,REP,31
+Boone,Precinct 41,State Senate,7,RON STOLLINGS,DEM,101
+Boone,Precinct 41,State House,23,BARRY L. BROWN,DEM,61
+Boone,Precinct 41,State House,23,DANNY RAY COOK,MTN,7
+Boone,Precinct 41,State House,23,JOSHUA NELSON,REP,72
+Boone,Precinct 41,County Commission/County Council,3,AARON BOGGS,REP,45
+Boone,Precinct 41,County Commission/County Council,3,EDDIE HENDRICKS,DEM,92
+Boone,Precinct 45,U.S. Senate,,BOB HENRY BABER,MTN,5
+Boone,Precinct 45,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Boone,Precinct 45,U.S. Senate,,NATALIE TENNANT,DEM,148
+Boone,Precinct 45,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 45,U.S. Senate,,SHELLEY MOORE CAPITO,REP,117
+Boone,Precinct 45,U.S. House,3,EVAN JENKINS,REP,82
+Boone,Precinct 45,U.S. House,3,NICK J. RAHALL II,DEM,176
+Boone,Precinct 45,State Senate,7,GARY JOHNGRASS,REP,45
+Boone,Precinct 45,State Senate,7,RON STOLLINGS,DEM,210
+Boone,Precinct 45,State House,23,BARRY L. BROWN,DEM,162
+Boone,Precinct 45,State House,23,DANNY RAY COOK,MTN,12
+Boone,Precinct 45,State House,23,JOSHUA NELSON,REP,95
+Boone,Precinct 45,County Commission/County Council,3,AARON BOGGS,REP,96
+Boone,Precinct 45,County Commission/County Council,3,EDDIE HENDRICKS,DEM,171
+Boone,Precinct 46,U.S. Senate,,BOB HENRY BABER,MTN,2
+Boone,Precinct 46,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Boone,Precinct 46,U.S. Senate,,NATALIE TENNANT,DEM,108
+Boone,Precinct 46,U.S. Senate,,PHIL HUDOK,CST,2
+Boone,Precinct 46,U.S. Senate,,SHELLEY MOORE CAPITO,REP,108
+Boone,Precinct 46,U.S. House,3,EVAN JENKINS,REP,86
+Boone,Precinct 46,U.S. House,3,NICK J. RAHALL II,DEM,131
+Boone,Precinct 46,State Senate,7,GARY JOHNGRASS,REP,51
+Boone,Precinct 46,State Senate,7,RON STOLLINGS,DEM,157
+Boone,Precinct 46,State House,23,BARRY L. BROWN,DEM,127
+Boone,Precinct 46,State House,23,DANNY RAY COOK,MTN,6
+Boone,Precinct 46,State House,23,JOSHUA NELSON,REP,87
+Boone,Precinct 46,County Commission/County Council,3,AARON BOGGS,REP,60
+Boone,Precinct 46,County Commission/County Council,3,EDDIE HENDRICKS,DEM,157
+Boone,Precinct 48,U.S. Senate,,BOB HENRY BABER,MTN,1
+Boone,Precinct 48,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Boone,Precinct 48,U.S. Senate,,NATALIE TENNANT,DEM,26
+Boone,Precinct 48,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 48,U.S. Senate,,SHELLEY MOORE CAPITO,REP,22
+Boone,Precinct 48,U.S. House,3,EVAN JENKINS,REP,15
+Boone,Precinct 48,U.S. House,3,NICK J. RAHALL II,DEM,26
+Boone,Precinct 48,State Senate,7,GARY JOHNGRASS,REP,9
+Boone,Precinct 48,State Senate,7,RON STOLLINGS,DEM,40
+Boone,Precinct 48,State House,23,BARRY L. BROWN,DEM,35
+Boone,Precinct 48,State House,23,DANNY RAY COOK,MTN,2
+Boone,Precinct 48,State House,23,JOSHUA NELSON,REP,11
+Boone,Precinct 48,County Commission/County Council,3,AARON BOGGS,REP,10
+Boone,Precinct 48,County Commission/County Council,3,EDDIE HENDRICKS,DEM,40
+Boone,Precinct 49,U.S. Senate,,BOB HENRY BABER,MTN,1
+Boone,Precinct 49,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Boone,Precinct 49,U.S. Senate,,NATALIE TENNANT,DEM,53
+Boone,Precinct 49,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 49,U.S. Senate,,SHELLEY MOORE CAPITO,REP,43
+Boone,Precinct 49,U.S. House,3,EVAN JENKINS,REP,34
+Boone,Precinct 49,U.S. House,3,NICK J. RAHALL II,DEM,56
+Boone,Precinct 49,State Senate,7,GARY JOHNGRASS,REP,19
+Boone,Precinct 49,State Senate,7,RON STOLLINGS,DEM,70
+Boone,Precinct 49,State House,23,BARRY L. BROWN,DEM,58
+Boone,Precinct 49,State House,23,DANNY RAY COOK,MTN,1
+Boone,Precinct 49,State House,23,JOSHUA NELSON,REP,33
+Boone,Precinct 49,County Commission/County Council,3,AARON BOGGS,REP,25
+Boone,Precinct 49,County Commission/County Council,3,EDDIE HENDRICKS,DEM,70
+Boone,Precinct 50,U.S. Senate,,BOB HENRY BABER,MTN,1
+Boone,Precinct 50,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Boone,Precinct 50,U.S. Senate,,NATALIE TENNANT,DEM,45
+Boone,Precinct 50,U.S. Senate,,PHIL HUDOK,CST,0
+Boone,Precinct 50,U.S. Senate,,SHELLEY MOORE CAPITO,REP,29
+Boone,Precinct 50,U.S. House,3,EVAN JENKINS,REP,16
+Boone,Precinct 50,U.S. House,3,NICK J. RAHALL II,DEM,55
+Boone,Precinct 50,State Senate,7,GARY JOHNGRASS,REP,14
+Boone,Precinct 50,State Senate,7,RON STOLLINGS,DEM,57
+Boone,Precinct 50,State House,23,BARRY L. BROWN,DEM,44
+Boone,Precinct 50,State House,23,DANNY RAY COOK,MTN,2
+Boone,Precinct 50,State House,23,JOSHUA NELSON,REP,23
+Boone,Precinct 50,County Commission/County Council,3,AARON BOGGS,REP,15
+Boone,Precinct 50,County Commission/County Council,3,EDDIE HENDRICKS,DEM,60
+Boone,Precinct 52,U.S. Senate,,BOB HENRY BABER,MTN,6
+Boone,Precinct 52,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Boone,Precinct 52,U.S. Senate,,NATALIE TENNANT,DEM,117
+Boone,Precinct 52,U.S. Senate,,PHIL HUDOK,CST,1
+Boone,Precinct 52,U.S. Senate,,SHELLEY MOORE CAPITO,REP,126
+Boone,Precinct 52,U.S. House,3,EVAN JENKINS,REP,84
+Boone,Precinct 52,U.S. House,3,NICK J. RAHALL II,DEM,155
+Boone,Precinct 52,State Senate,7,GARY JOHNGRASS,REP,54
+Boone,Precinct 52,State Senate,7,RON STOLLINGS,DEM,187
+Boone,Precinct 52,State House,23,BARRY L. BROWN,DEM,140
+Boone,Precinct 52,State House,23,DANNY RAY COOK,MTN,14
+Boone,Precinct 52,State House,23,JOSHUA NELSON,REP,97
+Boone,Precinct 52,County Commission/County Council,3,AARON BOGGS,REP,61
+Boone,Precinct 52,County Commission/County Council,3,EDDIE HENDRICKS,DEM,191
+Boone,Precinct 53,U.S. Senate,,BOB HENRY BABER,MTN,1
+Boone,Precinct 53,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Boone,Precinct 53,U.S. Senate,,NATALIE TENNANT,DEM,57
+Boone,Precinct 53,U.S. Senate,,PHIL HUDOK,CST,1
+Boone,Precinct 53,U.S. Senate,,SHELLEY MOORE CAPITO,REP,50
+Boone,Precinct 53,U.S. House,3,EVAN JENKINS,REP,43
+Boone,Precinct 53,U.S. House,3,NICK J. RAHALL II,DEM,66
+Boone,Precinct 53,State Senate,7,GARY JOHNGRASS,REP,21
+Boone,Precinct 53,State Senate,7,RON STOLLINGS,DEM,92
+Boone,Precinct 53,State House,23,BARRY L. BROWN,DEM,67
+Boone,Precinct 53,State House,23,DANNY RAY COOK,MTN,1
+Boone,Precinct 53,State House,23,JOSHUA NELSON,REP,47
+Boone,Precinct 53,County Commission/County Council,3,AARON BOGGS,REP,51
+Boone,Precinct 53,County Commission/County Council,3,EDDIE HENDRICKS,DEM,61

@@ -1,0 +1,561 @@
+county,precinct,office,district,candidate,party,votes
+Grant,Precinct 1,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,12,GARY L. WHITE,DEM,7
+Grant,Precinct 1,U.S. Senate,,DAVID B. WAMSLEY,DEM,2
+Grant,Precinct 1,U.S. Senate,,DENNIS MELTON,DEM,2
+Grant,Precinct 1,U.S. Senate,,LARRY EUGENE BUTCHER,REP,4
+Grant,Precinct 1,U.S. Senate,,MATTHEW DODRILL,REP,6
+Grant,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,5
+Grant,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,77
+Grant,Precinct 1,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,12,BARBARA GEORGE JUDY,REP,66
+Grant,Precinct 1,U.S. House,1,DAVID B. MCKINLEY,REP,72
+Grant,Precinct 1,U.S. House,1,GLEN B GAINER III,DEM,8
+Grant,Precinct 1,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,9
+Grant,Precinct 1,FOR SENATORIAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,11,GARY L WHITE,DEM,9
+Grant,Precinct 1,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,62
+Grant,Precinct 1,State Senate,11,GREGORY A. TUCKER,DEM,8
+Grant,Precinct 1,State Senate,11,ROBERT L. KARNES,REP,50
+Grant,Precinct 1,State Senate,11,STEVE FOSTER,REP,25
+Grant,Precinct 1,State House,54,ALLEN V. EVANS,REP,56
+Grant,Precinct 1,State House,54,KEVIN P. HAGERTY,REP,41
+Grant,Precinct 1,County Commission/County Council,12,DOUG SWICK,REP,66
+Grant,Precinct 1,County Commission/County Council,12,JERRY OURS,REP,37
+Grant,Precinct 1,Board Of Education,12,HUGH M HARRIS,,29
+Grant,Precinct 1,Board Of Education,12,JANIE BOBO BERG,,65
+Grant,Precinct 1,Board Of Education,12,JARED NATHAN AMTOWER,,54
+Grant,Precinct 1,Conservation District Supervisor,12,GERALD R SITES,,72
+Grant,Precinct 1,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,2
+Grant,Precinct 1,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,4
+Grant,Precinct 1,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,6
+Grant,Precinct 1,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,5
+Grant,Precinct 1,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,2
+Grant,Precinct 1,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,4
+Grant,Precinct 1,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,8
+Grant,Precinct 1,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,9
+Grant,Precinct 1,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,22
+Grant,Precinct 1,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,30
+Grant,Precinct 1,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,37
+Grant,Precinct 1,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,8
+Grant,Precinct 1,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,9
+Grant,Precinct 1,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,45
+Grant,Precinct 1,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,36
+Grant,Precinct 2,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,12,GARY L. WHITE,DEM,24
+Grant,Precinct 2,U.S. Senate,,DAVID B. WAMSLEY,DEM,4
+Grant,Precinct 2,U.S. Senate,,DENNIS MELTON,DEM,2
+Grant,Precinct 2,U.S. Senate,,LARRY EUGENE BUTCHER,REP,5
+Grant,Precinct 2,U.S. Senate,,MATTHEW DODRILL,REP,19
+Grant,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,28
+Grant,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,148
+Grant,Precinct 2,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,12,BARBARA GEORGE JUDY,REP,106
+Grant,Precinct 2,U.S. House,1,DAVID B. MCKINLEY,REP,142
+Grant,Precinct 2,U.S. House,1,GLEN B GAINER III,DEM,33
+Grant,Precinct 2,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,29
+Grant,Precinct 2,FOR SENATORIAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,11,GARY L WHITE,DEM,31
+Grant,Precinct 2,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,98
+Grant,Precinct 2,State Senate,11,GREGORY A. TUCKER,DEM,31
+Grant,Precinct 2,State Senate,11,ROBERT L. KARNES,REP,73
+Grant,Precinct 2,State Senate,11,STEVE FOSTER,REP,58
+Grant,Precinct 2,State House,54,ALLEN V. EVANS,REP,99
+Grant,Precinct 2,State House,54,KEVIN P. HAGERTY,REP,95
+Grant,Precinct 2,County Commission/County Council,12,DOUG SWICK,REP,156
+Grant,Precinct 2,County Commission/County Council,12,JERRY OURS,REP,50
+Grant,Precinct 2,Board Of Education,12,HUGH M HARRIS,,62
+Grant,Precinct 2,Board Of Education,12,JANIE BOBO BERG,,124
+Grant,Precinct 2,Board Of Education,12,JARED NATHAN AMTOWER,,127
+Grant,Precinct 2,Conservation District Supervisor,12,GERALD R SITES,,146
+Grant,Precinct 2,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,8
+Grant,Precinct 2,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,12
+Grant,Precinct 2,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,14
+Grant,Precinct 2,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,16
+Grant,Precinct 2,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,8
+Grant,Precinct 2,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,13
+Grant,Precinct 2,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,25
+Grant,Precinct 2,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,16
+Grant,Precinct 2,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,42
+Grant,Precinct 2,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,62
+Grant,Precinct 2,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,54
+Grant,Precinct 2,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,19
+Grant,Precinct 2,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,24
+Grant,Precinct 2,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,67
+Grant,Precinct 2,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,67
+Grant,Precinct 3,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,12,GARY L. WHITE,DEM,10
+Grant,Precinct 3,U.S. Senate,,DAVID B. WAMSLEY,DEM,2
+Grant,Precinct 3,U.S. Senate,,DENNIS MELTON,DEM,2
+Grant,Precinct 3,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Grant,Precinct 3,U.S. Senate,,MATTHEW DODRILL,REP,5
+Grant,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,10
+Grant,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,44
+Grant,Precinct 3,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,12,BARBARA GEORGE JUDY,REP,32
+Grant,Precinct 3,U.S. House,1,DAVID B. MCKINLEY,REP,44
+Grant,Precinct 3,U.S. House,1,GLEN B GAINER III,DEM,13
+Grant,Precinct 3,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,10
+Grant,Precinct 3,FOR SENATORIAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,11,GARY L WHITE,DEM,10
+Grant,Precinct 3,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,25
+Grant,Precinct 3,State Senate,11,GREGORY A. TUCKER,DEM,11
+Grant,Precinct 3,State Senate,11,ROBERT L. KARNES,REP,20
+Grant,Precinct 3,State Senate,11,STEVE FOSTER,REP,16
+Grant,Precinct 3,State House,54,ALLEN V. EVANS,REP,20
+Grant,Precinct 3,State House,54,KEVIN P. HAGERTY,REP,42
+Grant,Precinct 3,County Commission/County Council,12,DOUG SWICK,REP,43
+Grant,Precinct 3,County Commission/County Council,12,JERRY OURS,REP,22
+Grant,Precinct 3,Board Of Education,12,HUGH M HARRIS,,19
+Grant,Precinct 3,Board Of Education,12,JANIE BOBO BERG,,50
+Grant,Precinct 3,Board Of Education,12,JARED NATHAN AMTOWER,,35
+Grant,Precinct 3,Conservation District Supervisor,12,GERALD R SITES,,53
+Grant,Precinct 3,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,4
+Grant,Precinct 3,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,4
+Grant,Precinct 3,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,4
+Grant,Precinct 3,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,3
+Grant,Precinct 3,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,2
+Grant,Precinct 3,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,4
+Grant,Precinct 3,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,7
+Grant,Precinct 3,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,8
+Grant,Precinct 3,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,7
+Grant,Precinct 3,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,9
+Grant,Precinct 3,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,17
+Grant,Precinct 3,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,2
+Grant,Precinct 3,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,6
+Grant,Precinct 3,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,18
+Grant,Precinct 3,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,15
+Grant,Precinct 4,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,12,GARY L. WHITE,DEM,13
+Grant,Precinct 4,U.S. Senate,,DAVID B. WAMSLEY,DEM,1
+Grant,Precinct 4,U.S. Senate,,DENNIS MELTON,DEM,3
+Grant,Precinct 4,U.S. Senate,,LARRY EUGENE BUTCHER,REP,9
+Grant,Precinct 4,U.S. Senate,,MATTHEW DODRILL,REP,14
+Grant,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,10
+Grant,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,103
+Grant,Precinct 4,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,12,BARBARA GEORGE JUDY,REP,74
+Grant,Precinct 4,U.S. House,1,DAVID B. MCKINLEY,REP,90
+Grant,Precinct 4,U.S. House,1,GLEN B GAINER III,DEM,14
+Grant,Precinct 4,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,12
+Grant,Precinct 4,FOR SENATORIAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,11,GARY L WHITE,DEM,14
+Grant,Precinct 4,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,108
+Grant,Precinct 4,State Senate,11,GREGORY A. TUCKER,DEM,13
+Grant,Precinct 4,State Senate,11,ROBERT L. KARNES,REP,71
+Grant,Precinct 4,State Senate,11,STEVE FOSTER,REP,30
+Grant,Precinct 4,State House,54,ALLEN V. EVANS,REP,122
+Grant,Precinct 4,State House,54,KEVIN P. HAGERTY,REP,37
+Grant,Precinct 4,County Commission/County Council,12,DOUG SWICK,REP,83
+Grant,Precinct 4,County Commission/County Council,12,JERRY OURS,REP,72
+Grant,Precinct 4,Board Of Education,12,HUGH M HARRIS,,45
+Grant,Precinct 4,Board Of Education,12,JANIE BOBO BERG,,82
+Grant,Precinct 4,Board Of Education,12,JARED NATHAN AMTOWER,,81
+Grant,Precinct 4,Conservation District Supervisor,12,GERALD R SITES,,102
+Grant,Precinct 4,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,5
+Grant,Precinct 4,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,3
+Grant,Precinct 4,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,3
+Grant,Precinct 4,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,8
+Grant,Precinct 4,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,3
+Grant,Precinct 4,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,0
+Grant,Precinct 4,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,12
+Grant,Precinct 4,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,9
+Grant,Precinct 4,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,25
+Grant,Precinct 4,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,42
+Grant,Precinct 4,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,40
+Grant,Precinct 4,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,5
+Grant,Precinct 4,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,13
+Grant,Precinct 4,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,53
+Grant,Precinct 4,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,50
+Grant,Precinct 5,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,12,GARY L. WHITE,DEM,3
+Grant,Precinct 5,U.S. Senate,,DAVID B. WAMSLEY,DEM,0
+Grant,Precinct 5,U.S. Senate,,DENNIS MELTON,DEM,2
+Grant,Precinct 5,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Grant,Precinct 5,U.S. Senate,,MATTHEW DODRILL,REP,5
+Grant,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,1
+Grant,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,23
+Grant,Precinct 5,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,12,BARBARA GEORGE JUDY,REP,16
+Grant,Precinct 5,U.S. House,1,DAVID B. MCKINLEY,REP,19
+Grant,Precinct 5,U.S. House,1,GLEN B GAINER III,DEM,4
+Grant,Precinct 5,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,2
+Grant,Precinct 5,FOR SENATORIAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,11,GARY L WHITE,DEM,2
+Grant,Precinct 5,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,13
+Grant,Precinct 5,State Senate,11,GREGORY A. TUCKER,DEM,2
+Grant,Precinct 5,State Senate,11,ROBERT L. KARNES,REP,17
+Grant,Precinct 5,State Senate,11,STEVE FOSTER,REP,8
+Grant,Precinct 5,State House,54,ALLEN V. EVANS,REP,19
+Grant,Precinct 5,State House,54,KEVIN P. HAGERTY,REP,8
+Grant,Precinct 5,County Commission/County Council,12,DOUG SWICK,REP,24
+Grant,Precinct 5,County Commission/County Council,12,JERRY OURS,REP,9
+Grant,Precinct 5,Board Of Education,12,HUGH M HARRIS,,11
+Grant,Precinct 5,Board Of Education,12,JANIE BOBO BERG,,14
+Grant,Precinct 5,Board Of Education,12,JARED NATHAN AMTOWER,,16
+Grant,Precinct 5,Conservation District Supervisor,12,GERALD R SITES,,22
+Grant,Precinct 5,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,1
+Grant,Precinct 5,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,0
+Grant,Precinct 5,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,0
+Grant,Precinct 5,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,1
+Grant,Precinct 5,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,0
+Grant,Precinct 5,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,0
+Grant,Precinct 5,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,2
+Grant,Precinct 5,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,1
+Grant,Precinct 5,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,11
+Grant,Precinct 5,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,11
+Grant,Precinct 5,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,9
+Grant,Precinct 5,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,4
+Grant,Precinct 5,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,4
+Grant,Precinct 5,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,14
+Grant,Precinct 5,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,10
+Grant,Precinct 6,U.S. Senate,,DAVID B. WAMSLEY,DEM,2
+Grant,Precinct 6,U.S. Senate,,DENNIS MELTON,DEM,0
+Grant,Precinct 6,U.S. Senate,,LARRY EUGENE BUTCHER,REP,9
+Grant,Precinct 6,U.S. Senate,,MATTHEW DODRILL,REP,20
+Grant,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,6
+Grant,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,84
+Grant,Precinct 6,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,12,ALLAN KILE,REP,91
+Grant,Precinct 6,U.S. House,1,DAVID B. MCKINLEY,REP,89
+Grant,Precinct 6,U.S. House,1,GLEN B GAINER III,DEM,7
+Grant,Precinct 6,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,8
+Grant,Precinct 6,FOR SENATORIAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,11,GARY L WHITE,DEM,7
+Grant,Precinct 6,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,73
+Grant,Precinct 6,State Senate,11,GREGORY A. TUCKER,DEM,5
+Grant,Precinct 6,State Senate,11,ROBERT L. KARNES,REP,55
+Grant,Precinct 6,State Senate,11,STEVE FOSTER,REP,45
+Grant,Precinct 6,State House,54,ALLEN V. EVANS,REP,64
+Grant,Precinct 6,State House,54,KEVIN P. HAGERTY,REP,62
+Grant,Precinct 6,County Commission/County Council,12,DOUG SWICK,REP,84
+Grant,Precinct 6,County Commission/County Council,12,JERRY OURS,REP,40
+Grant,Precinct 6,Board Of Education,12,HUGH M HARRIS,,36
+Grant,Precinct 6,Board Of Education,12,JANIE BOBO BERG,,81
+Grant,Precinct 6,Board Of Education,12,JARED NATHAN AMTOWER,,69
+Grant,Precinct 6,Conservation District Supervisor,12,GERALD R SITES,,89
+Grant,Precinct 6,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,4
+Grant,Precinct 6,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,2
+Grant,Precinct 6,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,2
+Grant,Precinct 6,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,2
+Grant,Precinct 6,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,2
+Grant,Precinct 6,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,1
+Grant,Precinct 6,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,7
+Grant,Precinct 6,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,11
+Grant,Precinct 6,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,31
+Grant,Precinct 6,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,39
+Grant,Precinct 6,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,49
+Grant,Precinct 6,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,11
+Grant,Precinct 6,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,13
+Grant,Precinct 6,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,60
+Grant,Precinct 6,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,52
+Grant,Precinct 7,U.S. Senate,,DAVID B. WAMSLEY,DEM,7
+Grant,Precinct 7,U.S. Senate,,DENNIS MELTON,DEM,2
+Grant,Precinct 7,U.S. Senate,,LARRY EUGENE BUTCHER,REP,5
+Grant,Precinct 7,U.S. Senate,,MATTHEW DODRILL,REP,14
+Grant,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,11
+Grant,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,128
+Grant,Precinct 7,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,12,PEGGY NELSON,REP,121
+Grant,Precinct 7,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,12,RAYMOND NELSON,REP,117
+Grant,Precinct 7,U.S. House,1,DAVID B. MCKINLEY,REP,115
+Grant,Precinct 7,U.S. House,1,GLEN B GAINER III,DEM,14
+Grant,Precinct 7,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,16
+Grant,Precinct 7,FOR SENATORIAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,11,GARY L WHITE,DEM,18
+Grant,Precinct 7,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,94
+Grant,Precinct 7,State Senate,11,GREGORY A. TUCKER,DEM,17
+Grant,Precinct 7,State Senate,11,ROBERT L. KARNES,REP,76
+Grant,Precinct 7,State Senate,11,STEVE FOSTER,REP,46
+Grant,Precinct 7,State House,54,ALLEN V. EVANS,REP,96
+Grant,Precinct 7,State House,54,KEVIN P. HAGERTY,REP,72
+Grant,Precinct 7,County Commission/County Council,12,DOUG SWICK,REP,88
+Grant,Precinct 7,County Commission/County Council,12,JERRY OURS,REP,75
+Grant,Precinct 7,Board Of Education,12,HUGH M HARRIS,,58
+Grant,Precinct 7,Board Of Education,12,JANIE BOBO BERG,,103
+Grant,Precinct 7,Board Of Education,12,JARED NATHAN AMTOWER,,88
+Grant,Precinct 7,Conservation District Supervisor,12,GERALD R SITES,,119
+Grant,Precinct 7,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,10
+Grant,Precinct 7,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,7
+Grant,Precinct 7,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,3
+Grant,Precinct 7,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,8
+Grant,Precinct 7,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,3
+Grant,Precinct 7,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,7
+Grant,Precinct 7,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,17
+Grant,Precinct 7,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,13
+Grant,Precinct 7,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,46
+Grant,Precinct 7,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,54
+Grant,Precinct 7,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,48
+Grant,Precinct 7,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,17
+Grant,Precinct 7,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,8
+Grant,Precinct 7,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,84
+Grant,Precinct 7,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,64
+Grant,Precinct 8,U.S. Senate,,DAVID B. WAMSLEY,DEM,0
+Grant,Precinct 8,U.S. Senate,,DENNIS MELTON,DEM,5
+Grant,Precinct 8,U.S. Senate,,LARRY EUGENE BUTCHER,REP,7
+Grant,Precinct 8,U.S. Senate,,MATTHEW DODRILL,REP,10
+Grant,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,4
+Grant,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,45
+Grant,Precinct 8,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,12,PEGGY NELSON,REP,59
+Grant,Precinct 8,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,12,RAYMOND NELSON,REP,57
+Grant,Precinct 8,U.S. House,1,DAVID B. MCKINLEY,REP,50
+Grant,Precinct 8,U.S. House,1,GLEN B GAINER III,DEM,6
+Grant,Precinct 8,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,5
+Grant,Precinct 8,FOR SENATORIAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,11,GARY L WHITE,DEM,6
+Grant,Precinct 8,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,51
+Grant,Precinct 8,State Senate,11,GREGORY A. TUCKER,DEM,7
+Grant,Precinct 8,State Senate,11,ROBERT L. KARNES,REP,32
+Grant,Precinct 8,State Senate,11,STEVE FOSTER,REP,28
+Grant,Precinct 8,State House,54,ALLEN V. EVANS,REP,59
+Grant,Precinct 8,State House,54,KEVIN P. HAGERTY,REP,19
+Grant,Precinct 8,County Commission/County Council,12,DOUG SWICK,REP,39
+Grant,Precinct 8,County Commission/County Council,12,JERRY OURS,REP,38
+Grant,Precinct 8,Board Of Education,12,HUGH M HARRIS,,24
+Grant,Precinct 8,Board Of Education,12,JANIE BOBO BERG,,47
+Grant,Precinct 8,Board Of Education,12,JARED NATHAN AMTOWER,,37
+Grant,Precinct 8,Conservation District Supervisor,12,GERALD R SITES,,57
+Grant,Precinct 8,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,5
+Grant,Precinct 8,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,1
+Grant,Precinct 8,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,4
+Grant,Precinct 8,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,1
+Grant,Precinct 8,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,2
+Grant,Precinct 8,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,4
+Grant,Precinct 8,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,4
+Grant,Precinct 8,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,7
+Grant,Precinct 8,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,13
+Grant,Precinct 8,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,22
+Grant,Precinct 8,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,25
+Grant,Precinct 8,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,2
+Grant,Precinct 8,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,4
+Grant,Precinct 8,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,37
+Grant,Precinct 8,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,39
+Grant,Precinct 9,U.S. Senate,,DAVID B. WAMSLEY,DEM,2
+Grant,Precinct 9,U.S. Senate,,DENNIS MELTON,DEM,1
+Grant,Precinct 9,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Grant,Precinct 9,U.S. Senate,,MATTHEW DODRILL,REP,1
+Grant,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,0
+Grant,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,17
+Grant,Precinct 9,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,12,PEGGY NELSON,REP,16
+Grant,Precinct 9,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,12,RAYMOND NELSON,REP,16
+Grant,Precinct 9,U.S. House,1,DAVID B. MCKINLEY,REP,17
+Grant,Precinct 9,U.S. House,1,GLEN B GAINER III,DEM,4
+Grant,Precinct 9,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,3
+Grant,Precinct 9,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,18
+Grant,Precinct 9,State Senate,14,DAVE SYPOLT,REP,17
+Grant,Precinct 9,State Senate,14,STAN SHAVER,DEM,3
+Grant,Precinct 9,State House,54,ALLEN V. EVANS,REP,19
+Grant,Precinct 9,State House,54,KEVIN P. HAGERTY,REP,5
+Grant,Precinct 9,County Commission/County Council,12,DOUG SWICK,REP,8
+Grant,Precinct 9,County Commission/County Council,12,JERRY OURS,REP,14
+Grant,Precinct 9,Board Of Education,12,HUGH M HARRIS,,6
+Grant,Precinct 9,Board Of Education,12,JANIE BOBO BERG,,14
+Grant,Precinct 9,Board Of Education,12,JARED NATHAN AMTOWER,,23
+Grant,Precinct 9,Conservation District Supervisor,12,GERALD R SITES,,20
+Grant,Precinct 9,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,1
+Grant,Precinct 9,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,3
+Grant,Precinct 9,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,2
+Grant,Precinct 9,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,2
+Grant,Precinct 9,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,3
+Grant,Precinct 9,Republican State Executive Committee -- Male,14,MAX GROVE,REP,11
+Grant,Precinct 9,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,10
+Grant,Precinct 10,U.S. Senate,,DAVID B. WAMSLEY,DEM,1
+Grant,Precinct 10,U.S. Senate,,DENNIS MELTON,DEM,2
+Grant,Precinct 10,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Grant,Precinct 10,U.S. Senate,,MATTHEW DODRILL,REP,1
+Grant,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,6
+Grant,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,14
+Grant,Precinct 10,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,12,PEGGY NELSON,REP,14
+Grant,Precinct 10,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,12,RAYMOND NELSON,REP,16
+Grant,Precinct 10,U.S. House,1,DAVID B. MCKINLEY,REP,18
+Grant,Precinct 10,U.S. House,1,GLEN B GAINER III,DEM,7
+Grant,Precinct 10,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,5
+Grant,Precinct 10,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,14
+Grant,Precinct 10,State Senate,14,DAVE SYPOLT,REP,16
+Grant,Precinct 10,State Senate,14,STAN SHAVER,DEM,8
+Grant,Precinct 10,State House,54,ALLEN V. EVANS,REP,18
+Grant,Precinct 10,State House,54,KEVIN P. HAGERTY,REP,1
+Grant,Precinct 10,County Commission/County Council,12,DOUG SWICK,REP,6
+Grant,Precinct 10,County Commission/County Council,12,JERRY OURS,REP,12
+Grant,Precinct 10,Board Of Education,12,HUGH M HARRIS,,8
+Grant,Precinct 10,Board Of Education,12,JANIE BOBO BERG,,14
+Grant,Precinct 10,Board Of Education,12,JARED NATHAN AMTOWER,,28
+Grant,Precinct 10,Conservation District Supervisor,12,GERALD R SITES,,22
+Grant,Precinct 10,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,2
+Grant,Precinct 10,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,4
+Grant,Precinct 10,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,8
+Grant,Precinct 10,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,5
+Grant,Precinct 10,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,7
+Grant,Precinct 10,Republican State Executive Committee -- Male,14,MAX GROVE,REP,6
+Grant,Precinct 10,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,16
+Grant,Precinct 11,U.S. Senate,,DAVID B. WAMSLEY,DEM,0
+Grant,Precinct 11,U.S. Senate,,DENNIS MELTON,DEM,5
+Grant,Precinct 11,U.S. Senate,,LARRY EUGENE BUTCHER,REP,9
+Grant,Precinct 11,U.S. Senate,,MATTHEW DODRILL,REP,14
+Grant,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,6
+Grant,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,88
+Grant,Precinct 11,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,12,ALLAN KILE,REP,84
+Grant,Precinct 11,U.S. House,1,DAVID B. MCKINLEY,REP,92
+Grant,Precinct 11,U.S. House,1,GLEN B GAINER III,DEM,9
+Grant,Precinct 11,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,8
+Grant,Precinct 11,FOR SENATORIAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,11,GARY L WHITE,DEM,7
+Grant,Precinct 11,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,83
+Grant,Precinct 11,State Senate,11,GREGORY A. TUCKER,DEM,6
+Grant,Precinct 11,State Senate,11,ROBERT L. KARNES,REP,59
+Grant,Precinct 11,State Senate,11,STEVE FOSTER,REP,36
+Grant,Precinct 11,State House,54,ALLEN V. EVANS,REP,95
+Grant,Precinct 11,State House,54,KEVIN P. HAGERTY,REP,37
+Grant,Precinct 11,County Commission/County Council,12,DOUG SWICK,REP,53
+Grant,Precinct 11,County Commission/County Council,12,JERRY OURS,REP,80
+Grant,Precinct 11,Board Of Education,12,HUGH M HARRIS,,50
+Grant,Precinct 11,Board Of Education,12,JANIE BOBO BERG,,97
+Grant,Precinct 11,Board Of Education,12,JARED NATHAN AMTOWER,,72
+Grant,Precinct 11,Conservation District Supervisor,12,GERALD R SITES,,95
+Grant,Precinct 11,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,4
+Grant,Precinct 11,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,5
+Grant,Precinct 11,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,6
+Grant,Precinct 11,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,1
+Grant,Precinct 11,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,2
+Grant,Precinct 11,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,4
+Grant,Precinct 11,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,8
+Grant,Precinct 11,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,13
+Grant,Precinct 11,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,36
+Grant,Precinct 11,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,40
+Grant,Precinct 11,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,41
+Grant,Precinct 11,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,11
+Grant,Precinct 11,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,15
+Grant,Precinct 11,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,56
+Grant,Precinct 11,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,56
+Grant,Precinct 11A,U.S. Senate,,DAVID B. WAMSLEY,DEM,0
+Grant,Precinct 11A,U.S. Senate,,DENNIS MELTON,DEM,1
+Grant,Precinct 11A,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Grant,Precinct 11A,U.S. Senate,,MATTHEW DODRILL,REP,4
+Grant,Precinct 11A,U.S. Senate,,NATALIE TENNANT,DEM,4
+Grant,Precinct 11A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,30
+Grant,Precinct 11A,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,12,PEGGY NELSON,REP,30
+Grant,Precinct 11A,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,12,RAYMOND NELSON,REP,27
+Grant,Precinct 11A,U.S. House,1,DAVID B. MCKINLEY,REP,32
+Grant,Precinct 11A,U.S. House,1,GLEN B GAINER III,DEM,4
+Grant,Precinct 11A,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,5
+Grant,Precinct 11A,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,26
+Grant,Precinct 11A,State Senate,14,DAVE SYPOLT,REP,27
+Grant,Precinct 11A,State Senate,14,STAN SHAVER,DEM,5
+Grant,Precinct 11A,State House,54,ALLEN V. EVANS,REP,24
+Grant,Precinct 11A,State House,54,KEVIN P. HAGERTY,REP,26
+Grant,Precinct 11A,County Commission/County Council,12,DOUG SWICK,REP,33
+Grant,Precinct 11A,County Commission/County Council,12,JERRY OURS,REP,16
+Grant,Precinct 11A,Board Of Education,12,HUGH M HARRIS,,9
+Grant,Precinct 11A,Board Of Education,12,JANIE BOBO BERG,,32
+Grant,Precinct 11A,Board Of Education,12,JARED NATHAN AMTOWER,,25
+Grant,Precinct 11A,Conservation District Supervisor,12,GERALD R SITES,,40
+Grant,Precinct 11A,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,1
+Grant,Precinct 11A,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,4
+Grant,Precinct 11A,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,4
+Grant,Precinct 11A,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,5
+Grant,Precinct 11A,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,4
+Grant,Precinct 11A,Republican State Executive Committee -- Male,14,MAX GROVE,REP,8
+Grant,Precinct 11A,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,15
+Grant,Precinct 12,U.S. Senate,,DAVID B. WAMSLEY,DEM,0
+Grant,Precinct 12,U.S. Senate,,DENNIS MELTON,DEM,5
+Grant,Precinct 12,U.S. Senate,,LARRY EUGENE BUTCHER,REP,6
+Grant,Precinct 12,U.S. Senate,,MATTHEW DODRILL,REP,19
+Grant,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,7
+Grant,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,121
+Grant,Precinct 12,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,12,ALLAN KILE,REP,109
+Grant,Precinct 12,U.S. House,1,DAVID B. MCKINLEY,REP,123
+Grant,Precinct 12,U.S. House,1,GLEN B GAINER III,DEM,13
+Grant,Precinct 12,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,12
+Grant,Precinct 12,FOR SENATORIAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,11,GARY L WHITE,DEM,12
+Grant,Precinct 12,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,101
+Grant,Precinct 12,State Senate,11,GREGORY A. TUCKER,DEM,10
+Grant,Precinct 12,State Senate,11,ROBERT L. KARNES,REP,73
+Grant,Precinct 12,State Senate,11,STEVE FOSTER,REP,57
+Grant,Precinct 12,State House,54,ALLEN V. EVANS,REP,98
+Grant,Precinct 12,State House,54,KEVIN P. HAGERTY,REP,84
+Grant,Precinct 12,County Commission/County Council,12,DOUG SWICK,REP,110
+Grant,Precinct 12,County Commission/County Council,12,JERRY OURS,REP,76
+Grant,Precinct 12,Board Of Education,12,HUGH M HARRIS,,55
+Grant,Precinct 12,Board Of Education,12,JANIE BOBO BERG,,114
+Grant,Precinct 12,Board Of Education,12,JARED NATHAN AMTOWER,,110
+Grant,Precinct 12,Conservation District Supervisor,12,GERALD R SITES,,116
+Grant,Precinct 12,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,5
+Grant,Precinct 12,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,5
+Grant,Precinct 12,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,6
+Grant,Precinct 12,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,4
+Grant,Precinct 12,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,3
+Grant,Precinct 12,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,5
+Grant,Precinct 12,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,9
+Grant,Precinct 12,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,19
+Grant,Precinct 12,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,38
+Grant,Precinct 12,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,51
+Grant,Precinct 12,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,63
+Grant,Precinct 12,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,16
+Grant,Precinct 12,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,12
+Grant,Precinct 12,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,84
+Grant,Precinct 12,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,75
+Grant,Precinct 13,U.S. Senate,,DAVID B. WAMSLEY,DEM,0
+Grant,Precinct 13,U.S. Senate,,DENNIS MELTON,DEM,3
+Grant,Precinct 13,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Grant,Precinct 13,U.S. Senate,,MATTHEW DODRILL,REP,13
+Grant,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,4
+Grant,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,41
+Grant,Precinct 13,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,12,ALLAN KILE,REP,38
+Grant,Precinct 13,U.S. House,1,DAVID B. MCKINLEY,REP,47
+Grant,Precinct 13,U.S. House,1,GLEN B GAINER III,DEM,6
+Grant,Precinct 13,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,6
+Grant,Precinct 13,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,37
+Grant,Precinct 13,State Senate,14,DAVE SYPOLT,REP,39
+Grant,Precinct 13,State Senate,14,STAN SHAVER,DEM,6
+Grant,Precinct 13,State House,54,ALLEN V. EVANS,REP,28
+Grant,Precinct 13,State House,54,KEVIN P. HAGERTY,REP,31
+Grant,Precinct 13,County Commission/County Council,12,DOUG SWICK,REP,35
+Grant,Precinct 13,County Commission/County Council,12,JERRY OURS,REP,22
+Grant,Precinct 13,Board Of Education,12,HUGH M HARRIS,,24
+Grant,Precinct 13,Board Of Education,12,JANIE BOBO BERG,,34
+Grant,Precinct 13,Board Of Education,12,JARED NATHAN AMTOWER,,32
+Grant,Precinct 13,Conservation District Supervisor,12,GERALD R SITES,,49
+Grant,Precinct 13,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,3
+Grant,Precinct 13,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,6
+Grant,Precinct 13,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,1
+Grant,Precinct 13,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,4
+Grant,Precinct 13,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,5
+Grant,Precinct 13,Republican State Executive Committee -- Male,14,MAX GROVE,REP,19
+Grant,Precinct 13,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,31
+Grant,Precinct 14,U.S. Senate,,DAVID B. WAMSLEY,DEM,1
+Grant,Precinct 14,U.S. Senate,,DENNIS MELTON,DEM,1
+Grant,Precinct 14,U.S. Senate,,LARRY EUGENE BUTCHER,REP,6
+Grant,Precinct 14,U.S. Senate,,MATTHEW DODRILL,REP,3
+Grant,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,7
+Grant,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,39
+Grant,Precinct 14,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,12,PEGGY NELSON,REP,39
+Grant,Precinct 14,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,12,RAYMOND NELSON,REP,35
+Grant,Precinct 14,U.S. House,1,DAVID B. MCKINLEY,REP,41
+Grant,Precinct 14,U.S. House,1,GLEN B GAINER III,DEM,6
+Grant,Precinct 14,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,7
+Grant,Precinct 14,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,38
+Grant,Precinct 14,State Senate,14,DAVE SYPOLT,REP,35
+Grant,Precinct 14,State Senate,14,STAN SHAVER,DEM,7
+Grant,Precinct 14,State House,54,ALLEN V. EVANS,REP,47
+Grant,Precinct 14,State House,54,KEVIN P. HAGERTY,REP,13
+Grant,Precinct 14,County Commission/County Council,12,DOUG SWICK,REP,16
+Grant,Precinct 14,County Commission/County Council,12,JERRY OURS,REP,44
+Grant,Precinct 14,Board Of Education,12,HUGH M HARRIS,,18
+Grant,Precinct 14,Board Of Education,12,JANIE BOBO BERG,,43
+Grant,Precinct 14,Board Of Education,12,JARED NATHAN AMTOWER,,49
+Grant,Precinct 14,Conservation District Supervisor,12,GERALD R SITES,,49
+Grant,Precinct 14,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,1
+Grant,Precinct 14,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,7
+Grant,Precinct 14,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,3
+Grant,Precinct 14,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,5
+Grant,Precinct 14,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,6
+Grant,Precinct 14,Republican State Executive Committee -- Male,14,MAX GROVE,REP,19
+Grant,Precinct 14,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,30
+Grant,Precinct 15,U.S. Senate,,DAVID B. WAMSLEY,DEM,1
+Grant,Precinct 15,U.S. Senate,,DENNIS MELTON,DEM,3
+Grant,Precinct 15,U.S. Senate,,LARRY EUGENE BUTCHER,REP,4
+Grant,Precinct 15,U.S. Senate,,MATTHEW DODRILL,REP,10
+Grant,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,8
+Grant,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,43
+Grant,Precinct 15,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,12,PEGGY NELSON,REP,44
+Grant,Precinct 15,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,12,RAYMOND NELSON,REP,42
+Grant,Precinct 15,U.S. House,1,DAVID B. MCKINLEY,REP,52
+Grant,Precinct 15,U.S. House,1,GLEN B GAINER III,DEM,10
+Grant,Precinct 15,FOR CONGRESSIONAL DEMOCRATIC EXECUTIVE COMMITTEE - Male,1,GARY L WHITE,DEM,8
+Grant,Precinct 15,FOR DELEGATE REPUBLICAN EXECUTIVE COMMITTEE - Female,54,BEVERLY EVANS,REP,30
+Grant,Precinct 15,State Senate,14,DAVE SYPOLT,REP,52
+Grant,Precinct 15,State Senate,14,STAN SHAVER,DEM,12
+Grant,Precinct 15,State House,54,ALLEN V. EVANS,REP,38
+Grant,Precinct 15,State House,54,KEVIN P. HAGERTY,REP,26
+Grant,Precinct 15,County Commission/County Council,12,DOUG SWICK,REP,28
+Grant,Precinct 15,County Commission/County Council,12,JERRY OURS,REP,36
+Grant,Precinct 15,Board Of Education,12,HUGH M HARRIS,,10
+Grant,Precinct 15,Board Of Education,12,JANIE BOBO BERG,,36
+Grant,Precinct 15,Board Of Education,12,JARED NATHAN AMTOWER,,67
+Grant,Precinct 15,Conservation District Supervisor,12,GERALD R SITES,,52
+Grant,Precinct 15,Democratic State Executive Committee -- Female,14,CARYE L. BLANEY,DEM,1
+Grant,Precinct 15,Democratic State Executive Committee -- Female,14,CYNTHIA CORWIN WALTERS,DEM,9
+Grant,Precinct 15,Democratic State Executive Committee -- Female,14,RITA MCCROBIE,DEM,4
+Grant,Precinct 15,Democratic State Executive Committee -- Male,14,"J.M. ""MIKE"" WITHERS",DEM,5
+Grant,Precinct 15,Democratic State Executive Committee -- Male,14,JEREMY B. COOPER,DEM,9
+Grant,Precinct 15,Republican State Executive Committee -- Male,14,MAX GROVE,REP,17
+Grant,Precinct 15,Republican State Executive Committee -- Male,14,SCOTT A. DEWITT,REP,43

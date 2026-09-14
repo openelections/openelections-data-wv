@@ -1,0 +1,496 @@
+county,precinct,office,district,candidate,party,votes
+Logan,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,6
+Logan,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Logan,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,116
+Logan,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,1
+Logan,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,132
+Logan,Precinct 1,U.S. House,3,EVAN JENKINS,REP,112
+Logan,Precinct 1,U.S. House,3,NICK J. RAHALL II,DEM,137
+Logan,Precinct 1,State Senate,7,GARY JOHNGRASS,REP,61
+Logan,Precinct 1,State Senate,7,RON STOLLINGS,DEM,163
+Logan,Precinct 1,State House,24,LARRY E. ROGERS,IND,57
+Logan,Precinct 1,State House,24,RALPH RODIGHIERO,DEM,203
+Logan,Precinct 1,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,115
+Logan,Precinct 1,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,149
+Logan,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,1
+Logan,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Logan,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,159
+Logan,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,1
+Logan,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,294
+Logan,Precinct 2,U.S. House,3,EVAN JENKINS,REP,236
+Logan,Precinct 2,U.S. House,3,NICK J. RAHALL II,DEM,210
+Logan,Precinct 2,State Senate,7,GARY JOHNGRASS,REP,122
+Logan,Precinct 2,State Senate,7,RON STOLLINGS,DEM,300
+Logan,Precinct 2,State House,22,GARY MCCALLISTER,DEM,152
+Logan,Precinct 2,State House,22,JEFF ELDRIDGE,DEM,269
+Logan,Precinct 2,State House,22,JUSTIN MULLINS,REP,180
+Logan,Precinct 2,State House,22,MICHEL G. MOFFATT,REP,122
+Logan,Precinct 2,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,303
+Logan,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,2
+Logan,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Logan,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,119
+Logan,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,294
+Logan,Precinct 4,U.S. House,3,EVAN JENKINS,REP,262
+Logan,Precinct 4,U.S. House,3,NICK J. RAHALL II,DEM,138
+Logan,Precinct 4,State Senate,7,GARY JOHNGRASS,REP,110
+Logan,Precinct 4,State Senate,7,RON STOLLINGS,DEM,272
+Logan,Precinct 4,State House,24,LARRY E. ROGERS,IND,152
+Logan,Precinct 4,State House,24,RALPH RODIGHIERO,DEM,236
+Logan,Precinct 4,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,188
+Logan,Precinct 4,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,270
+Logan,Precinct 5A,U.S. Senate,,BOB HENRY BABER,MTN,2
+Logan,Precinct 5A,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Logan,Precinct 5A,U.S. Senate,,NATALIE TENNANT,DEM,85
+Logan,Precinct 5A,U.S. Senate,,PHIL HUDOK,CST,1
+Logan,Precinct 5A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,163
+Logan,Precinct 5A,U.S. House,3,EVAN JENKINS,REP,106
+Logan,Precinct 5A,U.S. House,3,NICK J. RAHALL II,DEM,132
+Logan,Precinct 5A,State Senate,7,GARY JOHNGRASS,REP,61
+Logan,Precinct 5A,State Senate,7,RON STOLLINGS,DEM,173
+Logan,Precinct 5A,State House,22,GARY MCCALLISTER,DEM,76
+Logan,Precinct 5A,State House,22,JEFF ELDRIDGE,DEM,150
+Logan,Precinct 5A,State House,22,JUSTIN MULLINS,REP,91
+Logan,Precinct 5A,State House,22,MICHEL G. MOFFATT,REP,74
+Logan,Precinct 5A,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,186
+Logan,Precinct 5B,U.S. Senate,,BOB HENRY BABER,MTN,0
+Logan,Precinct 5B,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Logan,Precinct 5B,U.S. Senate,,NATALIE TENNANT,DEM,3
+Logan,Precinct 5B,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 5B,U.S. Senate,,SHELLEY MOORE CAPITO,REP,6
+Logan,Precinct 5B,U.S. House,3,EVAN JENKINS,REP,5
+Logan,Precinct 5B,U.S. House,3,NICK J. RAHALL II,DEM,5
+Logan,Precinct 5B,State Senate,7,GARY JOHNGRASS,REP,1
+Logan,Precinct 5B,State Senate,7,RON STOLLINGS,DEM,9
+Logan,Precinct 5B,State House,24,LARRY E. ROGERS,IND,3
+Logan,Precinct 5B,State House,24,RALPH RODIGHIERO,DEM,7
+Logan,Precinct 5B,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,5
+Logan,Precinct 5B,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,6
+Logan,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,0
+Logan,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Logan,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,94
+Logan,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,2
+Logan,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,233
+Logan,Precinct 6,U.S. House,3,EVAN JENKINS,REP,192
+Logan,Precinct 6,U.S. House,3,NICK J. RAHALL II,DEM,131
+Logan,Precinct 6,State Senate,7,GARY JOHNGRASS,REP,87
+Logan,Precinct 6,State Senate,7,RON STOLLINGS,DEM,225
+Logan,Precinct 6,State House,24,LARRY E. ROGERS,IND,98
+Logan,Precinct 6,State House,24,RALPH RODIGHIERO,DEM,220
+Logan,Precinct 6,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,164
+Logan,Precinct 6,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,242
+Logan,Precinct 7A,U.S. Senate,,BOB HENRY BABER,MTN,0
+Logan,Precinct 7A,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Logan,Precinct 7A,U.S. Senate,,NATALIE TENNANT,DEM,16
+Logan,Precinct 7A,U.S. Senate,,PHIL HUDOK,CST,1
+Logan,Precinct 7A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,31
+Logan,Precinct 7A,U.S. House,3,EVAN JENKINS,REP,24
+Logan,Precinct 7A,U.S. House,3,NICK J. RAHALL II,DEM,25
+Logan,Precinct 7A,State Senate,7,GARY JOHNGRASS,REP,9
+Logan,Precinct 7A,State Senate,7,RON STOLLINGS,DEM,36
+Logan,Precinct 7A,State House,22,GARY MCCALLISTER,DEM,10
+Logan,Precinct 7A,State House,22,JEFF ELDRIDGE,DEM,30
+Logan,Precinct 7A,State House,22,JUSTIN MULLINS,REP,24
+Logan,Precinct 7A,State House,22,MICHEL G. MOFFATT,REP,14
+Logan,Precinct 7A,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,34
+Logan,Precinct 7B,U.S. Senate,,BOB HENRY BABER,MTN,4
+Logan,Precinct 7B,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Logan,Precinct 7B,U.S. Senate,,NATALIE TENNANT,DEM,68
+Logan,Precinct 7B,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 7B,U.S. Senate,,SHELLEY MOORE CAPITO,REP,163
+Logan,Precinct 7B,U.S. House,3,EVAN JENKINS,REP,129
+Logan,Precinct 7B,U.S. House,3,NICK J. RAHALL II,DEM,98
+Logan,Precinct 7B,State Senate,7,GARY JOHNGRASS,REP,61
+Logan,Precinct 7B,State Senate,7,RON STOLLINGS,DEM,147
+Logan,Precinct 7B,State House,24,LARRY E. ROGERS,IND,57
+Logan,Precinct 7B,State House,24,RALPH RODIGHIERO,DEM,182
+Logan,Precinct 7B,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,93
+Logan,Precinct 7B,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,163
+Logan,Precinct 8,U.S. Senate,,BOB HENRY BABER,MTN,0
+Logan,Precinct 8,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Logan,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,51
+Logan,Precinct 8,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,129
+Logan,Precinct 8,U.S. House,3,EVAN JENKINS,REP,93
+Logan,Precinct 8,U.S. House,3,NICK J. RAHALL II,DEM,81
+Logan,Precinct 8,State Senate,7,GARY JOHNGRASS,REP,48
+Logan,Precinct 8,State Senate,7,RON STOLLINGS,DEM,128
+Logan,Precinct 8,State House,24,LARRY E. ROGERS,IND,46
+Logan,Precinct 8,State House,24,RALPH RODIGHIERO,DEM,106
+Logan,Precinct 8,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,96
+Logan,Precinct 8,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,132
+Logan,Precinct 10,U.S. Senate,,BOB HENRY BABER,MTN,0
+Logan,Precinct 10,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Logan,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,46
+Logan,Precinct 10,U.S. Senate,,PHIL HUDOK,CST,1
+Logan,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,56
+Logan,Precinct 10,U.S. House,3,EVAN JENKINS,REP,40
+Logan,Precinct 10,U.S. House,3,NICK J. RAHALL II,DEM,64
+Logan,Precinct 10,State Senate,7,GARY JOHNGRASS,REP,25
+Logan,Precinct 10,State Senate,7,RON STOLLINGS,DEM,76
+Logan,Precinct 10,State House,24,LARRY E. ROGERS,IND,31
+Logan,Precinct 10,State House,24,RALPH RODIGHIERO,DEM,74
+Logan,Precinct 10,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,61
+Logan,Precinct 10,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,81
+Logan,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,2
+Logan,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Logan,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,59
+Logan,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,112
+Logan,Precinct 11,U.S. House,3,EVAN JENKINS,REP,78
+Logan,Precinct 11,U.S. House,3,NICK J. RAHALL II,DEM,88
+Logan,Precinct 11,State Senate,7,GARY JOHNGRASS,REP,34
+Logan,Precinct 11,State Senate,7,RON STOLLINGS,DEM,119
+Logan,Precinct 11,State House,24,LARRY E. ROGERS,IND,61
+Logan,Precinct 11,State House,24,RALPH RODIGHIERO,DEM,117
+Logan,Precinct 11,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,82
+Logan,Precinct 11,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,125
+Logan,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,0
+Logan,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Logan,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,56
+Logan,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,2
+Logan,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,80
+Logan,Precinct 13,U.S. House,3,EVAN JENKINS,REP,51
+Logan,Precinct 13,U.S. House,3,NICK J. RAHALL II,DEM,77
+Logan,Precinct 13,State Senate,7,GARY JOHNGRASS,REP,23
+Logan,Precinct 13,State Senate,7,RON STOLLINGS,DEM,105
+Logan,Precinct 13,State House,24,LARRY E. ROGERS,IND,54
+Logan,Precinct 13,State House,24,RALPH RODIGHIERO,DEM,92
+Logan,Precinct 13,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,61
+Logan,Precinct 13,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,93
+Logan,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,1
+Logan,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Logan,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,29
+Logan,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,1
+Logan,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,90
+Logan,Precinct 14,U.S. House,3,EVAN JENKINS,REP,62
+Logan,Precinct 14,U.S. House,3,NICK J. RAHALL II,DEM,53
+Logan,Precinct 14,State Senate,7,GARY JOHNGRASS,REP,24
+Logan,Precinct 14,State Senate,7,RON STOLLINGS,DEM,86
+Logan,Precinct 14,State House,24,LARRY E. ROGERS,IND,45
+Logan,Precinct 14,State House,24,RALPH RODIGHIERO,DEM,64
+Logan,Precinct 14,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,65
+Logan,Precinct 14,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,90
+Logan,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,3
+Logan,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Logan,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,151
+Logan,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,1
+Logan,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,326
+Logan,Precinct 15,U.S. House,3,EVAN JENKINS,REP,256
+Logan,Precinct 15,U.S. House,3,NICK J. RAHALL II,DEM,201
+Logan,Precinct 15,State Senate,7,GARY JOHNGRASS,REP,127
+Logan,Precinct 15,State Senate,7,RON STOLLINGS,DEM,319
+Logan,Precinct 15,State House,24,LARRY E. ROGERS,IND,140
+Logan,Precinct 15,State House,24,RALPH RODIGHIERO,DEM,319
+Logan,Precinct 15,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,242
+Logan,Precinct 15,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,329
+Logan,Precinct 20,U.S. Senate,,BOB HENRY BABER,MTN,2
+Logan,Precinct 20,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Logan,Precinct 20,U.S. Senate,,NATALIE TENNANT,DEM,114
+Logan,Precinct 20,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 20,U.S. Senate,,SHELLEY MOORE CAPITO,REP,135
+Logan,Precinct 20,U.S. House,3,EVAN JENKINS,REP,94
+Logan,Precinct 20,U.S. House,3,NICK J. RAHALL II,DEM,150
+Logan,Precinct 20,State Senate,7,GARY JOHNGRASS,REP,49
+Logan,Precinct 20,State Senate,7,RON STOLLINGS,DEM,176
+Logan,Precinct 20,State House,24,LARRY E. ROGERS,IND,46
+Logan,Precinct 20,State House,24,RALPH RODIGHIERO,DEM,143
+Logan,Precinct 20,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,195
+Logan,Precinct 20,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,185
+Logan,Precinct 21,U.S. Senate,,BOB HENRY BABER,MTN,1
+Logan,Precinct 21,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Logan,Precinct 21,U.S. Senate,,NATALIE TENNANT,DEM,87
+Logan,Precinct 21,U.S. Senate,,PHIL HUDOK,CST,1
+Logan,Precinct 21,U.S. Senate,,SHELLEY MOORE CAPITO,REP,95
+Logan,Precinct 21,U.S. House,3,EVAN JENKINS,REP,70
+Logan,Precinct 21,U.S. House,3,NICK J. RAHALL II,DEM,111
+Logan,Precinct 21,State Senate,7,GARY JOHNGRASS,REP,47
+Logan,Precinct 21,State Senate,7,RON STOLLINGS,DEM,112
+Logan,Precinct 21,State House,24,LARRY E. ROGERS,IND,28
+Logan,Precinct 21,State House,24,RALPH RODIGHIERO,DEM,97
+Logan,Precinct 21,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,151
+Logan,Precinct 21,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,129
+Logan,Precinct 22,U.S. Senate,,BOB HENRY BABER,MTN,3
+Logan,Precinct 22,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Logan,Precinct 22,U.S. Senate,,NATALIE TENNANT,DEM,47
+Logan,Precinct 22,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 22,U.S. Senate,,SHELLEY MOORE CAPITO,REP,56
+Logan,Precinct 22,U.S. House,3,EVAN JENKINS,REP,44
+Logan,Precinct 22,U.S. House,3,NICK J. RAHALL II,DEM,60
+Logan,Precinct 22,State Senate,7,GARY JOHNGRASS,REP,24
+Logan,Precinct 22,State Senate,7,RON STOLLINGS,DEM,72
+Logan,Precinct 22,State House,24,LARRY E. ROGERS,IND,16
+Logan,Precinct 22,State House,24,RALPH RODIGHIERO,DEM,55
+Logan,Precinct 22,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,90
+Logan,Precinct 22,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,86
+Logan,Precinct 25,U.S. Senate,,BOB HENRY BABER,MTN,0
+Logan,Precinct 25,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Logan,Precinct 25,U.S. Senate,,NATALIE TENNANT,DEM,82
+Logan,Precinct 25,U.S. Senate,,PHIL HUDOK,CST,1
+Logan,Precinct 25,U.S. Senate,,SHELLEY MOORE CAPITO,REP,119
+Logan,Precinct 25,U.S. House,3,EVAN JENKINS,REP,90
+Logan,Precinct 25,U.S. House,3,NICK J. RAHALL II,DEM,101
+Logan,Precinct 25,State Senate,7,GARY JOHNGRASS,REP,56
+Logan,Precinct 25,State Senate,7,RON STOLLINGS,DEM,120
+Logan,Precinct 25,State House,24,LARRY E. ROGERS,IND,49
+Logan,Precinct 25,State House,24,RALPH RODIGHIERO,DEM,103
+Logan,Precinct 25,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,145
+Logan,Precinct 25,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,142
+Logan,Precinct 26,U.S. Senate,,BOB HENRY BABER,MTN,2
+Logan,Precinct 26,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Logan,Precinct 26,U.S. Senate,,NATALIE TENNANT,DEM,90
+Logan,Precinct 26,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 26,U.S. Senate,,SHELLEY MOORE CAPITO,REP,141
+Logan,Precinct 26,U.S. House,3,EVAN JENKINS,REP,107
+Logan,Precinct 26,U.S. House,3,NICK J. RAHALL II,DEM,127
+Logan,Precinct 26,State Senate,7,GARY JOHNGRASS,REP,44
+Logan,Precinct 26,State Senate,7,RON STOLLINGS,DEM,167
+Logan,Precinct 26,State House,24,LARRY E. ROGERS,IND,57
+Logan,Precinct 26,State House,24,RALPH RODIGHIERO,DEM,100
+Logan,Precinct 26,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,190
+Logan,Precinct 26,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,172
+Logan,Precinct 27,U.S. Senate,,BOB HENRY BABER,MTN,3
+Logan,Precinct 27,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Logan,Precinct 27,U.S. Senate,,NATALIE TENNANT,DEM,149
+Logan,Precinct 27,U.S. Senate,,PHIL HUDOK,CST,2
+Logan,Precinct 27,U.S. Senate,,SHELLEY MOORE CAPITO,REP,191
+Logan,Precinct 27,U.S. House,3,EVAN JENKINS,REP,156
+Logan,Precinct 27,U.S. House,3,NICK J. RAHALL II,DEM,183
+Logan,Precinct 27,State Senate,7,GARY JOHNGRASS,REP,82
+Logan,Precinct 27,State Senate,7,RON STOLLINGS,DEM,222
+Logan,Precinct 27,State House,24,LARRY E. ROGERS,IND,89
+Logan,Precinct 27,State House,24,RALPH RODIGHIERO,DEM,179
+Logan,Precinct 27,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,241
+Logan,Precinct 27,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,244
+Logan,Precinct 28,U.S. Senate,,BOB HENRY BABER,MTN,1
+Logan,Precinct 28,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Logan,Precinct 28,U.S. Senate,,NATALIE TENNANT,DEM,42
+Logan,Precinct 28,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 28,U.S. Senate,,SHELLEY MOORE CAPITO,REP,40
+Logan,Precinct 28,U.S. House,3,EVAN JENKINS,REP,29
+Logan,Precinct 28,U.S. House,3,NICK J. RAHALL II,DEM,51
+Logan,Precinct 28,State Senate,7,GARY JOHNGRASS,REP,11
+Logan,Precinct 28,State Senate,7,RON STOLLINGS,DEM,59
+Logan,Precinct 28,State House,24,LARRY E. ROGERS,IND,19
+Logan,Precinct 28,State House,24,RALPH RODIGHIERO,DEM,40
+Logan,Precinct 28,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,61
+Logan,Precinct 28,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,62
+Logan,Precinct 31,U.S. Senate,,BOB HENRY BABER,MTN,0
+Logan,Precinct 31,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Logan,Precinct 31,U.S. Senate,,NATALIE TENNANT,DEM,32
+Logan,Precinct 31,U.S. Senate,,PHIL HUDOK,CST,2
+Logan,Precinct 31,U.S. Senate,,SHELLEY MOORE CAPITO,REP,61
+Logan,Precinct 31,U.S. House,3,EVAN JENKINS,REP,50
+Logan,Precinct 31,U.S. House,3,NICK J. RAHALL II,DEM,40
+Logan,Precinct 31,State Senate,7,GARY JOHNGRASS,REP,17
+Logan,Precinct 31,State Senate,7,RON STOLLINGS,DEM,68
+Logan,Precinct 31,State House,24,LARRY E. ROGERS,IND,30
+Logan,Precinct 31,State House,24,RALPH RODIGHIERO,DEM,50
+Logan,Precinct 31,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,50
+Logan,Precinct 31,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,68
+Logan,Precinct 36,U.S. Senate,,BOB HENRY BABER,MTN,1
+Logan,Precinct 36,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Logan,Precinct 36,U.S. Senate,,NATALIE TENNANT,DEM,61
+Logan,Precinct 36,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 36,U.S. Senate,,SHELLEY MOORE CAPITO,REP,74
+Logan,Precinct 36,U.S. House,3,EVAN JENKINS,REP,55
+Logan,Precinct 36,U.S. House,3,NICK J. RAHALL II,DEM,72
+Logan,Precinct 36,State Senate,7,GARY JOHNGRASS,REP,23
+Logan,Precinct 36,State Senate,7,RON STOLLINGS,DEM,100
+Logan,Precinct 36,State House,24,LARRY E. ROGERS,IND,41
+Logan,Precinct 36,State House,24,RALPH RODIGHIERO,DEM,79
+Logan,Precinct 36,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,82
+Logan,Precinct 36,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,99
+Logan,Precinct 37,U.S. Senate,,BOB HENRY BABER,MTN,0
+Logan,Precinct 37,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Logan,Precinct 37,U.S. Senate,,NATALIE TENNANT,DEM,39
+Logan,Precinct 37,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 37,U.S. Senate,,SHELLEY MOORE CAPITO,REP,107
+Logan,Precinct 37,U.S. House,3,EVAN JENKINS,REP,85
+Logan,Precinct 37,U.S. House,3,NICK J. RAHALL II,DEM,57
+Logan,Precinct 37,State Senate,7,GARY JOHNGRASS,REP,42
+Logan,Precinct 37,State Senate,7,RON STOLLINGS,DEM,94
+Logan,Precinct 37,State House,24,LARRY E. ROGERS,IND,65
+Logan,Precinct 37,State House,24,RALPH RODIGHIERO,DEM,78
+Logan,Precinct 37,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,71
+Logan,Precinct 37,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,111
+Logan,Precinct 39,U.S. Senate,,BOB HENRY BABER,MTN,0
+Logan,Precinct 39,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Logan,Precinct 39,U.S. Senate,,NATALIE TENNANT,DEM,92
+Logan,Precinct 39,U.S. Senate,,PHIL HUDOK,CST,3
+Logan,Precinct 39,U.S. Senate,,SHELLEY MOORE CAPITO,REP,119
+Logan,Precinct 39,U.S. House,3,EVAN JENKINS,REP,95
+Logan,Precinct 39,U.S. House,3,NICK J. RAHALL II,DEM,116
+Logan,Precinct 39,State Senate,7,GARY JOHNGRASS,REP,37
+Logan,Precinct 39,State Senate,7,RON STOLLINGS,DEM,156
+Logan,Precinct 39,State House,24,LARRY E. ROGERS,IND,79
+Logan,Precinct 39,State House,24,RALPH RODIGHIERO,DEM,142
+Logan,Precinct 39,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,119
+Logan,Precinct 39,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,173
+Logan,Precinct 40,U.S. Senate,,BOB HENRY BABER,MTN,0
+Logan,Precinct 40,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Logan,Precinct 40,U.S. Senate,,NATALIE TENNANT,DEM,67
+Logan,Precinct 40,U.S. Senate,,PHIL HUDOK,CST,1
+Logan,Precinct 40,U.S. Senate,,SHELLEY MOORE CAPITO,REP,46
+Logan,Precinct 40,U.S. House,3,EVAN JENKINS,REP,28
+Logan,Precinct 40,U.S. House,3,NICK J. RAHALL II,DEM,82
+Logan,Precinct 40,State Senate,7,GARY JOHNGRASS,REP,21
+Logan,Precinct 40,State Senate,7,RON STOLLINGS,DEM,85
+Logan,Precinct 40,State House,24,LARRY E. ROGERS,IND,25
+Logan,Precinct 40,State House,24,RALPH RODIGHIERO,DEM,74
+Logan,Precinct 40,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,77
+Logan,Precinct 40,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,88
+Logan,Precinct 41,U.S. Senate,,BOB HENRY BABER,MTN,1
+Logan,Precinct 41,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Logan,Precinct 41,U.S. Senate,,NATALIE TENNANT,DEM,59
+Logan,Precinct 41,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 41,U.S. Senate,,SHELLEY MOORE CAPITO,REP,111
+Logan,Precinct 41,U.S. House,3,EVAN JENKINS,REP,87
+Logan,Precinct 41,U.S. House,3,NICK J. RAHALL II,DEM,76
+Logan,Precinct 41,State Senate,7,GARY JOHNGRASS,REP,31
+Logan,Precinct 41,State Senate,7,RON STOLLINGS,DEM,114
+Logan,Precinct 41,State House,24,LARRY E. ROGERS,IND,49
+Logan,Precinct 41,State House,24,RALPH RODIGHIERO,DEM,113
+Logan,Precinct 41,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,95
+Logan,Precinct 41,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,127
+Logan,Precinct 43,U.S. Senate,,BOB HENRY BABER,MTN,3
+Logan,Precinct 43,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Logan,Precinct 43,U.S. Senate,,NATALIE TENNANT,DEM,56
+Logan,Precinct 43,U.S. Senate,,PHIL HUDOK,CST,1
+Logan,Precinct 43,U.S. Senate,,SHELLEY MOORE CAPITO,REP,165
+Logan,Precinct 43,U.S. House,3,EVAN JENKINS,REP,131
+Logan,Precinct 43,U.S. House,3,NICK J. RAHALL II,DEM,92
+Logan,Precinct 43,State Senate,7,GARY JOHNGRASS,REP,44
+Logan,Precinct 43,State Senate,7,RON STOLLINGS,DEM,156
+Logan,Precinct 43,State House,20,JUSTIN J. MARCUM,DEM,137
+Logan,Precinct 43,State House,20,RUSSELL LEE DESKINS,REP,68
+Logan,Precinct 43,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,162
+Logan,Precinct 45A,U.S. Senate,,BOB HENRY BABER,MTN,2
+Logan,Precinct 45A,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Logan,Precinct 45A,U.S. Senate,,NATALIE TENNANT,DEM,83
+Logan,Precinct 45A,U.S. Senate,,PHIL HUDOK,CST,1
+Logan,Precinct 45A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,140
+Logan,Precinct 45A,U.S. House,3,EVAN JENKINS,REP,113
+Logan,Precinct 45A,U.S. House,3,NICK J. RAHALL II,DEM,109
+Logan,Precinct 45A,State Senate,7,GARY JOHNGRASS,REP,56
+Logan,Precinct 45A,State Senate,7,RON STOLLINGS,DEM,150
+Logan,Precinct 45A,State House,20,JUSTIN J. MARCUM,DEM,142
+Logan,Precinct 45A,State House,20,RUSSELL LEE DESKINS,REP,56
+Logan,Precinct 45A,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,170
+Logan,Precinct 45B,U.S. Senate,,BOB HENRY BABER,MTN,0
+Logan,Precinct 45B,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Logan,Precinct 45B,U.S. Senate,,NATALIE TENNANT,DEM,14
+Logan,Precinct 45B,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 45B,U.S. Senate,,SHELLEY MOORE CAPITO,REP,37
+Logan,Precinct 45B,U.S. House,3,EVAN JENKINS,REP,24
+Logan,Precinct 45B,U.S. House,3,NICK J. RAHALL II,DEM,26
+Logan,Precinct 45B,State Senate,7,GARY JOHNGRASS,REP,13
+Logan,Precinct 45B,State Senate,7,RON STOLLINGS,DEM,34
+Logan,Precinct 45B,State House,24,LARRY E. ROGERS,IND,16
+Logan,Precinct 45B,State House,24,RALPH RODIGHIERO,DEM,38
+Logan,Precinct 45B,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,25
+Logan,Precinct 45B,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,39
+Logan,Precinct 46,U.S. Senate,,BOB HENRY BABER,MTN,2
+Logan,Precinct 46,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Logan,Precinct 46,U.S. Senate,,NATALIE TENNANT,DEM,41
+Logan,Precinct 46,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 46,U.S. Senate,,SHELLEY MOORE CAPITO,REP,96
+Logan,Precinct 46,U.S. House,3,EVAN JENKINS,REP,77
+Logan,Precinct 46,U.S. House,3,NICK J. RAHALL II,DEM,58
+Logan,Precinct 46,State Senate,7,GARY JOHNGRASS,REP,46
+Logan,Precinct 46,State Senate,7,RON STOLLINGS,DEM,75
+Logan,Precinct 46,State House,24,LARRY E. ROGERS,IND,70
+Logan,Precinct 46,State House,24,RALPH RODIGHIERO,DEM,94
+Logan,Precinct 46,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,52
+Logan,Precinct 46,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,101
+Logan,Precinct 47,U.S. Senate,,BOB HENRY BABER,MTN,3
+Logan,Precinct 47,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Logan,Precinct 47,U.S. Senate,,NATALIE TENNANT,DEM,54
+Logan,Precinct 47,U.S. Senate,,PHIL HUDOK,CST,1
+Logan,Precinct 47,U.S. Senate,,SHELLEY MOORE CAPITO,REP,84
+Logan,Precinct 47,U.S. House,3,EVAN JENKINS,REP,56
+Logan,Precinct 47,U.S. House,3,NICK J. RAHALL II,DEM,76
+Logan,Precinct 47,State Senate,7,GARY JOHNGRASS,REP,23
+Logan,Precinct 47,State Senate,7,RON STOLLINGS,DEM,108
+Logan,Precinct 47,State House,24,LARRY E. ROGERS,IND,57
+Logan,Precinct 47,State House,24,RALPH RODIGHIERO,DEM,101
+Logan,Precinct 47,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,78
+Logan,Precinct 47,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,108
+Logan,Precinct 49,U.S. Senate,,BOB HENRY BABER,MTN,0
+Logan,Precinct 49,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Logan,Precinct 49,U.S. Senate,,NATALIE TENNANT,DEM,101
+Logan,Precinct 49,U.S. Senate,,PHIL HUDOK,CST,1
+Logan,Precinct 49,U.S. Senate,,SHELLEY MOORE CAPITO,REP,252
+Logan,Precinct 49,U.S. House,3,EVAN JENKINS,REP,197
+Logan,Precinct 49,U.S. House,3,NICK J. RAHALL II,DEM,141
+Logan,Precinct 49,State Senate,7,GARY JOHNGRASS,REP,72
+Logan,Precinct 49,State Senate,7,RON STOLLINGS,DEM,216
+Logan,Precinct 49,State House,24,LARRY E. ROGERS,IND,235
+Logan,Precinct 49,State House,24,RALPH RODIGHIERO,DEM,194
+Logan,Precinct 49,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,135
+Logan,Precinct 49,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,218
+Logan,Precinct 50,U.S. Senate,,BOB HENRY BABER,MTN,2
+Logan,Precinct 50,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Logan,Precinct 50,U.S. Senate,,NATALIE TENNANT,DEM,101
+Logan,Precinct 50,U.S. Senate,,PHIL HUDOK,CST,2
+Logan,Precinct 50,U.S. Senate,,SHELLEY MOORE CAPITO,REP,133
+Logan,Precinct 50,U.S. House,3,EVAN JENKINS,REP,96
+Logan,Precinct 50,U.S. House,3,NICK J. RAHALL II,DEM,129
+Logan,Precinct 50,State Senate,7,GARY JOHNGRASS,REP,47
+Logan,Precinct 50,State Senate,7,RON STOLLINGS,DEM,159
+Logan,Precinct 50,State House,24,LARRY E. ROGERS,IND,146
+Logan,Precinct 50,State House,24,RALPH RODIGHIERO,DEM,116
+Logan,Precinct 50,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,106
+Logan,Precinct 50,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,172
+Logan,Precinct 53,U.S. Senate,,BOB HENRY BABER,MTN,2
+Logan,Precinct 53,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Logan,Precinct 53,U.S. Senate,,NATALIE TENNANT,DEM,116
+Logan,Precinct 53,U.S. Senate,,PHIL HUDOK,CST,2
+Logan,Precinct 53,U.S. Senate,,SHELLEY MOORE CAPITO,REP,170
+Logan,Precinct 53,U.S. House,3,EVAN JENKINS,REP,149
+Logan,Precinct 53,U.S. House,3,NICK J. RAHALL II,DEM,134
+Logan,Precinct 53,State Senate,7,GARY JOHNGRASS,REP,78
+Logan,Precinct 53,State Senate,7,RON STOLLINGS,DEM,185
+Logan,Precinct 53,State House,24,LARRY E. ROGERS,IND,99
+Logan,Precinct 53,State House,24,RALPH RODIGHIERO,DEM,201
+Logan,Precinct 53,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,126
+Logan,Precinct 53,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,196
+Logan,Precinct 54,U.S. Senate,,BOB HENRY BABER,MTN,0
+Logan,Precinct 54,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Logan,Precinct 54,U.S. Senate,,NATALIE TENNANT,DEM,89
+Logan,Precinct 54,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 54,U.S. Senate,,SHELLEY MOORE CAPITO,REP,100
+Logan,Precinct 54,U.S. House,3,EVAN JENKINS,REP,63
+Logan,Precinct 54,U.S. House,3,NICK J. RAHALL II,DEM,121
+Logan,Precinct 54,State Senate,7,GARY JOHNGRASS,REP,22
+Logan,Precinct 54,State Senate,7,RON STOLLINGS,DEM,146
+Logan,Precinct 54,State House,24,LARRY E. ROGERS,IND,59
+Logan,Precinct 54,State House,24,RALPH RODIGHIERO,DEM,124
+Logan,Precinct 54,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,113
+Logan,Precinct 54,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,131
+Logan,Precinct 55,U.S. Senate,,BOB HENRY BABER,MTN,1
+Logan,Precinct 55,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Logan,Precinct 55,U.S. Senate,,NATALIE TENNANT,DEM,81
+Logan,Precinct 55,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 55,U.S. Senate,,SHELLEY MOORE CAPITO,REP,70
+Logan,Precinct 55,U.S. House,3,EVAN JENKINS,REP,61
+Logan,Precinct 55,U.S. House,3,NICK J. RAHALL II,DEM,92
+Logan,Precinct 55,State Senate,7,GARY JOHNGRASS,REP,32
+Logan,Precinct 55,State Senate,7,RON STOLLINGS,DEM,110
+Logan,Precinct 55,State House,24,LARRY E. ROGERS,IND,55
+Logan,Precinct 55,State House,24,RALPH RODIGHIERO,DEM,116
+Logan,Precinct 55,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,70
+Logan,Precinct 55,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,109
+Logan,Precinct 56,U.S. Senate,,BOB HENRY BABER,MTN,1
+Logan,Precinct 56,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Logan,Precinct 56,U.S. Senate,,NATALIE TENNANT,DEM,31
+Logan,Precinct 56,U.S. Senate,,PHIL HUDOK,CST,0
+Logan,Precinct 56,U.S. Senate,,SHELLEY MOORE CAPITO,REP,49
+Logan,Precinct 56,U.S. House,3,EVAN JENKINS,REP,34
+Logan,Precinct 56,U.S. House,3,NICK J. RAHALL II,DEM,44
+Logan,Precinct 56,State Senate,7,GARY JOHNGRASS,REP,17
+Logan,Precinct 56,State Senate,7,RON STOLLINGS,DEM,52
+Logan,Precinct 56,State House,24,LARRY E. ROGERS,IND,20
+Logan,Precinct 56,State House,24,RALPH RODIGHIERO,DEM,56
+Logan,Precinct 56,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,46
+Logan,Precinct 56,County Commission/County Council,23,WILLIE D. AKERS JR,DEM,53

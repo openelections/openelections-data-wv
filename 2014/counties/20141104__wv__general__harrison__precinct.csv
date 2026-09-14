@@ -1,0 +1,1351 @@
+county,precinct,office,district,candidate,party,votes
+Harrison,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,7
+Harrison,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,15
+Harrison,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,190
+Harrison,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,7
+Harrison,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,362
+Harrison,Precinct 1,U.S. House,1,DAVID B. MCKINLEY,REP,328
+Harrison,Precinct 1,U.S. House,1,GLEN B GAINER III,DEM,241
+Harrison,Precinct 1,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,246
+Harrison,Precinct 1,State Senate,12,MIKE ROMANO,DEM,281
+Harrison,Precinct 1,State Senate,12,PATRICK SHAWN SMITH,LIB,42
+Harrison,Precinct 1,State House,48,DANNY HAMRICK,REP,259
+Harrison,Precinct 1,State House,48,DIANA BARTLEY,REP,194
+Harrison,Precinct 1,State House,48,JOE SHAFFER,DEM,253
+Harrison,Precinct 1,State House,48,MARGARET ANN BAILEY,REP,189
+Harrison,Precinct 1,State House,48,PATSY SAMUEL TRECOST II,DEM,248
+Harrison,Precinct 1,State House,48,RICHARD J. IAQUINTA,DEM,273
+Harrison,Precinct 1,State House,48,"THERESA ""TERRY"" WAXMAN",REP,326
+Harrison,Precinct 1,State House,48,TIM MILEY,DEM,257
+Harrison,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,2
+Harrison,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Harrison,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,25
+Harrison,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,56
+Harrison,Precinct 2,U.S. House,1,DAVID B. MCKINLEY,REP,53
+Harrison,Precinct 2,U.S. House,1,GLEN B GAINER III,DEM,29
+Harrison,Precinct 2,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,45
+Harrison,Precinct 2,State Senate,12,MIKE ROMANO,DEM,34
+Harrison,Precinct 2,State Senate,12,PATRICK SHAWN SMITH,LIB,5
+Harrison,Precinct 2,State House,48,DANNY HAMRICK,REP,47
+Harrison,Precinct 2,State House,48,DIANA BARTLEY,REP,36
+Harrison,Precinct 2,State House,48,JOE SHAFFER,DEM,39
+Harrison,Precinct 2,State House,48,MARGARET ANN BAILEY,REP,31
+Harrison,Precinct 2,State House,48,PATSY SAMUEL TRECOST II,DEM,37
+Harrison,Precinct 2,State House,48,RICHARD J. IAQUINTA,DEM,35
+Harrison,Precinct 2,State House,48,"THERESA ""TERRY"" WAXMAN",REP,45
+Harrison,Precinct 2,State House,48,TIM MILEY,DEM,32
+Harrison,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,2
+Harrison,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Harrison,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,60
+Harrison,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,94
+Harrison,Precinct 3,U.S. House,1,DAVID B. MCKINLEY,REP,80
+Harrison,Precinct 3,U.S. House,1,GLEN B GAINER III,DEM,77
+Harrison,Precinct 3,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,63
+Harrison,Precinct 3,State Senate,12,MIKE ROMANO,DEM,85
+Harrison,Precinct 3,State Senate,12,PATRICK SHAWN SMITH,LIB,11
+Harrison,Precinct 3,State House,48,DANNY HAMRICK,REP,64
+Harrison,Precinct 3,State House,48,DIANA BARTLEY,REP,49
+Harrison,Precinct 3,State House,48,JOE SHAFFER,DEM,85
+Harrison,Precinct 3,State House,48,MARGARET ANN BAILEY,REP,59
+Harrison,Precinct 3,State House,48,PATSY SAMUEL TRECOST II,DEM,90
+Harrison,Precinct 3,State House,48,RICHARD J. IAQUINTA,DEM,64
+Harrison,Precinct 3,State House,48,"THERESA ""TERRY"" WAXMAN",REP,65
+Harrison,Precinct 3,State House,48,TIM MILEY,DEM,85
+Harrison,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,4
+Harrison,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Harrison,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,189
+Harrison,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,2
+Harrison,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,194
+Harrison,Precinct 4,U.S. House,1,DAVID B. MCKINLEY,REP,161
+Harrison,Precinct 4,U.S. House,1,GLEN B GAINER III,DEM,217
+Harrison,Precinct 4,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,127
+Harrison,Precinct 4,State Senate,12,MIKE ROMANO,DEM,230
+Harrison,Precinct 4,State Senate,12,PATRICK SHAWN SMITH,LIB,34
+Harrison,Precinct 4,State House,48,DANNY HAMRICK,REP,142
+Harrison,Precinct 4,State House,48,DIANA BARTLEY,REP,108
+Harrison,Precinct 4,State House,48,JOE SHAFFER,DEM,210
+Harrison,Precinct 4,State House,48,MARGARET ANN BAILEY,REP,86
+Harrison,Precinct 4,State House,48,PATSY SAMUEL TRECOST II,DEM,243
+Harrison,Precinct 4,State House,48,RICHARD J. IAQUINTA,DEM,209
+Harrison,Precinct 4,State House,48,"THERESA ""TERRY"" WAXMAN",REP,119
+Harrison,Precinct 4,State House,48,TIM MILEY,DEM,217
+Harrison,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,1
+Harrison,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Harrison,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,100
+Harrison,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,3
+Harrison,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,107
+Harrison,Precinct 5,U.S. House,1,DAVID B. MCKINLEY,REP,111
+Harrison,Precinct 5,U.S. House,1,GLEN B GAINER III,DEM,107
+Harrison,Precinct 5,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,92
+Harrison,Precinct 5,State Senate,12,MIKE ROMANO,DEM,111
+Harrison,Precinct 5,State Senate,12,PATRICK SHAWN SMITH,LIB,9
+Harrison,Precinct 5,State House,48,DANNY HAMRICK,REP,86
+Harrison,Precinct 5,State House,48,DIANA BARTLEY,REP,67
+Harrison,Precinct 5,State House,48,JOE SHAFFER,DEM,117
+Harrison,Precinct 5,State House,48,MARGARET ANN BAILEY,REP,65
+Harrison,Precinct 5,State House,48,PATSY SAMUEL TRECOST II,DEM,115
+Harrison,Precinct 5,State House,48,RICHARD J. IAQUINTA,DEM,103
+Harrison,Precinct 5,State House,48,"THERESA ""TERRY"" WAXMAN",REP,76
+Harrison,Precinct 5,State House,48,TIM MILEY,DEM,116
+Harrison,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,7
+Harrison,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Harrison,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,138
+Harrison,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,2
+Harrison,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,161
+Harrison,Precinct 6,U.S. House,1,DAVID B. MCKINLEY,REP,136
+Harrison,Precinct 6,U.S. House,1,GLEN B GAINER III,DEM,175
+Harrison,Precinct 6,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,99
+Harrison,Precinct 6,State Senate,12,MIKE ROMANO,DEM,195
+Harrison,Precinct 6,State Senate,12,PATRICK SHAWN SMITH,LIB,17
+Harrison,Precinct 6,State House,48,DANNY HAMRICK,REP,120
+Harrison,Precinct 6,State House,48,DIANA BARTLEY,REP,87
+Harrison,Precinct 6,State House,48,JOE SHAFFER,DEM,167
+Harrison,Precinct 6,State House,48,MARGARET ANN BAILEY,REP,96
+Harrison,Precinct 6,State House,48,PATSY SAMUEL TRECOST II,DEM,172
+Harrison,Precinct 6,State House,48,RICHARD J. IAQUINTA,DEM,159
+Harrison,Precinct 6,State House,48,"THERESA ""TERRY"" WAXMAN",REP,118
+Harrison,Precinct 6,State House,48,TIM MILEY,DEM,169
+Harrison,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,4
+Harrison,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Harrison,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,114
+Harrison,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,3
+Harrison,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,124
+Harrison,Precinct 9,U.S. House,1,DAVID B. MCKINLEY,REP,107
+Harrison,Precinct 9,U.S. House,1,GLEN B GAINER III,DEM,139
+Harrison,Precinct 9,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,107
+Harrison,Precinct 9,State Senate,12,MIKE ROMANO,DEM,126
+Harrison,Precinct 9,State Senate,12,PATRICK SHAWN SMITH,LIB,13
+Harrison,Precinct 9,State House,48,DANNY HAMRICK,REP,102
+Harrison,Precinct 9,State House,48,DIANA BARTLEY,REP,72
+Harrison,Precinct 9,State House,48,JOE SHAFFER,DEM,131
+Harrison,Precinct 9,State House,48,MARGARET ANN BAILEY,REP,81
+Harrison,Precinct 9,State House,48,PATSY SAMUEL TRECOST II,DEM,133
+Harrison,Precinct 9,State House,48,RICHARD J. IAQUINTA,DEM,132
+Harrison,Precinct 9,State House,48,"THERESA ""TERRY"" WAXMAN",REP,89
+Harrison,Precinct 9,State House,48,TIM MILEY,DEM,128
+Harrison,Precinct 10,U.S. Senate,,BOB HENRY BABER,MTN,4
+Harrison,Precinct 10,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Harrison,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,66
+Harrison,Precinct 10,U.S. Senate,,PHIL HUDOK,CST,2
+Harrison,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,95
+Harrison,Precinct 10,U.S. House,1,DAVID B. MCKINLEY,REP,82
+Harrison,Precinct 10,U.S. House,1,GLEN B GAINER III,DEM,84
+Harrison,Precinct 10,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,91
+Harrison,Precinct 10,State Senate,12,MIKE ROMANO,DEM,72
+Harrison,Precinct 10,State Senate,12,PATRICK SHAWN SMITH,LIB,7
+Harrison,Precinct 10,State House,48,DANNY HAMRICK,REP,78
+Harrison,Precinct 10,State House,48,DIANA BARTLEY,REP,61
+Harrison,Precinct 10,State House,48,JOE SHAFFER,DEM,71
+Harrison,Precinct 10,State House,48,MARGARET ANN BAILEY,REP,53
+Harrison,Precinct 10,State House,48,PATSY SAMUEL TRECOST II,DEM,86
+Harrison,Precinct 10,State House,48,RICHARD J. IAQUINTA,DEM,77
+Harrison,Precinct 10,State House,48,"THERESA ""TERRY"" WAXMAN",REP,61
+Harrison,Precinct 10,State House,48,TIM MILEY,DEM,82
+Harrison,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,7
+Harrison,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,9
+Harrison,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,113
+Harrison,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,140
+Harrison,Precinct 14,U.S. House,1,DAVID B. MCKINLEY,REP,129
+Harrison,Precinct 14,U.S. House,1,GLEN B GAINER III,DEM,143
+Harrison,Precinct 14,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,83
+Harrison,Precinct 14,State Senate,12,MIKE ROMANO,DEM,169
+Harrison,Precinct 14,State Senate,12,PATRICK SHAWN SMITH,LIB,17
+Harrison,Precinct 14,State House,48,DANNY HAMRICK,REP,96
+Harrison,Precinct 14,State House,48,DIANA BARTLEY,REP,77
+Harrison,Precinct 14,State House,48,JOE SHAFFER,DEM,153
+Harrison,Precinct 14,State House,48,MARGARET ANN BAILEY,REP,62
+Harrison,Precinct 14,State House,48,PATSY SAMUEL TRECOST II,DEM,146
+Harrison,Precinct 14,State House,48,RICHARD J. IAQUINTA,DEM,174
+Harrison,Precinct 14,State House,48,"THERESA ""TERRY"" WAXMAN",REP,115
+Harrison,Precinct 14,State House,48,TIM MILEY,DEM,143
+Harrison,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,4
+Harrison,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Harrison,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,108
+Harrison,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,111
+Harrison,Precinct 16,U.S. House,1,DAVID B. MCKINLEY,REP,104
+Harrison,Precinct 16,U.S. House,1,GLEN B GAINER III,DEM,121
+Harrison,Precinct 16,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,81
+Harrison,Precinct 16,State Senate,12,MIKE ROMANO,DEM,136
+Harrison,Precinct 16,State Senate,12,PATRICK SHAWN SMITH,LIB,11
+Harrison,Precinct 16,State House,48,DANNY HAMRICK,REP,91
+Harrison,Precinct 16,State House,48,DIANA BARTLEY,REP,60
+Harrison,Precinct 16,State House,48,JOE SHAFFER,DEM,116
+Harrison,Precinct 16,State House,48,MARGARET ANN BAILEY,REP,83
+Harrison,Precinct 16,State House,48,PATSY SAMUEL TRECOST II,DEM,126
+Harrison,Precinct 16,State House,48,RICHARD J. IAQUINTA,DEM,120
+Harrison,Precinct 16,State House,48,"THERESA ""TERRY"" WAXMAN",REP,86
+Harrison,Precinct 16,State House,48,TIM MILEY,DEM,115
+Harrison,Precinct 19,U.S. Senate,,BOB HENRY BABER,MTN,1
+Harrison,Precinct 19,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Harrison,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,131
+Harrison,Precinct 19,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,123
+Harrison,Precinct 19,U.S. House,1,DAVID B. MCKINLEY,REP,114
+Harrison,Precinct 19,U.S. House,1,GLEN B GAINER III,DEM,140
+Harrison,Precinct 19,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,84
+Harrison,Precinct 19,State Senate,12,MIKE ROMANO,DEM,149
+Harrison,Precinct 19,State Senate,12,PATRICK SHAWN SMITH,LIB,14
+Harrison,Precinct 19,State House,48,DANNY HAMRICK,REP,82
+Harrison,Precinct 19,State House,48,DIANA BARTLEY,REP,75
+Harrison,Precinct 19,State House,48,JOE SHAFFER,DEM,145
+Harrison,Precinct 19,State House,48,MARGARET ANN BAILEY,REP,75
+Harrison,Precinct 19,State House,48,PATSY SAMUEL TRECOST II,DEM,134
+Harrison,Precinct 19,State House,48,RICHARD J. IAQUINTA,DEM,142
+Harrison,Precinct 19,State House,48,"THERESA ""TERRY"" WAXMAN",REP,103
+Harrison,Precinct 19,State House,48,TIM MILEY,DEM,142
+Harrison,Precinct 28,U.S. Senate,,BOB HENRY BABER,MTN,5
+Harrison,Precinct 28,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Harrison,Precinct 28,U.S. Senate,,NATALIE TENNANT,DEM,142
+Harrison,Precinct 28,U.S. Senate,,PHIL HUDOK,CST,2
+Harrison,Precinct 28,U.S. Senate,,SHELLEY MOORE CAPITO,REP,165
+Harrison,Precinct 28,U.S. House,1,DAVID B. MCKINLEY,REP,161
+Harrison,Precinct 28,U.S. House,1,GLEN B GAINER III,DEM,158
+Harrison,Precinct 28,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,118
+Harrison,Precinct 28,State Senate,12,MIKE ROMANO,DEM,179
+Harrison,Precinct 28,State Senate,12,PATRICK SHAWN SMITH,LIB,21
+Harrison,Precinct 28,State House,48,DANNY HAMRICK,REP,125
+Harrison,Precinct 28,State House,48,DIANA BARTLEY,REP,100
+Harrison,Precinct 28,State House,48,JOE SHAFFER,DEM,155
+Harrison,Precinct 28,State House,48,MARGARET ANN BAILEY,REP,116
+Harrison,Precinct 28,State House,48,PATSY SAMUEL TRECOST II,DEM,176
+Harrison,Precinct 28,State House,48,RICHARD J. IAQUINTA,DEM,175
+Harrison,Precinct 28,State House,48,"THERESA ""TERRY"" WAXMAN",REP,144
+Harrison,Precinct 28,State House,48,TIM MILEY,DEM,165
+Harrison,Precinct 33,U.S. Senate,,BOB HENRY BABER,MTN,10
+Harrison,Precinct 33,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Harrison,Precinct 33,U.S. Senate,,NATALIE TENNANT,DEM,107
+Harrison,Precinct 33,U.S. Senate,,PHIL HUDOK,CST,2
+Harrison,Precinct 33,U.S. Senate,,SHELLEY MOORE CAPITO,REP,124
+Harrison,Precinct 33,U.S. House,1,DAVID B. MCKINLEY,REP,128
+Harrison,Precinct 33,U.S. House,1,GLEN B GAINER III,DEM,114
+Harrison,Precinct 33,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,76
+Harrison,Precinct 33,State Senate,12,MIKE ROMANO,DEM,136
+Harrison,Precinct 33,State Senate,12,PATRICK SHAWN SMITH,LIB,26
+Harrison,Precinct 33,State House,48,DANNY HAMRICK,REP,101
+Harrison,Precinct 33,State House,48,DIANA BARTLEY,REP,75
+Harrison,Precinct 33,State House,48,JOE SHAFFER,DEM,112
+Harrison,Precinct 33,State House,48,MARGARET ANN BAILEY,REP,97
+Harrison,Precinct 33,State House,48,PATSY SAMUEL TRECOST II,DEM,122
+Harrison,Precinct 33,State House,48,RICHARD J. IAQUINTA,DEM,121
+Harrison,Precinct 33,State House,48,"THERESA ""TERRY"" WAXMAN",REP,111
+Harrison,Precinct 33,State House,48,TIM MILEY,DEM,128
+Harrison,Precinct 34,U.S. Senate,,BOB HENRY BABER,MTN,6
+Harrison,Precinct 34,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Harrison,Precinct 34,U.S. Senate,,NATALIE TENNANT,DEM,134
+Harrison,Precinct 34,U.S. Senate,,PHIL HUDOK,CST,3
+Harrison,Precinct 34,U.S. Senate,,SHELLEY MOORE CAPITO,REP,204
+Harrison,Precinct 34,U.S. House,1,DAVID B. MCKINLEY,REP,202
+Harrison,Precinct 34,U.S. House,1,GLEN B GAINER III,DEM,146
+Harrison,Precinct 34,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,133
+Harrison,Precinct 34,State Senate,12,MIKE ROMANO,DEM,185
+Harrison,Precinct 34,State Senate,12,PATRICK SHAWN SMITH,LIB,25
+Harrison,Precinct 34,State House,48,DANNY HAMRICK,REP,162
+Harrison,Precinct 34,State House,48,DIANA BARTLEY,REP,125
+Harrison,Precinct 34,State House,48,JOE SHAFFER,DEM,154
+Harrison,Precinct 34,State House,48,MARGARET ANN BAILEY,REP,160
+Harrison,Precinct 34,State House,48,PATSY SAMUEL TRECOST II,DEM,155
+Harrison,Precinct 34,State House,48,RICHARD J. IAQUINTA,DEM,154
+Harrison,Precinct 34,State House,48,"THERESA ""TERRY"" WAXMAN",REP,200
+Harrison,Precinct 34,State House,48,TIM MILEY,DEM,151
+Harrison,Precinct 36A,U.S. Senate,,BOB HENRY BABER,MTN,1
+Harrison,Precinct 36A,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Harrison,Precinct 36A,U.S. Senate,,NATALIE TENNANT,DEM,91
+Harrison,Precinct 36A,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 36A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,112
+Harrison,Precinct 36A,U.S. House,1,DAVID B. MCKINLEY,REP,112
+Harrison,Precinct 36A,U.S. House,1,GLEN B GAINER III,DEM,90
+Harrison,Precinct 36A,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,67
+Harrison,Precinct 36A,State Senate,12,MIKE ROMANO,DEM,116
+Harrison,Precinct 36A,State Senate,12,PATRICK SHAWN SMITH,LIB,15
+Harrison,Precinct 36A,State House,48,DANNY HAMRICK,REP,81
+Harrison,Precinct 36A,State House,48,DIANA BARTLEY,REP,60
+Harrison,Precinct 36A,State House,48,JOE SHAFFER,DEM,108
+Harrison,Precinct 36A,State House,48,MARGARET ANN BAILEY,REP,61
+Harrison,Precinct 36A,State House,48,PATSY SAMUEL TRECOST II,DEM,106
+Harrison,Precinct 36A,State House,48,RICHARD J. IAQUINTA,DEM,93
+Harrison,Precinct 36A,State House,48,"THERESA ""TERRY"" WAXMAN",REP,109
+Harrison,Precinct 36A,State House,48,TIM MILEY,DEM,110
+Harrison,Precinct 37,U.S. Senate,,BOB HENRY BABER,MTN,5
+Harrison,Precinct 37,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Harrison,Precinct 37,U.S. Senate,,NATALIE TENNANT,DEM,92
+Harrison,Precinct 37,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 37,U.S. Senate,,SHELLEY MOORE CAPITO,REP,90
+Harrison,Precinct 37,U.S. House,1,DAVID B. MCKINLEY,REP,83
+Harrison,Precinct 37,U.S. House,1,GLEN B GAINER III,DEM,106
+Harrison,Precinct 37,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,58
+Harrison,Precinct 37,State Senate,12,MIKE ROMANO,DEM,113
+Harrison,Precinct 37,State Senate,12,PATRICK SHAWN SMITH,LIB,19
+Harrison,Precinct 37,State House,48,DANNY HAMRICK,REP,66
+Harrison,Precinct 37,State House,48,DIANA BARTLEY,REP,55
+Harrison,Precinct 37,State House,48,JOE SHAFFER,DEM,93
+Harrison,Precinct 37,State House,48,MARGARET ANN BAILEY,REP,67
+Harrison,Precinct 37,State House,48,PATSY SAMUEL TRECOST II,DEM,94
+Harrison,Precinct 37,State House,48,RICHARD J. IAQUINTA,DEM,105
+Harrison,Precinct 37,State House,48,"THERESA ""TERRY"" WAXMAN",REP,74
+Harrison,Precinct 37,State House,48,TIM MILEY,DEM,105
+Harrison,Precinct 43,U.S. Senate,,BOB HENRY BABER,MTN,0
+Harrison,Precinct 43,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Harrison,Precinct 43,U.S. Senate,,NATALIE TENNANT,DEM,39
+Harrison,Precinct 43,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 43,U.S. Senate,,SHELLEY MOORE CAPITO,REP,110
+Harrison,Precinct 43,U.S. House,1,DAVID B. MCKINLEY,REP,108
+Harrison,Precinct 43,U.S. House,1,GLEN B GAINER III,DEM,43
+Harrison,Precinct 43,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,90
+Harrison,Precinct 43,State Senate,12,MIKE ROMANO,DEM,49
+Harrison,Precinct 43,State Senate,12,PATRICK SHAWN SMITH,LIB,13
+Harrison,Precinct 43,State House,48,DANNY HAMRICK,REP,90
+Harrison,Precinct 43,State House,48,DIANA BARTLEY,REP,96
+Harrison,Precinct 43,State House,48,JOE SHAFFER,DEM,48
+Harrison,Precinct 43,State House,48,MARGARET ANN BAILEY,REP,73
+Harrison,Precinct 43,State House,48,PATSY SAMUEL TRECOST II,DEM,41
+Harrison,Precinct 43,State House,48,RICHARD J. IAQUINTA,DEM,44
+Harrison,Precinct 43,State House,48,"THERESA ""TERRY"" WAXMAN",REP,85
+Harrison,Precinct 43,State House,48,TIM MILEY,DEM,60
+Harrison,Precinct 44,U.S. Senate,,BOB HENRY BABER,MTN,6
+Harrison,Precinct 44,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Harrison,Precinct 44,U.S. Senate,,NATALIE TENNANT,DEM,62
+Harrison,Precinct 44,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 44,U.S. Senate,,SHELLEY MOORE CAPITO,REP,57
+Harrison,Precinct 44,U.S. House,1,DAVID B. MCKINLEY,REP,53
+Harrison,Precinct 44,U.S. House,1,GLEN B GAINER III,DEM,71
+Harrison,Precinct 44,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,51
+Harrison,Precinct 44,State Senate,12,MIKE ROMANO,DEM,65
+Harrison,Precinct 44,State Senate,12,PATRICK SHAWN SMITH,LIB,8
+Harrison,Precinct 44,State House,48,DANNY HAMRICK,REP,43
+Harrison,Precinct 44,State House,48,DIANA BARTLEY,REP,52
+Harrison,Precinct 44,State House,48,JOE SHAFFER,DEM,64
+Harrison,Precinct 44,State House,48,MARGARET ANN BAILEY,REP,44
+Harrison,Precinct 44,State House,48,PATSY SAMUEL TRECOST II,DEM,70
+Harrison,Precinct 44,State House,48,RICHARD J. IAQUINTA,DEM,63
+Harrison,Precinct 44,State House,48,"THERESA ""TERRY"" WAXMAN",REP,39
+Harrison,Precinct 44,State House,48,TIM MILEY,DEM,73
+Harrison,Precinct 45,U.S. Senate,,BOB HENRY BABER,MTN,4
+Harrison,Precinct 45,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Harrison,Precinct 45,U.S. Senate,,NATALIE TENNANT,DEM,59
+Harrison,Precinct 45,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 45,U.S. Senate,,SHELLEY MOORE CAPITO,REP,152
+Harrison,Precinct 45,U.S. House,1,DAVID B. MCKINLEY,REP,148
+Harrison,Precinct 45,U.S. House,1,GLEN B GAINER III,DEM,71
+Harrison,Precinct 45,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,124
+Harrison,Precinct 45,State Senate,12,MIKE ROMANO,DEM,76
+Harrison,Precinct 45,State Senate,12,PATRICK SHAWN SMITH,LIB,13
+Harrison,Precinct 45,State House,48,DANNY HAMRICK,REP,131
+Harrison,Precinct 45,State House,48,DIANA BARTLEY,REP,113
+Harrison,Precinct 45,State House,48,JOE SHAFFER,DEM,79
+Harrison,Precinct 45,State House,48,MARGARET ANN BAILEY,REP,90
+Harrison,Precinct 45,State House,48,PATSY SAMUEL TRECOST II,DEM,89
+Harrison,Precinct 45,State House,48,RICHARD J. IAQUINTA,DEM,73
+Harrison,Precinct 45,State House,48,"THERESA ""TERRY"" WAXMAN",REP,115
+Harrison,Precinct 45,State House,48,TIM MILEY,DEM,84
+Harrison,Precinct 46,U.S. Senate,,BOB HENRY BABER,MTN,2
+Harrison,Precinct 46,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Harrison,Precinct 46,U.S. Senate,,NATALIE TENNANT,DEM,78
+Harrison,Precinct 46,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 46,U.S. Senate,,SHELLEY MOORE CAPITO,REP,98
+Harrison,Precinct 46,U.S. House,1,DAVID B. MCKINLEY,REP,92
+Harrison,Precinct 46,U.S. House,1,GLEN B GAINER III,DEM,89
+Harrison,Precinct 46,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,79
+Harrison,Precinct 46,State Senate,12,MIKE ROMANO,DEM,94
+Harrison,Precinct 46,State Senate,12,PATRICK SHAWN SMITH,LIB,3
+Harrison,Precinct 46,State House,48,DANNY HAMRICK,REP,80
+Harrison,Precinct 46,State House,48,DIANA BARTLEY,REP,88
+Harrison,Precinct 46,State House,48,JOE SHAFFER,DEM,89
+Harrison,Precinct 46,State House,48,MARGARET ANN BAILEY,REP,54
+Harrison,Precinct 46,State House,48,PATSY SAMUEL TRECOST II,DEM,93
+Harrison,Precinct 46,State House,48,RICHARD J. IAQUINTA,DEM,89
+Harrison,Precinct 46,State House,48,"THERESA ""TERRY"" WAXMAN",REP,54
+Harrison,Precinct 46,State House,48,TIM MILEY,DEM,97
+Harrison,Precinct 48,U.S. Senate,,BOB HENRY BABER,MTN,3
+Harrison,Precinct 48,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Harrison,Precinct 48,U.S. Senate,,NATALIE TENNANT,DEM,132
+Harrison,Precinct 48,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 48,U.S. Senate,,SHELLEY MOORE CAPITO,REP,133
+Harrison,Precinct 48,U.S. House,1,DAVID B. MCKINLEY,REP,126
+Harrison,Precinct 48,U.S. House,1,GLEN B GAINER III,DEM,137
+Harrison,Precinct 48,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,121
+Harrison,Precinct 48,State Senate,12,MIKE ROMANO,DEM,132
+Harrison,Precinct 48,State Senate,12,PATRICK SHAWN SMITH,LIB,14
+Harrison,Precinct 48,State House,48,DANNY HAMRICK,REP,113
+Harrison,Precinct 48,State House,48,DIANA BARTLEY,REP,125
+Harrison,Precinct 48,State House,48,JOE SHAFFER,DEM,129
+Harrison,Precinct 48,State House,48,MARGARET ANN BAILEY,REP,99
+Harrison,Precinct 48,State House,48,PATSY SAMUEL TRECOST II,DEM,147
+Harrison,Precinct 48,State House,48,RICHARD J. IAQUINTA,DEM,132
+Harrison,Precinct 48,State House,48,"THERESA ""TERRY"" WAXMAN",REP,94
+Harrison,Precinct 48,State House,48,TIM MILEY,DEM,150
+Harrison,Precinct 50,U.S. Senate,,BOB HENRY BABER,MTN,3
+Harrison,Precinct 50,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Harrison,Precinct 50,U.S. Senate,,NATALIE TENNANT,DEM,129
+Harrison,Precinct 50,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 50,U.S. Senate,,SHELLEY MOORE CAPITO,REP,116
+Harrison,Precinct 50,U.S. House,1,DAVID B. MCKINLEY,REP,104
+Harrison,Precinct 50,U.S. House,1,GLEN B GAINER III,DEM,137
+Harrison,Precinct 50,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,102
+Harrison,Precinct 50,State Senate,12,MIKE ROMANO,DEM,127
+Harrison,Precinct 50,State Senate,12,PATRICK SHAWN SMITH,LIB,13
+Harrison,Precinct 50,State House,48,DANNY HAMRICK,REP,87
+Harrison,Precinct 50,State House,48,DIANA BARTLEY,REP,85
+Harrison,Precinct 50,State House,48,JOE SHAFFER,DEM,127
+Harrison,Precinct 50,State House,48,MARGARET ANN BAILEY,REP,54
+Harrison,Precinct 50,State House,48,PATSY SAMUEL TRECOST II,DEM,142
+Harrison,Precinct 50,State House,48,RICHARD J. IAQUINTA,DEM,120
+Harrison,Precinct 50,State House,48,"THERESA ""TERRY"" WAXMAN",REP,79
+Harrison,Precinct 50,State House,48,TIM MILEY,DEM,146
+Harrison,Precinct 51,U.S. Senate,,BOB HENRY BABER,MTN,1
+Harrison,Precinct 51,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Harrison,Precinct 51,U.S. Senate,,NATALIE TENNANT,DEM,65
+Harrison,Precinct 51,U.S. Senate,,PHIL HUDOK,CST,2
+Harrison,Precinct 51,U.S. Senate,,SHELLEY MOORE CAPITO,REP,43
+Harrison,Precinct 51,U.S. House,1,DAVID B. MCKINLEY,REP,47
+Harrison,Precinct 51,U.S. House,1,GLEN B GAINER III,DEM,68
+Harrison,Precinct 51,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,41
+Harrison,Precinct 51,State Senate,12,MIKE ROMANO,DEM,61
+Harrison,Precinct 51,State Senate,12,PATRICK SHAWN SMITH,LIB,11
+Harrison,Precinct 51,State House,48,DANNY HAMRICK,REP,39
+Harrison,Precinct 51,State House,48,DIANA BARTLEY,REP,49
+Harrison,Precinct 51,State House,48,JOE SHAFFER,DEM,56
+Harrison,Precinct 51,State House,48,MARGARET ANN BAILEY,REP,28
+Harrison,Precinct 51,State House,48,PATSY SAMUEL TRECOST II,DEM,57
+Harrison,Precinct 51,State House,48,RICHARD J. IAQUINTA,DEM,61
+Harrison,Precinct 51,State House,48,"THERESA ""TERRY"" WAXMAN",REP,31
+Harrison,Precinct 51,State House,48,TIM MILEY,DEM,74
+Harrison,Precinct 52,U.S. Senate,,BOB HENRY BABER,MTN,4
+Harrison,Precinct 52,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Harrison,Precinct 52,U.S. Senate,,NATALIE TENNANT,DEM,85
+Harrison,Precinct 52,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 52,U.S. Senate,,SHELLEY MOORE CAPITO,REP,109
+Harrison,Precinct 52,U.S. House,1,DAVID B. MCKINLEY,REP,101
+Harrison,Precinct 52,U.S. House,1,GLEN B GAINER III,DEM,97
+Harrison,Precinct 52,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,82
+Harrison,Precinct 52,State Senate,12,MIKE ROMANO,DEM,101
+Harrison,Precinct 52,State Senate,12,PATRICK SHAWN SMITH,LIB,15
+Harrison,Precinct 52,State House,48,DANNY HAMRICK,REP,78
+Harrison,Precinct 52,State House,48,DIANA BARTLEY,REP,79
+Harrison,Precinct 52,State House,48,JOE SHAFFER,DEM,102
+Harrison,Precinct 52,State House,48,MARGARET ANN BAILEY,REP,48
+Harrison,Precinct 52,State House,48,PATSY SAMUEL TRECOST II,DEM,125
+Harrison,Precinct 52,State House,48,RICHARD J. IAQUINTA,DEM,93
+Harrison,Precinct 52,State House,48,"THERESA ""TERRY"" WAXMAN",REP,73
+Harrison,Precinct 52,State House,48,TIM MILEY,DEM,95
+Harrison,Precinct 53,U.S. Senate,,BOB HENRY BABER,MTN,0
+Harrison,Precinct 53,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Harrison,Precinct 53,U.S. Senate,,NATALIE TENNANT,DEM,35
+Harrison,Precinct 53,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 53,U.S. Senate,,SHELLEY MOORE CAPITO,REP,53
+Harrison,Precinct 53,U.S. House,1,DAVID B. MCKINLEY,REP,54
+Harrison,Precinct 53,U.S. House,1,GLEN B GAINER III,DEM,33
+Harrison,Precinct 53,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,39
+Harrison,Precinct 53,State Senate,12,MIKE ROMANO,DEM,42
+Harrison,Precinct 53,State Senate,12,PATRICK SHAWN SMITH,LIB,5
+Harrison,Precinct 53,State House,48,DANNY HAMRICK,REP,47
+Harrison,Precinct 53,State House,48,DIANA BARTLEY,REP,48
+Harrison,Precinct 53,State House,48,JOE SHAFFER,DEM,31
+Harrison,Precinct 53,State House,48,MARGARET ANN BAILEY,REP,35
+Harrison,Precinct 53,State House,48,PATSY SAMUEL TRECOST II,DEM,35
+Harrison,Precinct 53,State House,48,RICHARD J. IAQUINTA,DEM,34
+Harrison,Precinct 53,State House,48,"THERESA ""TERRY"" WAXMAN",REP,46
+Harrison,Precinct 53,State House,48,TIM MILEY,DEM,50
+Harrison,Precinct 59,U.S. Senate,,BOB HENRY BABER,MTN,4
+Harrison,Precinct 59,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Harrison,Precinct 59,U.S. Senate,,NATALIE TENNANT,DEM,91
+Harrison,Precinct 59,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 59,U.S. Senate,,SHELLEY MOORE CAPITO,REP,93
+Harrison,Precinct 59,U.S. House,1,DAVID B. MCKINLEY,REP,95
+Harrison,Precinct 59,U.S. House,1,GLEN B GAINER III,DEM,96
+Harrison,Precinct 59,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,60
+Harrison,Precinct 59,State Senate,12,MIKE ROMANO,DEM,111
+Harrison,Precinct 59,State Senate,12,PATRICK SHAWN SMITH,LIB,19
+Harrison,Precinct 59,State House,48,DANNY HAMRICK,REP,91
+Harrison,Precinct 59,State House,48,DIANA BARTLEY,REP,60
+Harrison,Precinct 59,State House,48,JOE SHAFFER,DEM,96
+Harrison,Precinct 59,State House,48,MARGARET ANN BAILEY,REP,70
+Harrison,Precinct 59,State House,48,PATSY SAMUEL TRECOST II,DEM,89
+Harrison,Precinct 59,State House,48,RICHARD J. IAQUINTA,DEM,76
+Harrison,Precinct 59,State House,48,"THERESA ""TERRY"" WAXMAN",REP,74
+Harrison,Precinct 59,State House,48,TIM MILEY,DEM,107
+Harrison,Precinct 61,U.S. Senate,,BOB HENRY BABER,MTN,3
+Harrison,Precinct 61,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Harrison,Precinct 61,U.S. Senate,,NATALIE TENNANT,DEM,114
+Harrison,Precinct 61,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 61,U.S. Senate,,SHELLEY MOORE CAPITO,REP,159
+Harrison,Precinct 61,U.S. House,1,DAVID B. MCKINLEY,REP,141
+Harrison,Precinct 61,U.S. House,1,GLEN B GAINER III,DEM,132
+Harrison,Precinct 61,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,109
+Harrison,Precinct 61,State Senate,12,MIKE ROMANO,DEM,133
+Harrison,Precinct 61,State Senate,12,PATRICK SHAWN SMITH,LIB,32
+Harrison,Precinct 61,State House,48,DANNY HAMRICK,REP,137
+Harrison,Precinct 61,State House,48,DIANA BARTLEY,REP,106
+Harrison,Precinct 61,State House,48,JOE SHAFFER,DEM,130
+Harrison,Precinct 61,State House,48,MARGARET ANN BAILEY,REP,86
+Harrison,Precinct 61,State House,48,PATSY SAMUEL TRECOST II,DEM,123
+Harrison,Precinct 61,State House,48,RICHARD J. IAQUINTA,DEM,111
+Harrison,Precinct 61,State House,48,"THERESA ""TERRY"" WAXMAN",REP,111
+Harrison,Precinct 61,State House,48,TIM MILEY,DEM,136
+Harrison,Precinct 62,U.S. Senate,,BOB HENRY BABER,MTN,1
+Harrison,Precinct 62,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Harrison,Precinct 62,U.S. Senate,,NATALIE TENNANT,DEM,63
+Harrison,Precinct 62,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 62,U.S. Senate,,SHELLEY MOORE CAPITO,REP,73
+Harrison,Precinct 62,U.S. House,1,DAVID B. MCKINLEY,REP,70
+Harrison,Precinct 62,U.S. House,1,GLEN B GAINER III,DEM,66
+Harrison,Precinct 62,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,48
+Harrison,Precinct 62,State Senate,12,MIKE ROMANO,DEM,79
+Harrison,Precinct 62,State Senate,12,PATRICK SHAWN SMITH,LIB,11
+Harrison,Precinct 62,State House,48,DANNY HAMRICK,REP,59
+Harrison,Precinct 62,State House,48,DIANA BARTLEY,REP,46
+Harrison,Precinct 62,State House,48,JOE SHAFFER,DEM,57
+Harrison,Precinct 62,State House,48,MARGARET ANN BAILEY,REP,37
+Harrison,Precinct 62,State House,48,PATSY SAMUEL TRECOST II,DEM,80
+Harrison,Precinct 62,State House,48,RICHARD J. IAQUINTA,DEM,57
+Harrison,Precinct 62,State House,48,"THERESA ""TERRY"" WAXMAN",REP,67
+Harrison,Precinct 62,State House,48,TIM MILEY,DEM,72
+Harrison,Precinct 63,U.S. Senate,,BOB HENRY BABER,MTN,5
+Harrison,Precinct 63,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Harrison,Precinct 63,U.S. Senate,,NATALIE TENNANT,DEM,112
+Harrison,Precinct 63,U.S. Senate,,PHIL HUDOK,CST,4
+Harrison,Precinct 63,U.S. Senate,,SHELLEY MOORE CAPITO,REP,114
+Harrison,Precinct 63,U.S. House,1,DAVID B. MCKINLEY,REP,110
+Harrison,Precinct 63,U.S. House,1,GLEN B GAINER III,DEM,129
+Harrison,Precinct 63,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,71
+Harrison,Precinct 63,State Senate,12,MIKE ROMANO,DEM,150
+Harrison,Precinct 63,State Senate,12,PATRICK SHAWN SMITH,LIB,16
+Harrison,Precinct 63,State House,48,DANNY HAMRICK,REP,100
+Harrison,Precinct 63,State House,48,DIANA BARTLEY,REP,95
+Harrison,Precinct 63,State House,48,JOE SHAFFER,DEM,121
+Harrison,Precinct 63,State House,48,MARGARET ANN BAILEY,REP,69
+Harrison,Precinct 63,State House,48,PATSY SAMUEL TRECOST II,DEM,133
+Harrison,Precinct 63,State House,48,RICHARD J. IAQUINTA,DEM,118
+Harrison,Precinct 63,State House,48,"THERESA ""TERRY"" WAXMAN",REP,82
+Harrison,Precinct 63,State House,48,TIM MILEY,DEM,139
+Harrison,Precinct 66,U.S. Senate,,BOB HENRY BABER,MTN,4
+Harrison,Precinct 66,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Harrison,Precinct 66,U.S. Senate,,NATALIE TENNANT,DEM,117
+Harrison,Precinct 66,U.S. Senate,,PHIL HUDOK,CST,2
+Harrison,Precinct 66,U.S. Senate,,SHELLEY MOORE CAPITO,REP,89
+Harrison,Precinct 66,U.S. House,1,DAVID B. MCKINLEY,REP,77
+Harrison,Precinct 66,U.S. House,1,GLEN B GAINER III,DEM,130
+Harrison,Precinct 66,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,64
+Harrison,Precinct 66,State Senate,12,MIKE ROMANO,DEM,136
+Harrison,Precinct 66,State Senate,12,PATRICK SHAWN SMITH,LIB,9
+Harrison,Precinct 66,State House,48,DANNY HAMRICK,REP,68
+Harrison,Precinct 66,State House,48,DIANA BARTLEY,REP,51
+Harrison,Precinct 66,State House,48,JOE SHAFFER,DEM,122
+Harrison,Precinct 66,State House,48,MARGARET ANN BAILEY,REP,55
+Harrison,Precinct 66,State House,48,PATSY SAMUEL TRECOST II,DEM,112
+Harrison,Precinct 66,State House,48,RICHARD J. IAQUINTA,DEM,122
+Harrison,Precinct 66,State House,48,"THERESA ""TERRY"" WAXMAN",REP,76
+Harrison,Precinct 66,State House,48,TIM MILEY,DEM,132
+Harrison,Precinct 68,U.S. Senate,,BOB HENRY BABER,MTN,5
+Harrison,Precinct 68,U.S. Senate,,JOHN S. BUCKLEY,LIB,10
+Harrison,Precinct 68,U.S. Senate,,NATALIE TENNANT,DEM,209
+Harrison,Precinct 68,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 68,U.S. Senate,,SHELLEY MOORE CAPITO,REP,183
+Harrison,Precinct 68,U.S. House,1,DAVID B. MCKINLEY,REP,189
+Harrison,Precinct 68,U.S. House,1,GLEN B GAINER III,DEM,214
+Harrison,Precinct 68,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,126
+Harrison,Precinct 68,State Senate,12,MIKE ROMANO,DEM,250
+Harrison,Precinct 68,State Senate,12,PATRICK SHAWN SMITH,LIB,27
+Harrison,Precinct 68,State House,48,DANNY HAMRICK,REP,125
+Harrison,Precinct 68,State House,48,DIANA BARTLEY,REP,102
+Harrison,Precinct 68,State House,48,JOE SHAFFER,DEM,237
+Harrison,Precinct 68,State House,48,MARGARET ANN BAILEY,REP,104
+Harrison,Precinct 68,State House,48,PATSY SAMUEL TRECOST II,DEM,244
+Harrison,Precinct 68,State House,48,RICHARD J. IAQUINTA,DEM,222
+Harrison,Precinct 68,State House,48,"THERESA ""TERRY"" WAXMAN",REP,134
+Harrison,Precinct 68,State House,48,TIM MILEY,DEM,208
+Harrison,Precinct 74,U.S. Senate,,BOB HENRY BABER,MTN,5
+Harrison,Precinct 74,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Harrison,Precinct 74,U.S. Senate,,NATALIE TENNANT,DEM,118
+Harrison,Precinct 74,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 74,U.S. Senate,,SHELLEY MOORE CAPITO,REP,84
+Harrison,Precinct 74,U.S. House,1,DAVID B. MCKINLEY,REP,81
+Harrison,Precinct 74,U.S. House,1,GLEN B GAINER III,DEM,130
+Harrison,Precinct 74,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,59
+Harrison,Precinct 74,State Senate,12,MIKE ROMANO,DEM,137
+Harrison,Precinct 74,State Senate,12,PATRICK SHAWN SMITH,LIB,14
+Harrison,Precinct 74,State House,48,DANNY HAMRICK,REP,65
+Harrison,Precinct 74,State House,48,DIANA BARTLEY,REP,57
+Harrison,Precinct 74,State House,48,JOE SHAFFER,DEM,122
+Harrison,Precinct 74,State House,48,MARGARET ANN BAILEY,REP,63
+Harrison,Precinct 74,State House,48,PATSY SAMUEL TRECOST II,DEM,122
+Harrison,Precinct 74,State House,48,RICHARD J. IAQUINTA,DEM,124
+Harrison,Precinct 74,State House,48,"THERESA ""TERRY"" WAXMAN",REP,75
+Harrison,Precinct 74,State House,48,TIM MILEY,DEM,126
+Harrison,Precinct 78,U.S. Senate,,BOB HENRY BABER,MTN,3
+Harrison,Precinct 78,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Harrison,Precinct 78,U.S. Senate,,NATALIE TENNANT,DEM,109
+Harrison,Precinct 78,U.S. Senate,,PHIL HUDOK,CST,4
+Harrison,Precinct 78,U.S. Senate,,SHELLEY MOORE CAPITO,REP,91
+Harrison,Precinct 78,U.S. House,1,DAVID B. MCKINLEY,REP,88
+Harrison,Precinct 78,U.S. House,1,GLEN B GAINER III,DEM,118
+Harrison,Precinct 78,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,78
+Harrison,Precinct 78,State Senate,12,MIKE ROMANO,DEM,115
+Harrison,Precinct 78,State Senate,12,PATRICK SHAWN SMITH,LIB,10
+Harrison,Precinct 78,State House,48,DANNY HAMRICK,REP,79
+Harrison,Precinct 78,State House,48,DIANA BARTLEY,REP,51
+Harrison,Precinct 78,State House,48,JOE SHAFFER,DEM,111
+Harrison,Precinct 78,State House,48,MARGARET ANN BAILEY,REP,55
+Harrison,Precinct 78,State House,48,PATSY SAMUEL TRECOST II,DEM,137
+Harrison,Precinct 78,State House,48,RICHARD J. IAQUINTA,DEM,103
+Harrison,Precinct 78,State House,48,"THERESA ""TERRY"" WAXMAN",REP,67
+Harrison,Precinct 78,State House,48,TIM MILEY,DEM,105
+Harrison,Precinct 79,U.S. Senate,,BOB HENRY BABER,MTN,2
+Harrison,Precinct 79,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Harrison,Precinct 79,U.S. Senate,,NATALIE TENNANT,DEM,106
+Harrison,Precinct 79,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 79,U.S. Senate,,SHELLEY MOORE CAPITO,REP,68
+Harrison,Precinct 79,U.S. House,1,DAVID B. MCKINLEY,REP,62
+Harrison,Precinct 79,U.S. House,1,GLEN B GAINER III,DEM,112
+Harrison,Precinct 79,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,54
+Harrison,Precinct 79,State Senate,12,MIKE ROMANO,DEM,115
+Harrison,Precinct 79,State Senate,12,PATRICK SHAWN SMITH,LIB,12
+Harrison,Precinct 79,State House,48,DANNY HAMRICK,REP,51
+Harrison,Precinct 79,State House,48,DIANA BARTLEY,REP,34
+Harrison,Precinct 79,State House,48,JOE SHAFFER,DEM,107
+Harrison,Precinct 79,State House,48,MARGARET ANN BAILEY,REP,40
+Harrison,Precinct 79,State House,48,PATSY SAMUEL TRECOST II,DEM,116
+Harrison,Precinct 79,State House,48,RICHARD J. IAQUINTA,DEM,101
+Harrison,Precinct 79,State House,48,"THERESA ""TERRY"" WAXMAN",REP,67
+Harrison,Precinct 79,State House,48,TIM MILEY,DEM,102
+Harrison,Precinct 80,U.S. Senate,,BOB HENRY BABER,MTN,4
+Harrison,Precinct 80,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Harrison,Precinct 80,U.S. Senate,,NATALIE TENNANT,DEM,140
+Harrison,Precinct 80,U.S. Senate,,PHIL HUDOK,CST,3
+Harrison,Precinct 80,U.S. Senate,,SHELLEY MOORE CAPITO,REP,134
+Harrison,Precinct 80,U.S. House,1,DAVID B. MCKINLEY,REP,129
+Harrison,Precinct 80,U.S. House,1,GLEN B GAINER III,DEM,148
+Harrison,Precinct 80,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,98
+Harrison,Precinct 80,State Senate,12,MIKE ROMANO,DEM,160
+Harrison,Precinct 80,State Senate,12,PATRICK SHAWN SMITH,LIB,16
+Harrison,Precinct 80,State House,48,DANNY HAMRICK,REP,100
+Harrison,Precinct 80,State House,48,DIANA BARTLEY,REP,64
+Harrison,Precinct 80,State House,48,JOE SHAFFER,DEM,152
+Harrison,Precinct 80,State House,48,MARGARET ANN BAILEY,REP,64
+Harrison,Precinct 80,State House,48,PATSY SAMUEL TRECOST II,DEM,196
+Harrison,Precinct 80,State House,48,RICHARD J. IAQUINTA,DEM,144
+Harrison,Precinct 80,State House,48,"THERESA ""TERRY"" WAXMAN",REP,91
+Harrison,Precinct 80,State House,48,TIM MILEY,DEM,144
+Harrison,Precinct 82,U.S. Senate,,BOB HENRY BABER,MTN,4
+Harrison,Precinct 82,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Harrison,Precinct 82,U.S. Senate,,NATALIE TENNANT,DEM,185
+Harrison,Precinct 82,U.S. Senate,,PHIL HUDOK,CST,2
+Harrison,Precinct 82,U.S. Senate,,SHELLEY MOORE CAPITO,REP,183
+Harrison,Precinct 82,U.S. House,1,DAVID B. MCKINLEY,REP,186
+Harrison,Precinct 82,U.S. House,1,GLEN B GAINER III,DEM,187
+Harrison,Precinct 82,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,139
+Harrison,Precinct 82,State Senate,12,MIKE ROMANO,DEM,188
+Harrison,Precinct 82,State Senate,12,PATRICK SHAWN SMITH,LIB,39
+Harrison,Precinct 82,State House,48,DANNY HAMRICK,REP,148
+Harrison,Precinct 82,State House,48,DIANA BARTLEY,REP,118
+Harrison,Precinct 82,State House,48,JOE SHAFFER,DEM,182
+Harrison,Precinct 82,State House,48,MARGARET ANN BAILEY,REP,129
+Harrison,Precinct 82,State House,48,PATSY SAMUEL TRECOST II,DEM,204
+Harrison,Precinct 82,State House,48,RICHARD J. IAQUINTA,DEM,181
+Harrison,Precinct 82,State House,48,"THERESA ""TERRY"" WAXMAN",REP,158
+Harrison,Precinct 82,State House,48,TIM MILEY,DEM,189
+Harrison,Precinct 87,U.S. Senate,,BOB HENRY BABER,MTN,3
+Harrison,Precinct 87,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Harrison,Precinct 87,U.S. Senate,,NATALIE TENNANT,DEM,52
+Harrison,Precinct 87,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 87,U.S. Senate,,SHELLEY MOORE CAPITO,REP,61
+Harrison,Precinct 87,U.S. House,1,DAVID B. MCKINLEY,REP,55
+Harrison,Precinct 87,U.S. House,1,GLEN B GAINER III,DEM,62
+Harrison,Precinct 87,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,49
+Harrison,Precinct 87,State Senate,12,MIKE ROMANO,DEM,64
+Harrison,Precinct 87,State Senate,12,PATRICK SHAWN SMITH,LIB,7
+Harrison,Precinct 87,State House,48,DANNY HAMRICK,REP,55
+Harrison,Precinct 87,State House,48,DIANA BARTLEY,REP,34
+Harrison,Precinct 87,State House,48,JOE SHAFFER,DEM,71
+Harrison,Precinct 87,State House,48,MARGARET ANN BAILEY,REP,38
+Harrison,Precinct 87,State House,48,PATSY SAMUEL TRECOST II,DEM,67
+Harrison,Precinct 87,State House,48,RICHARD J. IAQUINTA,DEM,47
+Harrison,Precinct 87,State House,48,"THERESA ""TERRY"" WAXMAN",REP,48
+Harrison,Precinct 87,State House,48,TIM MILEY,DEM,61
+Harrison,Precinct 92,U.S. Senate,,BOB HENRY BABER,MTN,5
+Harrison,Precinct 92,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Harrison,Precinct 92,U.S. Senate,,NATALIE TENNANT,DEM,81
+Harrison,Precinct 92,U.S. Senate,,PHIL HUDOK,CST,5
+Harrison,Precinct 92,U.S. Senate,,SHELLEY MOORE CAPITO,REP,165
+Harrison,Precinct 92,U.S. House,1,DAVID B. MCKINLEY,REP,156
+Harrison,Precinct 92,U.S. House,1,GLEN B GAINER III,DEM,101
+Harrison,Precinct 92,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,118
+Harrison,Precinct 92,State Senate,12,MIKE ROMANO,DEM,121
+Harrison,Precinct 92,State Senate,12,PATRICK SHAWN SMITH,LIB,20
+Harrison,Precinct 92,State House,48,DANNY HAMRICK,REP,126
+Harrison,Precinct 92,State House,48,DIANA BARTLEY,REP,157
+Harrison,Precinct 92,State House,48,JOE SHAFFER,DEM,96
+Harrison,Precinct 92,State House,48,MARGARET ANN BAILEY,REP,89
+Harrison,Precinct 92,State House,48,PATSY SAMUEL TRECOST II,DEM,103
+Harrison,Precinct 92,State House,48,RICHARD J. IAQUINTA,DEM,108
+Harrison,Precinct 92,State House,48,"THERESA ""TERRY"" WAXMAN",REP,113
+Harrison,Precinct 92,State House,48,TIM MILEY,DEM,121
+Harrison,Precinct 95,U.S. Senate,,BOB HENRY BABER,MTN,1
+Harrison,Precinct 95,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Harrison,Precinct 95,U.S. Senate,,NATALIE TENNANT,DEM,40
+Harrison,Precinct 95,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 95,U.S. Senate,,SHELLEY MOORE CAPITO,REP,77
+Harrison,Precinct 95,U.S. House,1,DAVID B. MCKINLEY,REP,71
+Harrison,Precinct 95,U.S. House,1,GLEN B GAINER III,DEM,48
+Harrison,Precinct 95,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,53
+Harrison,Precinct 95,State Senate,12,MIKE ROMANO,DEM,59
+Harrison,Precinct 95,State Senate,12,PATRICK SHAWN SMITH,LIB,7
+Harrison,Precinct 95,State House,48,DANNY HAMRICK,REP,62
+Harrison,Precinct 95,State House,48,DIANA BARTLEY,REP,72
+Harrison,Precinct 95,State House,48,JOE SHAFFER,DEM,40
+Harrison,Precinct 95,State House,48,MARGARET ANN BAILEY,REP,48
+Harrison,Precinct 95,State House,48,PATSY SAMUEL TRECOST II,DEM,47
+Harrison,Precinct 95,State House,48,RICHARD J. IAQUINTA,DEM,47
+Harrison,Precinct 95,State House,48,"THERESA ""TERRY"" WAXMAN",REP,52
+Harrison,Precinct 95,State House,48,TIM MILEY,DEM,55
+Harrison,Precinct 96,U.S. Senate,,BOB HENRY BABER,MTN,4
+Harrison,Precinct 96,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Harrison,Precinct 96,U.S. Senate,,NATALIE TENNANT,DEM,90
+Harrison,Precinct 96,U.S. Senate,,PHIL HUDOK,CST,4
+Harrison,Precinct 96,U.S. Senate,,SHELLEY MOORE CAPITO,REP,120
+Harrison,Precinct 96,U.S. House,1,DAVID B. MCKINLEY,REP,108
+Harrison,Precinct 96,U.S. House,1,GLEN B GAINER III,DEM,112
+Harrison,Precinct 96,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,81
+Harrison,Precinct 96,State Senate,12,MIKE ROMANO,DEM,121
+Harrison,Precinct 96,State Senate,12,PATRICK SHAWN SMITH,LIB,17
+Harrison,Precinct 96,State House,48,DANNY HAMRICK,REP,93
+Harrison,Precinct 96,State House,48,DIANA BARTLEY,REP,115
+Harrison,Precinct 96,State House,48,JOE SHAFFER,DEM,106
+Harrison,Precinct 96,State House,48,MARGARET ANN BAILEY,REP,61
+Harrison,Precinct 96,State House,48,PATSY SAMUEL TRECOST II,DEM,117
+Harrison,Precinct 96,State House,48,RICHARD J. IAQUINTA,DEM,106
+Harrison,Precinct 96,State House,48,"THERESA ""TERRY"" WAXMAN",REP,76
+Harrison,Precinct 96,State House,48,TIM MILEY,DEM,122
+Harrison,Precinct 98,U.S. Senate,,BOB HENRY BABER,MTN,1
+Harrison,Precinct 98,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Harrison,Precinct 98,U.S. Senate,,NATALIE TENNANT,DEM,44
+Harrison,Precinct 98,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 98,U.S. Senate,,SHELLEY MOORE CAPITO,REP,73
+Harrison,Precinct 98,U.S. House,1,DAVID B. MCKINLEY,REP,71
+Harrison,Precinct 98,U.S. House,1,GLEN B GAINER III,DEM,50
+Harrison,Precinct 98,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,58
+Harrison,Precinct 98,State Senate,12,MIKE ROMANO,DEM,60
+Harrison,Precinct 98,State Senate,12,PATRICK SHAWN SMITH,LIB,2
+Harrison,Precinct 98,State House,48,DANNY HAMRICK,REP,62
+Harrison,Precinct 98,State House,48,DIANA BARTLEY,REP,64
+Harrison,Precinct 98,State House,48,JOE SHAFFER,DEM,53
+Harrison,Precinct 98,State House,48,MARGARET ANN BAILEY,REP,48
+Harrison,Precinct 98,State House,48,PATSY SAMUEL TRECOST II,DEM,50
+Harrison,Precinct 98,State House,48,RICHARD J. IAQUINTA,DEM,47
+Harrison,Precinct 98,State House,48,"THERESA ""TERRY"" WAXMAN",REP,62
+Harrison,Precinct 98,State House,48,TIM MILEY,DEM,62
+Harrison,Precinct 102,U.S. Senate,,BOB HENRY BABER,MTN,1
+Harrison,Precinct 102,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Harrison,Precinct 102,U.S. Senate,,NATALIE TENNANT,DEM,71
+Harrison,Precinct 102,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 102,U.S. Senate,,SHELLEY MOORE CAPITO,REP,152
+Harrison,Precinct 102,U.S. House,1,DAVID B. MCKINLEY,REP,127
+Harrison,Precinct 102,U.S. House,1,GLEN B GAINER III,DEM,102
+Harrison,Precinct 102,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,88
+Harrison,Precinct 102,State Senate,12,MIKE ROMANO,DEM,125
+Harrison,Precinct 102,State Senate,12,PATRICK SHAWN SMITH,LIB,16
+Harrison,Precinct 102,State House,48,DANNY HAMRICK,REP,119
+Harrison,Precinct 102,State House,48,DIANA BARTLEY,REP,85
+Harrison,Precinct 102,State House,48,JOE SHAFFER,DEM,106
+Harrison,Precinct 102,State House,48,MARGARET ANN BAILEY,REP,75
+Harrison,Precinct 102,State House,48,PATSY SAMUEL TRECOST II,DEM,95
+Harrison,Precinct 102,State House,48,RICHARD J. IAQUINTA,DEM,97
+Harrison,Precinct 102,State House,48,"THERESA ""TERRY"" WAXMAN",REP,121
+Harrison,Precinct 102,State House,48,TIM MILEY,DEM,112
+Harrison,Precinct 102A,U.S. Senate,,BOB HENRY BABER,MTN,2
+Harrison,Precinct 102A,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Harrison,Precinct 102A,U.S. Senate,,NATALIE TENNANT,DEM,103
+Harrison,Precinct 102A,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 102A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,210
+Harrison,Precinct 102A,U.S. House,1,DAVID B. MCKINLEY,REP,185
+Harrison,Precinct 102A,U.S. House,1,GLEN B GAINER III,DEM,130
+Harrison,Precinct 102A,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,158
+Harrison,Precinct 102A,State Senate,12,MIKE ROMANO,DEM,141
+Harrison,Precinct 102A,State Senate,12,PATRICK SHAWN SMITH,LIB,17
+Harrison,Precinct 102A,State House,48,DANNY HAMRICK,REP,168
+Harrison,Precinct 102A,State House,48,DIANA BARTLEY,REP,128
+Harrison,Precinct 102A,State House,48,JOE SHAFFER,DEM,113
+Harrison,Precinct 102A,State House,48,MARGARET ANN BAILEY,REP,97
+Harrison,Precinct 102A,State House,48,PATSY SAMUEL TRECOST II,DEM,137
+Harrison,Precinct 102A,State House,48,RICHARD J. IAQUINTA,DEM,119
+Harrison,Precinct 102A,State House,48,"THERESA ""TERRY"" WAXMAN",REP,170
+Harrison,Precinct 102A,State House,48,TIM MILEY,DEM,156
+Harrison,Precinct 103,U.S. Senate,,BOB HENRY BABER,MTN,2
+Harrison,Precinct 103,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Harrison,Precinct 103,U.S. Senate,,NATALIE TENNANT,DEM,29
+Harrison,Precinct 103,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 103,U.S. Senate,,SHELLEY MOORE CAPITO,REP,101
+Harrison,Precinct 103,U.S. House,1,DAVID B. MCKINLEY,REP,92
+Harrison,Precinct 103,U.S. House,1,GLEN B GAINER III,DEM,38
+Harrison,Precinct 103,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,75
+Harrison,Precinct 103,State Senate,12,MIKE ROMANO,DEM,44
+Harrison,Precinct 103,State Senate,12,PATRICK SHAWN SMITH,LIB,8
+Harrison,Precinct 103,State House,48,DANNY HAMRICK,REP,95
+Harrison,Precinct 103,State House,48,DIANA BARTLEY,REP,59
+Harrison,Precinct 103,State House,48,JOE SHAFFER,DEM,40
+Harrison,Precinct 103,State House,48,MARGARET ANN BAILEY,REP,48
+Harrison,Precinct 103,State House,48,PATSY SAMUEL TRECOST II,DEM,54
+Harrison,Precinct 103,State House,48,RICHARD J. IAQUINTA,DEM,38
+Harrison,Precinct 103,State House,48,"THERESA ""TERRY"" WAXMAN",REP,80
+Harrison,Precinct 103,State House,48,TIM MILEY,DEM,53
+Harrison,Precinct 104,U.S. Senate,,BOB HENRY BABER,MTN,3
+Harrison,Precinct 104,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Harrison,Precinct 104,U.S. Senate,,NATALIE TENNANT,DEM,44
+Harrison,Precinct 104,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 104,U.S. Senate,,SHELLEY MOORE CAPITO,REP,76
+Harrison,Precinct 104,U.S. House,1,DAVID B. MCKINLEY,REP,73
+Harrison,Precinct 104,U.S. House,1,GLEN B GAINER III,DEM,51
+Harrison,Precinct 104,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,61
+Harrison,Precinct 104,State Senate,12,MIKE ROMANO,DEM,57
+Harrison,Precinct 104,State Senate,12,PATRICK SHAWN SMITH,LIB,7
+Harrison,Precinct 104,State House,48,DANNY HAMRICK,REP,75
+Harrison,Precinct 104,State House,48,DIANA BARTLEY,REP,44
+Harrison,Precinct 104,State House,48,JOE SHAFFER,DEM,47
+Harrison,Precinct 104,State House,48,MARGARET ANN BAILEY,REP,46
+Harrison,Precinct 104,State House,48,PATSY SAMUEL TRECOST II,DEM,58
+Harrison,Precinct 104,State House,48,RICHARD J. IAQUINTA,DEM,54
+Harrison,Precinct 104,State House,48,"THERESA ""TERRY"" WAXMAN",REP,56
+Harrison,Precinct 104,State House,48,TIM MILEY,DEM,58
+Harrison,Precinct 106,U.S. Senate,,BOB HENRY BABER,MTN,3
+Harrison,Precinct 106,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Harrison,Precinct 106,U.S. Senate,,NATALIE TENNANT,DEM,94
+Harrison,Precinct 106,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 106,U.S. Senate,,SHELLEY MOORE CAPITO,REP,74
+Harrison,Precinct 106,U.S. House,1,DAVID B. MCKINLEY,REP,85
+Harrison,Precinct 106,U.S. House,1,GLEN B GAINER III,DEM,93
+Harrison,Precinct 106,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,63
+Harrison,Precinct 106,State Senate,12,MIKE ROMANO,DEM,105
+Harrison,Precinct 106,State Senate,12,PATRICK SHAWN SMITH,LIB,12
+Harrison,Precinct 106,State House,48,DANNY HAMRICK,REP,91
+Harrison,Precinct 106,State House,48,DIANA BARTLEY,REP,67
+Harrison,Precinct 106,State House,48,JOE SHAFFER,DEM,81
+Harrison,Precinct 106,State House,48,MARGARET ANN BAILEY,REP,55
+Harrison,Precinct 106,State House,48,PATSY SAMUEL TRECOST II,DEM,88
+Harrison,Precinct 106,State House,48,RICHARD J. IAQUINTA,DEM,86
+Harrison,Precinct 106,State House,48,"THERESA ""TERRY"" WAXMAN",REP,70
+Harrison,Precinct 106,State House,48,TIM MILEY,DEM,97
+Harrison,Precinct 107,U.S. Senate,,BOB HENRY BABER,MTN,5
+Harrison,Precinct 107,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Harrison,Precinct 107,U.S. Senate,,NATALIE TENNANT,DEM,34
+Harrison,Precinct 107,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 107,U.S. Senate,,SHELLEY MOORE CAPITO,REP,67
+Harrison,Precinct 107,U.S. House,1,DAVID B. MCKINLEY,REP,64
+Harrison,Precinct 107,U.S. House,1,GLEN B GAINER III,DEM,42
+Harrison,Precinct 107,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,53
+Harrison,Precinct 107,State Senate,12,MIKE ROMANO,DEM,49
+Harrison,Precinct 107,State Senate,12,PATRICK SHAWN SMITH,LIB,4
+Harrison,Precinct 107,State House,48,DANNY HAMRICK,REP,69
+Harrison,Precinct 107,State House,48,DIANA BARTLEY,REP,47
+Harrison,Precinct 107,State House,48,JOE SHAFFER,DEM,33
+Harrison,Precinct 107,State House,48,MARGARET ANN BAILEY,REP,35
+Harrison,Precinct 107,State House,48,PATSY SAMUEL TRECOST II,DEM,58
+Harrison,Precinct 107,State House,48,RICHARD J. IAQUINTA,DEM,36
+Harrison,Precinct 107,State House,48,"THERESA ""TERRY"" WAXMAN",REP,51
+Harrison,Precinct 107,State House,48,TIM MILEY,DEM,45
+Harrison,Precinct 108,U.S. Senate,,BOB HENRY BABER,MTN,4
+Harrison,Precinct 108,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Harrison,Precinct 108,U.S. Senate,,NATALIE TENNANT,DEM,75
+Harrison,Precinct 108,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 108,U.S. Senate,,SHELLEY MOORE CAPITO,REP,165
+Harrison,Precinct 108,U.S. House,1,DAVID B. MCKINLEY,REP,158
+Harrison,Precinct 108,U.S. House,1,GLEN B GAINER III,DEM,89
+Harrison,Precinct 108,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,135
+Harrison,Precinct 108,State Senate,12,MIKE ROMANO,DEM,102
+Harrison,Precinct 108,State Senate,12,PATRICK SHAWN SMITH,LIB,11
+Harrison,Precinct 108,State House,48,DANNY HAMRICK,REP,164
+Harrison,Precinct 108,State House,48,DIANA BARTLEY,REP,116
+Harrison,Precinct 108,State House,48,JOE SHAFFER,DEM,100
+Harrison,Precinct 108,State House,48,MARGARET ANN BAILEY,REP,108
+Harrison,Precinct 108,State House,48,PATSY SAMUEL TRECOST II,DEM,108
+Harrison,Precinct 108,State House,48,RICHARD J. IAQUINTA,DEM,81
+Harrison,Precinct 108,State House,48,"THERESA ""TERRY"" WAXMAN",REP,119
+Harrison,Precinct 108,State House,48,TIM MILEY,DEM,113
+Harrison,Precinct 110,U.S. Senate,,BOB HENRY BABER,MTN,8
+Harrison,Precinct 110,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Harrison,Precinct 110,U.S. Senate,,NATALIE TENNANT,DEM,85
+Harrison,Precinct 110,U.S. Senate,,PHIL HUDOK,CST,4
+Harrison,Precinct 110,U.S. Senate,,SHELLEY MOORE CAPITO,REP,184
+Harrison,Precinct 110,U.S. House,1,DAVID B. MCKINLEY,REP,178
+Harrison,Precinct 110,U.S. House,1,GLEN B GAINER III,DEM,109
+Harrison,Precinct 110,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,143
+Harrison,Precinct 110,State Senate,12,MIKE ROMANO,DEM,118
+Harrison,Precinct 110,State Senate,12,PATRICK SHAWN SMITH,LIB,24
+Harrison,Precinct 110,State House,48,DANNY HAMRICK,REP,188
+Harrison,Precinct 110,State House,48,DIANA BARTLEY,REP,128
+Harrison,Precinct 110,State House,48,JOE SHAFFER,DEM,94
+Harrison,Precinct 110,State House,48,MARGARET ANN BAILEY,REP,94
+Harrison,Precinct 110,State House,48,PATSY SAMUEL TRECOST II,DEM,122
+Harrison,Precinct 110,State House,48,RICHARD J. IAQUINTA,DEM,113
+Harrison,Precinct 110,State House,48,"THERESA ""TERRY"" WAXMAN",REP,124
+Harrison,Precinct 110,State House,48,TIM MILEY,DEM,139
+Harrison,Precinct 114,U.S. Senate,,BOB HENRY BABER,MTN,5
+Harrison,Precinct 114,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Harrison,Precinct 114,U.S. Senate,,NATALIE TENNANT,DEM,79
+Harrison,Precinct 114,U.S. Senate,,PHIL HUDOK,CST,3
+Harrison,Precinct 114,U.S. Senate,,SHELLEY MOORE CAPITO,REP,134
+Harrison,Precinct 114,U.S. House,1,DAVID B. MCKINLEY,REP,130
+Harrison,Precinct 114,U.S. House,1,GLEN B GAINER III,DEM,92
+Harrison,Precinct 114,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,106
+Harrison,Precinct 114,State Senate,12,MIKE ROMANO,DEM,91
+Harrison,Precinct 114,State Senate,12,PATRICK SHAWN SMITH,LIB,24
+Harrison,Precinct 114,State House,48,DANNY HAMRICK,REP,131
+Harrison,Precinct 114,State House,48,DIANA BARTLEY,REP,113
+Harrison,Precinct 114,State House,48,JOE SHAFFER,DEM,82
+Harrison,Precinct 114,State House,48,MARGARET ANN BAILEY,REP,79
+Harrison,Precinct 114,State House,48,PATSY SAMUEL TRECOST II,DEM,86
+Harrison,Precinct 114,State House,48,RICHARD J. IAQUINTA,DEM,102
+Harrison,Precinct 114,State House,48,"THERESA ""TERRY"" WAXMAN",REP,102
+Harrison,Precinct 114,State House,48,TIM MILEY,DEM,112
+Harrison,Precinct 118,U.S. Senate,,BOB HENRY BABER,MTN,2
+Harrison,Precinct 118,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Harrison,Precinct 118,U.S. Senate,,NATALIE TENNANT,DEM,55
+Harrison,Precinct 118,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 118,U.S. Senate,,SHELLEY MOORE CAPITO,REP,71
+Harrison,Precinct 118,U.S. House,1,DAVID B. MCKINLEY,REP,72
+Harrison,Precinct 118,U.S. House,1,GLEN B GAINER III,DEM,56
+Harrison,Precinct 118,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,71
+Harrison,Precinct 118,State Senate,12,MIKE ROMANO,DEM,50
+Harrison,Precinct 118,State Senate,12,PATRICK SHAWN SMITH,LIB,9
+Harrison,Precinct 118,State House,48,DANNY HAMRICK,REP,65
+Harrison,Precinct 118,State House,48,DIANA BARTLEY,REP,66
+Harrison,Precinct 118,State House,48,JOE SHAFFER,DEM,55
+Harrison,Precinct 118,State House,48,MARGARET ANN BAILEY,REP,53
+Harrison,Precinct 118,State House,48,PATSY SAMUEL TRECOST II,DEM,62
+Harrison,Precinct 118,State House,48,RICHARD J. IAQUINTA,DEM,46
+Harrison,Precinct 118,State House,48,"THERESA ""TERRY"" WAXMAN",REP,67
+Harrison,Precinct 118,State House,48,TIM MILEY,DEM,57
+Harrison,Precinct 120,U.S. Senate,,BOB HENRY BABER,MTN,5
+Harrison,Precinct 120,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Harrison,Precinct 120,U.S. Senate,,NATALIE TENNANT,DEM,42
+Harrison,Precinct 120,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 120,U.S. Senate,,SHELLEY MOORE CAPITO,REP,164
+Harrison,Precinct 120,U.S. House,1,DAVID B. MCKINLEY,REP,159
+Harrison,Precinct 120,U.S. House,1,GLEN B GAINER III,DEM,56
+Harrison,Precinct 120,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,123
+Harrison,Precinct 120,State Senate,12,MIKE ROMANO,DEM,85
+Harrison,Precinct 120,State Senate,12,PATRICK SHAWN SMITH,LIB,7
+Harrison,Precinct 120,State House,48,DANNY HAMRICK,REP,122
+Harrison,Precinct 120,State House,48,DIANA BARTLEY,REP,100
+Harrison,Precinct 120,State House,48,JOE SHAFFER,DEM,82
+Harrison,Precinct 120,State House,48,MARGARET ANN BAILEY,REP,81
+Harrison,Precinct 120,State House,48,PATSY SAMUEL TRECOST II,DEM,64
+Harrison,Precinct 120,State House,48,RICHARD J. IAQUINTA,DEM,79
+Harrison,Precinct 120,State House,48,"THERESA ""TERRY"" WAXMAN",REP,131
+Harrison,Precinct 120,State House,48,TIM MILEY,DEM,94
+Harrison,Precinct 121,U.S. Senate,,BOB HENRY BABER,MTN,2
+Harrison,Precinct 121,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Harrison,Precinct 121,U.S. Senate,,NATALIE TENNANT,DEM,64
+Harrison,Precinct 121,U.S. Senate,,PHIL HUDOK,CST,2
+Harrison,Precinct 121,U.S. Senate,,SHELLEY MOORE CAPITO,REP,68
+Harrison,Precinct 121,U.S. House,1,DAVID B. MCKINLEY,REP,67
+Harrison,Precinct 121,U.S. House,1,GLEN B GAINER III,DEM,69
+Harrison,Precinct 121,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,59
+Harrison,Precinct 121,State Senate,12,MIKE ROMANO,DEM,67
+Harrison,Precinct 121,State Senate,12,PATRICK SHAWN SMITH,LIB,8
+Harrison,Precinct 121,State House,48,DANNY HAMRICK,REP,53
+Harrison,Precinct 121,State House,48,DIANA BARTLEY,REP,44
+Harrison,Precinct 121,State House,48,JOE SHAFFER,DEM,63
+Harrison,Precinct 121,State House,48,MARGARET ANN BAILEY,REP,43
+Harrison,Precinct 121,State House,48,PATSY SAMUEL TRECOST II,DEM,57
+Harrison,Precinct 121,State House,48,RICHARD J. IAQUINTA,DEM,64
+Harrison,Precinct 121,State House,48,"THERESA ""TERRY"" WAXMAN",REP,49
+Harrison,Precinct 121,State House,48,TIM MILEY,DEM,75
+Harrison,Precinct 122,U.S. Senate,,BOB HENRY BABER,MTN,0
+Harrison,Precinct 122,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Harrison,Precinct 122,U.S. Senate,,NATALIE TENNANT,DEM,54
+Harrison,Precinct 122,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 122,U.S. Senate,,SHELLEY MOORE CAPITO,REP,123
+Harrison,Precinct 122,U.S. House,1,DAVID B. MCKINLEY,REP,114
+Harrison,Precinct 122,U.S. House,1,GLEN B GAINER III,DEM,58
+Harrison,Precinct 122,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,88
+Harrison,Precinct 122,State Senate,12,MIKE ROMANO,DEM,81
+Harrison,Precinct 122,State Senate,12,PATRICK SHAWN SMITH,LIB,6
+Harrison,Precinct 122,State House,48,DANNY HAMRICK,REP,86
+Harrison,Precinct 122,State House,48,DIANA BARTLEY,REP,61
+Harrison,Precinct 122,State House,48,JOE SHAFFER,DEM,79
+Harrison,Precinct 122,State House,48,MARGARET ANN BAILEY,REP,51
+Harrison,Precinct 122,State House,48,PATSY SAMUEL TRECOST II,DEM,78
+Harrison,Precinct 122,State House,48,RICHARD J. IAQUINTA,DEM,78
+Harrison,Precinct 122,State House,48,"THERESA ""TERRY"" WAXMAN",REP,103
+Harrison,Precinct 122,State House,48,TIM MILEY,DEM,92
+Harrison,Precinct 123,U.S. Senate,,BOB HENRY BABER,MTN,5
+Harrison,Precinct 123,U.S. Senate,,JOHN S. BUCKLEY,LIB,9
+Harrison,Precinct 123,U.S. Senate,,NATALIE TENNANT,DEM,145
+Harrison,Precinct 123,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 123,U.S. Senate,,SHELLEY MOORE CAPITO,REP,315
+Harrison,Precinct 123,U.S. House,1,DAVID B. MCKINLEY,REP,306
+Harrison,Precinct 123,U.S. House,1,GLEN B GAINER III,DEM,163
+Harrison,Precinct 123,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,234
+Harrison,Precinct 123,State Senate,12,MIKE ROMANO,DEM,208
+Harrison,Precinct 123,State Senate,12,PATRICK SHAWN SMITH,LIB,19
+Harrison,Precinct 123,State House,48,DANNY HAMRICK,REP,228
+Harrison,Precinct 123,State House,48,DIANA BARTLEY,REP,170
+Harrison,Precinct 123,State House,48,JOE SHAFFER,DEM,174
+Harrison,Precinct 123,State House,48,MARGARET ANN BAILEY,REP,135
+Harrison,Precinct 123,State House,48,PATSY SAMUEL TRECOST II,DEM,213
+Harrison,Precinct 123,State House,48,RICHARD J. IAQUINTA,DEM,215
+Harrison,Precinct 123,State House,48,"THERESA ""TERRY"" WAXMAN",REP,255
+Harrison,Precinct 123,State House,48,TIM MILEY,DEM,233
+Harrison,Precinct 124,U.S. Senate,,BOB HENRY BABER,MTN,8
+Harrison,Precinct 124,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Harrison,Precinct 124,U.S. Senate,,NATALIE TENNANT,DEM,149
+Harrison,Precinct 124,U.S. Senate,,PHIL HUDOK,CST,3
+Harrison,Precinct 124,U.S. Senate,,SHELLEY MOORE CAPITO,REP,348
+Harrison,Precinct 124,U.S. House,1,DAVID B. MCKINLEY,REP,334
+Harrison,Precinct 124,U.S. House,1,GLEN B GAINER III,DEM,171
+Harrison,Precinct 124,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,242
+Harrison,Precinct 124,State Senate,12,MIKE ROMANO,DEM,231
+Harrison,Precinct 124,State Senate,12,PATRICK SHAWN SMITH,LIB,31
+Harrison,Precinct 124,State House,48,DANNY HAMRICK,REP,259
+Harrison,Precinct 124,State House,48,DIANA BARTLEY,REP,207
+Harrison,Precinct 124,State House,48,JOE SHAFFER,DEM,186
+Harrison,Precinct 124,State House,48,MARGARET ANN BAILEY,REP,191
+Harrison,Precinct 124,State House,48,PATSY SAMUEL TRECOST II,DEM,231
+Harrison,Precinct 124,State House,48,RICHARD J. IAQUINTA,DEM,204
+Harrison,Precinct 124,State House,48,"THERESA ""TERRY"" WAXMAN",REP,279
+Harrison,Precinct 124,State House,48,TIM MILEY,DEM,237
+Harrison,Precinct 125,U.S. Senate,,BOB HENRY BABER,MTN,6
+Harrison,Precinct 125,U.S. Senate,,JOHN S. BUCKLEY,LIB,10
+Harrison,Precinct 125,U.S. Senate,,NATALIE TENNANT,DEM,189
+Harrison,Precinct 125,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 125,U.S. Senate,,SHELLEY MOORE CAPITO,REP,308
+Harrison,Precinct 125,U.S. House,1,DAVID B. MCKINLEY,REP,315
+Harrison,Precinct 125,U.S. House,1,GLEN B GAINER III,DEM,196
+Harrison,Precinct 125,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,243
+Harrison,Precinct 125,State Senate,12,MIKE ROMANO,DEM,225
+Harrison,Precinct 125,State Senate,12,PATRICK SHAWN SMITH,LIB,45
+Harrison,Precinct 125,State House,48,DANNY HAMRICK,REP,238
+Harrison,Precinct 125,State House,48,DIANA BARTLEY,REP,181
+Harrison,Precinct 125,State House,48,JOE SHAFFER,DEM,223
+Harrison,Precinct 125,State House,48,MARGARET ANN BAILEY,REP,151
+Harrison,Precinct 125,State House,48,PATSY SAMUEL TRECOST II,DEM,260
+Harrison,Precinct 125,State House,48,RICHARD J. IAQUINTA,DEM,237
+Harrison,Precinct 125,State House,48,"THERESA ""TERRY"" WAXMAN",REP,266
+Harrison,Precinct 125,State House,48,TIM MILEY,DEM,264
+Harrison,Precinct 126,U.S. Senate,,BOB HENRY BABER,MTN,4
+Harrison,Precinct 126,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Harrison,Precinct 126,U.S. Senate,,NATALIE TENNANT,DEM,110
+Harrison,Precinct 126,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 126,U.S. Senate,,SHELLEY MOORE CAPITO,REP,193
+Harrison,Precinct 126,U.S. House,1,DAVID B. MCKINLEY,REP,187
+Harrison,Precinct 126,U.S. House,1,GLEN B GAINER III,DEM,123
+Harrison,Precinct 126,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,136
+Harrison,Precinct 126,State Senate,12,MIKE ROMANO,DEM,161
+Harrison,Precinct 126,State Senate,12,PATRICK SHAWN SMITH,LIB,7
+Harrison,Precinct 126,State House,48,DANNY HAMRICK,REP,130
+Harrison,Precinct 126,State House,48,DIANA BARTLEY,REP,97
+Harrison,Precinct 126,State House,48,JOE SHAFFER,DEM,137
+Harrison,Precinct 126,State House,48,MARGARET ANN BAILEY,REP,82
+Harrison,Precinct 126,State House,48,PATSY SAMUEL TRECOST II,DEM,156
+Harrison,Precinct 126,State House,48,RICHARD J. IAQUINTA,DEM,140
+Harrison,Precinct 126,State House,48,"THERESA ""TERRY"" WAXMAN",REP,131
+Harrison,Precinct 126,State House,48,TIM MILEY,DEM,163
+Harrison,Precinct 128,U.S. Senate,,BOB HENRY BABER,MTN,5
+Harrison,Precinct 128,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Harrison,Precinct 128,U.S. Senate,,NATALIE TENNANT,DEM,175
+Harrison,Precinct 128,U.S. Senate,,PHIL HUDOK,CST,2
+Harrison,Precinct 128,U.S. Senate,,SHELLEY MOORE CAPITO,REP,298
+Harrison,Precinct 128,U.S. House,1,DAVID B. MCKINLEY,REP,278
+Harrison,Precinct 128,U.S. House,1,GLEN B GAINER III,DEM,200
+Harrison,Precinct 128,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,245
+Harrison,Precinct 128,State Senate,12,MIKE ROMANO,DEM,206
+Harrison,Precinct 128,State Senate,12,PATRICK SHAWN SMITH,LIB,22
+Harrison,Precinct 128,State House,48,DANNY HAMRICK,REP,229
+Harrison,Precinct 128,State House,48,DIANA BARTLEY,REP,181
+Harrison,Precinct 128,State House,48,JOE SHAFFER,DEM,197
+Harrison,Precinct 128,State House,48,MARGARET ANN BAILEY,REP,157
+Harrison,Precinct 128,State House,48,PATSY SAMUEL TRECOST II,DEM,215
+Harrison,Precinct 128,State House,48,RICHARD J. IAQUINTA,DEM,213
+Harrison,Precinct 128,State House,48,"THERESA ""TERRY"" WAXMAN",REP,245
+Harrison,Precinct 128,State House,48,TIM MILEY,DEM,238
+Harrison,Precinct 129,U.S. Senate,,BOB HENRY BABER,MTN,4
+Harrison,Precinct 129,U.S. Senate,,JOHN S. BUCKLEY,LIB,9
+Harrison,Precinct 129,U.S. Senate,,NATALIE TENNANT,DEM,128
+Harrison,Precinct 129,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 129,U.S. Senate,,SHELLEY MOORE CAPITO,REP,268
+Harrison,Precinct 129,U.S. House,1,DAVID B. MCKINLEY,REP,254
+Harrison,Precinct 129,U.S. House,1,GLEN B GAINER III,DEM,145
+Harrison,Precinct 129,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,186
+Harrison,Precinct 129,State Senate,12,MIKE ROMANO,DEM,188
+Harrison,Precinct 129,State Senate,12,PATRICK SHAWN SMITH,LIB,27
+Harrison,Precinct 129,State House,48,DANNY HAMRICK,REP,159
+Harrison,Precinct 129,State House,48,DIANA BARTLEY,REP,140
+Harrison,Precinct 129,State House,48,JOE SHAFFER,DEM,153
+Harrison,Precinct 129,State House,48,MARGARET ANN BAILEY,REP,106
+Harrison,Precinct 129,State House,48,PATSY SAMUEL TRECOST II,DEM,209
+Harrison,Precinct 129,State House,48,RICHARD J. IAQUINTA,DEM,197
+Harrison,Precinct 129,State House,48,"THERESA ""TERRY"" WAXMAN",REP,220
+Harrison,Precinct 129,State House,48,TIM MILEY,DEM,200
+Harrison,Precinct 129A,U.S. Senate,,BOB HENRY BABER,MTN,0
+Harrison,Precinct 129A,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Harrison,Precinct 129A,U.S. Senate,,NATALIE TENNANT,DEM,114
+Harrison,Precinct 129A,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 129A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,244
+Harrison,Precinct 129A,U.S. House,1,DAVID B. MCKINLEY,REP,219
+Harrison,Precinct 129A,U.S. House,1,GLEN B GAINER III,DEM,130
+Harrison,Precinct 129A,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,151
+Harrison,Precinct 129A,State Senate,12,MIKE ROMANO,DEM,191
+Harrison,Precinct 129A,State Senate,12,PATRICK SHAWN SMITH,LIB,11
+Harrison,Precinct 129A,State House,48,DANNY HAMRICK,REP,137
+Harrison,Precinct 129A,State House,48,DIANA BARTLEY,REP,101
+Harrison,Precinct 129A,State House,48,JOE SHAFFER,DEM,147
+Harrison,Precinct 129A,State House,48,MARGARET ANN BAILEY,REP,88
+Harrison,Precinct 129A,State House,48,PATSY SAMUEL TRECOST II,DEM,195
+Harrison,Precinct 129A,State House,48,RICHARD J. IAQUINTA,DEM,163
+Harrison,Precinct 129A,State House,48,"THERESA ""TERRY"" WAXMAN",REP,167
+Harrison,Precinct 129A,State House,48,TIM MILEY,DEM,177
+Harrison,Precinct 129B,U.S. Senate,,BOB HENRY BABER,MTN,5
+Harrison,Precinct 129B,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Harrison,Precinct 129B,U.S. Senate,,NATALIE TENNANT,DEM,159
+Harrison,Precinct 129B,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 129B,U.S. Senate,,SHELLEY MOORE CAPITO,REP,349
+Harrison,Precinct 129B,U.S. House,1,DAVID B. MCKINLEY,REP,331
+Harrison,Precinct 129B,U.S. House,1,GLEN B GAINER III,DEM,179
+Harrison,Precinct 129B,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,224
+Harrison,Precinct 129B,State Senate,12,MIKE ROMANO,DEM,251
+Harrison,Precinct 129B,State Senate,12,PATRICK SHAWN SMITH,LIB,26
+Harrison,Precinct 129B,State House,48,DANNY HAMRICK,REP,231
+Harrison,Precinct 129B,State House,48,DIANA BARTLEY,REP,158
+Harrison,Precinct 129B,State House,48,JOE SHAFFER,DEM,208
+Harrison,Precinct 129B,State House,48,MARGARET ANN BAILEY,REP,144
+Harrison,Precinct 129B,State House,48,PATSY SAMUEL TRECOST II,DEM,272
+Harrison,Precinct 129B,State House,48,RICHARD J. IAQUINTA,DEM,227
+Harrison,Precinct 129B,State House,48,"THERESA ""TERRY"" WAXMAN",REP,249
+Harrison,Precinct 129B,State House,48,TIM MILEY,DEM,249
+Harrison,Precinct 129C,U.S. Senate,,BOB HENRY BABER,MTN,6
+Harrison,Precinct 129C,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Harrison,Precinct 129C,U.S. Senate,,NATALIE TENNANT,DEM,81
+Harrison,Precinct 129C,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 129C,U.S. Senate,,SHELLEY MOORE CAPITO,REP,151
+Harrison,Precinct 129C,U.S. House,1,DAVID B. MCKINLEY,REP,152
+Harrison,Precinct 129C,U.S. House,1,GLEN B GAINER III,DEM,90
+Harrison,Precinct 129C,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,124
+Harrison,Precinct 129C,State Senate,12,MIKE ROMANO,DEM,97
+Harrison,Precinct 129C,State Senate,12,PATRICK SHAWN SMITH,LIB,21
+Harrison,Precinct 129C,State House,48,DANNY HAMRICK,REP,124
+Harrison,Precinct 129C,State House,48,DIANA BARTLEY,REP,97
+Harrison,Precinct 129C,State House,48,JOE SHAFFER,DEM,94
+Harrison,Precinct 129C,State House,48,MARGARET ANN BAILEY,REP,91
+Harrison,Precinct 129C,State House,48,PATSY SAMUEL TRECOST II,DEM,106
+Harrison,Precinct 129C,State House,48,RICHARD J. IAQUINTA,DEM,97
+Harrison,Precinct 129C,State House,48,"THERESA ""TERRY"" WAXMAN",REP,143
+Harrison,Precinct 129C,State House,48,TIM MILEY,DEM,113
+Harrison,Precinct 130,U.S. Senate,,BOB HENRY BABER,MTN,2
+Harrison,Precinct 130,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Harrison,Precinct 130,U.S. Senate,,NATALIE TENNANT,DEM,57
+Harrison,Precinct 130,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 130,U.S. Senate,,SHELLEY MOORE CAPITO,REP,142
+Harrison,Precinct 130,U.S. House,1,DAVID B. MCKINLEY,REP,130
+Harrison,Precinct 130,U.S. House,1,GLEN B GAINER III,DEM,75
+Harrison,Precinct 130,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,109
+Harrison,Precinct 130,State Senate,12,MIKE ROMANO,DEM,78
+Harrison,Precinct 130,State Senate,12,PATRICK SHAWN SMITH,LIB,10
+Harrison,Precinct 130,State House,48,DANNY HAMRICK,REP,132
+Harrison,Precinct 130,State House,48,DIANA BARTLEY,REP,106
+Harrison,Precinct 130,State House,48,JOE SHAFFER,DEM,58
+Harrison,Precinct 130,State House,48,MARGARET ANN BAILEY,REP,100
+Harrison,Precinct 130,State House,48,PATSY SAMUEL TRECOST II,DEM,71
+Harrison,Precinct 130,State House,48,RICHARD J. IAQUINTA,DEM,57
+Harrison,Precinct 130,State House,48,"THERESA ""TERRY"" WAXMAN",REP,129
+Harrison,Precinct 130,State House,48,TIM MILEY,DEM,68
+Harrison,Precinct 132,U.S. Senate,,BOB HENRY BABER,MTN,3
+Harrison,Precinct 132,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Harrison,Precinct 132,U.S. Senate,,NATALIE TENNANT,DEM,35
+Harrison,Precinct 132,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 132,U.S. Senate,,SHELLEY MOORE CAPITO,REP,61
+Harrison,Precinct 132,U.S. House,1,DAVID B. MCKINLEY,REP,53
+Harrison,Precinct 132,U.S. House,1,GLEN B GAINER III,DEM,46
+Harrison,Precinct 132,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,44
+Harrison,Precinct 132,State Senate,12,MIKE ROMANO,DEM,49
+Harrison,Precinct 132,State Senate,12,PATRICK SHAWN SMITH,LIB,6
+Harrison,Precinct 132,State House,48,DANNY HAMRICK,REP,55
+Harrison,Precinct 132,State House,48,DIANA BARTLEY,REP,42
+Harrison,Precinct 132,State House,48,JOE SHAFFER,DEM,41
+Harrison,Precinct 132,State House,48,MARGARET ANN BAILEY,REP,34
+Harrison,Precinct 132,State House,48,PATSY SAMUEL TRECOST II,DEM,47
+Harrison,Precinct 132,State House,48,RICHARD J. IAQUINTA,DEM,49
+Harrison,Precinct 132,State House,48,"THERESA ""TERRY"" WAXMAN",REP,44
+Harrison,Precinct 132,State House,48,TIM MILEY,DEM,45
+Harrison,Precinct 133,U.S. Senate,,BOB HENRY BABER,MTN,9
+Harrison,Precinct 133,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Harrison,Precinct 133,U.S. Senate,,NATALIE TENNANT,DEM,105
+Harrison,Precinct 133,U.S. Senate,,PHIL HUDOK,CST,2
+Harrison,Precinct 133,U.S. Senate,,SHELLEY MOORE CAPITO,REP,180
+Harrison,Precinct 133,U.S. House,1,DAVID B. MCKINLEY,REP,184
+Harrison,Precinct 133,U.S. House,1,GLEN B GAINER III,DEM,116
+Harrison,Precinct 133,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,155
+Harrison,Precinct 133,State Senate,12,MIKE ROMANO,DEM,126
+Harrison,Precinct 133,State Senate,12,PATRICK SHAWN SMITH,LIB,15
+Harrison,Precinct 133,State House,48,DANNY HAMRICK,REP,163
+Harrison,Precinct 133,State House,48,DIANA BARTLEY,REP,135
+Harrison,Precinct 133,State House,48,JOE SHAFFER,DEM,119
+Harrison,Precinct 133,State House,48,MARGARET ANN BAILEY,REP,120
+Harrison,Precinct 133,State House,48,PATSY SAMUEL TRECOST II,DEM,136
+Harrison,Precinct 133,State House,48,RICHARD J. IAQUINTA,DEM,109
+Harrison,Precinct 133,State House,48,"THERESA ""TERRY"" WAXMAN",REP,156
+Harrison,Precinct 133,State House,48,TIM MILEY,DEM,128
+Harrison,Precinct 134,U.S. Senate,,BOB HENRY BABER,MTN,5
+Harrison,Precinct 134,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Harrison,Precinct 134,U.S. Senate,,NATALIE TENNANT,DEM,55
+Harrison,Precinct 134,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 134,U.S. Senate,,SHELLEY MOORE CAPITO,REP,132
+Harrison,Precinct 134,U.S. House,1,DAVID B. MCKINLEY,REP,123
+Harrison,Precinct 134,U.S. House,1,GLEN B GAINER III,DEM,71
+Harrison,Precinct 134,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,99
+Harrison,Precinct 134,State Senate,12,MIKE ROMANO,DEM,77
+Harrison,Precinct 134,State Senate,12,PATRICK SHAWN SMITH,LIB,16
+Harrison,Precinct 134,State House,48,DANNY HAMRICK,REP,120
+Harrison,Precinct 134,State House,48,DIANA BARTLEY,REP,102
+Harrison,Precinct 134,State House,48,JOE SHAFFER,DEM,67
+Harrison,Precinct 134,State House,48,MARGARET ANN BAILEY,REP,79
+Harrison,Precinct 134,State House,48,PATSY SAMUEL TRECOST II,DEM,72
+Harrison,Precinct 134,State House,48,RICHARD J. IAQUINTA,DEM,74
+Harrison,Precinct 134,State House,48,"THERESA ""TERRY"" WAXMAN",REP,98
+Harrison,Precinct 134,State House,48,TIM MILEY,DEM,86
+Harrison,Precinct 135,U.S. Senate,,BOB HENRY BABER,MTN,1
+Harrison,Precinct 135,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Harrison,Precinct 135,U.S. Senate,,NATALIE TENNANT,DEM,46
+Harrison,Precinct 135,U.S. Senate,,PHIL HUDOK,CST,2
+Harrison,Precinct 135,U.S. Senate,,SHELLEY MOORE CAPITO,REP,112
+Harrison,Precinct 135,U.S. House,1,DAVID B. MCKINLEY,REP,96
+Harrison,Precinct 135,U.S. House,1,GLEN B GAINER III,DEM,68
+Harrison,Precinct 135,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,73
+Harrison,Precinct 135,State Senate,12,MIKE ROMANO,DEM,68
+Harrison,Precinct 135,State Senate,12,PATRICK SHAWN SMITH,LIB,28
+Harrison,Precinct 135,State House,48,DANNY HAMRICK,REP,85
+Harrison,Precinct 135,State House,48,DIANA BARTLEY,REP,89
+Harrison,Precinct 135,State House,48,JOE SHAFFER,DEM,61
+Harrison,Precinct 135,State House,48,MARGARET ANN BAILEY,REP,67
+Harrison,Precinct 135,State House,48,PATSY SAMUEL TRECOST II,DEM,57
+Harrison,Precinct 135,State House,48,RICHARD J. IAQUINTA,DEM,54
+Harrison,Precinct 135,State House,48,"THERESA ""TERRY"" WAXMAN",REP,90
+Harrison,Precinct 135,State House,48,TIM MILEY,DEM,69
+Harrison,Precinct 136,U.S. Senate,,BOB HENRY BABER,MTN,3
+Harrison,Precinct 136,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Harrison,Precinct 136,U.S. Senate,,NATALIE TENNANT,DEM,35
+Harrison,Precinct 136,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 136,U.S. Senate,,SHELLEY MOORE CAPITO,REP,48
+Harrison,Precinct 136,U.S. House,1,DAVID B. MCKINLEY,REP,47
+Harrison,Precinct 136,U.S. House,1,GLEN B GAINER III,DEM,40
+Harrison,Precinct 136,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,31
+Harrison,Precinct 136,State Senate,12,MIKE ROMANO,DEM,46
+Harrison,Precinct 136,State Senate,12,PATRICK SHAWN SMITH,LIB,7
+Harrison,Precinct 136,State House,48,DANNY HAMRICK,REP,44
+Harrison,Precinct 136,State House,48,DIANA BARTLEY,REP,39
+Harrison,Precinct 136,State House,48,JOE SHAFFER,DEM,39
+Harrison,Precinct 136,State House,48,MARGARET ANN BAILEY,REP,37
+Harrison,Precinct 136,State House,48,PATSY SAMUEL TRECOST II,DEM,38
+Harrison,Precinct 136,State House,48,RICHARD J. IAQUINTA,DEM,35
+Harrison,Precinct 136,State House,48,"THERESA ""TERRY"" WAXMAN",REP,34
+Harrison,Precinct 136,State House,48,TIM MILEY,DEM,37
+Harrison,Precinct 137,U.S. Senate,,BOB HENRY BABER,MTN,2
+Harrison,Precinct 137,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Harrison,Precinct 137,U.S. Senate,,NATALIE TENNANT,DEM,39
+Harrison,Precinct 137,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 137,U.S. Senate,,SHELLEY MOORE CAPITO,REP,37
+Harrison,Precinct 137,U.S. House,1,DAVID B. MCKINLEY,REP,44
+Harrison,Precinct 137,U.S. House,1,GLEN B GAINER III,DEM,40
+Harrison,Precinct 137,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,37
+Harrison,Precinct 137,State Senate,12,MIKE ROMANO,DEM,40
+Harrison,Precinct 137,State Senate,12,PATRICK SHAWN SMITH,LIB,7
+Harrison,Precinct 137,State House,48,DANNY HAMRICK,REP,43
+Harrison,Precinct 137,State House,48,DIANA BARTLEY,REP,38
+Harrison,Precinct 137,State House,48,JOE SHAFFER,DEM,41
+Harrison,Precinct 137,State House,48,MARGARET ANN BAILEY,REP,28
+Harrison,Precinct 137,State House,48,PATSY SAMUEL TRECOST II,DEM,43
+Harrison,Precinct 137,State House,48,RICHARD J. IAQUINTA,DEM,41
+Harrison,Precinct 137,State House,48,"THERESA ""TERRY"" WAXMAN",REP,38
+Harrison,Precinct 137,State House,48,TIM MILEY,DEM,43
+Harrison,Precinct 143,U.S. Senate,,BOB HENRY BABER,MTN,5
+Harrison,Precinct 143,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Harrison,Precinct 143,U.S. Senate,,NATALIE TENNANT,DEM,69
+Harrison,Precinct 143,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 143,U.S. Senate,,SHELLEY MOORE CAPITO,REP,176
+Harrison,Precinct 143,U.S. House,1,DAVID B. MCKINLEY,REP,164
+Harrison,Precinct 143,U.S. House,1,GLEN B GAINER III,DEM,84
+Harrison,Precinct 143,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,132
+Harrison,Precinct 143,State Senate,12,MIKE ROMANO,DEM,89
+Harrison,Precinct 143,State Senate,12,PATRICK SHAWN SMITH,LIB,23
+Harrison,Precinct 143,State House,48,DANNY HAMRICK,REP,159
+Harrison,Precinct 143,State House,48,DIANA BARTLEY,REP,128
+Harrison,Precinct 143,State House,48,JOE SHAFFER,DEM,85
+Harrison,Precinct 143,State House,48,MARGARET ANN BAILEY,REP,98
+Harrison,Precinct 143,State House,48,PATSY SAMUEL TRECOST II,DEM,90
+Harrison,Precinct 143,State House,48,RICHARD J. IAQUINTA,DEM,85
+Harrison,Precinct 143,State House,48,"THERESA ""TERRY"" WAXMAN",REP,148
+Harrison,Precinct 143,State House,48,TIM MILEY,DEM,111
+Harrison,Precinct 143A,U.S. Senate,,BOB HENRY BABER,MTN,5
+Harrison,Precinct 143A,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Harrison,Precinct 143A,U.S. Senate,,NATALIE TENNANT,DEM,79
+Harrison,Precinct 143A,U.S. Senate,,PHIL HUDOK,CST,0
+Harrison,Precinct 143A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,192
+Harrison,Precinct 143A,U.S. House,1,DAVID B. MCKINLEY,REP,165
+Harrison,Precinct 143A,U.S. House,1,GLEN B GAINER III,DEM,104
+Harrison,Precinct 143A,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,147
+Harrison,Precinct 143A,State Senate,12,MIKE ROMANO,DEM,108
+Harrison,Precinct 143A,State Senate,12,PATRICK SHAWN SMITH,LIB,15
+Harrison,Precinct 143A,State House,48,DANNY HAMRICK,REP,169
+Harrison,Precinct 143A,State House,48,DIANA BARTLEY,REP,124
+Harrison,Precinct 143A,State House,48,JOE SHAFFER,DEM,104
+Harrison,Precinct 143A,State House,48,MARGARET ANN BAILEY,REP,129
+Harrison,Precinct 143A,State House,48,PATSY SAMUEL TRECOST II,DEM,80
+Harrison,Precinct 143A,State House,48,RICHARD J. IAQUINTA,DEM,83
+Harrison,Precinct 143A,State House,48,"THERESA ""TERRY"" WAXMAN",REP,145
+Harrison,Precinct 143A,State House,48,TIM MILEY,DEM,110
+Harrison,Precinct 144,U.S. Senate,,BOB HENRY BABER,MTN,0
+Harrison,Precinct 144,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Harrison,Precinct 144,U.S. Senate,,NATALIE TENNANT,DEM,49
+Harrison,Precinct 144,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 144,U.S. Senate,,SHELLEY MOORE CAPITO,REP,80
+Harrison,Precinct 144,U.S. House,1,DAVID B. MCKINLEY,REP,73
+Harrison,Precinct 144,U.S. House,1,GLEN B GAINER III,DEM,57
+Harrison,Precinct 144,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,61
+Harrison,Precinct 144,State Senate,12,MIKE ROMANO,DEM,61
+Harrison,Precinct 144,State Senate,12,PATRICK SHAWN SMITH,LIB,9
+Harrison,Precinct 144,State House,48,DANNY HAMRICK,REP,74
+Harrison,Precinct 144,State House,48,DIANA BARTLEY,REP,54
+Harrison,Precinct 144,State House,48,JOE SHAFFER,DEM,46
+Harrison,Precinct 144,State House,48,MARGARET ANN BAILEY,REP,47
+Harrison,Precinct 144,State House,48,PATSY SAMUEL TRECOST II,DEM,61
+Harrison,Precinct 144,State House,48,RICHARD J. IAQUINTA,DEM,59
+Harrison,Precinct 144,State House,48,"THERESA ""TERRY"" WAXMAN",REP,50
+Harrison,Precinct 144,State House,48,TIM MILEY,DEM,64
+Harrison,Precinct 144A,U.S. Senate,,BOB HENRY BABER,MTN,8
+Harrison,Precinct 144A,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Harrison,Precinct 144A,U.S. Senate,,NATALIE TENNANT,DEM,54
+Harrison,Precinct 144A,U.S. Senate,,PHIL HUDOK,CST,1
+Harrison,Precinct 144A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,114
+Harrison,Precinct 144A,U.S. House,1,DAVID B. MCKINLEY,REP,112
+Harrison,Precinct 144A,U.S. House,1,GLEN B GAINER III,DEM,68
+Harrison,Precinct 144A,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,98
+Harrison,Precinct 144A,State Senate,12,MIKE ROMANO,DEM,72
+Harrison,Precinct 144A,State Senate,12,PATRICK SHAWN SMITH,LIB,12
+Harrison,Precinct 144A,State House,48,DANNY HAMRICK,REP,103
+Harrison,Precinct 144A,State House,48,DIANA BARTLEY,REP,81
+Harrison,Precinct 144A,State House,48,JOE SHAFFER,DEM,59
+Harrison,Precinct 144A,State House,48,MARGARET ANN BAILEY,REP,73
+Harrison,Precinct 144A,State House,48,PATSY SAMUEL TRECOST II,DEM,76
+Harrison,Precinct 144A,State House,48,RICHARD J. IAQUINTA,DEM,79
+Harrison,Precinct 144A,State House,48,"THERESA ""TERRY"" WAXMAN",REP,87
+Harrison,Precinct 144A,State House,48,TIM MILEY,DEM,70
+Harrison,Precinct 145,U.S. Senate,,BOB HENRY BABER,MTN,2
+Harrison,Precinct 145,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Harrison,Precinct 145,U.S. Senate,,NATALIE TENNANT,DEM,53
+Harrison,Precinct 145,U.S. Senate,,PHIL HUDOK,CST,2
+Harrison,Precinct 145,U.S. Senate,,SHELLEY MOORE CAPITO,REP,138
+Harrison,Precinct 145,U.S. House,1,DAVID B. MCKINLEY,REP,124
+Harrison,Precinct 145,U.S. House,1,GLEN B GAINER III,DEM,67
+Harrison,Precinct 145,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,104
+Harrison,Precinct 145,State Senate,12,MIKE ROMANO,DEM,72
+Harrison,Precinct 145,State Senate,12,PATRICK SHAWN SMITH,LIB,15
+Harrison,Precinct 145,State House,48,DANNY HAMRICK,REP,106
+Harrison,Precinct 145,State House,48,DIANA BARTLEY,REP,83
+Harrison,Precinct 145,State House,48,JOE SHAFFER,DEM,79
+Harrison,Precinct 145,State House,48,MARGARET ANN BAILEY,REP,75
+Harrison,Precinct 145,State House,48,PATSY SAMUEL TRECOST II,DEM,78
+Harrison,Precinct 145,State House,48,RICHARD J. IAQUINTA,DEM,91
+Harrison,Precinct 145,State House,48,"THERESA ""TERRY"" WAXMAN",REP,97
+Harrison,Precinct 145,State House,48,TIM MILEY,DEM,92

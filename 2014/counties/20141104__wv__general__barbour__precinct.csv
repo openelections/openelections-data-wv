@@ -1,0 +1,257 @@
+county,precinct,office,district,candidate,party,votes
+Barbour,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,0
+Barbour,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Barbour,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,40
+Barbour,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,6
+Barbour,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,110
+Barbour,Precinct 1,U.S. House,1,DAVID B. MCKINLEY,REP,99
+Barbour,Precinct 1,U.S. House,1,GLEN B GAINER III,DEM,54
+Barbour,Precinct 1,State Senate,14,DAVE SYPOLT,REP,101
+Barbour,Precinct 1,State Senate,14,STAN SHAVER,DEM,45
+Barbour,Precinct 1,State House,47,DANNY WAGNER,REP,110
+Barbour,Precinct 1,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,42
+Barbour,Precinct 1,County Commission/County Council,1,ADAM MARSH,DEM,40
+Barbour,Precinct 1,County Commission/County Council,1,TIM MCDANIEL,REP,108
+Barbour,Precinct 1,Sheriff,1,PHILIP G. FERGUSON,DEM,106
+Barbour,Precinct 1,Sheriff,1,PHILLIP D WAGNER,IND,24
+Barbour,Precinct 1,Sheriff,1,SHERMAN WILKINSON,REP,28
+Barbour,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,5
+Barbour,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,14
+Barbour,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,99
+Barbour,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,3
+Barbour,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,294
+Barbour,Precinct 2,U.S. House,1,DAVID B. MCKINLEY,REP,258
+Barbour,Precinct 2,U.S. House,1,GLEN B GAINER III,DEM,142
+Barbour,Precinct 2,State Senate,14,DAVE SYPOLT,REP,280
+Barbour,Precinct 2,State Senate,14,STAN SHAVER,DEM,109
+Barbour,Precinct 2,State House,47,DANNY WAGNER,REP,288
+Barbour,Precinct 2,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,112
+Barbour,Precinct 2,County Commission/County Council,1,ADAM MARSH,DEM,125
+Barbour,Precinct 2,County Commission/County Council,1,TIM MCDANIEL,REP,278
+Barbour,Precinct 2,Sheriff,1,PHILIP G. FERGUSON,DEM,240
+Barbour,Precinct 2,Sheriff,1,PHILLIP D WAGNER,IND,64
+Barbour,Precinct 2,Sheriff,1,SHERMAN WILKINSON,REP,109
+Barbour,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,2
+Barbour,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Barbour,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,111
+Barbour,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,6
+Barbour,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,272
+Barbour,Precinct 3,U.S. House,1,DAVID B. MCKINLEY,REP,213
+Barbour,Precinct 3,U.S. House,1,GLEN B GAINER III,DEM,167
+Barbour,Precinct 3,State Senate,14,DAVE SYPOLT,REP,253
+Barbour,Precinct 3,State Senate,14,STAN SHAVER,DEM,127
+Barbour,Precinct 3,State House,47,DANNY WAGNER,REP,247
+Barbour,Precinct 3,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,139
+Barbour,Precinct 3,County Commission/County Council,1,ADAM MARSH,DEM,133
+Barbour,Precinct 3,County Commission/County Council,1,TIM MCDANIEL,REP,250
+Barbour,Precinct 3,Sheriff,1,PHILIP G. FERGUSON,DEM,277
+Barbour,Precinct 3,Sheriff,1,PHILLIP D WAGNER,IND,47
+Barbour,Precinct 3,Sheriff,1,SHERMAN WILKINSON,REP,71
+Barbour,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,1
+Barbour,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,11
+Barbour,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,106
+Barbour,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,12
+Barbour,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,299
+Barbour,Precinct 4,U.S. House,1,DAVID B. MCKINLEY,REP,279
+Barbour,Precinct 4,U.S. House,1,GLEN B GAINER III,DEM,142
+Barbour,Precinct 4,State Senate,14,DAVE SYPOLT,REP,300
+Barbour,Precinct 4,State Senate,14,STAN SHAVER,DEM,119
+Barbour,Precinct 4,State House,47,DANNY WAGNER,REP,304
+Barbour,Precinct 4,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,122
+Barbour,Precinct 4,County Commission/County Council,1,ADAM MARSH,DEM,150
+Barbour,Precinct 4,County Commission/County Council,1,TIM MCDANIEL,REP,277
+Barbour,Precinct 4,Sheriff,1,PHILIP G. FERGUSON,DEM,276
+Barbour,Precinct 4,Sheriff,1,PHILLIP D WAGNER,IND,71
+Barbour,Precinct 4,Sheriff,1,SHERMAN WILKINSON,REP,86
+Barbour,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,3
+Barbour,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Barbour,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,122
+Barbour,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,3
+Barbour,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,248
+Barbour,Precinct 5,U.S. House,1,DAVID B. MCKINLEY,REP,234
+Barbour,Precinct 5,U.S. House,1,GLEN B GAINER III,DEM,131
+Barbour,Precinct 5,State Senate,14,DAVE SYPOLT,REP,253
+Barbour,Precinct 5,State Senate,14,STAN SHAVER,DEM,117
+Barbour,Precinct 5,State House,47,DANNY WAGNER,REP,252
+Barbour,Precinct 5,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,117
+Barbour,Precinct 5,County Commission/County Council,1,ADAM MARSH,DEM,159
+Barbour,Precinct 5,County Commission/County Council,1,TIM MCDANIEL,REP,229
+Barbour,Precinct 5,Sheriff,1,PHILIP G. FERGUSON,DEM,246
+Barbour,Precinct 5,Sheriff,1,PHILLIP D WAGNER,IND,86
+Barbour,Precinct 5,Sheriff,1,SHERMAN WILKINSON,REP,59
+Barbour,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,1
+Barbour,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Barbour,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,79
+Barbour,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,3
+Barbour,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,75
+Barbour,Precinct 6,U.S. House,1,DAVID B. MCKINLEY,REP,67
+Barbour,Precinct 6,U.S. House,1,GLEN B GAINER III,DEM,82
+Barbour,Precinct 6,State Senate,14,DAVE SYPOLT,REP,65
+Barbour,Precinct 6,State Senate,14,STAN SHAVER,DEM,82
+Barbour,Precinct 6,State House,47,DANNY WAGNER,REP,91
+Barbour,Precinct 6,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,64
+Barbour,Precinct 6,County Commission/County Council,1,ADAM MARSH,DEM,79
+Barbour,Precinct 6,County Commission/County Council,1,TIM MCDANIEL,REP,78
+Barbour,Precinct 6,Sheriff,1,PHILIP G. FERGUSON,DEM,103
+Barbour,Precinct 6,Sheriff,1,PHILLIP D WAGNER,IND,26
+Barbour,Precinct 6,Sheriff,1,SHERMAN WILKINSON,REP,28
+Barbour,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,3
+Barbour,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,12
+Barbour,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,115
+Barbour,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,6
+Barbour,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,181
+Barbour,Precinct 7,U.S. House,1,DAVID B. MCKINLEY,REP,180
+Barbour,Precinct 7,U.S. House,1,GLEN B GAINER III,DEM,130
+Barbour,Precinct 7,State Senate,14,DAVE SYPOLT,REP,168
+Barbour,Precinct 7,State Senate,14,STAN SHAVER,DEM,124
+Barbour,Precinct 7,State House,47,DANNY WAGNER,REP,196
+Barbour,Precinct 7,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,111
+Barbour,Precinct 7,County Commission/County Council,1,ADAM MARSH,DEM,129
+Barbour,Precinct 7,County Commission/County Council,1,TIM MCDANIEL,REP,186
+Barbour,Precinct 7,Sheriff,1,PHILIP G. FERGUSON,DEM,198
+Barbour,Precinct 7,Sheriff,1,PHILLIP D WAGNER,IND,59
+Barbour,Precinct 7,Sheriff,1,SHERMAN WILKINSON,REP,62
+Barbour,Precinct 8,U.S. Senate,,BOB HENRY BABER,MTN,3
+Barbour,Precinct 8,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Barbour,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,119
+Barbour,Precinct 8,U.S. Senate,,PHIL HUDOK,CST,3
+Barbour,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,295
+Barbour,Precinct 8,U.S. House,1,DAVID B. MCKINLEY,REP,271
+Barbour,Precinct 8,U.S. House,1,GLEN B GAINER III,DEM,146
+Barbour,Precinct 8,State Senate,14,DAVE SYPOLT,REP,273
+Barbour,Precinct 8,State Senate,14,STAN SHAVER,DEM,126
+Barbour,Precinct 8,State House,47,DANNY WAGNER,REP,316
+Barbour,Precinct 8,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,104
+Barbour,Precinct 8,County Commission/County Council,1,ADAM MARSH,DEM,200
+Barbour,Precinct 8,County Commission/County Council,1,TIM MCDANIEL,REP,230
+Barbour,Precinct 8,Sheriff,1,PHILIP G. FERGUSON,DEM,303
+Barbour,Precinct 8,Sheriff,1,PHILLIP D WAGNER,IND,42
+Barbour,Precinct 8,Sheriff,1,SHERMAN WILKINSON,REP,88
+Barbour,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,0
+Barbour,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Barbour,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,37
+Barbour,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,2
+Barbour,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,115
+Barbour,Precinct 9,U.S. House,1,DAVID B. MCKINLEY,REP,107
+Barbour,Precinct 9,U.S. House,1,GLEN B GAINER III,DEM,42
+Barbour,Precinct 9,State Senate,14,DAVE SYPOLT,REP,109
+Barbour,Precinct 9,State Senate,14,STAN SHAVER,DEM,40
+Barbour,Precinct 9,State House,47,DANNY WAGNER,REP,115
+Barbour,Precinct 9,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,42
+Barbour,Precinct 9,County Commission/County Council,1,ADAM MARSH,DEM,67
+Barbour,Precinct 9,County Commission/County Council,1,TIM MCDANIEL,REP,90
+Barbour,Precinct 9,Sheriff,1,PHILIP G. FERGUSON,DEM,78
+Barbour,Precinct 9,Sheriff,1,PHILLIP D WAGNER,IND,24
+Barbour,Precinct 9,Sheriff,1,SHERMAN WILKINSON,REP,56
+Barbour,Precinct 10,U.S. Senate,,BOB HENRY BABER,MTN,1
+Barbour,Precinct 10,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Barbour,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,60
+Barbour,Precinct 10,U.S. Senate,,PHIL HUDOK,CST,3
+Barbour,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,180
+Barbour,Precinct 10,U.S. House,1,DAVID B. MCKINLEY,REP,169
+Barbour,Precinct 10,U.S. House,1,GLEN B GAINER III,DEM,68
+Barbour,Precinct 10,State Senate,14,DAVE SYPOLT,REP,178
+Barbour,Precinct 10,State Senate,14,STAN SHAVER,DEM,56
+Barbour,Precinct 10,State House,47,DANNY WAGNER,REP,174
+Barbour,Precinct 10,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,59
+Barbour,Precinct 10,County Commission/County Council,1,ADAM MARSH,DEM,110
+Barbour,Precinct 10,County Commission/County Council,1,TIM MCDANIEL,REP,129
+Barbour,Precinct 10,Sheriff,1,PHILIP G. FERGUSON,DEM,151
+Barbour,Precinct 10,Sheriff,1,PHILLIP D WAGNER,IND,26
+Barbour,Precinct 10,Sheriff,1,SHERMAN WILKINSON,REP,63
+Barbour,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,3
+Barbour,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Barbour,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,77
+Barbour,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,3
+Barbour,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,87
+Barbour,Precinct 11,U.S. House,1,DAVID B. MCKINLEY,REP,91
+Barbour,Precinct 11,U.S. House,1,GLEN B GAINER III,DEM,73
+Barbour,Precinct 11,State Senate,14,DAVE SYPOLT,REP,78
+Barbour,Precinct 11,State Senate,14,STAN SHAVER,DEM,85
+Barbour,Precinct 11,State House,47,DANNY WAGNER,REP,107
+Barbour,Precinct 11,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,66
+Barbour,Precinct 11,County Commission/County Council,1,ADAM MARSH,DEM,68
+Barbour,Precinct 11,County Commission/County Council,1,TIM MCDANIEL,REP,104
+Barbour,Precinct 11,Sheriff,1,PHILIP G. FERGUSON,DEM,116
+Barbour,Precinct 11,Sheriff,1,PHILLIP D WAGNER,IND,26
+Barbour,Precinct 11,Sheriff,1,SHERMAN WILKINSON,REP,32
+Barbour,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,3
+Barbour,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Barbour,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,81
+Barbour,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,1
+Barbour,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,225
+Barbour,Precinct 12,U.S. House,1,DAVID B. MCKINLEY,REP,194
+Barbour,Precinct 12,U.S. House,1,GLEN B GAINER III,DEM,102
+Barbour,Precinct 12,State Senate,14,DAVE SYPOLT,REP,202
+Barbour,Precinct 12,State Senate,14,STAN SHAVER,DEM,85
+Barbour,Precinct 12,State House,47,DANNY WAGNER,REP,221
+Barbour,Precinct 12,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,86
+Barbour,Precinct 12,County Commission/County Council,1,ADAM MARSH,DEM,92
+Barbour,Precinct 12,County Commission/County Council,1,TIM MCDANIEL,REP,210
+Barbour,Precinct 12,Sheriff,1,PHILIP G. FERGUSON,DEM,155
+Barbour,Precinct 12,Sheriff,1,PHILLIP D WAGNER,IND,50
+Barbour,Precinct 12,Sheriff,1,SHERMAN WILKINSON,REP,104
+Barbour,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,2
+Barbour,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Barbour,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,126
+Barbour,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,4
+Barbour,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,244
+Barbour,Precinct 13,U.S. House,1,DAVID B. MCKINLEY,REP,229
+Barbour,Precinct 13,U.S. House,1,GLEN B GAINER III,DEM,145
+Barbour,Precinct 13,State Senate,14,DAVE SYPOLT,REP,227
+Barbour,Precinct 13,State Senate,14,STAN SHAVER,DEM,125
+Barbour,Precinct 13,State House,47,DANNY WAGNER,REP,250
+Barbour,Precinct 13,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,129
+Barbour,Precinct 13,County Commission/County Council,1,ADAM MARSH,DEM,140
+Barbour,Precinct 13,County Commission/County Council,1,TIM MCDANIEL,REP,242
+Barbour,Precinct 13,Sheriff,1,PHILIP G. FERGUSON,DEM,271
+Barbour,Precinct 13,Sheriff,1,PHILLIP D WAGNER,IND,42
+Barbour,Precinct 13,Sheriff,1,SHERMAN WILKINSON,REP,71
+Barbour,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,1
+Barbour,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Barbour,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,26
+Barbour,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,1
+Barbour,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,59
+Barbour,Precinct 14,U.S. House,1,DAVID B. MCKINLEY,REP,52
+Barbour,Precinct 14,U.S. House,1,GLEN B GAINER III,DEM,33
+Barbour,Precinct 14,State Senate,14,DAVE SYPOLT,REP,51
+Barbour,Precinct 14,State Senate,14,STAN SHAVER,DEM,29
+Barbour,Precinct 14,State House,47,DANNY WAGNER,REP,54
+Barbour,Precinct 14,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,28
+Barbour,Precinct 14,County Commission/County Council,1,ADAM MARSH,DEM,26
+Barbour,Precinct 14,County Commission/County Council,1,TIM MCDANIEL,REP,59
+Barbour,Precinct 14,Sheriff,1,PHILIP G. FERGUSON,DEM,52
+Barbour,Precinct 14,Sheriff,1,PHILLIP D WAGNER,IND,11
+Barbour,Precinct 14,Sheriff,1,SHERMAN WILKINSON,REP,24
+Barbour,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,2
+Barbour,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Barbour,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,28
+Barbour,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,0
+Barbour,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,34
+Barbour,Precinct 15,U.S. House,1,DAVID B. MCKINLEY,REP,30
+Barbour,Precinct 15,U.S. House,1,GLEN B GAINER III,DEM,29
+Barbour,Precinct 15,State Senate,14,DAVE SYPOLT,REP,36
+Barbour,Precinct 15,State Senate,14,STAN SHAVER,DEM,25
+Barbour,Precinct 15,State House,47,DANNY WAGNER,REP,34
+Barbour,Precinct 15,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,28
+Barbour,Precinct 15,County Commission/County Council,1,ADAM MARSH,DEM,21
+Barbour,Precinct 15,County Commission/County Council,1,TIM MCDANIEL,REP,40
+Barbour,Precinct 15,Sheriff,1,PHILIP G. FERGUSON,DEM,37
+Barbour,Precinct 15,Sheriff,1,PHILLIP D WAGNER,IND,12
+Barbour,Precinct 15,Sheriff,1,SHERMAN WILKINSON,REP,15
+Barbour,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,0
+Barbour,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Barbour,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,39
+Barbour,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,2
+Barbour,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,54
+Barbour,Precinct 16,U.S. House,1,DAVID B. MCKINLEY,REP,50
+Barbour,Precinct 16,U.S. House,1,GLEN B GAINER III,DEM,41
+Barbour,Precinct 16,State Senate,14,DAVE SYPOLT,REP,48
+Barbour,Precinct 16,State Senate,14,STAN SHAVER,DEM,43
+Barbour,Precinct 16,State House,47,DANNY WAGNER,REP,55
+Barbour,Precinct 16,State House,47,"TAMULA ""TAMMY"" STEMPLE",DEM,38
+Barbour,Precinct 16,County Commission/County Council,1,ADAM MARSH,DEM,32
+Barbour,Precinct 16,County Commission/County Council,1,TIM MCDANIEL,REP,62
+Barbour,Precinct 16,Sheriff,1,PHILIP G. FERGUSON,DEM,53
+Barbour,Precinct 16,Sheriff,1,PHILLIP D WAGNER,IND,12
+Barbour,Precinct 16,Sheriff,1,SHERMAN WILKINSON,REP,31

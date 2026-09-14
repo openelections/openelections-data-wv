@@ -1,0 +1,457 @@
+county,precinct,office,district,candidate,party,votes
+Lewis,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,3
+Lewis,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Lewis,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,48
+Lewis,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,3
+Lewis,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,49
+Lewis,Precinct 1,U.S. House,2,ALEX X. MOONEY,REP,32
+Lewis,Precinct 1,U.S. House,2,DAVY JONES,LIB,10
+Lewis,Precinct 1,U.S. House,2,ED RABEL,IND,4
+Lewis,Precinct 1,U.S. House,2,NICK CASEY,DEM,53
+Lewis,Precinct 1,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,29
+Lewis,Precinct 1,State Senate,12,MIKE ROMANO,DEM,64
+Lewis,Precinct 1,State Senate,12,PATRICK SHAWN SMITH,LIB,10
+Lewis,Precinct 1,State House,46,JAMES R. ATCHISON,REP,41
+Lewis,Precinct 1,State House,46,PEGGY DONALDSON SMITH,DEM,58
+Lewis,Precinct 1,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,46
+Lewis,Precinct 1,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,55
+Lewis,Precinct 1,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,30
+Lewis,Precinct 1,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,73
+Lewis,Precinct 1,County Commission/County Council,21,PAT BOYLE,DEM,91
+Lewis,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,6
+Lewis,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Lewis,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,39
+Lewis,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,2
+Lewis,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,101
+Lewis,Precinct 2,U.S. House,2,ALEX X. MOONEY,REP,71
+Lewis,Precinct 2,U.S. House,2,DAVY JONES,LIB,16
+Lewis,Precinct 2,U.S. House,2,ED RABEL,IND,8
+Lewis,Precinct 2,U.S. House,2,NICK CASEY,DEM,52
+Lewis,Precinct 2,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,68
+Lewis,Precinct 2,State Senate,12,MIKE ROMANO,DEM,65
+Lewis,Precinct 2,State Senate,12,PATRICK SHAWN SMITH,LIB,13
+Lewis,Precinct 2,State House,46,JAMES R. ATCHISON,REP,55
+Lewis,Precinct 2,State House,46,PEGGY DONALDSON SMITH,DEM,91
+Lewis,Precinct 2,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,88
+Lewis,Precinct 2,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,61
+Lewis,Precinct 2,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,74
+Lewis,Precinct 2,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,75
+Lewis,Precinct 2,County Commission/County Council,21,PAT BOYLE,DEM,104
+Lewis,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,1
+Lewis,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Lewis,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,50
+Lewis,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,2
+Lewis,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,82
+Lewis,Precinct 3,U.S. House,2,ALEX X. MOONEY,REP,59
+Lewis,Precinct 3,U.S. House,2,DAVY JONES,LIB,7
+Lewis,Precinct 3,U.S. House,2,ED RABEL,IND,5
+Lewis,Precinct 3,U.S. House,2,NICK CASEY,DEM,65
+Lewis,Precinct 3,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,59
+Lewis,Precinct 3,State Senate,12,MIKE ROMANO,DEM,66
+Lewis,Precinct 3,State Senate,12,PATRICK SHAWN SMITH,LIB,11
+Lewis,Precinct 3,State House,46,JAMES R. ATCHISON,REP,52
+Lewis,Precinct 3,State House,46,PEGGY DONALDSON SMITH,DEM,84
+Lewis,Precinct 3,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,69
+Lewis,Precinct 3,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,69
+Lewis,Precinct 3,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,47
+Lewis,Precinct 3,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,88
+Lewis,Precinct 3,County Commission/County Council,21,PAT BOYLE,DEM,110
+Lewis,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,3
+Lewis,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Lewis,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,22
+Lewis,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,1
+Lewis,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,74
+Lewis,Precinct 4,U.S. House,2,ALEX X. MOONEY,REP,54
+Lewis,Precinct 4,U.S. House,2,DAVY JONES,LIB,12
+Lewis,Precinct 4,U.S. House,2,ED RABEL,IND,3
+Lewis,Precinct 4,U.S. House,2,NICK CASEY,DEM,30
+Lewis,Precinct 4,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,59
+Lewis,Precinct 4,State Senate,12,MIKE ROMANO,DEM,38
+Lewis,Precinct 4,State Senate,12,PATRICK SHAWN SMITH,LIB,7
+Lewis,Precinct 4,State House,46,JAMES R. ATCHISON,REP,53
+Lewis,Precinct 4,State House,46,PEGGY DONALDSON SMITH,DEM,48
+Lewis,Precinct 4,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,60
+Lewis,Precinct 4,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,41
+Lewis,Precinct 4,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,44
+Lewis,Precinct 4,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,56
+Lewis,Precinct 4,County Commission/County Council,21,PAT BOYLE,DEM,64
+Lewis,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,3
+Lewis,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Lewis,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,53
+Lewis,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,1
+Lewis,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,95
+Lewis,Precinct 5,U.S. House,2,ALEX X. MOONEY,REP,69
+Lewis,Precinct 5,U.S. House,2,DAVY JONES,LIB,8
+Lewis,Precinct 5,U.S. House,2,ED RABEL,IND,3
+Lewis,Precinct 5,U.S. House,2,NICK CASEY,DEM,62
+Lewis,Precinct 5,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,63
+Lewis,Precinct 5,State Senate,12,MIKE ROMANO,DEM,78
+Lewis,Precinct 5,State Senate,12,PATRICK SHAWN SMITH,LIB,8
+Lewis,Precinct 5,State House,46,JAMES R. ATCHISON,REP,60
+Lewis,Precinct 5,State House,46,PEGGY DONALDSON SMITH,DEM,86
+Lewis,Precinct 5,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,76
+Lewis,Precinct 5,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,71
+Lewis,Precinct 5,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,54
+Lewis,Precinct 5,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,97
+Lewis,Precinct 5,County Commission/County Council,21,PAT BOYLE,DEM,108
+Lewis,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,0
+Lewis,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Lewis,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,46
+Lewis,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,0
+Lewis,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,67
+Lewis,Precinct 6,U.S. House,2,ALEX X. MOONEY,REP,46
+Lewis,Precinct 6,U.S. House,2,DAVY JONES,LIB,5
+Lewis,Precinct 6,U.S. House,2,ED RABEL,IND,4
+Lewis,Precinct 6,U.S. House,2,NICK CASEY,DEM,53
+Lewis,Precinct 6,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,43
+Lewis,Precinct 6,State Senate,12,MIKE ROMANO,DEM,61
+Lewis,Precinct 6,State Senate,12,PATRICK SHAWN SMITH,LIB,6
+Lewis,Precinct 6,State House,46,JAMES R. ATCHISON,REP,35
+Lewis,Precinct 6,State House,46,PEGGY DONALDSON SMITH,DEM,79
+Lewis,Precinct 6,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,58
+Lewis,Precinct 6,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,55
+Lewis,Precinct 6,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,38
+Lewis,Precinct 6,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,73
+Lewis,Precinct 6,County Commission/County Council,21,PAT BOYLE,DEM,85
+Lewis,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,11
+Lewis,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Lewis,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,92
+Lewis,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,0
+Lewis,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,177
+Lewis,Precinct 7,U.S. House,2,ALEX X. MOONEY,REP,111
+Lewis,Precinct 7,U.S. House,2,DAVY JONES,LIB,24
+Lewis,Precinct 7,U.S. House,2,ED RABEL,IND,12
+Lewis,Precinct 7,U.S. House,2,NICK CASEY,DEM,126
+Lewis,Precinct 7,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,136
+Lewis,Precinct 7,State Senate,12,MIKE ROMANO,DEM,125
+Lewis,Precinct 7,State Senate,12,PATRICK SHAWN SMITH,LIB,21
+Lewis,Precinct 7,State House,46,JAMES R. ATCHISON,REP,130
+Lewis,Precinct 7,State House,46,PEGGY DONALDSON SMITH,DEM,148
+Lewis,Precinct 7,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,172
+Lewis,Precinct 7,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,113
+Lewis,Precinct 7,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,108
+Lewis,Precinct 7,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,175
+Lewis,Precinct 7,County Commission/County Council,21,PAT BOYLE,DEM,200
+Lewis,Precinct 8,U.S. Senate,,BOB HENRY BABER,MTN,4
+Lewis,Precinct 8,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Lewis,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,65
+Lewis,Precinct 8,U.S. Senate,,PHIL HUDOK,CST,1
+Lewis,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,228
+Lewis,Precinct 8,U.S. House,2,ALEX X. MOONEY,REP,137
+Lewis,Precinct 8,U.S. House,2,DAVY JONES,LIB,27
+Lewis,Precinct 8,U.S. House,2,ED RABEL,IND,9
+Lewis,Precinct 8,U.S. House,2,NICK CASEY,DEM,112
+Lewis,Precinct 8,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,158
+Lewis,Precinct 8,State Senate,12,MIKE ROMANO,DEM,122
+Lewis,Precinct 8,State Senate,12,PATRICK SHAWN SMITH,LIB,12
+Lewis,Precinct 8,State House,46,JAMES R. ATCHISON,REP,146
+Lewis,Precinct 8,State House,46,PEGGY DONALDSON SMITH,DEM,144
+Lewis,Precinct 8,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,171
+Lewis,Precinct 8,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,120
+Lewis,Precinct 8,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,137
+Lewis,Precinct 8,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,157
+Lewis,Precinct 8,County Commission/County Council,21,PAT BOYLE,DEM,198
+Lewis,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,0
+Lewis,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Lewis,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,31
+Lewis,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,1
+Lewis,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,66
+Lewis,Precinct 9,U.S. House,2,ALEX X. MOONEY,REP,41
+Lewis,Precinct 9,U.S. House,2,DAVY JONES,LIB,5
+Lewis,Precinct 9,U.S. House,2,ED RABEL,IND,4
+Lewis,Precinct 9,U.S. House,2,NICK CASEY,DEM,45
+Lewis,Precinct 9,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,39
+Lewis,Precinct 9,State Senate,12,MIKE ROMANO,DEM,53
+Lewis,Precinct 9,State Senate,12,PATRICK SHAWN SMITH,LIB,3
+Lewis,Precinct 9,State House,46,JAMES R. ATCHISON,REP,39
+Lewis,Precinct 9,State House,46,PEGGY DONALDSON SMITH,DEM,59
+Lewis,Precinct 9,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,54
+Lewis,Precinct 9,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,42
+Lewis,Precinct 9,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,39
+Lewis,Precinct 9,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,60
+Lewis,Precinct 9,County Commission/County Council,21,PAT BOYLE,DEM,70
+Lewis,Precinct 10,U.S. Senate,,BOB HENRY BABER,MTN,2
+Lewis,Precinct 10,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Lewis,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,70
+Lewis,Precinct 10,U.S. Senate,,PHIL HUDOK,CST,2
+Lewis,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,126
+Lewis,Precinct 10,U.S. House,2,ALEX X. MOONEY,REP,86
+Lewis,Precinct 10,U.S. House,2,DAVY JONES,LIB,15
+Lewis,Precinct 10,U.S. House,2,ED RABEL,IND,6
+Lewis,Precinct 10,U.S. House,2,NICK CASEY,DEM,83
+Lewis,Precinct 10,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,81
+Lewis,Precinct 10,State Senate,12,MIKE ROMANO,DEM,101
+Lewis,Precinct 10,State Senate,12,PATRICK SHAWN SMITH,LIB,14
+Lewis,Precinct 10,State House,46,JAMES R. ATCHISON,REP,77
+Lewis,Precinct 10,State House,46,PEGGY DONALDSON SMITH,DEM,119
+Lewis,Precinct 10,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,108
+Lewis,Precinct 10,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,90
+Lewis,Precinct 10,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,80
+Lewis,Precinct 10,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,120
+Lewis,Precinct 10,County Commission/County Council,21,PAT BOYLE,DEM,123
+Lewis,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,3
+Lewis,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Lewis,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,41
+Lewis,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,0
+Lewis,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,110
+Lewis,Precinct 11,U.S. House,2,ALEX X. MOONEY,REP,67
+Lewis,Precinct 11,U.S. House,2,DAVY JONES,LIB,9
+Lewis,Precinct 11,U.S. House,2,ED RABEL,IND,4
+Lewis,Precinct 11,U.S. House,2,NICK CASEY,DEM,64
+Lewis,Precinct 11,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,64
+Lewis,Precinct 11,State Senate,12,MIKE ROMANO,DEM,83
+Lewis,Precinct 11,State Senate,12,PATRICK SHAWN SMITH,LIB,8
+Lewis,Precinct 11,State House,46,JAMES R. ATCHISON,REP,67
+Lewis,Precinct 11,State House,46,PEGGY DONALDSON SMITH,DEM,87
+Lewis,Precinct 11,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,79
+Lewis,Precinct 11,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,75
+Lewis,Precinct 11,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,56
+Lewis,Precinct 11,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,99
+Lewis,Precinct 11,County Commission/County Council,21,PAT BOYLE,DEM,118
+Lewis,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,2
+Lewis,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Lewis,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,34
+Lewis,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,4
+Lewis,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,80
+Lewis,Precinct 12,U.S. House,2,ALEX X. MOONEY,REP,51
+Lewis,Precinct 12,U.S. House,2,DAVY JONES,LIB,17
+Lewis,Precinct 12,U.S. House,2,ED RABEL,IND,2
+Lewis,Precinct 12,U.S. House,2,NICK CASEY,DEM,48
+Lewis,Precinct 12,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,54
+Lewis,Precinct 12,State Senate,12,MIKE ROMANO,DEM,58
+Lewis,Precinct 12,State Senate,12,PATRICK SHAWN SMITH,LIB,7
+Lewis,Precinct 12,State House,46,JAMES R. ATCHISON,REP,49
+Lewis,Precinct 12,State House,46,PEGGY DONALDSON SMITH,DEM,66
+Lewis,Precinct 12,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,65
+Lewis,Precinct 12,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,55
+Lewis,Precinct 12,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,46
+Lewis,Precinct 12,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,73
+Lewis,Precinct 12,County Commission/County Council,21,PAT BOYLE,DEM,82
+Lewis,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,8
+Lewis,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Lewis,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,146
+Lewis,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,1
+Lewis,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,355
+Lewis,Precinct 13,U.S. House,2,ALEX X. MOONEY,REP,251
+Lewis,Precinct 13,U.S. House,2,DAVY JONES,LIB,37
+Lewis,Precinct 13,U.S. House,2,ED RABEL,IND,11
+Lewis,Precinct 13,U.S. House,2,NICK CASEY,DEM,195
+Lewis,Precinct 13,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,266
+Lewis,Precinct 13,State Senate,12,MIKE ROMANO,DEM,219
+Lewis,Precinct 13,State Senate,12,PATRICK SHAWN SMITH,LIB,17
+Lewis,Precinct 13,State House,46,JAMES R. ATCHISON,REP,227
+Lewis,Precinct 13,State House,46,PEGGY DONALDSON SMITH,DEM,276
+Lewis,Precinct 13,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,278
+Lewis,Precinct 13,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,220
+Lewis,Precinct 13,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,173
+Lewis,Precinct 13,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,327
+Lewis,Precinct 13,County Commission/County Council,21,PAT BOYLE,DEM,371
+Lewis,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,5
+Lewis,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Lewis,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,49
+Lewis,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,0
+Lewis,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,173
+Lewis,Precinct 14,U.S. House,2,ALEX X. MOONEY,REP,122
+Lewis,Precinct 14,U.S. House,2,DAVY JONES,LIB,20
+Lewis,Precinct 14,U.S. House,2,ED RABEL,IND,4
+Lewis,Precinct 14,U.S. House,2,NICK CASEY,DEM,73
+Lewis,Precinct 14,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,129
+Lewis,Precinct 14,State Senate,12,MIKE ROMANO,DEM,78
+Lewis,Precinct 14,State Senate,12,PATRICK SHAWN SMITH,LIB,8
+Lewis,Precinct 14,State House,46,JAMES R. ATCHISON,REP,107
+Lewis,Precinct 14,State House,46,PEGGY DONALDSON SMITH,DEM,118
+Lewis,Precinct 14,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,133
+Lewis,Precinct 14,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,88
+Lewis,Precinct 14,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,97
+Lewis,Precinct 14,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,125
+Lewis,Precinct 14,County Commission/County Council,21,PAT BOYLE,DEM,154
+Lewis,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,9
+Lewis,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Lewis,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,106
+Lewis,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,1
+Lewis,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,240
+Lewis,Precinct 15,U.S. House,2,ALEX X. MOONEY,REP,154
+Lewis,Precinct 15,U.S. House,2,DAVY JONES,LIB,35
+Lewis,Precinct 15,U.S. House,2,ED RABEL,IND,12
+Lewis,Precinct 15,U.S. House,2,NICK CASEY,DEM,148
+Lewis,Precinct 15,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,173
+Lewis,Precinct 15,State Senate,12,MIKE ROMANO,DEM,164
+Lewis,Precinct 15,State Senate,12,PATRICK SHAWN SMITH,LIB,18
+Lewis,Precinct 15,State House,46,JAMES R. ATCHISON,REP,164
+Lewis,Precinct 15,State House,46,PEGGY DONALDSON SMITH,DEM,185
+Lewis,Precinct 15,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,210
+Lewis,Precinct 15,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,146
+Lewis,Precinct 15,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,140
+Lewis,Precinct 15,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,215
+Lewis,Precinct 15,County Commission/County Council,21,PAT BOYLE,DEM,255
+Lewis,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,2
+Lewis,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Lewis,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,37
+Lewis,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,0
+Lewis,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,62
+Lewis,Precinct 16,U.S. House,2,ALEX X. MOONEY,REP,35
+Lewis,Precinct 16,U.S. House,2,DAVY JONES,LIB,3
+Lewis,Precinct 16,U.S. House,2,ED RABEL,IND,4
+Lewis,Precinct 16,U.S. House,2,NICK CASEY,DEM,59
+Lewis,Precinct 16,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,38
+Lewis,Precinct 16,State Senate,12,MIKE ROMANO,DEM,57
+Lewis,Precinct 16,State Senate,12,PATRICK SHAWN SMITH,LIB,5
+Lewis,Precinct 16,State House,46,JAMES R. ATCHISON,REP,29
+Lewis,Precinct 16,State House,46,PEGGY DONALDSON SMITH,DEM,70
+Lewis,Precinct 16,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,49
+Lewis,Precinct 16,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,50
+Lewis,Precinct 16,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,29
+Lewis,Precinct 16,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,72
+Lewis,Precinct 16,County Commission/County Council,21,PAT BOYLE,DEM,72
+Lewis,Precinct 17,U.S. Senate,,BOB HENRY BABER,MTN,3
+Lewis,Precinct 17,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Lewis,Precinct 17,U.S. Senate,,NATALIE TENNANT,DEM,59
+Lewis,Precinct 17,U.S. Senate,,PHIL HUDOK,CST,1
+Lewis,Precinct 17,U.S. Senate,,SHELLEY MOORE CAPITO,REP,98
+Lewis,Precinct 17,U.S. House,2,ALEX X. MOONEY,REP,74
+Lewis,Precinct 17,U.S. House,2,DAVY JONES,LIB,12
+Lewis,Precinct 17,U.S. House,2,ED RABEL,IND,3
+Lewis,Precinct 17,U.S. House,2,NICK CASEY,DEM,66
+Lewis,Precinct 17,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,71
+Lewis,Precinct 17,State Senate,12,MIKE ROMANO,DEM,81
+Lewis,Precinct 17,State Senate,12,PATRICK SHAWN SMITH,LIB,9
+Lewis,Precinct 17,State House,46,JAMES R. ATCHISON,REP,59
+Lewis,Precinct 17,State House,46,PEGGY DONALDSON SMITH,DEM,105
+Lewis,Precinct 17,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,109
+Lewis,Precinct 17,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,51
+Lewis,Precinct 17,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,51
+Lewis,Precinct 17,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,112
+Lewis,Precinct 17,County Commission/County Council,21,PAT BOYLE,DEM,123
+Lewis,Precinct 18,U.S. Senate,,BOB HENRY BABER,MTN,1
+Lewis,Precinct 18,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Lewis,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,28
+Lewis,Precinct 18,U.S. Senate,,PHIL HUDOK,CST,0
+Lewis,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,44
+Lewis,Precinct 18,U.S. House,2,ALEX X. MOONEY,REP,21
+Lewis,Precinct 18,U.S. House,2,DAVY JONES,LIB,9
+Lewis,Precinct 18,U.S. House,2,ED RABEL,IND,0
+Lewis,Precinct 18,U.S. House,2,NICK CASEY,DEM,39
+Lewis,Precinct 18,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,23
+Lewis,Precinct 18,State Senate,12,MIKE ROMANO,DEM,45
+Lewis,Precinct 18,State Senate,12,PATRICK SHAWN SMITH,LIB,5
+Lewis,Precinct 18,State House,46,JAMES R. ATCHISON,REP,25
+Lewis,Precinct 18,State House,46,PEGGY DONALDSON SMITH,DEM,46
+Lewis,Precinct 18,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,44
+Lewis,Precinct 18,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,32
+Lewis,Precinct 18,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,23
+Lewis,Precinct 18,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,52
+Lewis,Precinct 18,County Commission/County Council,21,PAT BOYLE,DEM,54
+Lewis,Precinct 19,U.S. Senate,,BOB HENRY BABER,MTN,2
+Lewis,Precinct 19,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Lewis,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,42
+Lewis,Precinct 19,U.S. Senate,,PHIL HUDOK,CST,0
+Lewis,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,73
+Lewis,Precinct 19,U.S. House,2,ALEX X. MOONEY,REP,44
+Lewis,Precinct 19,U.S. House,2,DAVY JONES,LIB,10
+Lewis,Precinct 19,U.S. House,2,ED RABEL,IND,2
+Lewis,Precinct 19,U.S. House,2,NICK CASEY,DEM,54
+Lewis,Precinct 19,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,50
+Lewis,Precinct 19,State Senate,12,MIKE ROMANO,DEM,61
+Lewis,Precinct 19,State Senate,12,PATRICK SHAWN SMITH,LIB,5
+Lewis,Precinct 19,State House,46,JAMES R. ATCHISON,REP,37
+Lewis,Precinct 19,State House,46,PEGGY DONALDSON SMITH,DEM,79
+Lewis,Precinct 19,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,58
+Lewis,Precinct 19,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,58
+Lewis,Precinct 19,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,43
+Lewis,Precinct 19,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,75
+Lewis,Precinct 19,County Commission/County Council,21,PAT BOYLE,DEM,91
+Lewis,Precinct 20,U.S. Senate,,BOB HENRY BABER,MTN,11
+Lewis,Precinct 20,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Lewis,Precinct 20,U.S. Senate,,NATALIE TENNANT,DEM,90
+Lewis,Precinct 20,U.S. Senate,,PHIL HUDOK,CST,2
+Lewis,Precinct 20,U.S. Senate,,SHELLEY MOORE CAPITO,REP,217
+Lewis,Precinct 20,U.S. House,2,ALEX X. MOONEY,REP,135
+Lewis,Precinct 20,U.S. House,2,DAVY JONES,LIB,26
+Lewis,Precinct 20,U.S. House,2,ED RABEL,IND,8
+Lewis,Precinct 20,U.S. House,2,NICK CASEY,DEM,135
+Lewis,Precinct 20,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,139
+Lewis,Precinct 20,State Senate,12,MIKE ROMANO,DEM,160
+Lewis,Precinct 20,State Senate,12,PATRICK SHAWN SMITH,LIB,17
+Lewis,Precinct 20,State House,46,JAMES R. ATCHISON,REP,135
+Lewis,Precinct 20,State House,46,PEGGY DONALDSON SMITH,DEM,182
+Lewis,Precinct 20,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,179
+Lewis,Precinct 20,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,141
+Lewis,Precinct 20,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,99
+Lewis,Precinct 20,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,226
+Lewis,Precinct 20,County Commission/County Council,21,PAT BOYLE,DEM,242
+Lewis,Precinct 21,U.S. Senate,,BOB HENRY BABER,MTN,6
+Lewis,Precinct 21,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Lewis,Precinct 21,U.S. Senate,,NATALIE TENNANT,DEM,60
+Lewis,Precinct 21,U.S. Senate,,PHIL HUDOK,CST,1
+Lewis,Precinct 21,U.S. Senate,,SHELLEY MOORE CAPITO,REP,98
+Lewis,Precinct 21,U.S. House,2,ALEX X. MOONEY,REP,70
+Lewis,Precinct 21,U.S. House,2,DAVY JONES,LIB,12
+Lewis,Precinct 21,U.S. House,2,ED RABEL,IND,5
+Lewis,Precinct 21,U.S. House,2,NICK CASEY,DEM,73
+Lewis,Precinct 21,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,76
+Lewis,Precinct 21,State Senate,12,MIKE ROMANO,DEM,76
+Lewis,Precinct 21,State Senate,12,PATRICK SHAWN SMITH,LIB,8
+Lewis,Precinct 21,State House,46,JAMES R. ATCHISON,REP,80
+Lewis,Precinct 21,State House,46,PEGGY DONALDSON SMITH,DEM,85
+Lewis,Precinct 21,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,65
+Lewis,Precinct 21,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,98
+Lewis,Precinct 21,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,51
+Lewis,Precinct 21,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,115
+Lewis,Precinct 21,County Commission/County Council,21,PAT BOYLE,DEM,126
+Lewis,Precinct 22,U.S. Senate,,BOB HENRY BABER,MTN,3
+Lewis,Precinct 22,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Lewis,Precinct 22,U.S. Senate,,NATALIE TENNANT,DEM,28
+Lewis,Precinct 22,U.S. Senate,,PHIL HUDOK,CST,1
+Lewis,Precinct 22,U.S. Senate,,SHELLEY MOORE CAPITO,REP,58
+Lewis,Precinct 22,U.S. House,2,ALEX X. MOONEY,REP,36
+Lewis,Precinct 22,U.S. House,2,DAVY JONES,LIB,3
+Lewis,Precinct 22,U.S. House,2,ED RABEL,IND,2
+Lewis,Precinct 22,U.S. House,2,NICK CASEY,DEM,47
+Lewis,Precinct 22,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,32
+Lewis,Precinct 22,State Senate,12,MIKE ROMANO,DEM,44
+Lewis,Precinct 22,State Senate,12,PATRICK SHAWN SMITH,LIB,10
+Lewis,Precinct 22,State House,46,JAMES R. ATCHISON,REP,44
+Lewis,Precinct 22,State House,46,PEGGY DONALDSON SMITH,DEM,44
+Lewis,Precinct 22,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,54
+Lewis,Precinct 22,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,38
+Lewis,Precinct 22,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,33
+Lewis,Precinct 22,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,57
+Lewis,Precinct 22,County Commission/County Council,21,PAT BOYLE,DEM,60
+Lewis,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,7
+Lewis,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Lewis,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,92
+Lewis,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,1
+Lewis,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,157
+Lewis,Precinct 23,U.S. House,2,ALEX X. MOONEY,REP,107
+Lewis,Precinct 23,U.S. House,2,DAVY JONES,LIB,19
+Lewis,Precinct 23,U.S. House,2,ED RABEL,IND,8
+Lewis,Precinct 23,U.S. House,2,NICK CASEY,DEM,121
+Lewis,Precinct 23,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,121
+Lewis,Precinct 23,State Senate,12,MIKE ROMANO,DEM,123
+Lewis,Precinct 23,State Senate,12,PATRICK SHAWN SMITH,LIB,20
+Lewis,Precinct 23,State House,46,JAMES R. ATCHISON,REP,107
+Lewis,Precinct 23,State House,46,PEGGY DONALDSON SMITH,DEM,148
+Lewis,Precinct 23,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,126
+Lewis,Precinct 23,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,132
+Lewis,Precinct 23,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,68
+Lewis,Precinct 23,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,191
+Lewis,Precinct 23,County Commission/County Council,21,PAT BOYLE,DEM,193
+Lewis,Precinct 24,U.S. Senate,,BOB HENRY BABER,MTN,6
+Lewis,Precinct 24,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Lewis,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,84
+Lewis,Precinct 24,U.S. Senate,,PHIL HUDOK,CST,0
+Lewis,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,224
+Lewis,Precinct 24,U.S. House,2,ALEX X. MOONEY,REP,154
+Lewis,Precinct 24,U.S. House,2,DAVY JONES,LIB,23
+Lewis,Precinct 24,U.S. House,2,ED RABEL,IND,7
+Lewis,Precinct 24,U.S. House,2,NICK CASEY,DEM,127
+Lewis,Precinct 24,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,159
+Lewis,Precinct 24,State Senate,12,MIKE ROMANO,DEM,136
+Lewis,Precinct 24,State Senate,12,PATRICK SHAWN SMITH,LIB,11
+Lewis,Precinct 24,State House,46,JAMES R. ATCHISON,REP,136
+Lewis,Precinct 24,State House,46,PEGGY DONALDSON SMITH,DEM,179
+Lewis,Precinct 24,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,CHRISTY TALBERT FLANIGAN,REP,188
+Lewis,Precinct 24,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,21,LEA ANNE HAWKINS,DEM,126
+Lewis,Precinct 24,Circuit Judge - Unexpired Term,26,"JACOB E. ""JAKE"" REGER",REP,118
+Lewis,Precinct 24,Circuit Judge - Unexpired Term,26,KURT HALL,DEM,195
+Lewis,Precinct 24,County Commission/County Council,21,PAT BOYLE,DEM,225

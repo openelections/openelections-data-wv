@@ -1,0 +1,933 @@
+county,precinct,office,district,candidate,party,votes
+Wyoming,Precinct 101,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,TERRY A RUNION,DEM,60
+Wyoming,Precinct 101,U.S. Senate,,DAVID B. WAMSLEY,DEM,7
+Wyoming,Precinct 101,U.S. Senate,,DENNIS MELTON,DEM,12
+Wyoming,Precinct 101,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wyoming,Precinct 101,U.S. Senate,,MATTHEW DODRILL,REP,1
+Wyoming,Precinct 101,U.S. Senate,,NATALIE TENNANT,DEM,53
+Wyoming,Precinct 101,U.S. Senate,,SHELLEY MOORE CAPITO,REP,17
+Wyoming,Precinct 101,U.S. House,3,EVAN JENKINS,REP,15
+Wyoming,Precinct 101,U.S. House,3,NICK J. RAHALL II,DEM,49
+Wyoming,Precinct 101,U.S. House,3,RICHARD OJEDA II,DEM,32
+Wyoming,Precinct 101,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,66
+Wyoming,Precinct 101,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,58
+Wyoming,Precinct 101,State Senate,9,JEFF MULLINS,REP,17
+Wyoming,Precinct 101,State Senate,9,MIKE GREEN,DEM,60
+Wyoming,Precinct 101,State House,25,LINDA GOODE PHILLIPS,DEM,62
+Wyoming,Precinct 101,State House,25,SUE CLINE,REP,16
+Wyoming,Precinct 101,County Commission/County Council,55,DAVID COX,DEM,24
+Wyoming,Precinct 101,County Commission/County Council,55,JASON MULLINS,DEM,58
+Wyoming,Precinct 101,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,18
+Wyoming,Precinct 101,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,24
+Wyoming,Precinct 101,Prosecuting Attorney,55,MIKE COCHRANE,DEM,37
+Wyoming,Precinct 101,Board Of Education,55,ALLAN R STILTNER,,19
+Wyoming,Precinct 101,Board Of Education,55,ARNOLD W HARLESS,,26
+Wyoming,Precinct 101,Board Of Education,55,BETTY JENKINS ENGLAND,,21
+Wyoming,Precinct 101,Board Of Education,55,DOUG LESTER,,67
+Wyoming,Precinct 101,Board Of Education,55,MIKE DAVIS,,24
+Wyoming,Precinct 101,Board Of Education,55,PERRY E COOK,,33
+Wyoming,Precinct 101,Board Of Education,55,TOMMY KNOTTS,,56
+Wyoming,Precinct 101,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,25
+Wyoming,Precinct 101,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,58
+Wyoming,Precinct 101,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,61
+Wyoming,Precinct 101,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,28
+Wyoming,Precinct 101,Republican State Executive Committee -- Female,9,KAY TENER,REP,15
+Wyoming,Precinct 101,Republican State Executive Committee -- Male,9,JOE LONG,REP,7
+Wyoming,Precinct 101,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,18
+Wyoming,Precinct 102,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,TERRY A RUNION,DEM,43
+Wyoming,Precinct 102,U.S. Senate,,DAVID B. WAMSLEY,DEM,9
+Wyoming,Precinct 102,U.S. Senate,,DENNIS MELTON,DEM,8
+Wyoming,Precinct 102,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wyoming,Precinct 102,U.S. Senate,,MATTHEW DODRILL,REP,0
+Wyoming,Precinct 102,U.S. Senate,,NATALIE TENNANT,DEM,35
+Wyoming,Precinct 102,U.S. Senate,,SHELLEY MOORE CAPITO,REP,6
+Wyoming,Precinct 102,U.S. House,3,EVAN JENKINS,REP,5
+Wyoming,Precinct 102,U.S. House,3,NICK J. RAHALL II,DEM,38
+Wyoming,Precinct 102,U.S. House,3,RICHARD OJEDA II,DEM,15
+Wyoming,Precinct 102,State Senate,9,JEFF MULLINS,REP,5
+Wyoming,Precinct 102,State Senate,9,MIKE GREEN,DEM,47
+Wyoming,Precinct 102,State House,31,CLYDE D. MCKNIGHT JR.,DEM,35
+Wyoming,Precinct 102,State House,31,LYNNE ARVON,REP,4
+Wyoming,Precinct 102,County Commission/County Council,55,DAVID COX,DEM,8
+Wyoming,Precinct 102,County Commission/County Council,55,JASON MULLINS,DEM,48
+Wyoming,Precinct 102,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,14
+Wyoming,Precinct 102,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,23
+Wyoming,Precinct 102,Prosecuting Attorney,55,MIKE COCHRANE,DEM,18
+Wyoming,Precinct 102,Board Of Education,55,ALLAN R STILTNER,,15
+Wyoming,Precinct 102,Board Of Education,55,ARNOLD W HARLESS,,20
+Wyoming,Precinct 102,Board Of Education,55,BETTY JENKINS ENGLAND,,25
+Wyoming,Precinct 102,Board Of Education,55,DOUG LESTER,,22
+Wyoming,Precinct 102,Board Of Education,55,MIKE DAVIS,,27
+Wyoming,Precinct 102,Board Of Education,55,PERRY E COOK,,19
+Wyoming,Precinct 102,Board Of Education,55,TOMMY KNOTTS,,29
+Wyoming,Precinct 102,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,17
+Wyoming,Precinct 102,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,45
+Wyoming,Precinct 102,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,46
+Wyoming,Precinct 102,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,22
+Wyoming,Precinct 102,Republican State Executive Committee -- Female,9,KAY TENER,REP,4
+Wyoming,Precinct 102,Republican State Executive Committee -- Male,9,JOE LONG,REP,4
+Wyoming,Precinct 102,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,3
+Wyoming,Precinct 103,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,TERRY A RUNION,DEM,101
+Wyoming,Precinct 103,U.S. Senate,,DAVID B. WAMSLEY,DEM,14
+Wyoming,Precinct 103,U.S. Senate,,DENNIS MELTON,DEM,12
+Wyoming,Precinct 103,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wyoming,Precinct 103,U.S. Senate,,MATTHEW DODRILL,REP,2
+Wyoming,Precinct 103,U.S. Senate,,NATALIE TENNANT,DEM,85
+Wyoming,Precinct 103,U.S. Senate,,SHELLEY MOORE CAPITO,REP,23
+Wyoming,Precinct 103,U.S. House,3,EVAN JENKINS,REP,20
+Wyoming,Precinct 103,U.S. House,3,NICK J. RAHALL II,DEM,83
+Wyoming,Precinct 103,U.S. House,3,RICHARD OJEDA II,DEM,37
+Wyoming,Precinct 103,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,100
+Wyoming,Precinct 103,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,80
+Wyoming,Precinct 103,State Senate,9,JEFF MULLINS,REP,21
+Wyoming,Precinct 103,State Senate,9,MIKE GREEN,DEM,90
+Wyoming,Precinct 103,State House,25,LINDA GOODE PHILLIPS,DEM,104
+Wyoming,Precinct 103,State House,25,SUE CLINE,REP,21
+Wyoming,Precinct 103,County Commission/County Council,55,DAVID COX,DEM,13
+Wyoming,Precinct 103,County Commission/County Council,55,JASON MULLINS,DEM,114
+Wyoming,Precinct 103,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,22
+Wyoming,Precinct 103,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,26
+Wyoming,Precinct 103,Prosecuting Attorney,55,MIKE COCHRANE,DEM,77
+Wyoming,Precinct 103,Board Of Education,55,ALLAN R STILTNER,,66
+Wyoming,Precinct 103,Board Of Education,55,ARNOLD W HARLESS,,35
+Wyoming,Precinct 103,Board Of Education,55,BETTY JENKINS ENGLAND,,75
+Wyoming,Precinct 103,Board Of Education,55,DOUG LESTER,,39
+Wyoming,Precinct 103,Board Of Education,55,MIKE DAVIS,,56
+Wyoming,Precinct 103,Board Of Education,55,PERRY E COOK,,25
+Wyoming,Precinct 103,Board Of Education,55,TOMMY KNOTTS,,57
+Wyoming,Precinct 103,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,45
+Wyoming,Precinct 103,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,99
+Wyoming,Precinct 103,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,96
+Wyoming,Precinct 103,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,49
+Wyoming,Precinct 103,Republican State Executive Committee -- Female,9,KAY TENER,REP,21
+Wyoming,Precinct 103,Republican State Executive Committee -- Male,9,JOE LONG,REP,14
+Wyoming,Precinct 103,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,17
+Wyoming,Precinct 104,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,TERRY A RUNION,DEM,63
+Wyoming,Precinct 104,U.S. Senate,,DAVID B. WAMSLEY,DEM,1
+Wyoming,Precinct 104,U.S. Senate,,DENNIS MELTON,DEM,10
+Wyoming,Precinct 104,U.S. Senate,,LARRY EUGENE BUTCHER,REP,4
+Wyoming,Precinct 104,U.S. Senate,,MATTHEW DODRILL,REP,0
+Wyoming,Precinct 104,U.S. Senate,,NATALIE TENNANT,DEM,53
+Wyoming,Precinct 104,U.S. Senate,,SHELLEY MOORE CAPITO,REP,4
+Wyoming,Precinct 104,U.S. House,3,EVAN JENKINS,REP,7
+Wyoming,Precinct 104,U.S. House,3,NICK J. RAHALL II,DEM,50
+Wyoming,Precinct 104,U.S. House,3,RICHARD OJEDA II,DEM,21
+Wyoming,Precinct 104,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,57
+Wyoming,Precinct 104,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,53
+Wyoming,Precinct 104,State Senate,9,JEFF MULLINS,REP,7
+Wyoming,Precinct 104,State Senate,9,MIKE GREEN,DEM,50
+Wyoming,Precinct 104,State House,25,LINDA GOODE PHILLIPS,DEM,60
+Wyoming,Precinct 104,State House,25,SUE CLINE,REP,8
+Wyoming,Precinct 104,County Commission/County Council,55,DAVID COX,DEM,23
+Wyoming,Precinct 104,County Commission/County Council,55,JASON MULLINS,DEM,49
+Wyoming,Precinct 104,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,20
+Wyoming,Precinct 104,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,18
+Wyoming,Precinct 104,Prosecuting Attorney,55,MIKE COCHRANE,DEM,34
+Wyoming,Precinct 104,Board Of Education,55,ALLAN R STILTNER,,24
+Wyoming,Precinct 104,Board Of Education,55,ARNOLD W HARLESS,,20
+Wyoming,Precinct 104,Board Of Education,55,BETTY JENKINS ENGLAND,,32
+Wyoming,Precinct 104,Board Of Education,55,DOUG LESTER,,13
+Wyoming,Precinct 104,Board Of Education,55,MIKE DAVIS,,60
+Wyoming,Precinct 104,Board Of Education,55,PERRY E COOK,,9
+Wyoming,Precinct 104,Board Of Education,55,TOMMY KNOTTS,,36
+Wyoming,Precinct 104,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,25
+Wyoming,Precinct 104,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,61
+Wyoming,Precinct 104,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,54
+Wyoming,Precinct 104,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,30
+Wyoming,Precinct 104,Republican State Executive Committee -- Female,9,KAY TENER,REP,6
+Wyoming,Precinct 104,Republican State Executive Committee -- Male,9,JOE LONG,REP,2
+Wyoming,Precinct 104,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,5
+Wyoming,Precinct 105,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,TERRY A RUNION,DEM,29
+Wyoming,Precinct 105,U.S. Senate,,DAVID B. WAMSLEY,DEM,3
+Wyoming,Precinct 105,U.S. Senate,,DENNIS MELTON,DEM,3
+Wyoming,Precinct 105,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wyoming,Precinct 105,U.S. Senate,,MATTHEW DODRILL,REP,0
+Wyoming,Precinct 105,U.S. Senate,,NATALIE TENNANT,DEM,28
+Wyoming,Precinct 105,U.S. Senate,,SHELLEY MOORE CAPITO,REP,13
+Wyoming,Precinct 105,U.S. House,3,EVAN JENKINS,REP,9
+Wyoming,Precinct 105,U.S. House,3,NICK J. RAHALL II,DEM,20
+Wyoming,Precinct 105,U.S. House,3,RICHARD OJEDA II,DEM,18
+Wyoming,Precinct 105,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,29
+Wyoming,Precinct 105,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,28
+Wyoming,Precinct 105,State Senate,9,JEFF MULLINS,REP,11
+Wyoming,Precinct 105,State Senate,9,MIKE GREEN,DEM,30
+Wyoming,Precinct 105,State House,25,LINDA GOODE PHILLIPS,DEM,29
+Wyoming,Precinct 105,State House,25,SUE CLINE,REP,9
+Wyoming,Precinct 105,County Commission/County Council,55,DAVID COX,DEM,12
+Wyoming,Precinct 105,County Commission/County Council,55,JASON MULLINS,DEM,26
+Wyoming,Precinct 105,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,12
+Wyoming,Precinct 105,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,12
+Wyoming,Precinct 105,Prosecuting Attorney,55,MIKE COCHRANE,DEM,15
+Wyoming,Precinct 105,Board Of Education,55,ALLAN R STILTNER,,13
+Wyoming,Precinct 105,Board Of Education,55,ARNOLD W HARLESS,,8
+Wyoming,Precinct 105,Board Of Education,55,BETTY JENKINS ENGLAND,,18
+Wyoming,Precinct 105,Board Of Education,55,DOUG LESTER,,10
+Wyoming,Precinct 105,Board Of Education,55,MIKE DAVIS,,42
+Wyoming,Precinct 105,Board Of Education,55,PERRY E COOK,,10
+Wyoming,Precinct 105,Board Of Education,55,TOMMY KNOTTS,,27
+Wyoming,Precinct 105,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,15
+Wyoming,Precinct 105,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,27
+Wyoming,Precinct 105,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,32
+Wyoming,Precinct 105,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,11
+Wyoming,Precinct 105,Republican State Executive Committee -- Female,9,KAY TENER,REP,5
+Wyoming,Precinct 105,Republican State Executive Committee -- Male,9,JOE LONG,REP,4
+Wyoming,Precinct 105,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,7
+Wyoming,Precinct 106,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,TERRY A RUNION,DEM,175
+Wyoming,Precinct 106,U.S. Senate,,DAVID B. WAMSLEY,DEM,15
+Wyoming,Precinct 106,U.S. Senate,,DENNIS MELTON,DEM,15
+Wyoming,Precinct 106,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wyoming,Precinct 106,U.S. Senate,,MATTHEW DODRILL,REP,2
+Wyoming,Precinct 106,U.S. Senate,,NATALIE TENNANT,DEM,145
+Wyoming,Precinct 106,U.S. Senate,,SHELLEY MOORE CAPITO,REP,19
+Wyoming,Precinct 106,U.S. House,3,EVAN JENKINS,REP,16
+Wyoming,Precinct 106,U.S. House,3,NICK J. RAHALL II,DEM,116
+Wyoming,Precinct 106,U.S. House,3,RICHARD OJEDA II,DEM,62
+Wyoming,Precinct 106,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,154
+Wyoming,Precinct 106,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,143
+Wyoming,Precinct 106,State Senate,9,JEFF MULLINS,REP,22
+Wyoming,Precinct 106,State Senate,9,MIKE GREEN,DEM,134
+Wyoming,Precinct 106,State House,25,LINDA GOODE PHILLIPS,DEM,158
+Wyoming,Precinct 106,State House,25,SUE CLINE,REP,19
+Wyoming,Precinct 106,County Commission/County Council,55,DAVID COX,DEM,90
+Wyoming,Precinct 106,County Commission/County Council,55,JASON MULLINS,DEM,102
+Wyoming,Precinct 106,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,47
+Wyoming,Precinct 106,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,38
+Wyoming,Precinct 106,Prosecuting Attorney,55,MIKE COCHRANE,DEM,107
+Wyoming,Precinct 106,Board Of Education,55,ALLAN R STILTNER,,49
+Wyoming,Precinct 106,Board Of Education,55,ARNOLD W HARLESS,,51
+Wyoming,Precinct 106,Board Of Education,55,BETTY JENKINS ENGLAND,,64
+Wyoming,Precinct 106,Board Of Education,55,DOUG LESTER,,24
+Wyoming,Precinct 106,Board Of Education,55,MIKE DAVIS,,188
+Wyoming,Precinct 106,Board Of Education,55,PERRY E COOK,,26
+Wyoming,Precinct 106,Board Of Education,55,TOMMY KNOTTS,,67
+Wyoming,Precinct 106,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,61
+Wyoming,Precinct 106,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,157
+Wyoming,Precinct 106,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,147
+Wyoming,Precinct 106,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,78
+Wyoming,Precinct 106,Republican State Executive Committee -- Female,9,KAY TENER,REP,16
+Wyoming,Precinct 106,Republican State Executive Committee -- Male,9,JOE LONG,REP,15
+Wyoming,Precinct 106,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,14
+Wyoming,Precinct 107,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,TERRY A RUNION,DEM,174
+Wyoming,Precinct 107,U.S. Senate,,DAVID B. WAMSLEY,DEM,13
+Wyoming,Precinct 107,U.S. Senate,,DENNIS MELTON,DEM,17
+Wyoming,Precinct 107,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wyoming,Precinct 107,U.S. Senate,,MATTHEW DODRILL,REP,1
+Wyoming,Precinct 107,U.S. Senate,,NATALIE TENNANT,DEM,147
+Wyoming,Precinct 107,U.S. Senate,,SHELLEY MOORE CAPITO,REP,37
+Wyoming,Precinct 107,U.S. House,3,EVAN JENKINS,REP,33
+Wyoming,Precinct 107,U.S. House,3,NICK J. RAHALL II,DEM,109
+Wyoming,Precinct 107,U.S. House,3,RICHARD OJEDA II,DEM,74
+Wyoming,Precinct 107,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,157
+Wyoming,Precinct 107,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,148
+Wyoming,Precinct 107,State Senate,9,JEFF MULLINS,REP,38
+Wyoming,Precinct 107,State Senate,9,MIKE GREEN,DEM,128
+Wyoming,Precinct 107,State House,25,LINDA GOODE PHILLIPS,DEM,152
+Wyoming,Precinct 107,State House,25,SUE CLINE,REP,32
+Wyoming,Precinct 107,County Commission/County Council,55,DAVID COX,DEM,77
+Wyoming,Precinct 107,County Commission/County Council,55,JASON MULLINS,DEM,109
+Wyoming,Precinct 107,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,58
+Wyoming,Precinct 107,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,52
+Wyoming,Precinct 107,Prosecuting Attorney,55,MIKE COCHRANE,DEM,78
+Wyoming,Precinct 107,Board Of Education,55,ALLAN R STILTNER,,51
+Wyoming,Precinct 107,Board Of Education,55,ARNOLD W HARLESS,,46
+Wyoming,Precinct 107,Board Of Education,55,BETTY JENKINS ENGLAND,,87
+Wyoming,Precinct 107,Board Of Education,55,DOUG LESTER,,31
+Wyoming,Precinct 107,Board Of Education,55,MIKE DAVIS,,199
+Wyoming,Precinct 107,Board Of Education,55,PERRY E COOK,,35
+Wyoming,Precinct 107,Board Of Education,55,TOMMY KNOTTS,,70
+Wyoming,Precinct 107,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,70
+Wyoming,Precinct 107,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,149
+Wyoming,Precinct 107,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,152
+Wyoming,Precinct 107,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,71
+Wyoming,Precinct 107,Republican State Executive Committee -- Female,9,KAY TENER,REP,29
+Wyoming,Precinct 107,Republican State Executive Committee -- Male,9,JOE LONG,REP,21
+Wyoming,Precinct 107,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,27
+Wyoming,Precinct 108,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,TERRY A RUNION,DEM,119
+Wyoming,Precinct 108,U.S. Senate,,DAVID B. WAMSLEY,DEM,12
+Wyoming,Precinct 108,U.S. Senate,,DENNIS MELTON,DEM,9
+Wyoming,Precinct 108,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Wyoming,Precinct 108,U.S. Senate,,MATTHEW DODRILL,REP,3
+Wyoming,Precinct 108,U.S. Senate,,NATALIE TENNANT,DEM,102
+Wyoming,Precinct 108,U.S. Senate,,SHELLEY MOORE CAPITO,REP,21
+Wyoming,Precinct 108,U.S. House,3,EVAN JENKINS,REP,25
+Wyoming,Precinct 108,U.S. House,3,NICK J. RAHALL II,DEM,92
+Wyoming,Precinct 108,U.S. House,3,RICHARD OJEDA II,DEM,45
+Wyoming,Precinct 108,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,111
+Wyoming,Precinct 108,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,94
+Wyoming,Precinct 108,State Senate,9,JEFF MULLINS,REP,26
+Wyoming,Precinct 108,State Senate,9,MIKE GREEN,DEM,104
+Wyoming,Precinct 108,State House,25,LINDA GOODE PHILLIPS,DEM,115
+Wyoming,Precinct 108,State House,25,SUE CLINE,REP,24
+Wyoming,Precinct 108,County Commission/County Council,55,DAVID COX,DEM,50
+Wyoming,Precinct 108,County Commission/County Council,55,JASON MULLINS,DEM,94
+Wyoming,Precinct 108,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,42
+Wyoming,Precinct 108,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,31
+Wyoming,Precinct 108,Prosecuting Attorney,55,MIKE COCHRANE,DEM,64
+Wyoming,Precinct 108,Board Of Education,55,ALLAN R STILTNER,,40
+Wyoming,Precinct 108,Board Of Education,55,ARNOLD W HARLESS,,48
+Wyoming,Precinct 108,Board Of Education,55,BETTY JENKINS ENGLAND,,65
+Wyoming,Precinct 108,Board Of Education,55,DOUG LESTER,,28
+Wyoming,Precinct 108,Board Of Education,55,MIKE DAVIS,,139
+Wyoming,Precinct 108,Board Of Education,55,PERRY E COOK,,25
+Wyoming,Precinct 108,Board Of Education,55,TOMMY KNOTTS,,58
+Wyoming,Precinct 108,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,48
+Wyoming,Precinct 108,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,119
+Wyoming,Precinct 108,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,100
+Wyoming,Precinct 108,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,58
+Wyoming,Precinct 108,Republican State Executive Committee -- Female,9,KAY TENER,REP,22
+Wyoming,Precinct 108,Republican State Executive Committee -- Male,9,JOE LONG,REP,14
+Wyoming,Precinct 108,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,18
+Wyoming,Precinct 109,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,TERRY A RUNION,DEM,82
+Wyoming,Precinct 109,U.S. Senate,,DAVID B. WAMSLEY,DEM,13
+Wyoming,Precinct 109,U.S. Senate,,DENNIS MELTON,DEM,13
+Wyoming,Precinct 109,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Wyoming,Precinct 109,U.S. Senate,,MATTHEW DODRILL,REP,2
+Wyoming,Precinct 109,U.S. Senate,,NATALIE TENNANT,DEM,54
+Wyoming,Precinct 109,U.S. Senate,,SHELLEY MOORE CAPITO,REP,19
+Wyoming,Precinct 109,U.S. House,3,EVAN JENKINS,REP,16
+Wyoming,Precinct 109,U.S. House,3,NICK J. RAHALL II,DEM,53
+Wyoming,Precinct 109,U.S. House,3,RICHARD OJEDA II,DEM,36
+Wyoming,Precinct 109,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,72
+Wyoming,Precinct 109,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,61
+Wyoming,Precinct 109,State Senate,9,JEFF MULLINS,REP,17
+Wyoming,Precinct 109,State Senate,9,MIKE GREEN,DEM,72
+Wyoming,Precinct 109,State House,25,LINDA GOODE PHILLIPS,DEM,69
+Wyoming,Precinct 109,State House,25,SUE CLINE,REP,20
+Wyoming,Precinct 109,County Commission/County Council,55,DAVID COX,DEM,34
+Wyoming,Precinct 109,County Commission/County Council,55,JASON MULLINS,DEM,56
+Wyoming,Precinct 109,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,27
+Wyoming,Precinct 109,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,16
+Wyoming,Precinct 109,Prosecuting Attorney,55,MIKE COCHRANE,DEM,45
+Wyoming,Precinct 109,Board Of Education,55,ALLAN R STILTNER,,16
+Wyoming,Precinct 109,Board Of Education,55,ARNOLD W HARLESS,,34
+Wyoming,Precinct 109,Board Of Education,55,BETTY JENKINS ENGLAND,,42
+Wyoming,Precinct 109,Board Of Education,55,DOUG LESTER,,28
+Wyoming,Precinct 109,Board Of Education,55,MIKE DAVIS,,91
+Wyoming,Precinct 109,Board Of Education,55,PERRY E COOK,,12
+Wyoming,Precinct 109,Board Of Education,55,TOMMY KNOTTS,,42
+Wyoming,Precinct 109,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,28
+Wyoming,Precinct 109,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,77
+Wyoming,Precinct 109,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,75
+Wyoming,Precinct 109,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,33
+Wyoming,Precinct 109,Republican State Executive Committee -- Female,9,KAY TENER,REP,16
+Wyoming,Precinct 109,Republican State Executive Committee -- Male,9,JOE LONG,REP,13
+Wyoming,Precinct 109,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,13
+Wyoming,Precinct 110,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,TERRY A RUNION,DEM,12
+Wyoming,Precinct 110,U.S. Senate,,DAVID B. WAMSLEY,DEM,3
+Wyoming,Precinct 110,U.S. Senate,,DENNIS MELTON,DEM,6
+Wyoming,Precinct 110,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wyoming,Precinct 110,U.S. Senate,,MATTHEW DODRILL,REP,2
+Wyoming,Precinct 110,U.S. Senate,,NATALIE TENNANT,DEM,6
+Wyoming,Precinct 110,U.S. Senate,,SHELLEY MOORE CAPITO,REP,14
+Wyoming,Precinct 110,U.S. House,3,EVAN JENKINS,REP,12
+Wyoming,Precinct 110,U.S. House,3,NICK J. RAHALL II,DEM,16
+Wyoming,Precinct 110,U.S. House,3,RICHARD OJEDA II,DEM,3
+Wyoming,Precinct 110,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,16
+Wyoming,Precinct 110,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,10
+Wyoming,Precinct 110,State Senate,9,JEFF MULLINS,REP,16
+Wyoming,Precinct 110,State Senate,9,MIKE GREEN,DEM,13
+Wyoming,Precinct 110,State House,25,LINDA GOODE PHILLIPS,DEM,17
+Wyoming,Precinct 110,State House,25,SUE CLINE,REP,14
+Wyoming,Precinct 110,County Commission/County Council,55,DAVID COX,DEM,1
+Wyoming,Precinct 110,County Commission/County Council,55,JASON MULLINS,DEM,19
+Wyoming,Precinct 110,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,12
+Wyoming,Precinct 110,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,2
+Wyoming,Precinct 110,Prosecuting Attorney,55,MIKE COCHRANE,DEM,5
+Wyoming,Precinct 110,Board Of Education,55,ALLAN R STILTNER,,8
+Wyoming,Precinct 110,Board Of Education,55,ARNOLD W HARLESS,,14
+Wyoming,Precinct 110,Board Of Education,55,BETTY JENKINS ENGLAND,,10
+Wyoming,Precinct 110,Board Of Education,55,DOUG LESTER,,4
+Wyoming,Precinct 110,Board Of Education,55,MIKE DAVIS,,33
+Wyoming,Precinct 110,Board Of Education,55,PERRY E COOK,,4
+Wyoming,Precinct 110,Board Of Education,55,TOMMY KNOTTS,,19
+Wyoming,Precinct 110,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,4
+Wyoming,Precinct 110,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,16
+Wyoming,Precinct 110,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,14
+Wyoming,Precinct 110,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,6
+Wyoming,Precinct 110,Republican State Executive Committee -- Female,9,KAY TENER,REP,12
+Wyoming,Precinct 110,Republican State Executive Committee -- Male,9,JOE LONG,REP,8
+Wyoming,Precinct 110,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,13
+Wyoming,Precinct 201,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,BETTY JENKINS ENGLAND,DEM,21
+Wyoming,Precinct 201,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,KAY LAMBERT,DEM,13
+Wyoming,Precinct 201,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,LINDA GOODE PHILLIPS,DEM,34
+Wyoming,Precinct 201,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,ALLAN R STILTNER,DEM,48
+Wyoming,Precinct 201,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,DAVID G THOMPSON,DEM,16
+Wyoming,Precinct 201,U.S. Senate,,DAVID B. WAMSLEY,DEM,10
+Wyoming,Precinct 201,U.S. Senate,,DENNIS MELTON,DEM,2
+Wyoming,Precinct 201,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wyoming,Precinct 201,U.S. Senate,,MATTHEW DODRILL,REP,0
+Wyoming,Precinct 201,U.S. Senate,,NATALIE TENNANT,DEM,33
+Wyoming,Precinct 201,U.S. Senate,,SHELLEY MOORE CAPITO,REP,12
+Wyoming,Precinct 201,U.S. House,3,EVAN JENKINS,REP,7
+Wyoming,Precinct 201,U.S. House,3,NICK J. RAHALL II,DEM,31
+Wyoming,Precinct 201,U.S. House,3,RICHARD OJEDA II,DEM,20
+Wyoming,Precinct 201,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,ABIGAIL TOLER,DEM,41
+Wyoming,Precinct 201,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,GARY KENNEDY,DEM,47
+Wyoming,Precinct 201,State Senate,9,JEFF MULLINS,REP,3
+Wyoming,Precinct 201,State Senate,9,MIKE GREEN,DEM,35
+Wyoming,Precinct 201,State House,21,HARRY KEITH WHITE,DEM,44
+Wyoming,Precinct 201,State House,21,MARK DEAN,REP,2
+Wyoming,Precinct 201,State House,21,ROGER STACY,REP,5
+Wyoming,Precinct 201,County Commission/County Council,55,DAVID COX,DEM,33
+Wyoming,Precinct 201,County Commission/County Council,55,JASON MULLINS,DEM,19
+Wyoming,Precinct 201,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,32
+Wyoming,Precinct 201,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,5
+Wyoming,Precinct 201,Prosecuting Attorney,55,MIKE COCHRANE,DEM,15
+Wyoming,Precinct 201,Board Of Education,55,ALLAN R STILTNER,,45
+Wyoming,Precinct 201,Board Of Education,55,ARNOLD W HARLESS,,31
+Wyoming,Precinct 201,Board Of Education,55,BETTY JENKINS ENGLAND,,9
+Wyoming,Precinct 201,Board Of Education,55,DOUG LESTER,,21
+Wyoming,Precinct 201,Board Of Education,55,MIKE DAVIS,,6
+Wyoming,Precinct 201,Board Of Education,55,PERRY E COOK,,15
+Wyoming,Precinct 201,Board Of Education,55,TOMMY KNOTTS,,24
+Wyoming,Precinct 201,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,10
+Wyoming,Precinct 201,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,44
+Wyoming,Precinct 201,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,46
+Wyoming,Precinct 201,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,13
+Wyoming,Precinct 201,Republican State Executive Committee -- Female,9,KAY TENER,REP,6
+Wyoming,Precinct 201,Republican State Executive Committee -- Male,9,JOE LONG,REP,2
+Wyoming,Precinct 201,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,6
+Wyoming,Precinct 202,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,BETTY JENKINS ENGLAND,DEM,63
+Wyoming,Precinct 202,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,KAY LAMBERT,DEM,59
+Wyoming,Precinct 202,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,LINDA GOODE PHILLIPS,DEM,109
+Wyoming,Precinct 202,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,ALLAN R STILTNER,DEM,148
+Wyoming,Precinct 202,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,DAVID G THOMPSON,DEM,74
+Wyoming,Precinct 202,U.S. Senate,,DAVID B. WAMSLEY,DEM,4
+Wyoming,Precinct 202,U.S. Senate,,DENNIS MELTON,DEM,10
+Wyoming,Precinct 202,U.S. Senate,,LARRY EUGENE BUTCHER,REP,4
+Wyoming,Precinct 202,U.S. Senate,,MATTHEW DODRILL,REP,4
+Wyoming,Precinct 202,U.S. Senate,,NATALIE TENNANT,DEM,127
+Wyoming,Precinct 202,U.S. Senate,,SHELLEY MOORE CAPITO,REP,21
+Wyoming,Precinct 202,U.S. House,3,EVAN JENKINS,REP,20
+Wyoming,Precinct 202,U.S. House,3,NICK J. RAHALL II,DEM,101
+Wyoming,Precinct 202,U.S. House,3,RICHARD OJEDA II,DEM,68
+Wyoming,Precinct 202,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,ABIGAIL TOLER,DEM,142
+Wyoming,Precinct 202,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,GARY KENNEDY,DEM,147
+Wyoming,Precinct 202,State Senate,9,JEFF MULLINS,REP,19
+Wyoming,Precinct 202,State Senate,9,MIKE GREEN,DEM,83
+Wyoming,Precinct 202,State House,21,HARRY KEITH WHITE,DEM,157
+Wyoming,Precinct 202,State House,21,MARK DEAN,REP,13
+Wyoming,Precinct 202,State House,21,ROGER STACY,REP,11
+Wyoming,Precinct 202,County Commission/County Council,55,DAVID COX,DEM,69
+Wyoming,Precinct 202,County Commission/County Council,55,JASON MULLINS,DEM,94
+Wyoming,Precinct 202,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,140
+Wyoming,Precinct 202,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,13
+Wyoming,Precinct 202,Prosecuting Attorney,55,MIKE COCHRANE,DEM,25
+Wyoming,Precinct 202,Board Of Education,55,ALLAN R STILTNER,,161
+Wyoming,Precinct 202,Board Of Education,55,ARNOLD W HARLESS,,94
+Wyoming,Precinct 202,Board Of Education,55,BETTY JENKINS ENGLAND,,29
+Wyoming,Precinct 202,Board Of Education,55,DOUG LESTER,,101
+Wyoming,Precinct 202,Board Of Education,55,MIKE DAVIS,,21
+Wyoming,Precinct 202,Board Of Education,55,PERRY E COOK,,58
+Wyoming,Precinct 202,Board Of Education,55,TOMMY KNOTTS,,47
+Wyoming,Precinct 202,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,46
+Wyoming,Precinct 202,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,148
+Wyoming,Precinct 202,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,143
+Wyoming,Precinct 202,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,60
+Wyoming,Precinct 202,Republican State Executive Committee -- Female,9,KAY TENER,REP,22
+Wyoming,Precinct 202,Republican State Executive Committee -- Male,9,JOE LONG,REP,11
+Wyoming,Precinct 202,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,16
+Wyoming,Precinct 203,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,BETTY JENKINS ENGLAND,DEM,69
+Wyoming,Precinct 203,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,KAY LAMBERT,DEM,92
+Wyoming,Precinct 203,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,LINDA GOODE PHILLIPS,DEM,125
+Wyoming,Precinct 203,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,ALLAN R STILTNER,DEM,181
+Wyoming,Precinct 203,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,DAVID G THOMPSON,DEM,100
+Wyoming,Precinct 203,U.S. Senate,,DAVID B. WAMSLEY,DEM,7
+Wyoming,Precinct 203,U.S. Senate,,DENNIS MELTON,DEM,27
+Wyoming,Precinct 203,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Wyoming,Precinct 203,U.S. Senate,,MATTHEW DODRILL,REP,4
+Wyoming,Precinct 203,U.S. Senate,,NATALIE TENNANT,DEM,146
+Wyoming,Precinct 203,U.S. Senate,,SHELLEY MOORE CAPITO,REP,36
+Wyoming,Precinct 203,U.S. House,3,EVAN JENKINS,REP,35
+Wyoming,Precinct 203,U.S. House,3,NICK J. RAHALL II,DEM,126
+Wyoming,Precinct 203,U.S. House,3,RICHARD OJEDA II,DEM,79
+Wyoming,Precinct 203,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,153
+Wyoming,Precinct 203,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,153
+Wyoming,Precinct 203,State Senate,9,JEFF MULLINS,REP,36
+Wyoming,Precinct 203,State Senate,9,MIKE GREEN,DEM,137
+Wyoming,Precinct 203,State House,25,LINDA GOODE PHILLIPS,DEM,163
+Wyoming,Precinct 203,State House,25,SUE CLINE,REP,48
+Wyoming,Precinct 203,County Commission/County Council,55,DAVID COX,DEM,44
+Wyoming,Precinct 203,County Commission/County Council,55,JASON MULLINS,DEM,158
+Wyoming,Precinct 203,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,62
+Wyoming,Precinct 203,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,47
+Wyoming,Precinct 203,Prosecuting Attorney,55,MIKE COCHRANE,DEM,101
+Wyoming,Precinct 203,Board Of Education,55,ALLAN R STILTNER,,188
+Wyoming,Precinct 203,Board Of Education,55,ARNOLD W HARLESS,,83
+Wyoming,Precinct 203,Board Of Education,55,BETTY JENKINS ENGLAND,,38
+Wyoming,Precinct 203,Board Of Education,55,DOUG LESTER,,84
+Wyoming,Precinct 203,Board Of Education,55,MIKE DAVIS,,30
+Wyoming,Precinct 203,Board Of Education,55,PERRY E COOK,,51
+Wyoming,Precinct 203,Board Of Education,55,TOMMY KNOTTS,,130
+Wyoming,Precinct 203,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,73
+Wyoming,Precinct 203,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,160
+Wyoming,Precinct 203,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,153
+Wyoming,Precinct 203,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,93
+Wyoming,Precinct 203,Republican State Executive Committee -- Female,9,KAY TENER,REP,29
+Wyoming,Precinct 203,Republican State Executive Committee -- Male,9,JOE LONG,REP,21
+Wyoming,Precinct 203,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,26
+Wyoming,Precinct 204,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,BETTY JENKINS ENGLAND,DEM,42
+Wyoming,Precinct 204,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,KAY LAMBERT,DEM,33
+Wyoming,Precinct 204,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,LINDA GOODE PHILLIPS,DEM,58
+Wyoming,Precinct 204,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,ALLAN R STILTNER,DEM,59
+Wyoming,Precinct 204,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,DAVID G THOMPSON,DEM,48
+Wyoming,Precinct 204,U.S. Senate,,DAVID B. WAMSLEY,DEM,6
+Wyoming,Precinct 204,U.S. Senate,,DENNIS MELTON,DEM,13
+Wyoming,Precinct 204,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Wyoming,Precinct 204,U.S. Senate,,MATTHEW DODRILL,REP,6
+Wyoming,Precinct 204,U.S. Senate,,NATALIE TENNANT,DEM,55
+Wyoming,Precinct 204,U.S. Senate,,SHELLEY MOORE CAPITO,REP,14
+Wyoming,Precinct 204,U.S. House,3,EVAN JENKINS,REP,15
+Wyoming,Precinct 204,U.S. House,3,NICK J. RAHALL II,DEM,56
+Wyoming,Precinct 204,U.S. House,3,RICHARD OJEDA II,DEM,27
+Wyoming,Precinct 204,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,64
+Wyoming,Precinct 204,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,58
+Wyoming,Precinct 204,State Senate,9,JEFF MULLINS,REP,19
+Wyoming,Precinct 204,State Senate,9,MIKE GREEN,DEM,64
+Wyoming,Precinct 204,State House,25,LINDA GOODE PHILLIPS,DEM,74
+Wyoming,Precinct 204,State House,25,SUE CLINE,REP,23
+Wyoming,Precinct 204,County Commission/County Council,55,DAVID COX,DEM,26
+Wyoming,Precinct 204,County Commission/County Council,55,JASON MULLINS,DEM,59
+Wyoming,Precinct 204,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,15
+Wyoming,Precinct 204,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,19
+Wyoming,Precinct 204,Prosecuting Attorney,55,MIKE COCHRANE,DEM,53
+Wyoming,Precinct 204,Board Of Education,55,ALLAN R STILTNER,,55
+Wyoming,Precinct 204,Board Of Education,55,ARNOLD W HARLESS,,34
+Wyoming,Precinct 204,Board Of Education,55,BETTY JENKINS ENGLAND,,54
+Wyoming,Precinct 204,Board Of Education,55,DOUG LESTER,,21
+Wyoming,Precinct 204,Board Of Education,55,MIKE DAVIS,,31
+Wyoming,Precinct 204,Board Of Education,55,PERRY E COOK,,13
+Wyoming,Precinct 204,Board Of Education,55,TOMMY KNOTTS,,65
+Wyoming,Precinct 204,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,33
+Wyoming,Precinct 204,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,70
+Wyoming,Precinct 204,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,73
+Wyoming,Precinct 204,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,31
+Wyoming,Precinct 204,Republican State Executive Committee -- Female,9,KAY TENER,REP,17
+Wyoming,Precinct 204,Republican State Executive Committee -- Male,9,JOE LONG,REP,12
+Wyoming,Precinct 204,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,21
+Wyoming,Precinct 205,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,BETTY JENKINS ENGLAND,DEM,162
+Wyoming,Precinct 205,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,KAY LAMBERT,DEM,115
+Wyoming,Precinct 205,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,LINDA GOODE PHILLIPS,DEM,196
+Wyoming,Precinct 205,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,ALLAN R STILTNER,DEM,201
+Wyoming,Precinct 205,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,DAVID G THOMPSON,DEM,179
+Wyoming,Precinct 205,U.S. Senate,,DAVID B. WAMSLEY,DEM,13
+Wyoming,Precinct 205,U.S. Senate,,DENNIS MELTON,DEM,34
+Wyoming,Precinct 205,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Wyoming,Precinct 205,U.S. Senate,,MATTHEW DODRILL,REP,3
+Wyoming,Precinct 205,U.S. Senate,,NATALIE TENNANT,DEM,232
+Wyoming,Precinct 205,U.S. Senate,,SHELLEY MOORE CAPITO,REP,37
+Wyoming,Precinct 205,U.S. House,3,EVAN JENKINS,REP,33
+Wyoming,Precinct 205,U.S. House,3,NICK J. RAHALL II,DEM,212
+Wyoming,Precinct 205,U.S. House,3,RICHARD OJEDA II,DEM,79
+Wyoming,Precinct 205,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,257
+Wyoming,Precinct 205,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,212
+Wyoming,Precinct 205,State Senate,9,JEFF MULLINS,REP,32
+Wyoming,Precinct 205,State Senate,9,MIKE GREEN,DEM,223
+Wyoming,Precinct 205,State House,25,LINDA GOODE PHILLIPS,DEM,269
+Wyoming,Precinct 205,State House,25,SUE CLINE,REP,37
+Wyoming,Precinct 205,County Commission/County Council,55,DAVID COX,DEM,99
+Wyoming,Precinct 205,County Commission/County Council,55,JASON MULLINS,DEM,212
+Wyoming,Precinct 205,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,47
+Wyoming,Precinct 205,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,92
+Wyoming,Precinct 205,Prosecuting Attorney,55,MIKE COCHRANE,DEM,174
+Wyoming,Precinct 205,Board Of Education,55,ALLAN R STILTNER,,167
+Wyoming,Precinct 205,Board Of Education,55,ARNOLD W HARLESS,,78
+Wyoming,Precinct 205,Board Of Education,55,BETTY JENKINS ENGLAND,,186
+Wyoming,Precinct 205,Board Of Education,55,DOUG LESTER,,83
+Wyoming,Precinct 205,Board Of Education,55,MIKE DAVIS,,114
+Wyoming,Precinct 205,Board Of Education,55,PERRY E COOK,,52
+Wyoming,Precinct 205,Board Of Education,55,TOMMY KNOTTS,,135
+Wyoming,Precinct 205,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,85
+Wyoming,Precinct 205,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,258
+Wyoming,Precinct 205,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,232
+Wyoming,Precinct 205,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,111
+Wyoming,Precinct 205,Republican State Executive Committee -- Female,9,KAY TENER,REP,31
+Wyoming,Precinct 205,Republican State Executive Committee -- Male,9,JOE LONG,REP,20
+Wyoming,Precinct 205,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,24
+Wyoming,Precinct 207,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,BETTY JENKINS ENGLAND,DEM,112
+Wyoming,Precinct 207,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,KAY LAMBERT,DEM,110
+Wyoming,Precinct 207,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Female,55,LINDA GOODE PHILLIPS,DEM,140
+Wyoming,Precinct 207,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,ALLAN R STILTNER,DEM,154
+Wyoming,Precinct 207,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,DAVID G THOMPSON,DEM,127
+Wyoming,Precinct 207,U.S. Senate,,DAVID B. WAMSLEY,DEM,15
+Wyoming,Precinct 207,U.S. Senate,,DENNIS MELTON,DEM,25
+Wyoming,Precinct 207,U.S. Senate,,LARRY EUGENE BUTCHER,REP,4
+Wyoming,Precinct 207,U.S. Senate,,MATTHEW DODRILL,REP,2
+Wyoming,Precinct 207,U.S. Senate,,NATALIE TENNANT,DEM,164
+Wyoming,Precinct 207,U.S. Senate,,SHELLEY MOORE CAPITO,REP,38
+Wyoming,Precinct 207,U.S. House,3,EVAN JENKINS,REP,35
+Wyoming,Precinct 207,U.S. House,3,NICK J. RAHALL II,DEM,152
+Wyoming,Precinct 207,U.S. House,3,RICHARD OJEDA II,DEM,77
+Wyoming,Precinct 207,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,190
+Wyoming,Precinct 207,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,156
+Wyoming,Precinct 207,State Senate,9,JEFF MULLINS,REP,36
+Wyoming,Precinct 207,State Senate,9,MIKE GREEN,DEM,161
+Wyoming,Precinct 207,State House,25,LINDA GOODE PHILLIPS,DEM,193
+Wyoming,Precinct 207,State House,25,SUE CLINE,REP,40
+Wyoming,Precinct 207,County Commission/County Council,55,DAVID COX,DEM,68
+Wyoming,Precinct 207,County Commission/County Council,55,JASON MULLINS,DEM,163
+Wyoming,Precinct 207,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,42
+Wyoming,Precinct 207,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,63
+Wyoming,Precinct 207,Prosecuting Attorney,55,MIKE COCHRANE,DEM,128
+Wyoming,Precinct 207,Board Of Education,55,ALLAN R STILTNER,,135
+Wyoming,Precinct 207,Board Of Education,55,ARNOLD W HARLESS,,73
+Wyoming,Precinct 207,Board Of Education,55,BETTY JENKINS ENGLAND,,145
+Wyoming,Precinct 207,Board Of Education,55,DOUG LESTER,,72
+Wyoming,Precinct 207,Board Of Education,55,MIKE DAVIS,,99
+Wyoming,Precinct 207,Board Of Education,55,PERRY E COOK,,52
+Wyoming,Precinct 207,Board Of Education,55,TOMMY KNOTTS,,144
+Wyoming,Precinct 207,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,81
+Wyoming,Precinct 207,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,201
+Wyoming,Precinct 207,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,184
+Wyoming,Precinct 207,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,88
+Wyoming,Precinct 207,Republican State Executive Committee -- Female,9,KAY TENER,REP,35
+Wyoming,Precinct 207,Republican State Executive Committee -- Male,9,JOE LONG,REP,25
+Wyoming,Precinct 207,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,28
+Wyoming,Precinct 301,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,MICHAEL E COOK,DEM,111
+Wyoming,Precinct 301,U.S. Senate,,DAVID B. WAMSLEY,DEM,10
+Wyoming,Precinct 301,U.S. Senate,,DENNIS MELTON,DEM,13
+Wyoming,Precinct 301,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wyoming,Precinct 301,U.S. Senate,,MATTHEW DODRILL,REP,3
+Wyoming,Precinct 301,U.S. Senate,,NATALIE TENNANT,DEM,97
+Wyoming,Precinct 301,U.S. Senate,,SHELLEY MOORE CAPITO,REP,33
+Wyoming,Precinct 301,U.S. House,3,EVAN JENKINS,REP,31
+Wyoming,Precinct 301,U.S. House,3,NICK J. RAHALL II,DEM,89
+Wyoming,Precinct 301,U.S. House,3,RICHARD OJEDA II,DEM,38
+Wyoming,Precinct 301,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,108
+Wyoming,Precinct 301,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,92
+Wyoming,Precinct 301,State Senate,9,JEFF MULLINS,REP,29
+Wyoming,Precinct 301,State Senate,9,MIKE GREEN,DEM,95
+Wyoming,Precinct 301,State House,25,LINDA GOODE PHILLIPS,DEM,107
+Wyoming,Precinct 301,State House,25,SUE CLINE,REP,33
+Wyoming,Precinct 301,County Commission/County Council,55,DAVID COX,DEM,34
+Wyoming,Precinct 301,County Commission/County Council,55,JASON MULLINS,DEM,93
+Wyoming,Precinct 301,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,45
+Wyoming,Precinct 301,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,27
+Wyoming,Precinct 301,Prosecuting Attorney,55,MIKE COCHRANE,DEM,56
+Wyoming,Precinct 301,Board Of Education,55,ALLAN R STILTNER,,85
+Wyoming,Precinct 301,Board Of Education,55,ARNOLD W HARLESS,,40
+Wyoming,Precinct 301,Board Of Education,55,BETTY JENKINS ENGLAND,,55
+Wyoming,Precinct 301,Board Of Education,55,DOUG LESTER,,103
+Wyoming,Precinct 301,Board Of Education,55,MIKE DAVIS,,35
+Wyoming,Precinct 301,Board Of Education,55,PERRY E COOK,,69
+Wyoming,Precinct 301,Board Of Education,55,TOMMY KNOTTS,,50
+Wyoming,Precinct 301,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,53
+Wyoming,Precinct 301,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,102
+Wyoming,Precinct 301,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,101
+Wyoming,Precinct 301,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,56
+Wyoming,Precinct 301,Republican State Executive Committee -- Female,9,KAY TENER,REP,28
+Wyoming,Precinct 301,Republican State Executive Committee -- Male,9,JOE LONG,REP,19
+Wyoming,Precinct 301,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,25
+Wyoming,Precinct 302,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,MICHAEL E COOK,DEM,125
+Wyoming,Precinct 302,U.S. Senate,,DAVID B. WAMSLEY,DEM,10
+Wyoming,Precinct 302,U.S. Senate,,DENNIS MELTON,DEM,16
+Wyoming,Precinct 302,U.S. Senate,,LARRY EUGENE BUTCHER,REP,4
+Wyoming,Precinct 302,U.S. Senate,,MATTHEW DODRILL,REP,1
+Wyoming,Precinct 302,U.S. Senate,,NATALIE TENNANT,DEM,102
+Wyoming,Precinct 302,U.S. Senate,,SHELLEY MOORE CAPITO,REP,34
+Wyoming,Precinct 302,U.S. House,3,EVAN JENKINS,REP,25
+Wyoming,Precinct 302,U.S. House,3,NICK J. RAHALL II,DEM,91
+Wyoming,Precinct 302,U.S. House,3,RICHARD OJEDA II,DEM,43
+Wyoming,Precinct 302,State Senate,9,JEFF MULLINS,REP,32
+Wyoming,Precinct 302,State Senate,9,MIKE GREEN,DEM,117
+Wyoming,Precinct 302,State House,31,CLYDE D. MCKNIGHT JR.,DEM,90
+Wyoming,Precinct 302,State House,31,LYNNE ARVON,REP,25
+Wyoming,Precinct 302,County Commission/County Council,55,DAVID COX,DEM,41
+Wyoming,Precinct 302,County Commission/County Council,55,JASON MULLINS,DEM,88
+Wyoming,Precinct 302,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,38
+Wyoming,Precinct 302,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,30
+Wyoming,Precinct 302,Prosecuting Attorney,55,MIKE COCHRANE,DEM,70
+Wyoming,Precinct 302,Board Of Education,55,ALLAN R STILTNER,,59
+Wyoming,Precinct 302,Board Of Education,55,ARNOLD W HARLESS,,39
+Wyoming,Precinct 302,Board Of Education,55,BETTY JENKINS ENGLAND,,20
+Wyoming,Precinct 302,Board Of Education,55,DOUG LESTER,,119
+Wyoming,Precinct 302,Board Of Education,55,MIKE DAVIS,,18
+Wyoming,Precinct 302,Board Of Education,55,PERRY E COOK,,109
+Wyoming,Precinct 302,Board Of Education,55,TOMMY KNOTTS,,37
+Wyoming,Precinct 302,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,38
+Wyoming,Precinct 302,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,122
+Wyoming,Precinct 302,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,115
+Wyoming,Precinct 302,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,54
+Wyoming,Precinct 302,Republican State Executive Committee -- Female,9,KAY TENER,REP,30
+Wyoming,Precinct 302,Republican State Executive Committee -- Male,9,JOE LONG,REP,19
+Wyoming,Precinct 302,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,25
+Wyoming,Precinct 303,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,MICHAEL E COOK,DEM,123
+Wyoming,Precinct 303,U.S. Senate,,DAVID B. WAMSLEY,DEM,9
+Wyoming,Precinct 303,U.S. Senate,,DENNIS MELTON,DEM,15
+Wyoming,Precinct 303,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wyoming,Precinct 303,U.S. Senate,,MATTHEW DODRILL,REP,1
+Wyoming,Precinct 303,U.S. Senate,,NATALIE TENNANT,DEM,106
+Wyoming,Precinct 303,U.S. Senate,,SHELLEY MOORE CAPITO,REP,14
+Wyoming,Precinct 303,U.S. House,3,EVAN JENKINS,REP,10
+Wyoming,Precinct 303,U.S. House,3,NICK J. RAHALL II,DEM,78
+Wyoming,Precinct 303,U.S. House,3,RICHARD OJEDA II,DEM,56
+Wyoming,Precinct 303,State Senate,9,JEFF MULLINS,REP,8
+Wyoming,Precinct 303,State Senate,9,MIKE GREEN,DEM,108
+Wyoming,Precinct 303,State House,31,CLYDE D. MCKNIGHT JR.,DEM,96
+Wyoming,Precinct 303,State House,31,LYNNE ARVON,REP,7
+Wyoming,Precinct 303,County Commission/County Council,55,DAVID COX,DEM,42
+Wyoming,Precinct 303,County Commission/County Council,55,JASON MULLINS,DEM,94
+Wyoming,Precinct 303,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,44
+Wyoming,Precinct 303,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,27
+Wyoming,Precinct 303,Prosecuting Attorney,55,MIKE COCHRANE,DEM,64
+Wyoming,Precinct 303,Board Of Education,55,ALLAN R STILTNER,,56
+Wyoming,Precinct 303,Board Of Education,55,ARNOLD W HARLESS,,49
+Wyoming,Precinct 303,Board Of Education,55,BETTY JENKINS ENGLAND,,25
+Wyoming,Precinct 303,Board Of Education,55,DOUG LESTER,,118
+Wyoming,Precinct 303,Board Of Education,55,MIKE DAVIS,,22
+Wyoming,Precinct 303,Board Of Education,55,PERRY E COOK,,85
+Wyoming,Precinct 303,Board Of Education,55,TOMMY KNOTTS,,38
+Wyoming,Precinct 303,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,51
+Wyoming,Precinct 303,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,117
+Wyoming,Precinct 303,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,105
+Wyoming,Precinct 303,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,63
+Wyoming,Precinct 303,Republican State Executive Committee -- Female,9,KAY TENER,REP,9
+Wyoming,Precinct 303,Republican State Executive Committee -- Male,9,JOE LONG,REP,8
+Wyoming,Precinct 303,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,8
+Wyoming,Precinct 304,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,MICHAEL E COOK,DEM,133
+Wyoming,Precinct 304,U.S. Senate,,DAVID B. WAMSLEY,DEM,13
+Wyoming,Precinct 304,U.S. Senate,,DENNIS MELTON,DEM,8
+Wyoming,Precinct 304,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wyoming,Precinct 304,U.S. Senate,,MATTHEW DODRILL,REP,3
+Wyoming,Precinct 304,U.S. Senate,,NATALIE TENNANT,DEM,112
+Wyoming,Precinct 304,U.S. Senate,,SHELLEY MOORE CAPITO,REP,34
+Wyoming,Precinct 304,U.S. House,3,EVAN JENKINS,REP,30
+Wyoming,Precinct 304,U.S. House,3,NICK J. RAHALL II,DEM,106
+Wyoming,Precinct 304,U.S. House,3,RICHARD OJEDA II,DEM,38
+Wyoming,Precinct 304,State Senate,9,JEFF MULLINS,REP,32
+Wyoming,Precinct 304,State Senate,9,MIKE GREEN,DEM,117
+Wyoming,Precinct 304,State House,31,CLYDE D. MCKNIGHT JR.,DEM,91
+Wyoming,Precinct 304,State House,31,LYNNE ARVON,REP,29
+Wyoming,Precinct 304,County Commission/County Council,55,DAVID COX,DEM,44
+Wyoming,Precinct 304,County Commission/County Council,55,JASON MULLINS,DEM,105
+Wyoming,Precinct 304,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,36
+Wyoming,Precinct 304,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,28
+Wyoming,Precinct 304,Prosecuting Attorney,55,MIKE COCHRANE,DEM,92
+Wyoming,Precinct 304,Board Of Education,55,ALLAN R STILTNER,,55
+Wyoming,Precinct 304,Board Of Education,55,ARNOLD W HARLESS,,54
+Wyoming,Precinct 304,Board Of Education,55,BETTY JENKINS ENGLAND,,24
+Wyoming,Precinct 304,Board Of Education,55,DOUG LESTER,,129
+Wyoming,Precinct 304,Board Of Education,55,MIKE DAVIS,,38
+Wyoming,Precinct 304,Board Of Education,55,PERRY E COOK,,105
+Wyoming,Precinct 304,Board Of Education,55,TOMMY KNOTTS,,46
+Wyoming,Precinct 304,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,29
+Wyoming,Precinct 304,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,136
+Wyoming,Precinct 304,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,121
+Wyoming,Precinct 304,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,57
+Wyoming,Precinct 304,Republican State Executive Committee -- Female,9,KAY TENER,REP,28
+Wyoming,Precinct 304,Republican State Executive Committee -- Male,9,JOE LONG,REP,20
+Wyoming,Precinct 304,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,26
+Wyoming,Precinct 305,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,MICHAEL E COOK,DEM,57
+Wyoming,Precinct 305,U.S. Senate,,DAVID B. WAMSLEY,DEM,6
+Wyoming,Precinct 305,U.S. Senate,,DENNIS MELTON,DEM,6
+Wyoming,Precinct 305,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Wyoming,Precinct 305,U.S. Senate,,MATTHEW DODRILL,REP,2
+Wyoming,Precinct 305,U.S. Senate,,NATALIE TENNANT,DEM,48
+Wyoming,Precinct 305,U.S. Senate,,SHELLEY MOORE CAPITO,REP,61
+Wyoming,Precinct 305,U.S. House,3,EVAN JENKINS,REP,51
+Wyoming,Precinct 305,U.S. House,3,NICK J. RAHALL II,DEM,30
+Wyoming,Precinct 305,U.S. House,3,RICHARD OJEDA II,DEM,33
+Wyoming,Precinct 305,State Senate,9,JEFF MULLINS,REP,56
+Wyoming,Precinct 305,State Senate,9,MIKE GREEN,DEM,44
+Wyoming,Precinct 305,State House,24,DAVID GRAHAM,DEM,10
+Wyoming,Precinct 305,State House,24,GLORIA MEADOWS,REP,46
+Wyoming,Precinct 305,State House,24,RALPH RODIGHIERO,DEM,14
+Wyoming,Precinct 305,State House,24,"RUPERT ""RUPIE"" PHILLIPS JR.",DEM,53
+Wyoming,Precinct 305,State House,24,"TEDDY ""TED"" TOMBLIN",DEM,38
+Wyoming,Precinct 305,County Commission/County Council,55,DAVID COX,DEM,17
+Wyoming,Precinct 305,County Commission/County Council,55,JASON MULLINS,DEM,44
+Wyoming,Precinct 305,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,30
+Wyoming,Precinct 305,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,10
+Wyoming,Precinct 305,Prosecuting Attorney,55,MIKE COCHRANE,DEM,25
+Wyoming,Precinct 305,Board Of Education,55,ALLAN R STILTNER,,16
+Wyoming,Precinct 305,Board Of Education,55,ARNOLD W HARLESS,,50
+Wyoming,Precinct 305,Board Of Education,55,BETTY JENKINS ENGLAND,,31
+Wyoming,Precinct 305,Board Of Education,55,DOUG LESTER,,96
+Wyoming,Precinct 305,Board Of Education,55,MIKE DAVIS,,13
+Wyoming,Precinct 305,Board Of Education,55,PERRY E COOK,,92
+Wyoming,Precinct 305,Board Of Education,55,TOMMY KNOTTS,,25
+Wyoming,Precinct 305,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,20
+Wyoming,Precinct 305,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,57
+Wyoming,Precinct 305,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,59
+Wyoming,Precinct 305,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,23
+Wyoming,Precinct 305,Republican State Executive Committee -- Female,9,KAY TENER,REP,47
+Wyoming,Precinct 305,Republican State Executive Committee -- Male,9,JOE LONG,REP,36
+Wyoming,Precinct 305,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,37
+Wyoming,Precinct 306,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,MICHAEL E COOK,DEM,11
+Wyoming,Precinct 306,U.S. Senate,,DAVID B. WAMSLEY,DEM,1
+Wyoming,Precinct 306,U.S. Senate,,DENNIS MELTON,DEM,0
+Wyoming,Precinct 306,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Wyoming,Precinct 306,U.S. Senate,,MATTHEW DODRILL,REP,0
+Wyoming,Precinct 306,U.S. Senate,,NATALIE TENNANT,DEM,10
+Wyoming,Precinct 306,U.S. Senate,,SHELLEY MOORE CAPITO,REP,11
+Wyoming,Precinct 306,U.S. House,3,EVAN JENKINS,REP,9
+Wyoming,Precinct 306,U.S. House,3,NICK J. RAHALL II,DEM,8
+Wyoming,Precinct 306,U.S. House,3,RICHARD OJEDA II,DEM,4
+Wyoming,Precinct 306,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,8
+Wyoming,Precinct 306,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,9
+Wyoming,Precinct 306,State Senate,9,JEFF MULLINS,REP,9
+Wyoming,Precinct 306,State Senate,9,MIKE GREEN,DEM,8
+Wyoming,Precinct 306,State House,25,LINDA GOODE PHILLIPS,DEM,11
+Wyoming,Precinct 306,State House,25,SUE CLINE,REP,10
+Wyoming,Precinct 306,County Commission/County Council,55,DAVID COX,DEM,1
+Wyoming,Precinct 306,County Commission/County Council,55,JASON MULLINS,DEM,10
+Wyoming,Precinct 306,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,4
+Wyoming,Precinct 306,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,2
+Wyoming,Precinct 306,Prosecuting Attorney,55,MIKE COCHRANE,DEM,5
+Wyoming,Precinct 306,Board Of Education,55,ALLAN R STILTNER,,8
+Wyoming,Precinct 306,Board Of Education,55,ARNOLD W HARLESS,,9
+Wyoming,Precinct 306,Board Of Education,55,BETTY JENKINS ENGLAND,,4
+Wyoming,Precinct 306,Board Of Education,55,DOUG LESTER,,19
+Wyoming,Precinct 306,Board Of Education,55,MIKE DAVIS,,3
+Wyoming,Precinct 306,Board Of Education,55,PERRY E COOK,,12
+Wyoming,Precinct 306,Board Of Education,55,TOMMY KNOTTS,,8
+Wyoming,Precinct 306,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,6
+Wyoming,Precinct 306,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,12
+Wyoming,Precinct 306,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,10
+Wyoming,Precinct 306,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,2
+Wyoming,Precinct 306,Republican State Executive Committee -- Female,9,KAY TENER,REP,9
+Wyoming,Precinct 306,Republican State Executive Committee -- Male,9,JOE LONG,REP,6
+Wyoming,Precinct 306,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,8
+Wyoming,Precinct 307,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,MICHAEL E COOK,DEM,116
+Wyoming,Precinct 307,U.S. Senate,,DAVID B. WAMSLEY,DEM,8
+Wyoming,Precinct 307,U.S. Senate,,DENNIS MELTON,DEM,19
+Wyoming,Precinct 307,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Wyoming,Precinct 307,U.S. Senate,,MATTHEW DODRILL,REP,1
+Wyoming,Precinct 307,U.S. Senate,,NATALIE TENNANT,DEM,90
+Wyoming,Precinct 307,U.S. Senate,,SHELLEY MOORE CAPITO,REP,23
+Wyoming,Precinct 307,U.S. House,3,EVAN JENKINS,REP,20
+Wyoming,Precinct 307,U.S. House,3,NICK J. RAHALL II,DEM,90
+Wyoming,Precinct 307,U.S. House,3,RICHARD OJEDA II,DEM,41
+Wyoming,Precinct 307,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,LINDA GOODE PHILLIPS,DEM,109
+Wyoming,Precinct 307,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,DAVID G THOMPSON,DEM,96
+Wyoming,Precinct 307,State Senate,9,JEFF MULLINS,REP,19
+Wyoming,Precinct 307,State Senate,9,MIKE GREEN,DEM,91
+Wyoming,Precinct 307,State House,25,LINDA GOODE PHILLIPS,DEM,114
+Wyoming,Precinct 307,State House,25,SUE CLINE,REP,21
+Wyoming,Precinct 307,County Commission/County Council,55,DAVID COX,DEM,33
+Wyoming,Precinct 307,County Commission/County Council,55,JASON MULLINS,DEM,97
+Wyoming,Precinct 307,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,42
+Wyoming,Precinct 307,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,31
+Wyoming,Precinct 307,Prosecuting Attorney,55,MIKE COCHRANE,DEM,61
+Wyoming,Precinct 307,Board Of Education,55,ALLAN R STILTNER,,58
+Wyoming,Precinct 307,Board Of Education,55,ARNOLD W HARLESS,,43
+Wyoming,Precinct 307,Board Of Education,55,BETTY JENKINS ENGLAND,,22
+Wyoming,Precinct 307,Board Of Education,55,DOUG LESTER,,99
+Wyoming,Precinct 307,Board Of Education,55,MIKE DAVIS,,16
+Wyoming,Precinct 307,Board Of Education,55,PERRY E COOK,,103
+Wyoming,Precinct 307,Board Of Education,55,TOMMY KNOTTS,,34
+Wyoming,Precinct 307,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,42
+Wyoming,Precinct 307,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,108
+Wyoming,Precinct 307,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,100
+Wyoming,Precinct 307,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,48
+Wyoming,Precinct 307,Republican State Executive Committee -- Female,9,KAY TENER,REP,14
+Wyoming,Precinct 307,Republican State Executive Committee -- Male,9,JOE LONG,REP,12
+Wyoming,Precinct 307,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,13
+Wyoming,Precinct 308,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,MICHAEL E COOK,DEM,72
+Wyoming,Precinct 308,U.S. Senate,,DAVID B. WAMSLEY,DEM,6
+Wyoming,Precinct 308,U.S. Senate,,DENNIS MELTON,DEM,7
+Wyoming,Precinct 308,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Wyoming,Precinct 308,U.S. Senate,,MATTHEW DODRILL,REP,1
+Wyoming,Precinct 308,U.S. Senate,,NATALIE TENNANT,DEM,67
+Wyoming,Precinct 308,U.S. Senate,,SHELLEY MOORE CAPITO,REP,22
+Wyoming,Precinct 308,U.S. House,3,EVAN JENKINS,REP,20
+Wyoming,Precinct 308,U.S. House,3,NICK J. RAHALL II,DEM,60
+Wyoming,Precinct 308,U.S. House,3,RICHARD OJEDA II,DEM,23
+Wyoming,Precinct 308,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,ABIGAIL TOLER,DEM,52
+Wyoming,Precinct 308,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,GARY KENNEDY,DEM,61
+Wyoming,Precinct 308,State Senate,9,JEFF MULLINS,REP,23
+Wyoming,Precinct 308,State Senate,9,MIKE GREEN,DEM,59
+Wyoming,Precinct 308,State House,21,HARRY KEITH WHITE,DEM,54
+Wyoming,Precinct 308,State House,21,MARK DEAN,REP,13
+Wyoming,Precinct 308,State House,21,ROGER STACY,REP,8
+Wyoming,Precinct 308,County Commission/County Council,55,DAVID COX,DEM,29
+Wyoming,Precinct 308,County Commission/County Council,55,JASON MULLINS,DEM,54
+Wyoming,Precinct 308,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,36
+Wyoming,Precinct 308,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,11
+Wyoming,Precinct 308,Prosecuting Attorney,55,MIKE COCHRANE,DEM,40
+Wyoming,Precinct 308,Board Of Education,55,ALLAN R STILTNER,,69
+Wyoming,Precinct 308,Board Of Education,55,ARNOLD W HARLESS,,51
+Wyoming,Precinct 308,Board Of Education,55,BETTY JENKINS ENGLAND,,8
+Wyoming,Precinct 308,Board Of Education,55,DOUG LESTER,,64
+Wyoming,Precinct 308,Board Of Education,55,MIKE DAVIS,,6
+Wyoming,Precinct 308,Board Of Education,55,PERRY E COOK,,45
+Wyoming,Precinct 308,Board Of Education,55,TOMMY KNOTTS,,33
+Wyoming,Precinct 308,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,18
+Wyoming,Precinct 308,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,76
+Wyoming,Precinct 308,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,67
+Wyoming,Precinct 308,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,22
+Wyoming,Precinct 308,Republican State Executive Committee -- Female,9,KAY TENER,REP,16
+Wyoming,Precinct 308,Republican State Executive Committee -- Male,9,JOE LONG,REP,14
+Wyoming,Precinct 308,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,15
+Wyoming,Precinct 309,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,MICHAEL E COOK,DEM,27
+Wyoming,Precinct 309,U.S. Senate,,DAVID B. WAMSLEY,DEM,3
+Wyoming,Precinct 309,U.S. Senate,,DENNIS MELTON,DEM,2
+Wyoming,Precinct 309,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wyoming,Precinct 309,U.S. Senate,,MATTHEW DODRILL,REP,1
+Wyoming,Precinct 309,U.S. Senate,,NATALIE TENNANT,DEM,22
+Wyoming,Precinct 309,U.S. Senate,,SHELLEY MOORE CAPITO,REP,7
+Wyoming,Precinct 309,U.S. House,3,EVAN JENKINS,REP,8
+Wyoming,Precinct 309,U.S. House,3,NICK J. RAHALL II,DEM,25
+Wyoming,Precinct 309,U.S. House,3,RICHARD OJEDA II,DEM,8
+Wyoming,Precinct 309,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,ABIGAIL TOLER,DEM,22
+Wyoming,Precinct 309,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,GARY KENNEDY,DEM,27
+Wyoming,Precinct 309,State Senate,9,JEFF MULLINS,REP,7
+Wyoming,Precinct 309,State Senate,9,MIKE GREEN,DEM,19
+Wyoming,Precinct 309,State House,21,HARRY KEITH WHITE,DEM,26
+Wyoming,Precinct 309,State House,21,MARK DEAN,REP,5
+Wyoming,Precinct 309,State House,21,ROGER STACY,REP,4
+Wyoming,Precinct 309,County Commission/County Council,55,DAVID COX,DEM,8
+Wyoming,Precinct 309,County Commission/County Council,55,JASON MULLINS,DEM,21
+Wyoming,Precinct 309,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,17
+Wyoming,Precinct 309,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,8
+Wyoming,Precinct 309,Prosecuting Attorney,55,MIKE COCHRANE,DEM,8
+Wyoming,Precinct 309,Board Of Education,55,ALLAN R STILTNER,,42
+Wyoming,Precinct 309,Board Of Education,55,ARNOLD W HARLESS,,10
+Wyoming,Precinct 309,Board Of Education,55,BETTY JENKINS ENGLAND,,4
+Wyoming,Precinct 309,Board Of Education,55,DOUG LESTER,,14
+Wyoming,Precinct 309,Board Of Education,55,MIKE DAVIS,,3
+Wyoming,Precinct 309,Board Of Education,55,PERRY E COOK,,12
+Wyoming,Precinct 309,Board Of Education,55,TOMMY KNOTTS,,6
+Wyoming,Precinct 309,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,8
+Wyoming,Precinct 309,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,28
+Wyoming,Precinct 309,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,27
+Wyoming,Precinct 309,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,9
+Wyoming,Precinct 309,Republican State Executive Committee -- Female,9,KAY TENER,REP,9
+Wyoming,Precinct 309,Republican State Executive Committee -- Male,9,JOE LONG,REP,6
+Wyoming,Precinct 309,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,8
+Wyoming,Precinct 310,FOR COUNTY DEMOCRATIC EXECUTIVE COMMITTEE - Male,55,MICHAEL E COOK,DEM,16
+Wyoming,Precinct 310,U.S. Senate,,DAVID B. WAMSLEY,DEM,1
+Wyoming,Precinct 310,U.S. Senate,,DENNIS MELTON,DEM,2
+Wyoming,Precinct 310,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Wyoming,Precinct 310,U.S. Senate,,MATTHEW DODRILL,REP,0
+Wyoming,Precinct 310,U.S. Senate,,NATALIE TENNANT,DEM,11
+Wyoming,Precinct 310,U.S. Senate,,SHELLEY MOORE CAPITO,REP,21
+Wyoming,Precinct 310,U.S. House,3,EVAN JENKINS,REP,18
+Wyoming,Precinct 310,U.S. House,3,NICK J. RAHALL II,DEM,12
+Wyoming,Precinct 310,U.S. House,3,RICHARD OJEDA II,DEM,8
+Wyoming,Precinct 310,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Female,25,ABIGAIL TOLER,DEM,10
+Wyoming,Precinct 310,FOR DELEGATE DEMOCRATIC EXECUTIVE COMMITTEE - Male,25,GARY KENNEDY,DEM,11
+Wyoming,Precinct 310,State Senate,9,JEFF MULLINS,REP,18
+Wyoming,Precinct 310,State Senate,9,MIKE GREEN,DEM,8
+Wyoming,Precinct 310,State House,21,HARRY KEITH WHITE,DEM,16
+Wyoming,Precinct 310,State House,21,MARK DEAN,REP,12
+Wyoming,Precinct 310,State House,21,ROGER STACY,REP,9
+Wyoming,Precinct 310,County Commission/County Council,55,DAVID COX,DEM,3
+Wyoming,Precinct 310,County Commission/County Council,55,JASON MULLINS,DEM,15
+Wyoming,Precinct 310,Prosecuting Attorney,55,PAM PAMELA LAMBERT,DEM,8
+Wyoming,Precinct 310,Prosecuting Attorney,55,DAVID G THOMPSON,DEM,6
+Wyoming,Precinct 310,Prosecuting Attorney,55,MIKE COCHRANE,DEM,5
+Wyoming,Precinct 310,Board Of Education,55,ALLAN R STILTNER,,42
+Wyoming,Precinct 310,Board Of Education,55,ARNOLD W HARLESS,,21
+Wyoming,Precinct 310,Board Of Education,55,BETTY JENKINS ENGLAND,,3
+Wyoming,Precinct 310,Board Of Education,55,DOUG LESTER,,18
+Wyoming,Precinct 310,Board Of Education,55,MIKE DAVIS,,12
+Wyoming,Precinct 310,Board Of Education,55,PERRY E COOK,,13
+Wyoming,Precinct 310,Board Of Education,55,TOMMY KNOTTS,,12
+Wyoming,Precinct 310,Democratic State Executive Committee -- Female,9,ALEISA MOYE,DEM,6
+Wyoming,Precinct 310,Democratic State Executive Committee -- Female,9,LINDA GOODE PHILLIPS,DEM,17
+Wyoming,Precinct 310,Democratic State Executive Committee -- Male,9,DANIEL J. HALL,DEM,15
+Wyoming,Precinct 310,Democratic State Executive Committee -- Male,9,"WILLIAM R. ""BILL"" WOOTON",DEM,4
+Wyoming,Precinct 310,Republican State Executive Committee -- Female,9,KAY TENER,REP,17
+Wyoming,Precinct 310,Republican State Executive Committee -- Male,9,JOE LONG,REP,12
+Wyoming,Precinct 310,Republican State Executive Committee -- Male,9,MIKE TENER SR.,REP,15

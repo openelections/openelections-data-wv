@@ -1,0 +1,584 @@
+county,precinct,office,district,candidate,party,votes
+Pendleton,Precinct 1,U.S. Senate,,DAVID B. WAMSLEY,DEM,1
+Pendleton,Precinct 1,U.S. Senate,,DENNIS MELTON,DEM,4
+Pendleton,Precinct 1,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Pendleton,Precinct 1,U.S. Senate,,MATTHEW DODRILL,REP,1
+Pendleton,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,14
+Pendleton,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,18
+Pendleton,Precinct 1,U.S. House,2,ALEX X. MOONEY,REP,6
+Pendleton,Precinct 1,U.S. House,2,CHARLOTTE LANE,REP,4
+Pendleton,Precinct 1,U.S. House,2,JIM MOSS,REP,1
+Pendleton,Precinct 1,U.S. House,2,KEN REED,REP,5
+Pendleton,Precinct 1,U.S. House,2,MESHEA L. POORE,DEM,3
+Pendleton,Precinct 1,U.S. House,2,NICK CASEY,DEM,14
+Pendleton,Precinct 1,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,1
+Pendleton,Precinct 1,U.S. House,2,RON WALTERS JR.,REP,3
+Pendleton,Precinct 1,U.S. House,2,STEVE HARRISON,REP,0
+Pendleton,Precinct 1,State Senate,11,GREGORY A. TUCKER,DEM,16
+Pendleton,Precinct 1,State Senate,11,ROBERT L. KARNES,REP,9
+Pendleton,Precinct 1,State Senate,11,STEVE FOSTER,REP,8
+Pendleton,Precinct 1,State House,55,ISAAC SPONAUGLE,DEM,22
+Pendleton,Precinct 1,State House,55,STEVEN L. DAVIS,REP,15
+Pendleton,Precinct 1,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,17
+Pendleton,Precinct 1,County Commission/County Council,36,BOB ARMENTROUT,DEM,3
+Pendleton,Precinct 1,County Commission/County Council,36,CARL HEVENER,DEM,20
+Pendleton,Precinct 1,County Commission/County Council,36,JAMES TURNER,REP,15
+Pendleton,Precinct 1,Board Of Education,36,J D WILKINS,,29
+Pendleton,Precinct 1,Board Of Education,36,RICHARD D. GILLESPIE,,28
+Pendleton,Precinct 1,Board Of Education,36,TERESA WALKER HEAVNER,,34
+Pendleton,Precinct 1,Conservation District Supervisor,36,CHARLOTTE HOOVER,,28
+Pendleton,Precinct 1,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,12
+Pendleton,Precinct 1,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,8
+Pendleton,Precinct 1,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,8
+Pendleton,Precinct 1,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,7
+Pendleton,Precinct 1,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,8
+Pendleton,Precinct 1,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,7
+Pendleton,Precinct 1,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,20
+Pendleton,Precinct 1,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,6
+Pendleton,Precinct 1,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,12
+Pendleton,Precinct 1,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,2
+Pendleton,Precinct 1,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,3
+Pendleton,Precinct 1,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,2
+Pendleton,Precinct 1,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,2
+Pendleton,Precinct 1,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,5
+Pendleton,Precinct 1,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,9
+Pendleton,Precinct 2,U.S. Senate,,DAVID B. WAMSLEY,DEM,3
+Pendleton,Precinct 2,U.S. Senate,,DENNIS MELTON,DEM,9
+Pendleton,Precinct 2,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Pendleton,Precinct 2,U.S. Senate,,MATTHEW DODRILL,REP,0
+Pendleton,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,24
+Pendleton,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,13
+Pendleton,Precinct 2,U.S. House,2,ALEX X. MOONEY,REP,9
+Pendleton,Precinct 2,U.S. House,2,CHARLOTTE LANE,REP,2
+Pendleton,Precinct 2,U.S. House,2,JIM MOSS,REP,1
+Pendleton,Precinct 2,U.S. House,2,KEN REED,REP,0
+Pendleton,Precinct 2,U.S. House,2,MESHEA L. POORE,DEM,12
+Pendleton,Precinct 2,U.S. House,2,NICK CASEY,DEM,12
+Pendleton,Precinct 2,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Pendleton,Precinct 2,U.S. House,2,RON WALTERS JR.,REP,0
+Pendleton,Precinct 2,U.S. House,2,STEVE HARRISON,REP,0
+Pendleton,Precinct 2,State Senate,11,GREGORY A. TUCKER,DEM,24
+Pendleton,Precinct 2,State Senate,11,ROBERT L. KARNES,REP,4
+Pendleton,Precinct 2,State Senate,11,STEVE FOSTER,REP,7
+Pendleton,Precinct 2,State House,55,ISAAC SPONAUGLE,DEM,40
+Pendleton,Precinct 2,State House,55,STEVEN L. DAVIS,REP,10
+Pendleton,Precinct 2,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,23
+Pendleton,Precinct 2,County Commission/County Council,36,BOB ARMENTROUT,DEM,14
+Pendleton,Precinct 2,County Commission/County Council,36,CARL HEVENER,DEM,39
+Pendleton,Precinct 2,County Commission/County Council,36,JAMES TURNER,REP,5
+Pendleton,Precinct 2,Board Of Education,36,J D WILKINS,,37
+Pendleton,Precinct 2,Board Of Education,36,RICHARD D. GILLESPIE,,43
+Pendleton,Precinct 2,Board Of Education,36,TERESA WALKER HEAVNER,,52
+Pendleton,Precinct 2,Conservation District Supervisor,36,CHARLOTTE HOOVER,,43
+Pendleton,Precinct 2,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,12
+Pendleton,Precinct 2,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,6
+Pendleton,Precinct 2,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,11
+Pendleton,Precinct 2,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,11
+Pendleton,Precinct 2,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,5
+Pendleton,Precinct 2,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,10
+Pendleton,Precinct 2,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,41
+Pendleton,Precinct 2,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,1
+Pendleton,Precinct 2,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,5
+Pendleton,Precinct 2,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,4
+Pendleton,Precinct 2,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,5
+Pendleton,Precinct 2,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,0
+Pendleton,Precinct 2,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,3
+Pendleton,Precinct 2,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,7
+Pendleton,Precinct 2,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,3
+Pendleton,Precinct 3,U.S. Senate,,DAVID B. WAMSLEY,DEM,4
+Pendleton,Precinct 3,U.S. Senate,,DENNIS MELTON,DEM,9
+Pendleton,Precinct 3,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Pendleton,Precinct 3,U.S. Senate,,MATTHEW DODRILL,REP,1
+Pendleton,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,16
+Pendleton,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,26
+Pendleton,Precinct 3,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,DOTTIE H. ROY,REP,14
+Pendleton,Precinct 3,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,LOUISE BOWERS,REP,18
+Pendleton,Precinct 3,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,36,JAMES YOUNG,REP,15
+Pendleton,Precinct 3,U.S. House,2,ALEX X. MOONEY,REP,9
+Pendleton,Precinct 3,U.S. House,2,CHARLOTTE LANE,REP,5
+Pendleton,Precinct 3,U.S. House,2,JIM MOSS,REP,0
+Pendleton,Precinct 3,U.S. House,2,KEN REED,REP,8
+Pendleton,Precinct 3,U.S. House,2,MESHEA L. POORE,DEM,5
+Pendleton,Precinct 3,U.S. House,2,NICK CASEY,DEM,16
+Pendleton,Precinct 3,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Pendleton,Precinct 3,U.S. House,2,RON WALTERS JR.,REP,0
+Pendleton,Precinct 3,U.S. House,2,STEVE HARRISON,REP,2
+Pendleton,Precinct 3,State Senate,11,GREGORY A. TUCKER,DEM,17
+Pendleton,Precinct 3,State Senate,11,ROBERT L. KARNES,REP,10
+Pendleton,Precinct 3,State Senate,11,STEVE FOSTER,REP,9
+Pendleton,Precinct 3,State House,54,ALLEN V. EVANS,REP,21
+Pendleton,Precinct 3,State House,54,KEVIN P. HAGERTY,REP,6
+Pendleton,Precinct 3,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,15
+Pendleton,Precinct 3,County Commission/County Council,36,BOB ARMENTROUT,DEM,12
+Pendleton,Precinct 3,County Commission/County Council,36,CARL HEVENER,DEM,23
+Pendleton,Precinct 3,County Commission/County Council,36,JAMES TURNER,REP,19
+Pendleton,Precinct 3,Board Of Education,36,J D WILKINS,,41
+Pendleton,Precinct 3,Board Of Education,36,RICHARD D. GILLESPIE,,31
+Pendleton,Precinct 3,Board Of Education,36,TERESA WALKER HEAVNER,,27
+Pendleton,Precinct 3,Conservation District Supervisor,36,CHARLOTTE HOOVER,,38
+Pendleton,Precinct 3,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,3
+Pendleton,Precinct 3,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,3
+Pendleton,Precinct 3,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,7
+Pendleton,Precinct 3,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,12
+Pendleton,Precinct 3,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,4
+Pendleton,Precinct 3,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,5
+Pendleton,Precinct 3,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,27
+Pendleton,Precinct 3,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,2
+Pendleton,Precinct 3,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,14
+Pendleton,Precinct 3,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,9
+Pendleton,Precinct 3,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,9
+Pendleton,Precinct 3,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,1
+Pendleton,Precinct 3,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,2
+Pendleton,Precinct 3,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,17
+Pendleton,Precinct 3,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,14
+Pendleton,Precinct 5,U.S. Senate,,DAVID B. WAMSLEY,DEM,3
+Pendleton,Precinct 5,U.S. Senate,,DENNIS MELTON,DEM,12
+Pendleton,Precinct 5,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Pendleton,Precinct 5,U.S. Senate,,MATTHEW DODRILL,REP,0
+Pendleton,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,35
+Pendleton,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,23
+Pendleton,Precinct 5,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,PAMELA M. DAHMER,REP,17
+Pendleton,Precinct 5,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,SUE A. SITES,REP,18
+Pendleton,Precinct 5,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,36,ROGER D. DAHMER,REP,21
+Pendleton,Precinct 5,U.S. House,2,ALEX X. MOONEY,REP,11
+Pendleton,Precinct 5,U.S. House,2,CHARLOTTE LANE,REP,2
+Pendleton,Precinct 5,U.S. House,2,JIM MOSS,REP,0
+Pendleton,Precinct 5,U.S. House,2,KEN REED,REP,8
+Pendleton,Precinct 5,U.S. House,2,MESHEA L. POORE,DEM,14
+Pendleton,Precinct 5,U.S. House,2,NICK CASEY,DEM,25
+Pendleton,Precinct 5,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Pendleton,Precinct 5,U.S. House,2,RON WALTERS JR.,REP,3
+Pendleton,Precinct 5,U.S. House,2,STEVE HARRISON,REP,0
+Pendleton,Precinct 5,State Senate,11,GREGORY A. TUCKER,DEM,32
+Pendleton,Precinct 5,State Senate,11,ROBERT L. KARNES,REP,11
+Pendleton,Precinct 5,State Senate,11,STEVE FOSTER,REP,11
+Pendleton,Precinct 5,State House,55,ISAAC SPONAUGLE,DEM,53
+Pendleton,Precinct 5,State House,55,STEVEN L. DAVIS,REP,20
+Pendleton,Precinct 5,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,40
+Pendleton,Precinct 5,County Commission/County Council,36,BOB ARMENTROUT,DEM,26
+Pendleton,Precinct 5,County Commission/County Council,36,CARL HEVENER,DEM,38
+Pendleton,Precinct 5,County Commission/County Council,36,JAMES TURNER,REP,18
+Pendleton,Precinct 5,Board Of Education,36,J D WILKINS,,56
+Pendleton,Precinct 5,Board Of Education,36,RICHARD D. GILLESPIE,,56
+Pendleton,Precinct 5,Board Of Education,36,TERESA WALKER HEAVNER,,54
+Pendleton,Precinct 5,Conservation District Supervisor,36,CHARLOTTE HOOVER,,61
+Pendleton,Precinct 5,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,10
+Pendleton,Precinct 5,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,7
+Pendleton,Precinct 5,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,18
+Pendleton,Precinct 5,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,21
+Pendleton,Precinct 5,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,9
+Pendleton,Precinct 5,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,15
+Pendleton,Precinct 5,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,51
+Pendleton,Precinct 5,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,3
+Pendleton,Precinct 5,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,11
+Pendleton,Precinct 5,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,9
+Pendleton,Precinct 5,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,8
+Pendleton,Precinct 5,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,1
+Pendleton,Precinct 5,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,2
+Pendleton,Precinct 5,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,19
+Pendleton,Precinct 5,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,13
+Pendleton,Precinct 6,U.S. Senate,,DAVID B. WAMSLEY,DEM,3
+Pendleton,Precinct 6,U.S. Senate,,DENNIS MELTON,DEM,13
+Pendleton,Precinct 6,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Pendleton,Precinct 6,U.S. Senate,,MATTHEW DODRILL,REP,1
+Pendleton,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,64
+Pendleton,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,21
+Pendleton,Precinct 6,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,PAMELA M. DAHMER,REP,14
+Pendleton,Precinct 6,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,SUE A. SITES,REP,15
+Pendleton,Precinct 6,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,36,ROGER D. DAHMER,REP,19
+Pendleton,Precinct 6,U.S. House,2,ALEX X. MOONEY,REP,9
+Pendleton,Precinct 6,U.S. House,2,CHARLOTTE LANE,REP,2
+Pendleton,Precinct 6,U.S. House,2,JIM MOSS,REP,0
+Pendleton,Precinct 6,U.S. House,2,KEN REED,REP,10
+Pendleton,Precinct 6,U.S. House,2,MESHEA L. POORE,DEM,23
+Pendleton,Precinct 6,U.S. House,2,NICK CASEY,DEM,43
+Pendleton,Precinct 6,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Pendleton,Precinct 6,U.S. House,2,RON WALTERS JR.,REP,0
+Pendleton,Precinct 6,U.S. House,2,STEVE HARRISON,REP,0
+Pendleton,Precinct 6,State Senate,11,GREGORY A. TUCKER,DEM,58
+Pendleton,Precinct 6,State Senate,11,ROBERT L. KARNES,REP,12
+Pendleton,Precinct 6,State Senate,11,STEVE FOSTER,REP,6
+Pendleton,Precinct 6,State House,55,ISAAC SPONAUGLE,DEM,85
+Pendleton,Precinct 6,State House,55,STEVEN L. DAVIS,REP,21
+Pendleton,Precinct 6,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,59
+Pendleton,Precinct 6,County Commission/County Council,36,BOB ARMENTROUT,DEM,42
+Pendleton,Precinct 6,County Commission/County Council,36,CARL HEVENER,DEM,56
+Pendleton,Precinct 6,County Commission/County Council,36,JAMES TURNER,REP,18
+Pendleton,Precinct 6,Board Of Education,36,J D WILKINS,,77
+Pendleton,Precinct 6,Board Of Education,36,RICHARD D. GILLESPIE,,88
+Pendleton,Precinct 6,Board Of Education,36,TERESA WALKER HEAVNER,,74
+Pendleton,Precinct 6,Conservation District Supervisor,36,CHARLOTTE HOOVER,,78
+Pendleton,Precinct 6,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,25
+Pendleton,Precinct 6,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,23
+Pendleton,Precinct 6,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,26
+Pendleton,Precinct 6,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,24
+Pendleton,Precinct 6,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,14
+Pendleton,Precinct 6,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,25
+Pendleton,Precinct 6,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,81
+Pendleton,Precinct 6,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,5
+Pendleton,Precinct 6,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,12
+Pendleton,Precinct 6,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,5
+Pendleton,Precinct 6,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,6
+Pendleton,Precinct 6,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,5
+Pendleton,Precinct 6,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,3
+Pendleton,Precinct 6,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,13
+Pendleton,Precinct 6,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,10
+Pendleton,Precinct 7A,U.S. Senate,,DAVID B. WAMSLEY,DEM,2
+Pendleton,Precinct 7A,U.S. Senate,,DENNIS MELTON,DEM,12
+Pendleton,Precinct 7A,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Pendleton,Precinct 7A,U.S. Senate,,MATTHEW DODRILL,REP,1
+Pendleton,Precinct 7A,U.S. Senate,,NATALIE TENNANT,DEM,63
+Pendleton,Precinct 7A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,26
+Pendleton,Precinct 7A,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,PAMELA M. DAHMER,REP,14
+Pendleton,Precinct 7A,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,SUE A. SITES,REP,23
+Pendleton,Precinct 7A,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,36,ROGER D. DAHMER,REP,24
+Pendleton,Precinct 7A,U.S. House,2,ALEX X. MOONEY,REP,11
+Pendleton,Precinct 7A,U.S. House,2,CHARLOTTE LANE,REP,6
+Pendleton,Precinct 7A,U.S. House,2,JIM MOSS,REP,1
+Pendleton,Precinct 7A,U.S. House,2,KEN REED,REP,7
+Pendleton,Precinct 7A,U.S. House,2,MESHEA L. POORE,DEM,18
+Pendleton,Precinct 7A,U.S. House,2,NICK CASEY,DEM,48
+Pendleton,Precinct 7A,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Pendleton,Precinct 7A,U.S. House,2,RON WALTERS JR.,REP,0
+Pendleton,Precinct 7A,U.S. House,2,STEVE HARRISON,REP,2
+Pendleton,Precinct 7A,State Senate,11,GREGORY A. TUCKER,DEM,56
+Pendleton,Precinct 7A,State Senate,11,ROBERT L. KARNES,REP,11
+Pendleton,Precinct 7A,State Senate,11,STEVE FOSTER,REP,12
+Pendleton,Precinct 7A,State House,55,ISAAC SPONAUGLE,DEM,71
+Pendleton,Precinct 7A,State House,55,STEVEN L. DAVIS,REP,20
+Pendleton,Precinct 7A,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,64
+Pendleton,Precinct 7A,County Commission/County Council,36,BOB ARMENTROUT,DEM,37
+Pendleton,Precinct 7A,County Commission/County Council,36,CARL HEVENER,DEM,50
+Pendleton,Precinct 7A,County Commission/County Council,36,JAMES TURNER,REP,22
+Pendleton,Precinct 7A,Board Of Education,36,J D WILKINS,,80
+Pendleton,Precinct 7A,Board Of Education,36,RICHARD D. GILLESPIE,,72
+Pendleton,Precinct 7A,Board Of Education,36,TERESA WALKER HEAVNER,,74
+Pendleton,Precinct 7A,Conservation District Supervisor,36,CHARLOTTE HOOVER,,87
+Pendleton,Precinct 7A,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,29
+Pendleton,Precinct 7A,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,17
+Pendleton,Precinct 7A,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,32
+Pendleton,Precinct 7A,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,30
+Pendleton,Precinct 7A,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,23
+Pendleton,Precinct 7A,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,24
+Pendleton,Precinct 7A,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,73
+Pendleton,Precinct 7A,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,5
+Pendleton,Precinct 7A,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,14
+Pendleton,Precinct 7A,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,6
+Pendleton,Precinct 7A,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,8
+Pendleton,Precinct 7A,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,6
+Pendleton,Precinct 7A,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,2
+Pendleton,Precinct 7A,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,19
+Pendleton,Precinct 7A,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,10
+Pendleton,Precinct 7B,U.S. Senate,,DAVID B. WAMSLEY,DEM,1
+Pendleton,Precinct 7B,U.S. Senate,,DENNIS MELTON,DEM,6
+Pendleton,Precinct 7B,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Pendleton,Precinct 7B,U.S. Senate,,MATTHEW DODRILL,REP,0
+Pendleton,Precinct 7B,U.S. Senate,,NATALIE TENNANT,DEM,34
+Pendleton,Precinct 7B,U.S. Senate,,SHELLEY MOORE CAPITO,REP,13
+Pendleton,Precinct 7B,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,PAMELA M. DAHMER,REP,9
+Pendleton,Precinct 7B,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,SUE A. SITES,REP,8
+Pendleton,Precinct 7B,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,36,ROGER D. DAHMER,REP,9
+Pendleton,Precinct 7B,U.S. House,2,ALEX X. MOONEY,REP,6
+Pendleton,Precinct 7B,U.S. House,2,CHARLOTTE LANE,REP,2
+Pendleton,Precinct 7B,U.S. House,2,JIM MOSS,REP,0
+Pendleton,Precinct 7B,U.S. House,2,KEN REED,REP,4
+Pendleton,Precinct 7B,U.S. House,2,MESHEA L. POORE,DEM,9
+Pendleton,Precinct 7B,U.S. House,2,NICK CASEY,DEM,16
+Pendleton,Precinct 7B,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Pendleton,Precinct 7B,U.S. House,2,RON WALTERS JR.,REP,0
+Pendleton,Precinct 7B,U.S. House,2,STEVE HARRISON,REP,0
+Pendleton,Precinct 7B,State Senate,11,GREGORY A. TUCKER,DEM,23
+Pendleton,Precinct 7B,State Senate,11,ROBERT L. KARNES,REP,4
+Pendleton,Precinct 7B,State Senate,11,STEVE FOSTER,REP,7
+Pendleton,Precinct 7B,State House,55,ISAAC SPONAUGLE,DEM,43
+Pendleton,Precinct 7B,State House,55,STEVEN L. DAVIS,REP,11
+Pendleton,Precinct 7B,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,30
+Pendleton,Precinct 7B,County Commission/County Council,36,BOB ARMENTROUT,DEM,19
+Pendleton,Precinct 7B,County Commission/County Council,36,CARL HEVENER,DEM,28
+Pendleton,Precinct 7B,County Commission/County Council,36,JAMES TURNER,REP,8
+Pendleton,Precinct 7B,Board Of Education,36,J D WILKINS,,50
+Pendleton,Precinct 7B,Board Of Education,36,RICHARD D. GILLESPIE,,47
+Pendleton,Precinct 7B,Board Of Education,36,TERESA WALKER HEAVNER,,48
+Pendleton,Precinct 7B,Conservation District Supervisor,36,CHARLOTTE HOOVER,,51
+Pendleton,Precinct 7B,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,13
+Pendleton,Precinct 7B,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,4
+Pendleton,Precinct 7B,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,14
+Pendleton,Precinct 7B,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,17
+Pendleton,Precinct 7B,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,6
+Pendleton,Precinct 7B,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,9
+Pendleton,Precinct 7B,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,42
+Pendleton,Precinct 7B,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,0
+Pendleton,Precinct 7B,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,6
+Pendleton,Precinct 7B,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,9
+Pendleton,Precinct 7B,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,2
+Pendleton,Precinct 7B,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,1
+Pendleton,Precinct 7B,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,1
+Pendleton,Precinct 7B,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,9
+Pendleton,Precinct 7B,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,7
+Pendleton,Precinct 8,U.S. Senate,,DAVID B. WAMSLEY,DEM,1
+Pendleton,Precinct 8,U.S. Senate,,DENNIS MELTON,DEM,5
+Pendleton,Precinct 8,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Pendleton,Precinct 8,U.S. Senate,,MATTHEW DODRILL,REP,2
+Pendleton,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,15
+Pendleton,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,29
+Pendleton,Precinct 8,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,DOTTIE H. ROY,REP,16
+Pendleton,Precinct 8,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,LOUISE BOWERS,REP,23
+Pendleton,Precinct 8,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,36,JAMES YOUNG,REP,19
+Pendleton,Precinct 8,U.S. House,2,ALEX X. MOONEY,REP,19
+Pendleton,Precinct 8,U.S. House,2,CHARLOTTE LANE,REP,1
+Pendleton,Precinct 8,U.S. House,2,JIM MOSS,REP,2
+Pendleton,Precinct 8,U.S. House,2,KEN REED,REP,3
+Pendleton,Precinct 8,U.S. House,2,MESHEA L. POORE,DEM,4
+Pendleton,Precinct 8,U.S. House,2,NICK CASEY,DEM,11
+Pendleton,Precinct 8,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Pendleton,Precinct 8,U.S. House,2,RON WALTERS JR.,REP,1
+Pendleton,Precinct 8,U.S. House,2,STEVE HARRISON,REP,3
+Pendleton,Precinct 8,State Senate,11,GREGORY A. TUCKER,DEM,12
+Pendleton,Precinct 8,State Senate,11,ROBERT L. KARNES,REP,14
+Pendleton,Precinct 8,State Senate,11,STEVE FOSTER,REP,12
+Pendleton,Precinct 8,State House,54,ALLEN V. EVANS,REP,28
+Pendleton,Precinct 8,State House,54,KEVIN P. HAGERTY,REP,3
+Pendleton,Precinct 8,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,15
+Pendleton,Precinct 8,County Commission/County Council,36,BOB ARMENTROUT,DEM,20
+Pendleton,Precinct 8,County Commission/County Council,36,CARL HEVENER,DEM,4
+Pendleton,Precinct 8,County Commission/County Council,36,JAMES TURNER,REP,28
+Pendleton,Precinct 8,Board Of Education,36,J D WILKINS,,26
+Pendleton,Precinct 8,Board Of Education,36,RICHARD D. GILLESPIE,,30
+Pendleton,Precinct 8,Board Of Education,36,TERESA WALKER HEAVNER,,34
+Pendleton,Precinct 8,Conservation District Supervisor,36,CHARLOTTE HOOVER,,39
+Pendleton,Precinct 8,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,8
+Pendleton,Precinct 8,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,4
+Pendleton,Precinct 8,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,3
+Pendleton,Precinct 8,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,10
+Pendleton,Precinct 8,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,2
+Pendleton,Precinct 8,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,8
+Pendleton,Precinct 8,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,20
+Pendleton,Precinct 8,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,1
+Pendleton,Precinct 8,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,11
+Pendleton,Precinct 8,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,10
+Pendleton,Precinct 8,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,8
+Pendleton,Precinct 8,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,3
+Pendleton,Precinct 8,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,4
+Pendleton,Precinct 8,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,19
+Pendleton,Precinct 8,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,11
+Pendleton,Precinct 9,U.S. Senate,,DAVID B. WAMSLEY,DEM,6
+Pendleton,Precinct 9,U.S. Senate,,DENNIS MELTON,DEM,9
+Pendleton,Precinct 9,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Pendleton,Precinct 9,U.S. Senate,,MATTHEW DODRILL,REP,2
+Pendleton,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,55
+Pendleton,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,28
+Pendleton,Precinct 9,U.S. House,2,ALEX X. MOONEY,REP,17
+Pendleton,Precinct 9,U.S. House,2,CHARLOTTE LANE,REP,1
+Pendleton,Precinct 9,U.S. House,2,JIM MOSS,REP,0
+Pendleton,Precinct 9,U.S. House,2,KEN REED,REP,12
+Pendleton,Precinct 9,U.S. House,2,MESHEA L. POORE,DEM,15
+Pendleton,Precinct 9,U.S. House,2,NICK CASEY,DEM,32
+Pendleton,Precinct 9,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Pendleton,Precinct 9,U.S. House,2,RON WALTERS JR.,REP,0
+Pendleton,Precinct 9,U.S. House,2,STEVE HARRISON,REP,0
+Pendleton,Precinct 9,State Senate,11,GREGORY A. TUCKER,DEM,43
+Pendleton,Precinct 9,State Senate,11,ROBERT L. KARNES,REP,15
+Pendleton,Precinct 9,State Senate,11,STEVE FOSTER,REP,10
+Pendleton,Precinct 9,State House,55,ISAAC SPONAUGLE,DEM,74
+Pendleton,Precinct 9,State House,55,STEVEN L. DAVIS,REP,24
+Pendleton,Precinct 9,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,45
+Pendleton,Precinct 9,County Commission/County Council,36,BOB ARMENTROUT,DEM,50
+Pendleton,Precinct 9,County Commission/County Council,36,CARL HEVENER,DEM,52
+Pendleton,Precinct 9,County Commission/County Council,36,JAMES TURNER,REP,25
+Pendleton,Precinct 9,Board Of Education,36,J D WILKINS,,62
+Pendleton,Precinct 9,Board Of Education,36,RICHARD D. GILLESPIE,,64
+Pendleton,Precinct 9,Board Of Education,36,TERESA WALKER HEAVNER,,73
+Pendleton,Precinct 9,Conservation District Supervisor,36,CHARLOTTE HOOVER,,66
+Pendleton,Precinct 9,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,16
+Pendleton,Precinct 9,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,12
+Pendleton,Precinct 9,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,22
+Pendleton,Precinct 9,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,21
+Pendleton,Precinct 9,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,12
+Pendleton,Precinct 9,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,23
+Pendleton,Precinct 9,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,63
+Pendleton,Precinct 9,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,4
+Pendleton,Precinct 9,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,11
+Pendleton,Precinct 9,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,11
+Pendleton,Precinct 9,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,7
+Pendleton,Precinct 9,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,4
+Pendleton,Precinct 9,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,3
+Pendleton,Precinct 9,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,13
+Pendleton,Precinct 9,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,14
+Pendleton,Precinct 11,U.S. Senate,,DAVID B. WAMSLEY,DEM,4
+Pendleton,Precinct 11,U.S. Senate,,DENNIS MELTON,DEM,5
+Pendleton,Precinct 11,U.S. Senate,,LARRY EUGENE BUTCHER,REP,0
+Pendleton,Precinct 11,U.S. Senate,,MATTHEW DODRILL,REP,0
+Pendleton,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,17
+Pendleton,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,16
+Pendleton,Precinct 11,U.S. House,2,ALEX X. MOONEY,REP,7
+Pendleton,Precinct 11,U.S. House,2,CHARLOTTE LANE,REP,3
+Pendleton,Precinct 11,U.S. House,2,JIM MOSS,REP,0
+Pendleton,Precinct 11,U.S. House,2,KEN REED,REP,2
+Pendleton,Precinct 11,U.S. House,2,MESHEA L. POORE,DEM,3
+Pendleton,Precinct 11,U.S. House,2,NICK CASEY,DEM,16
+Pendleton,Precinct 11,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Pendleton,Precinct 11,U.S. House,2,RON WALTERS JR.,REP,0
+Pendleton,Precinct 11,U.S. House,2,STEVE HARRISON,REP,0
+Pendleton,Precinct 11,State Senate,11,GREGORY A. TUCKER,DEM,18
+Pendleton,Precinct 11,State Senate,11,ROBERT L. KARNES,REP,4
+Pendleton,Precinct 11,State Senate,11,STEVE FOSTER,REP,6
+Pendleton,Precinct 11,State House,55,ISAAC SPONAUGLE,DEM,30
+Pendleton,Precinct 11,State House,55,STEVEN L. DAVIS,REP,11
+Pendleton,Precinct 11,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,22
+Pendleton,Precinct 11,County Commission/County Council,36,BOB ARMENTROUT,DEM,14
+Pendleton,Precinct 11,County Commission/County Council,36,CARL HEVENER,DEM,23
+Pendleton,Precinct 11,County Commission/County Council,36,JAMES TURNER,REP,10
+Pendleton,Precinct 11,Board Of Education,36,J D WILKINS,,23
+Pendleton,Precinct 11,Board Of Education,36,RICHARD D. GILLESPIE,,25
+Pendleton,Precinct 11,Board Of Education,36,TERESA WALKER HEAVNER,,23
+Pendleton,Precinct 11,Conservation District Supervisor,36,CHARLOTTE HOOVER,,32
+Pendleton,Precinct 11,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,6
+Pendleton,Precinct 11,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,5
+Pendleton,Precinct 11,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,6
+Pendleton,Precinct 11,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,9
+Pendleton,Precinct 11,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,5
+Pendleton,Precinct 11,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,7
+Pendleton,Precinct 11,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,29
+Pendleton,Precinct 11,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,0
+Pendleton,Precinct 11,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,7
+Pendleton,Precinct 11,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,3
+Pendleton,Precinct 11,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,6
+Pendleton,Precinct 11,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,1
+Pendleton,Precinct 11,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,3
+Pendleton,Precinct 11,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,7
+Pendleton,Precinct 11,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,5
+Pendleton,Precinct 12,U.S. Senate,,DAVID B. WAMSLEY,DEM,5
+Pendleton,Precinct 12,U.S. Senate,,DENNIS MELTON,DEM,4
+Pendleton,Precinct 12,U.S. Senate,,LARRY EUGENE BUTCHER,REP,1
+Pendleton,Precinct 12,U.S. Senate,,MATTHEW DODRILL,REP,0
+Pendleton,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,19
+Pendleton,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,11
+Pendleton,Precinct 12,U.S. House,2,ALEX X. MOONEY,REP,6
+Pendleton,Precinct 12,U.S. House,2,CHARLOTTE LANE,REP,1
+Pendleton,Precinct 12,U.S. House,2,JIM MOSS,REP,0
+Pendleton,Precinct 12,U.S. House,2,KEN REED,REP,3
+Pendleton,Precinct 12,U.S. House,2,MESHEA L. POORE,DEM,4
+Pendleton,Precinct 12,U.S. House,2,NICK CASEY,DEM,18
+Pendleton,Precinct 12,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Pendleton,Precinct 12,U.S. House,2,RON WALTERS JR.,REP,0
+Pendleton,Precinct 12,U.S. House,2,STEVE HARRISON,REP,1
+Pendleton,Precinct 12,State Senate,11,GREGORY A. TUCKER,DEM,20
+Pendleton,Precinct 12,State Senate,11,ROBERT L. KARNES,REP,7
+Pendleton,Precinct 12,State Senate,11,STEVE FOSTER,REP,3
+Pendleton,Precinct 12,State House,55,ISAAC SPONAUGLE,DEM,33
+Pendleton,Precinct 12,State House,55,STEVEN L. DAVIS,REP,10
+Pendleton,Precinct 12,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,21
+Pendleton,Precinct 12,County Commission/County Council,36,BOB ARMENTROUT,DEM,12
+Pendleton,Precinct 12,County Commission/County Council,36,CARL HEVENER,DEM,25
+Pendleton,Precinct 12,County Commission/County Council,36,JAMES TURNER,REP,9
+Pendleton,Precinct 12,Board Of Education,36,J D WILKINS,,25
+Pendleton,Precinct 12,Board Of Education,36,RICHARD D. GILLESPIE,,24
+Pendleton,Precinct 12,Board Of Education,36,TERESA WALKER HEAVNER,,25
+Pendleton,Precinct 12,Conservation District Supervisor,36,CHARLOTTE HOOVER,,33
+Pendleton,Precinct 12,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,10
+Pendleton,Precinct 12,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,6
+Pendleton,Precinct 12,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,7
+Pendleton,Precinct 12,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,10
+Pendleton,Precinct 12,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,3
+Pendleton,Precinct 12,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,8
+Pendleton,Precinct 12,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,31
+Pendleton,Precinct 12,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,0
+Pendleton,Precinct 12,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,9
+Pendleton,Precinct 12,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,4
+Pendleton,Precinct 12,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,2
+Pendleton,Precinct 12,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,2
+Pendleton,Precinct 12,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,3
+Pendleton,Precinct 12,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,8
+Pendleton,Precinct 12,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,3
+Pendleton,Precinct 13,U.S. Senate,,DAVID B. WAMSLEY,DEM,1
+Pendleton,Precinct 13,U.S. Senate,,DENNIS MELTON,DEM,6
+Pendleton,Precinct 13,U.S. Senate,,LARRY EUGENE BUTCHER,REP,2
+Pendleton,Precinct 13,U.S. Senate,,MATTHEW DODRILL,REP,2
+Pendleton,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,14
+Pendleton,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,38
+Pendleton,Precinct 13,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,DOTTIE H. ROY,REP,32
+Pendleton,Precinct 13,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,LOUISE BOWERS,REP,28
+Pendleton,Precinct 13,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,36,JAMES YOUNG,REP,20
+Pendleton,Precinct 13,U.S. House,2,ALEX X. MOONEY,REP,18
+Pendleton,Precinct 13,U.S. House,2,CHARLOTTE LANE,REP,5
+Pendleton,Precinct 13,U.S. House,2,JIM MOSS,REP,2
+Pendleton,Precinct 13,U.S. House,2,KEN REED,REP,7
+Pendleton,Precinct 13,U.S. House,2,MESHEA L. POORE,DEM,6
+Pendleton,Precinct 13,U.S. House,2,NICK CASEY,DEM,12
+Pendleton,Precinct 13,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,0
+Pendleton,Precinct 13,U.S. House,2,RON WALTERS JR.,REP,5
+Pendleton,Precinct 13,U.S. House,2,STEVE HARRISON,REP,2
+Pendleton,Precinct 13,State Senate,11,GREGORY A. TUCKER,DEM,16
+Pendleton,Precinct 13,State Senate,11,ROBERT L. KARNES,REP,19
+Pendleton,Precinct 13,State Senate,11,STEVE FOSTER,REP,14
+Pendleton,Precinct 13,State House,54,ALLEN V. EVANS,REP,31
+Pendleton,Precinct 13,State House,54,KEVIN P. HAGERTY,REP,9
+Pendleton,Precinct 13,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,16
+Pendleton,Precinct 13,County Commission/County Council,36,BOB ARMENTROUT,DEM,12
+Pendleton,Precinct 13,County Commission/County Council,36,CARL HEVENER,DEM,10
+Pendleton,Precinct 13,County Commission/County Council,36,JAMES TURNER,REP,25
+Pendleton,Precinct 13,Board Of Education,36,J D WILKINS,,50
+Pendleton,Precinct 13,Board Of Education,36,RICHARD D. GILLESPIE,,31
+Pendleton,Precinct 13,Board Of Education,36,TERESA WALKER HEAVNER,,26
+Pendleton,Precinct 13,Conservation District Supervisor,36,CHARLOTTE HOOVER,,43
+Pendleton,Precinct 13,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,4
+Pendleton,Precinct 13,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,4
+Pendleton,Precinct 13,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,11
+Pendleton,Precinct 13,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,14
+Pendleton,Precinct 13,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,5
+Pendleton,Precinct 13,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,9
+Pendleton,Precinct 13,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,17
+Pendleton,Precinct 13,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,1
+Pendleton,Precinct 13,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,11
+Pendleton,Precinct 13,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,18
+Pendleton,Precinct 13,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,14
+Pendleton,Precinct 13,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,3
+Pendleton,Precinct 13,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,5
+Pendleton,Precinct 13,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,19
+Pendleton,Precinct 13,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,19
+Pendleton,Precinct 14,U.S. Senate,,DAVID B. WAMSLEY,DEM,1
+Pendleton,Precinct 14,U.S. Senate,,DENNIS MELTON,DEM,5
+Pendleton,Precinct 14,U.S. Senate,,LARRY EUGENE BUTCHER,REP,3
+Pendleton,Precinct 14,U.S. Senate,,MATTHEW DODRILL,REP,1
+Pendleton,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,10
+Pendleton,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,36
+Pendleton,Precinct 14,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,DOTTIE H. ROY,REP,24
+Pendleton,Precinct 14,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Female,36,LOUISE BOWERS,REP,33
+Pendleton,Precinct 14,FOR COUNTY REPUBLICAN EXECUTIVE COMMITTEE - Male,36,JAMES YOUNG,REP,23
+Pendleton,Precinct 14,U.S. House,2,ALEX X. MOONEY,REP,13
+Pendleton,Precinct 14,U.S. House,2,CHARLOTTE LANE,REP,3
+Pendleton,Precinct 14,U.S. House,2,JIM MOSS,REP,2
+Pendleton,Precinct 14,U.S. House,2,KEN REED,REP,14
+Pendleton,Precinct 14,U.S. House,2,MESHEA L. POORE,DEM,7
+Pendleton,Precinct 14,U.S. House,2,NICK CASEY,DEM,7
+Pendleton,Precinct 14,U.S. House,2,ROBERT LAWRENCE FLUHARTY,REP,1
+Pendleton,Precinct 14,U.S. House,2,RON WALTERS JR.,REP,0
+Pendleton,Precinct 14,U.S. House,2,STEVE HARRISON,REP,3
+Pendleton,Precinct 14,State Senate,11,GREGORY A. TUCKER,DEM,12
+Pendleton,Precinct 14,State Senate,11,ROBERT L. KARNES,REP,17
+Pendleton,Precinct 14,State Senate,11,STEVE FOSTER,REP,16
+Pendleton,Precinct 14,State House,54,ALLEN V. EVANS,REP,29
+Pendleton,Precinct 14,State House,54,KEVIN P. HAGERTY,REP,9
+Pendleton,Precinct 14,Circuit Judge - Unexpired Term,22,H. CHARLES CARL III,DEM,11
+Pendleton,Precinct 14,County Commission/County Council,36,BOB ARMENTROUT,DEM,8
+Pendleton,Precinct 14,County Commission/County Council,36,CARL HEVENER,DEM,10
+Pendleton,Precinct 14,County Commission/County Council,36,JAMES TURNER,REP,30
+Pendleton,Precinct 14,Board Of Education,36,J D WILKINS,,39
+Pendleton,Precinct 14,Board Of Education,36,RICHARD D. GILLESPIE,,35
+Pendleton,Precinct 14,Board Of Education,36,TERESA WALKER HEAVNER,,29
+Pendleton,Precinct 14,Conservation District Supervisor,36,CHARLOTTE HOOVER,,46
+Pendleton,Precinct 14,Democratic State Executive Committee -- Female,11,ANDREA HAYS,DEM,5
+Pendleton,Precinct 14,Democratic State Executive Committee -- Female,11,CAROL CAIN BUSH,DEM,5
+Pendleton,Precinct 14,Democratic State Executive Committee -- Female,11,JULIA R STEVENSON,DEM,4
+Pendleton,Precinct 14,Democratic State Executive Committee -- Female,11,MARGARET KERR BECKWITH,DEM,7
+Pendleton,Precinct 14,Democratic State Executive Committee -- Male,11,"ELLIS S. ""BUCKY"" FRAME III",DEM,3
+Pendleton,Precinct 14,Democratic State Executive Committee -- Male,11,FRANK P BUSH JR,DEM,4
+Pendleton,Precinct 14,Democratic State Executive Committee -- Male,11,ISAAC SPONAUGLE,DEM,14
+Pendleton,Precinct 14,Republican State Executive Committee -- Female,11,BENJEAN RAPP,REP,2
+Pendleton,Precinct 14,Republican State Executive Committee -- Female,11,KAREN G. MCCOY,REP,16
+Pendleton,Precinct 14,Republican State Executive Committee -- Female,11,MARY BOLTZ,REP,17
+Pendleton,Precinct 14,Republican State Executive Committee -- Female,11,PATRICIA L. ADAMS,REP,13
+Pendleton,Precinct 14,Republican State Executive Committee -- Male,11,DUANE BORCHERS SR.,REP,3
+Pendleton,Precinct 14,Republican State Executive Committee -- Male,11,JORDAN HILL,REP,3
+Pendleton,Precinct 14,Republican State Executive Committee -- Male,11,MARK D. SCOTT,REP,28
+Pendleton,Precinct 14,Republican State Executive Committee -- Male,11,ROBERT L. KARNES,REP,17

@@ -1,0 +1,271 @@
+county,precinct,office,district,candidate,party,votes
+Monroe,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,5
+Monroe,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Monroe,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,59
+Monroe,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,0
+Monroe,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,73
+Monroe,Precinct 1,U.S. House,3,EVAN JENKINS,REP,63
+Monroe,Precinct 1,U.S. House,3,NICK J. RAHALL II,DEM,70
+Monroe,Precinct 1,State Senate,10,DUANE ZOBRIST,REP,57
+Monroe,Precinct 1,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,80
+Monroe,Precinct 1,State House,42,COURTNEY M. JESSER,DEM,54
+Monroe,Precinct 1,State House,42,COY A. FLOWERS,DEM,46
+Monroe,Precinct 1,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,77
+Monroe,Precinct 1,State House,42,RAY CANTERBURY,REP,71
+Monroe,Precinct 1,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,59
+Monroe,Precinct 1,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,64
+Monroe,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,0
+Monroe,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Monroe,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,28
+Monroe,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,0
+Monroe,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,39
+Monroe,Precinct 3,U.S. House,3,EVAN JENKINS,REP,30
+Monroe,Precinct 3,U.S. House,3,NICK J. RAHALL II,DEM,35
+Monroe,Precinct 3,State Senate,10,DUANE ZOBRIST,REP,20
+Monroe,Precinct 3,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,45
+Monroe,Precinct 3,State House,28,"JAMES M. ""JIM"" BROWN",DEM,20
+Monroe,Precinct 3,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,34
+Monroe,Precinct 3,State House,28,JOHN D. O'NEAL IV,REP,29
+Monroe,Precinct 3,State House,28,ROY G. COOPER,REP,37
+Monroe,Precinct 3,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,38
+Monroe,Precinct 3,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,28
+Monroe,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,3
+Monroe,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Monroe,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,17
+Monroe,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,0
+Monroe,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,57
+Monroe,Precinct 5,U.S. House,3,EVAN JENKINS,REP,47
+Monroe,Precinct 5,U.S. House,3,NICK J. RAHALL II,DEM,26
+Monroe,Precinct 5,State Senate,10,DUANE ZOBRIST,REP,40
+Monroe,Precinct 5,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,37
+Monroe,Precinct 5,State House,28,"JAMES M. ""JIM"" BROWN",DEM,8
+Monroe,Precinct 5,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,31
+Monroe,Precinct 5,State House,28,JOHN D. O'NEAL IV,REP,42
+Monroe,Precinct 5,State House,28,ROY G. COOPER,REP,56
+Monroe,Precinct 5,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,30
+Monroe,Precinct 5,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,47
+Monroe,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,1
+Monroe,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Monroe,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,73
+Monroe,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,2
+Monroe,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,139
+Monroe,Precinct 7,U.S. House,3,EVAN JENKINS,REP,124
+Monroe,Precinct 7,U.S. House,3,NICK J. RAHALL II,DEM,87
+Monroe,Precinct 7,State Senate,10,DUANE ZOBRIST,REP,101
+Monroe,Precinct 7,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,113
+Monroe,Precinct 7,State House,42,COURTNEY M. JESSER,DEM,72
+Monroe,Precinct 7,State House,42,COY A. FLOWERS,DEM,59
+Monroe,Precinct 7,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,128
+Monroe,Precinct 7,State House,42,RAY CANTERBURY,REP,139
+Monroe,Precinct 7,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,86
+Monroe,Precinct 7,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,125
+Monroe,Precinct 8,U.S. Senate,,BOB HENRY BABER,MTN,2
+Monroe,Precinct 8,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Monroe,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,64
+Monroe,Precinct 8,U.S. Senate,,PHIL HUDOK,CST,1
+Monroe,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,106
+Monroe,Precinct 8,U.S. House,3,EVAN JENKINS,REP,102
+Monroe,Precinct 8,U.S. House,3,NICK J. RAHALL II,DEM,68
+Monroe,Precinct 8,State Senate,10,DUANE ZOBRIST,REP,86
+Monroe,Precinct 8,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,81
+Monroe,Precinct 8,State House,42,COURTNEY M. JESSER,DEM,54
+Monroe,Precinct 8,State House,42,COY A. FLOWERS,DEM,51
+Monroe,Precinct 8,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,103
+Monroe,Precinct 8,State House,42,RAY CANTERBURY,REP,106
+Monroe,Precinct 8,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,64
+Monroe,Precinct 8,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,102
+Monroe,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,4
+Monroe,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Monroe,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,100
+Monroe,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,0
+Monroe,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,120
+Monroe,Precinct 12,U.S. House,3,EVAN JENKINS,REP,116
+Monroe,Precinct 12,U.S. House,3,NICK J. RAHALL II,DEM,103
+Monroe,Precinct 12,State Senate,10,DUANE ZOBRIST,REP,90
+Monroe,Precinct 12,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,130
+Monroe,Precinct 12,State House,28,"JAMES M. ""JIM"" BROWN",DEM,60
+Monroe,Precinct 12,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,113
+Monroe,Precinct 12,State House,28,JOHN D. O'NEAL IV,REP,93
+Monroe,Precinct 12,State House,28,ROY G. COOPER,REP,130
+Monroe,Precinct 12,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,103
+Monroe,Precinct 12,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,122
+Monroe,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,5
+Monroe,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Monroe,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,120
+Monroe,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,1
+Monroe,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,193
+Monroe,Precinct 13,U.S. House,3,EVAN JENKINS,REP,176
+Monroe,Precinct 13,U.S. House,3,NICK J. RAHALL II,DEM,145
+Monroe,Precinct 13,State Senate,10,DUANE ZOBRIST,REP,160
+Monroe,Precinct 13,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,164
+Monroe,Precinct 13,State House,28,"JAMES M. ""JIM"" BROWN",DEM,87
+Monroe,Precinct 13,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,150
+Monroe,Precinct 13,State House,28,JOHN D. O'NEAL IV,REP,140
+Monroe,Precinct 13,State House,28,ROY G. COOPER,REP,186
+Monroe,Precinct 13,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,136
+Monroe,Precinct 13,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,185
+Monroe,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,2
+Monroe,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Monroe,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,91
+Monroe,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,0
+Monroe,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,150
+Monroe,Precinct 16,U.S. House,3,EVAN JENKINS,REP,134
+Monroe,Precinct 16,U.S. House,3,NICK J. RAHALL II,DEM,105
+Monroe,Precinct 16,State Senate,10,DUANE ZOBRIST,REP,103
+Monroe,Precinct 16,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,139
+Monroe,Precinct 16,State House,28,"JAMES M. ""JIM"" BROWN",DEM,68
+Monroe,Precinct 16,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,113
+Monroe,Precinct 16,State House,28,JOHN D. O'NEAL IV,REP,107
+Monroe,Precinct 16,State House,28,ROY G. COOPER,REP,144
+Monroe,Precinct 16,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,105
+Monroe,Precinct 16,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,137
+Monroe,Precinct 18,U.S. Senate,,BOB HENRY BABER,MTN,1
+Monroe,Precinct 18,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Monroe,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,20
+Monroe,Precinct 18,U.S. Senate,,PHIL HUDOK,CST,0
+Monroe,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,28
+Monroe,Precinct 18,U.S. House,3,EVAN JENKINS,REP,24
+Monroe,Precinct 18,U.S. House,3,NICK J. RAHALL II,DEM,25
+Monroe,Precinct 18,State Senate,10,DUANE ZOBRIST,REP,16
+Monroe,Precinct 18,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,33
+Monroe,Precinct 18,State House,28,"JAMES M. ""JIM"" BROWN",DEM,13
+Monroe,Precinct 18,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,27
+Monroe,Precinct 18,State House,28,JOHN D. O'NEAL IV,REP,19
+Monroe,Precinct 18,State House,28,ROY G. COOPER,REP,26
+Monroe,Precinct 18,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,21
+Monroe,Precinct 18,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,27
+Monroe,Precinct 19,U.S. Senate,,BOB HENRY BABER,MTN,1
+Monroe,Precinct 19,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Monroe,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,20
+Monroe,Precinct 19,U.S. Senate,,PHIL HUDOK,CST,0
+Monroe,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,42
+Monroe,Precinct 19,U.S. House,3,EVAN JENKINS,REP,42
+Monroe,Precinct 19,U.S. House,3,NICK J. RAHALL II,DEM,22
+Monroe,Precinct 19,State Senate,10,DUANE ZOBRIST,REP,36
+Monroe,Precinct 19,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,28
+Monroe,Precinct 19,State House,28,"JAMES M. ""JIM"" BROWN",DEM,12
+Monroe,Precinct 19,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,21
+Monroe,Precinct 19,State House,28,JOHN D. O'NEAL IV,REP,39
+Monroe,Precinct 19,State House,28,ROY G. COOPER,REP,42
+Monroe,Precinct 19,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,17
+Monroe,Precinct 19,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,46
+Monroe,Precinct 22,U.S. Senate,,BOB HENRY BABER,MTN,6
+Monroe,Precinct 22,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Monroe,Precinct 22,U.S. Senate,,NATALIE TENNANT,DEM,130
+Monroe,Precinct 22,U.S. Senate,,PHIL HUDOK,CST,2
+Monroe,Precinct 22,U.S. Senate,,SHELLEY MOORE CAPITO,REP,162
+Monroe,Precinct 22,U.S. House,3,EVAN JENKINS,REP,147
+Monroe,Precinct 22,U.S. House,3,NICK J. RAHALL II,DEM,155
+Monroe,Precinct 22,State Senate,10,DUANE ZOBRIST,REP,122
+Monroe,Precinct 22,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,168
+Monroe,Precinct 22,State House,28,"JAMES M. ""JIM"" BROWN",DEM,71
+Monroe,Precinct 22,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,148
+Monroe,Precinct 22,State House,28,JOHN D. O'NEAL IV,REP,120
+Monroe,Precinct 22,State House,28,ROY G. COOPER,REP,165
+Monroe,Precinct 22,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,128
+Monroe,Precinct 22,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,171
+Monroe,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,5
+Monroe,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Monroe,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,79
+Monroe,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,2
+Monroe,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,127
+Monroe,Precinct 23,U.S. House,3,EVAN JENKINS,REP,123
+Monroe,Precinct 23,U.S. House,3,NICK J. RAHALL II,DEM,87
+Monroe,Precinct 23,State Senate,10,DUANE ZOBRIST,REP,84
+Monroe,Precinct 23,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,113
+Monroe,Precinct 23,State House,28,"JAMES M. ""JIM"" BROWN",DEM,45
+Monroe,Precinct 23,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,94
+Monroe,Precinct 23,State House,28,JOHN D. O'NEAL IV,REP,92
+Monroe,Precinct 23,State House,28,ROY G. COOPER,REP,121
+Monroe,Precinct 23,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,83
+Monroe,Precinct 23,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,126
+Monroe,Precinct 29,U.S. Senate,,BOB HENRY BABER,MTN,5
+Monroe,Precinct 29,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Monroe,Precinct 29,U.S. Senate,,NATALIE TENNANT,DEM,86
+Monroe,Precinct 29,U.S. Senate,,PHIL HUDOK,CST,4
+Monroe,Precinct 29,U.S. Senate,,SHELLEY MOORE CAPITO,REP,172
+Monroe,Precinct 29,U.S. House,3,EVAN JENKINS,REP,162
+Monroe,Precinct 29,U.S. House,3,NICK J. RAHALL II,DEM,108
+Monroe,Precinct 29,State Senate,10,DUANE ZOBRIST,REP,152
+Monroe,Precinct 29,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,112
+Monroe,Precinct 29,State House,28,"JAMES M. ""JIM"" BROWN",DEM,51
+Monroe,Precinct 29,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,131
+Monroe,Precinct 29,State House,28,JOHN D. O'NEAL IV,REP,136
+Monroe,Precinct 29,State House,28,ROY G. COOPER,REP,168
+Monroe,Precinct 29,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,88
+Monroe,Precinct 29,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,184
+Monroe,Precinct 30,U.S. Senate,,BOB HENRY BABER,MTN,8
+Monroe,Precinct 30,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Monroe,Precinct 30,U.S. Senate,,NATALIE TENNANT,DEM,116
+Monroe,Precinct 30,U.S. Senate,,PHIL HUDOK,CST,5
+Monroe,Precinct 30,U.S. Senate,,SHELLEY MOORE CAPITO,REP,321
+Monroe,Precinct 30,U.S. House,3,EVAN JENKINS,REP,283
+Monroe,Precinct 30,U.S. House,3,NICK J. RAHALL II,DEM,168
+Monroe,Precinct 30,State Senate,10,DUANE ZOBRIST,REP,274
+Monroe,Precinct 30,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,164
+Monroe,Precinct 30,State House,28,"JAMES M. ""JIM"" BROWN",DEM,68
+Monroe,Precinct 30,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,190
+Monroe,Precinct 30,State House,28,JOHN D. O'NEAL IV,REP,240
+Monroe,Precinct 30,State House,28,ROY G. COOPER,REP,285
+Monroe,Precinct 30,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,161
+Monroe,Precinct 30,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,284
+Monroe,Precinct 31,U.S. Senate,,BOB HENRY BABER,MTN,1
+Monroe,Precinct 31,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Monroe,Precinct 31,U.S. Senate,,NATALIE TENNANT,DEM,41
+Monroe,Precinct 31,U.S. Senate,,PHIL HUDOK,CST,0
+Monroe,Precinct 31,U.S. Senate,,SHELLEY MOORE CAPITO,REP,115
+Monroe,Precinct 31,U.S. House,3,EVAN JENKINS,REP,112
+Monroe,Precinct 31,U.S. House,3,NICK J. RAHALL II,DEM,45
+Monroe,Precinct 31,State Senate,10,DUANE ZOBRIST,REP,101
+Monroe,Precinct 31,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,54
+Monroe,Precinct 31,State House,28,"JAMES M. ""JIM"" BROWN",DEM,29
+Monroe,Precinct 31,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,61
+Monroe,Precinct 31,State House,28,JOHN D. O'NEAL IV,REP,84
+Monroe,Precinct 31,State House,28,ROY G. COOPER,REP,116
+Monroe,Precinct 31,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,56
+Monroe,Precinct 31,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,102
+Monroe,Precinct 32,U.S. Senate,,BOB HENRY BABER,MTN,1
+Monroe,Precinct 32,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Monroe,Precinct 32,U.S. Senate,,NATALIE TENNANT,DEM,108
+Monroe,Precinct 32,U.S. Senate,,PHIL HUDOK,CST,1
+Monroe,Precinct 32,U.S. Senate,,SHELLEY MOORE CAPITO,REP,213
+Monroe,Precinct 32,U.S. House,3,EVAN JENKINS,REP,191
+Monroe,Precinct 32,U.S. House,3,NICK J. RAHALL II,DEM,121
+Monroe,Precinct 32,State Senate,10,DUANE ZOBRIST,REP,172
+Monroe,Precinct 32,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,140
+Monroe,Precinct 32,State House,28,"JAMES M. ""JIM"" BROWN",DEM,76
+Monroe,Precinct 32,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,157
+Monroe,Precinct 32,State House,28,JOHN D. O'NEAL IV,REP,147
+Monroe,Precinct 32,State House,28,ROY G. COOPER,REP,183
+Monroe,Precinct 32,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,133
+Monroe,Precinct 32,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,193
+Monroe,Precinct 33,U.S. Senate,,BOB HENRY BABER,MTN,4
+Monroe,Precinct 33,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Monroe,Precinct 33,U.S. Senate,,NATALIE TENNANT,DEM,44
+Monroe,Precinct 33,U.S. Senate,,PHIL HUDOK,CST,2
+Monroe,Precinct 33,U.S. Senate,,SHELLEY MOORE CAPITO,REP,129
+Monroe,Precinct 33,U.S. House,3,EVAN JENKINS,REP,118
+Monroe,Precinct 33,U.S. House,3,NICK J. RAHALL II,DEM,59
+Monroe,Precinct 33,State Senate,10,DUANE ZOBRIST,REP,114
+Monroe,Precinct 33,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,70
+Monroe,Precinct 33,State House,28,"JAMES M. ""JIM"" BROWN",DEM,28
+Monroe,Precinct 33,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,65
+Monroe,Precinct 33,State House,28,JOHN D. O'NEAL IV,REP,102
+Monroe,Precinct 33,State House,28,ROY G. COOPER,REP,127
+Monroe,Precinct 33,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,60
+Monroe,Precinct 33,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,125
+Monroe,Precinct 34,U.S. Senate,,BOB HENRY BABER,MTN,0
+Monroe,Precinct 34,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Monroe,Precinct 34,U.S. Senate,,NATALIE TENNANT,DEM,24
+Monroe,Precinct 34,U.S. Senate,,PHIL HUDOK,CST,0
+Monroe,Precinct 34,U.S. Senate,,SHELLEY MOORE CAPITO,REP,71
+Monroe,Precinct 34,U.S. House,3,EVAN JENKINS,REP,64
+Monroe,Precinct 34,U.S. House,3,NICK J. RAHALL II,DEM,31
+Monroe,Precinct 34,State Senate,10,DUANE ZOBRIST,REP,52
+Monroe,Precinct 34,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,38
+Monroe,Precinct 34,State House,28,"JAMES M. ""JIM"" BROWN",DEM,17
+Monroe,Precinct 34,State House,28,"JAMES W. ""JIM"" MCNEELY",DEM,40
+Monroe,Precinct 34,State House,28,JOHN D. O'NEAL IV,REP,53
+Monroe,Precinct 34,State House,28,ROY G. COOPER,REP,59
+Monroe,Precinct 34,County Commission/County Council,32,TERRY A. UTTERBACK,DEM,39
+Monroe,Precinct 34,County Commission/County Council,32,WILLILAM E. (BILL) MILLER,REP,57

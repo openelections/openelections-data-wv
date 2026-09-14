@@ -1,0 +1,155 @@
+county,precinct,office,district,candidate,party,votes
+Webster,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,3
+Webster,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Webster,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,75
+Webster,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,0
+Webster,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,114
+Webster,Precinct 2,U.S. House,3,EVAN JENKINS,REP,102
+Webster,Precinct 2,U.S. House,3,NICK J. RAHALL II,DEM,89
+Webster,Precinct 2,State Senate,11,GREGORY A. TUCKER,DEM,119
+Webster,Precinct 2,State Senate,11,ROBERT L. KARNES,REP,68
+Webster,Precinct 2,State House,44,DANA L. LYNCH,DEM,123
+Webster,Precinct 2,State House,44,DUANE BORCHERS SR.,REP,64
+Webster,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,2
+Webster,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Webster,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,64
+Webster,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,1
+Webster,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,114
+Webster,Precinct 3,U.S. House,3,EVAN JENKINS,REP,92
+Webster,Precinct 3,U.S. House,3,NICK J. RAHALL II,DEM,87
+Webster,Precinct 3,State Senate,11,GREGORY A. TUCKER,DEM,92
+Webster,Precinct 3,State Senate,11,ROBERT L. KARNES,REP,87
+Webster,Precinct 3,State House,44,DANA L. LYNCH,DEM,111
+Webster,Precinct 3,State House,44,DUANE BORCHERS SR.,REP,69
+Webster,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,5
+Webster,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Webster,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,95
+Webster,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,0
+Webster,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,70
+Webster,Precinct 4,U.S. House,3,EVAN JENKINS,REP,57
+Webster,Precinct 4,U.S. House,3,NICK J. RAHALL II,DEM,113
+Webster,Precinct 4,State Senate,11,GREGORY A. TUCKER,DEM,111
+Webster,Precinct 4,State Senate,11,ROBERT L. KARNES,REP,53
+Webster,Precinct 4,State House,44,DANA L. LYNCH,DEM,111
+Webster,Precinct 4,State House,44,DUANE BORCHERS SR.,REP,45
+Webster,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,1
+Webster,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Webster,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,34
+Webster,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,1
+Webster,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,66
+Webster,Precinct 5,U.S. House,3,EVAN JENKINS,REP,55
+Webster,Precinct 5,U.S. House,3,NICK J. RAHALL II,DEM,48
+Webster,Precinct 5,State Senate,11,GREGORY A. TUCKER,DEM,64
+Webster,Precinct 5,State Senate,11,ROBERT L. KARNES,REP,43
+Webster,Precinct 5,State House,44,DANA L. LYNCH,DEM,58
+Webster,Precinct 5,State House,44,DUANE BORCHERS SR.,REP,46
+Webster,Precinct 8,U.S. Senate,,BOB HENRY BABER,MTN,2
+Webster,Precinct 8,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Webster,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,76
+Webster,Precinct 8,U.S. Senate,,PHIL HUDOK,CST,6
+Webster,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,107
+Webster,Precinct 8,U.S. House,3,EVAN JENKINS,REP,89
+Webster,Precinct 8,U.S. House,3,NICK J. RAHALL II,DEM,100
+Webster,Precinct 8,State Senate,11,GREGORY A. TUCKER,DEM,114
+Webster,Precinct 8,State Senate,11,ROBERT L. KARNES,REP,71
+Webster,Precinct 8,State House,44,DANA L. LYNCH,DEM,133
+Webster,Precinct 8,State House,44,DUANE BORCHERS SR.,REP,59
+Webster,Precinct 10,U.S. Senate,,BOB HENRY BABER,MTN,1
+Webster,Precinct 10,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Webster,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,9
+Webster,Precinct 10,U.S. Senate,,PHIL HUDOK,CST,0
+Webster,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,18
+Webster,Precinct 10,U.S. House,3,EVAN JENKINS,REP,13
+Webster,Precinct 10,U.S. House,3,NICK J. RAHALL II,DEM,14
+Webster,Precinct 10,State Senate,11,GREGORY A. TUCKER,DEM,13
+Webster,Precinct 10,State Senate,11,ROBERT L. KARNES,REP,14
+Webster,Precinct 10,State House,44,DANA L. LYNCH,DEM,19
+Webster,Precinct 10,State House,44,DUANE BORCHERS SR.,REP,8
+Webster,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,4
+Webster,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Webster,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,93
+Webster,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,0
+Webster,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,129
+Webster,Precinct 15,U.S. House,3,EVAN JENKINS,REP,120
+Webster,Precinct 15,U.S. House,3,NICK J. RAHALL II,DEM,111
+Webster,Precinct 15,State Senate,11,GREGORY A. TUCKER,DEM,150
+Webster,Precinct 15,State Senate,11,ROBERT L. KARNES,REP,81
+Webster,Precinct 15,State House,44,DANA L. LYNCH,DEM,176
+Webster,Precinct 15,State House,44,DUANE BORCHERS SR.,REP,55
+Webster,Precinct 18,U.S. Senate,,BOB HENRY BABER,MTN,5
+Webster,Precinct 18,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Webster,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,23
+Webster,Precinct 18,U.S. Senate,,PHIL HUDOK,CST,1
+Webster,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,45
+Webster,Precinct 18,U.S. House,3,EVAN JENKINS,REP,40
+Webster,Precinct 18,U.S. House,3,NICK J. RAHALL II,DEM,37
+Webster,Precinct 18,State Senate,11,GREGORY A. TUCKER,DEM,53
+Webster,Precinct 18,State Senate,11,ROBERT L. KARNES,REP,24
+Webster,Precinct 18,State House,44,DANA L. LYNCH,DEM,55
+Webster,Precinct 18,State House,44,DUANE BORCHERS SR.,REP,24
+Webster,Precinct 21,U.S. Senate,,BOB HENRY BABER,MTN,2
+Webster,Precinct 21,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Webster,Precinct 21,U.S. Senate,,NATALIE TENNANT,DEM,53
+Webster,Precinct 21,U.S. Senate,,PHIL HUDOK,CST,2
+Webster,Precinct 21,U.S. Senate,,SHELLEY MOORE CAPITO,REP,68
+Webster,Precinct 21,U.S. House,3,EVAN JENKINS,REP,68
+Webster,Precinct 21,U.S. House,3,NICK J. RAHALL II,DEM,58
+Webster,Precinct 21,State Senate,11,GREGORY A. TUCKER,DEM,71
+Webster,Precinct 21,State Senate,11,ROBERT L. KARNES,REP,55
+Webster,Precinct 21,State House,44,DANA L. LYNCH,DEM,87
+Webster,Precinct 21,State House,44,DUANE BORCHERS SR.,REP,36
+Webster,Precinct 22,U.S. Senate,,BOB HENRY BABER,MTN,6
+Webster,Precinct 22,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Webster,Precinct 22,U.S. Senate,,NATALIE TENNANT,DEM,49
+Webster,Precinct 22,U.S. Senate,,PHIL HUDOK,CST,2
+Webster,Precinct 22,U.S. Senate,,SHELLEY MOORE CAPITO,REP,94
+Webster,Precinct 22,U.S. House,3,EVAN JENKINS,REP,97
+Webster,Precinct 22,U.S. House,3,NICK J. RAHALL II,DEM,57
+Webster,Precinct 22,State Senate,11,GREGORY A. TUCKER,DEM,80
+Webster,Precinct 22,State Senate,11,ROBERT L. KARNES,REP,74
+Webster,Precinct 22,State House,44,DANA L. LYNCH,DEM,93
+Webster,Precinct 22,State House,44,DUANE BORCHERS SR.,REP,61
+Webster,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,3
+Webster,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Webster,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,91
+Webster,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,1
+Webster,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,100
+Webster,Precinct 23,U.S. House,3,EVAN JENKINS,REP,86
+Webster,Precinct 23,U.S. House,3,NICK J. RAHALL II,DEM,115
+Webster,Precinct 23,State Senate,11,GREGORY A. TUCKER,DEM,107
+Webster,Precinct 23,State Senate,11,ROBERT L. KARNES,REP,93
+Webster,Precinct 23,State House,44,DANA L. LYNCH,DEM,152
+Webster,Precinct 23,State House,44,DUANE BORCHERS SR.,REP,53
+Webster,Precinct 24,U.S. Senate,,BOB HENRY BABER,MTN,5
+Webster,Precinct 24,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Webster,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,71
+Webster,Precinct 24,U.S. Senate,,PHIL HUDOK,CST,2
+Webster,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,74
+Webster,Precinct 24,U.S. House,3,EVAN JENKINS,REP,69
+Webster,Precinct 24,U.S. House,3,NICK J. RAHALL II,DEM,84
+Webster,Precinct 24,State Senate,11,GREGORY A. TUCKER,DEM,69
+Webster,Precinct 24,State Senate,11,ROBERT L. KARNES,REP,77
+Webster,Precinct 24,State House,44,DANA L. LYNCH,DEM,87
+Webster,Precinct 24,State House,44,DUANE BORCHERS SR.,REP,60
+Webster,Precinct 27,U.S. Senate,,BOB HENRY BABER,MTN,7
+Webster,Precinct 27,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Webster,Precinct 27,U.S. Senate,,NATALIE TENNANT,DEM,29
+Webster,Precinct 27,U.S. Senate,,PHIL HUDOK,CST,1
+Webster,Precinct 27,U.S. Senate,,SHELLEY MOORE CAPITO,REP,69
+Webster,Precinct 27,U.S. House,3,EVAN JENKINS,REP,66
+Webster,Precinct 27,U.S. House,3,NICK J. RAHALL II,DEM,38
+Webster,Precinct 27,State Senate,11,GREGORY A. TUCKER,DEM,48
+Webster,Precinct 27,State Senate,11,ROBERT L. KARNES,REP,57
+Webster,Precinct 27,State House,44,DANA L. LYNCH,DEM,49
+Webster,Precinct 27,State House,44,DUANE BORCHERS SR.,REP,53
+Webster,Precinct 29,U.S. Senate,,BOB HENRY BABER,MTN,1
+Webster,Precinct 29,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Webster,Precinct 29,U.S. Senate,,NATALIE TENNANT,DEM,33
+Webster,Precinct 29,U.S. Senate,,PHIL HUDOK,CST,1
+Webster,Precinct 29,U.S. Senate,,SHELLEY MOORE CAPITO,REP,37
+Webster,Precinct 29,U.S. House,3,EVAN JENKINS,REP,35
+Webster,Precinct 29,U.S. House,3,NICK J. RAHALL II,DEM,34
+Webster,Precinct 29,State Senate,11,GREGORY A. TUCKER,DEM,35
+Webster,Precinct 29,State Senate,11,ROBERT L. KARNES,REP,34
+Webster,Precinct 29,State House,44,DANA L. LYNCH,DEM,51
+Webster,Precinct 29,State House,44,DUANE BORCHERS SR.,REP,21

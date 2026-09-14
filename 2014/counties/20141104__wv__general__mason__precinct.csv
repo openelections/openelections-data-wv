@@ -1,0 +1,355 @@
+county,precinct,office,district,candidate,party,votes
+Mason,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mason,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mason,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,36
+Mason,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,0
+Mason,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,43
+Mason,Precinct 1,U.S. House,3,EVAN JENKINS,REP,42
+Mason,Precinct 1,U.S. House,3,NICK J. RAHALL II,DEM,33
+Mason,Precinct 1,State Senate,4,MIKE HALL,REP,65
+Mason,Precinct 1,State House,14,JIM BUTLER,REP,40
+Mason,Precinct 1,State House,14,JOHNNY ROACH,DEM,38
+Mason,Precinct 1,County Commission/County Council,26,RICK HANDLEY,DEM,60
+Mason,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mason,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mason,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,24
+Mason,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,0
+Mason,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,35
+Mason,Precinct 2,U.S. House,3,EVAN JENKINS,REP,27
+Mason,Precinct 2,U.S. House,3,NICK J. RAHALL II,DEM,34
+Mason,Precinct 2,State Senate,4,MIKE HALL,REP,46
+Mason,Precinct 2,State House,14,JIM BUTLER,REP,30
+Mason,Precinct 2,State House,14,JOHNNY ROACH,DEM,31
+Mason,Precinct 2,County Commission/County Council,26,RICK HANDLEY,DEM,51
+Mason,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mason,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mason,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,43
+Mason,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,0
+Mason,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,72
+Mason,Precinct 3,U.S. House,3,EVAN JENKINS,REP,63
+Mason,Precinct 3,U.S. House,3,NICK J. RAHALL II,DEM,54
+Mason,Precinct 3,State Senate,4,MIKE HALL,REP,95
+Mason,Precinct 3,State House,14,JIM BUTLER,REP,59
+Mason,Precinct 3,State House,14,JOHNNY ROACH,DEM,60
+Mason,Precinct 3,County Commission/County Council,26,RICK HANDLEY,DEM,106
+Mason,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mason,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Mason,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,62
+Mason,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,0
+Mason,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,119
+Mason,Precinct 4,U.S. House,3,EVAN JENKINS,REP,92
+Mason,Precinct 4,U.S. House,3,NICK J. RAHALL II,DEM,84
+Mason,Precinct 4,State Senate,4,MIKE HALL,REP,155
+Mason,Precinct 4,State House,14,JIM BUTLER,REP,114
+Mason,Precinct 4,State House,14,JOHNNY ROACH,DEM,74
+Mason,Precinct 4,County Commission/County Council,26,RICK HANDLEY,DEM,153
+Mason,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mason,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mason,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,52
+Mason,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,0
+Mason,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,90
+Mason,Precinct 5,U.S. House,3,EVAN JENKINS,REP,78
+Mason,Precinct 5,U.S. House,3,NICK J. RAHALL II,DEM,60
+Mason,Precinct 5,State Senate,4,MIKE HALL,REP,109
+Mason,Precinct 5,State House,14,JIM BUTLER,REP,79
+Mason,Precinct 5,State House,14,JOHNNY ROACH,DEM,63
+Mason,Precinct 5,County Commission/County Council,26,RICK HANDLEY,DEM,118
+Mason,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mason,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mason,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,62
+Mason,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,0
+Mason,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,135
+Mason,Precinct 6,U.S. House,3,EVAN JENKINS,REP,106
+Mason,Precinct 6,U.S. House,3,NICK J. RAHALL II,DEM,85
+Mason,Precinct 6,State Senate,4,MIKE HALL,REP,160
+Mason,Precinct 6,State House,14,JIM BUTLER,REP,133
+Mason,Precinct 6,State House,14,JOHNNY ROACH,DEM,69
+Mason,Precinct 6,County Commission/County Council,26,RICK HANDLEY,DEM,162
+Mason,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mason,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mason,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,87
+Mason,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,0
+Mason,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,111
+Mason,Precinct 7,U.S. House,3,EVAN JENKINS,REP,85
+Mason,Precinct 7,U.S. House,3,NICK J. RAHALL II,DEM,107
+Mason,Precinct 7,State Senate,4,MIKE HALL,REP,152
+Mason,Precinct 7,State House,14,JIM BUTLER,REP,102
+Mason,Precinct 7,State House,14,JOHNNY ROACH,DEM,96
+Mason,Precinct 7,County Commission/County Council,26,RICK HANDLEY,DEM,172
+Mason,Precinct 8,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mason,Precinct 8,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mason,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,95
+Mason,Precinct 8,U.S. Senate,,PHIL HUDOK,CST,1
+Mason,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,146
+Mason,Precinct 8,U.S. House,3,EVAN JENKINS,REP,108
+Mason,Precinct 8,U.S. House,3,NICK J. RAHALL II,DEM,125
+Mason,Precinct 8,State Senate,4,MIKE HALL,REP,182
+Mason,Precinct 8,State House,14,JIM BUTLER,REP,112
+Mason,Precinct 8,State House,14,JOHNNY ROACH,DEM,130
+Mason,Precinct 8,County Commission/County Council,26,RICK HANDLEY,DEM,207
+Mason,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mason,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mason,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,92
+Mason,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,1
+Mason,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,155
+Mason,Precinct 9,U.S. House,3,EVAN JENKINS,REP,122
+Mason,Precinct 9,U.S. House,3,NICK J. RAHALL II,DEM,121
+Mason,Precinct 9,State Senate,4,MIKE HALL,REP,204
+Mason,Precinct 9,State House,14,JIM BUTLER,REP,128
+Mason,Precinct 9,State House,14,JOHNNY ROACH,DEM,123
+Mason,Precinct 9,County Commission/County Council,26,RICK HANDLEY,DEM,194
+Mason,Precinct 10,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mason,Precinct 10,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mason,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,96
+Mason,Precinct 10,U.S. Senate,,PHIL HUDOK,CST,2
+Mason,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,174
+Mason,Precinct 10,U.S. House,3,EVAN JENKINS,REP,136
+Mason,Precinct 10,U.S. House,3,NICK J. RAHALL II,DEM,131
+Mason,Precinct 10,State Senate,4,MIKE HALL,REP,217
+Mason,Precinct 10,State House,14,JIM BUTLER,REP,162
+Mason,Precinct 10,State House,14,JOHNNY ROACH,DEM,111
+Mason,Precinct 10,County Commission/County Council,26,RICK HANDLEY,DEM,226
+Mason,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mason,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mason,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,8
+Mason,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,0
+Mason,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,37
+Mason,Precinct 11,U.S. House,3,EVAN JENKINS,REP,26
+Mason,Precinct 11,U.S. House,3,NICK J. RAHALL II,DEM,16
+Mason,Precinct 11,State Senate,4,MIKE HALL,REP,33
+Mason,Precinct 11,State House,14,JIM BUTLER,REP,28
+Mason,Precinct 11,State House,14,JOHNNY ROACH,DEM,15
+Mason,Precinct 11,County Commission/County Council,26,RICK HANDLEY,DEM,38
+Mason,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mason,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Mason,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,33
+Mason,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,2
+Mason,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,124
+Mason,Precinct 12,U.S. House,3,EVAN JENKINS,REP,93
+Mason,Precinct 12,U.S. House,3,NICK J. RAHALL II,DEM,56
+Mason,Precinct 12,State Senate,4,MIKE HALL,REP,134
+Mason,Precinct 12,State House,14,JIM BUTLER,REP,112
+Mason,Precinct 12,State House,14,JOHNNY ROACH,DEM,47
+Mason,Precinct 12,County Commission/County Council,26,RICK HANDLEY,DEM,128
+Mason,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mason,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Mason,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,110
+Mason,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,3
+Mason,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,280
+Mason,Precinct 13,U.S. House,3,EVAN JENKINS,REP,234
+Mason,Precinct 13,U.S. House,3,NICK J. RAHALL II,DEM,153
+Mason,Precinct 13,State Senate,4,MIKE HALL,REP,325
+Mason,Precinct 13,State House,14,JIM BUTLER,REP,273
+Mason,Precinct 13,State House,14,JOHNNY ROACH,DEM,122
+Mason,Precinct 13,County Commission/County Council,26,RICK HANDLEY,DEM,310
+Mason,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,4
+Mason,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mason,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,49
+Mason,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,1
+Mason,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,130
+Mason,Precinct 14,U.S. House,3,EVAN JENKINS,REP,98
+Mason,Precinct 14,U.S. House,3,NICK J. RAHALL II,DEM,76
+Mason,Precinct 14,State Senate,4,MIKE HALL,REP,146
+Mason,Precinct 14,State House,14,JIM BUTLER,REP,120
+Mason,Precinct 14,State House,14,JOHNNY ROACH,DEM,61
+Mason,Precinct 14,County Commission/County Council,26,RICK HANDLEY,DEM,154
+Mason,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,8
+Mason,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Mason,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,106
+Mason,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,2
+Mason,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,158
+Mason,Precinct 15,U.S. House,3,EVAN JENKINS,REP,142
+Mason,Precinct 15,U.S. House,3,NICK J. RAHALL II,DEM,118
+Mason,Precinct 15,State Senate,4,MIKE HALL,REP,200
+Mason,Precinct 15,State House,14,JIM BUTLER,REP,160
+Mason,Precinct 15,State House,14,JOHNNY ROACH,DEM,113
+Mason,Precinct 15,County Commission/County Council,26,RICK HANDLEY,DEM,202
+Mason,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mason,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Mason,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,82
+Mason,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,2
+Mason,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,198
+Mason,Precinct 16,U.S. House,3,EVAN JENKINS,REP,174
+Mason,Precinct 16,U.S. House,3,NICK J. RAHALL II,DEM,106
+Mason,Precinct 16,State Senate,4,MIKE HALL,REP,211
+Mason,Precinct 16,State House,14,JIM BUTLER,REP,188
+Mason,Precinct 16,State House,14,JOHNNY ROACH,DEM,88
+Mason,Precinct 16,County Commission/County Council,26,RICK HANDLEY,DEM,207
+Mason,Precinct 17,U.S. Senate,,BOB HENRY BABER,MTN,4
+Mason,Precinct 17,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Mason,Precinct 17,U.S. Senate,,NATALIE TENNANT,DEM,79
+Mason,Precinct 17,U.S. Senate,,PHIL HUDOK,CST,0
+Mason,Precinct 17,U.S. Senate,,SHELLEY MOORE CAPITO,REP,131
+Mason,Precinct 17,U.S. House,3,EVAN JENKINS,REP,109
+Mason,Precinct 17,U.S. House,3,NICK J. RAHALL II,DEM,100
+Mason,Precinct 17,State Senate,4,MIKE HALL,REP,158
+Mason,Precinct 17,State House,14,JIM BUTLER,REP,132
+Mason,Precinct 17,State House,14,JOHNNY ROACH,DEM,79
+Mason,Precinct 17,County Commission/County Council,26,RICK HANDLEY,DEM,162
+Mason,Precinct 18,U.S. Senate,,BOB HENRY BABER,MTN,4
+Mason,Precinct 18,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Mason,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,55
+Mason,Precinct 18,U.S. Senate,,PHIL HUDOK,CST,2
+Mason,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,151
+Mason,Precinct 18,U.S. House,3,EVAN JENKINS,REP,111
+Mason,Precinct 18,U.S. House,3,NICK J. RAHALL II,DEM,85
+Mason,Precinct 18,State Senate,4,MIKE HALL,REP,170
+Mason,Precinct 18,State House,14,JIM BUTLER,REP,135
+Mason,Precinct 18,State House,14,JOHNNY ROACH,DEM,74
+Mason,Precinct 18,County Commission/County Council,26,RICK HANDLEY,DEM,151
+Mason,Precinct 19,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mason,Precinct 19,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mason,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,55
+Mason,Precinct 19,U.S. Senate,,PHIL HUDOK,CST,1
+Mason,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,128
+Mason,Precinct 19,U.S. House,3,EVAN JENKINS,REP,125
+Mason,Precinct 19,U.S. House,3,NICK J. RAHALL II,DEM,62
+Mason,Precinct 19,State Senate,4,MIKE HALL,REP,155
+Mason,Precinct 19,State House,13,JOSH MCGRATH,DEM,45
+Mason,Precinct 19,State House,13,JOSHUA MARTIN,DEM,57
+Mason,Precinct 19,State House,13,MICHAEL IHLE,REP,102
+Mason,Precinct 19,State House,13,SCOTT CADLE,REP,126
+Mason,Precinct 19,County Commission/County Council,26,RICK HANDLEY,DEM,123
+Mason,Precinct 20,U.S. Senate,,BOB HENRY BABER,MTN,5
+Mason,Precinct 20,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mason,Precinct 20,U.S. Senate,,NATALIE TENNANT,DEM,78
+Mason,Precinct 20,U.S. Senate,,PHIL HUDOK,CST,0
+Mason,Precinct 20,U.S. Senate,,SHELLEY MOORE CAPITO,REP,146
+Mason,Precinct 20,U.S. House,3,EVAN JENKINS,REP,146
+Mason,Precinct 20,U.S. House,3,NICK J. RAHALL II,DEM,76
+Mason,Precinct 20,State Senate,4,MIKE HALL,REP,184
+Mason,Precinct 20,State House,13,JOSH MCGRATH,DEM,46
+Mason,Precinct 20,State House,13,JOSHUA MARTIN,DEM,52
+Mason,Precinct 20,State House,13,MICHAEL IHLE,REP,131
+Mason,Precinct 20,State House,13,SCOTT CADLE,REP,178
+Mason,Precinct 20,County Commission/County Council,26,RICK HANDLEY,DEM,177
+Mason,Precinct 21,U.S. Senate,,BOB HENRY BABER,MTN,4
+Mason,Precinct 21,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Mason,Precinct 21,U.S. Senate,,NATALIE TENNANT,DEM,94
+Mason,Precinct 21,U.S. Senate,,PHIL HUDOK,CST,3
+Mason,Precinct 21,U.S. Senate,,SHELLEY MOORE CAPITO,REP,191
+Mason,Precinct 21,U.S. House,3,EVAN JENKINS,REP,170
+Mason,Precinct 21,U.S. House,3,NICK J. RAHALL II,DEM,117
+Mason,Precinct 21,State Senate,4,MIKE HALL,REP,213
+Mason,Precinct 21,State House,13,JOSH MCGRATH,DEM,56
+Mason,Precinct 21,State House,13,JOSHUA MARTIN,DEM,78
+Mason,Precinct 21,State House,13,MICHAEL IHLE,REP,175
+Mason,Precinct 21,State House,13,SCOTT CADLE,REP,212
+Mason,Precinct 21,County Commission/County Council,26,RICK HANDLEY,DEM,198
+Mason,Precinct 22,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mason,Precinct 22,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mason,Precinct 22,U.S. Senate,,NATALIE TENNANT,DEM,106
+Mason,Precinct 22,U.S. Senate,,PHIL HUDOK,CST,2
+Mason,Precinct 22,U.S. Senate,,SHELLEY MOORE CAPITO,REP,198
+Mason,Precinct 22,U.S. House,3,EVAN JENKINS,REP,167
+Mason,Precinct 22,U.S. House,3,NICK J. RAHALL II,DEM,130
+Mason,Precinct 22,State Senate,4,MIKE HALL,REP,240
+Mason,Precinct 22,State House,13,JOSH MCGRATH,DEM,69
+Mason,Precinct 22,State House,13,JOSHUA MARTIN,DEM,82
+Mason,Precinct 22,State House,13,MICHAEL IHLE,REP,158
+Mason,Precinct 22,State House,13,SCOTT CADLE,REP,222
+Mason,Precinct 22,County Commission/County Council,26,RICK HANDLEY,DEM,232
+Mason,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mason,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mason,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,64
+Mason,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,0
+Mason,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,128
+Mason,Precinct 23,U.S. House,3,EVAN JENKINS,REP,110
+Mason,Precinct 23,U.S. House,3,NICK J. RAHALL II,DEM,80
+Mason,Precinct 23,State Senate,4,MIKE HALL,REP,156
+Mason,Precinct 23,State House,13,JOSH MCGRATH,DEM,34
+Mason,Precinct 23,State House,13,JOSHUA MARTIN,DEM,38
+Mason,Precinct 23,State House,13,MICHAEL IHLE,REP,112
+Mason,Precinct 23,State House,13,SCOTT CADLE,REP,153
+Mason,Precinct 23,County Commission/County Council,26,RICK HANDLEY,DEM,161
+Mason,Precinct 24,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mason,Precinct 24,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mason,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,104
+Mason,Precinct 24,U.S. Senate,,PHIL HUDOK,CST,1
+Mason,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,195
+Mason,Precinct 24,U.S. House,3,EVAN JENKINS,REP,167
+Mason,Precinct 24,U.S. House,3,NICK J. RAHALL II,DEM,124
+Mason,Precinct 24,State Senate,4,MIKE HALL,REP,222
+Mason,Precinct 24,State House,13,JOSH MCGRATH,DEM,52
+Mason,Precinct 24,State House,13,JOSHUA MARTIN,DEM,73
+Mason,Precinct 24,State House,13,MICHAEL IHLE,REP,148
+Mason,Precinct 24,State House,13,SCOTT CADLE,REP,242
+Mason,Precinct 24,County Commission/County Council,26,RICK HANDLEY,DEM,225
+Mason,Precinct 25,U.S. Senate,,BOB HENRY BABER,MTN,4
+Mason,Precinct 25,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Mason,Precinct 25,U.S. Senate,,NATALIE TENNANT,DEM,162
+Mason,Precinct 25,U.S. Senate,,PHIL HUDOK,CST,0
+Mason,Precinct 25,U.S. Senate,,SHELLEY MOORE CAPITO,REP,271
+Mason,Precinct 25,U.S. House,3,EVAN JENKINS,REP,211
+Mason,Precinct 25,U.S. House,3,NICK J. RAHALL II,DEM,206
+Mason,Precinct 25,State Senate,4,MIKE HALL,REP,297
+Mason,Precinct 25,State House,13,JOSH MCGRATH,DEM,99
+Mason,Precinct 25,State House,13,JOSHUA MARTIN,DEM,122
+Mason,Precinct 25,State House,13,MICHAEL IHLE,REP,230
+Mason,Precinct 25,State House,13,SCOTT CADLE,REP,339
+Mason,Precinct 25,County Commission/County Council,26,RICK HANDLEY,DEM,336
+Mason,Precinct 26,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mason,Precinct 26,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Mason,Precinct 26,U.S. Senate,,NATALIE TENNANT,DEM,48
+Mason,Precinct 26,U.S. Senate,,PHIL HUDOK,CST,0
+Mason,Precinct 26,U.S. Senate,,SHELLEY MOORE CAPITO,REP,53
+Mason,Precinct 26,U.S. House,3,EVAN JENKINS,REP,40
+Mason,Precinct 26,U.S. House,3,NICK J. RAHALL II,DEM,62
+Mason,Precinct 26,State Senate,4,MIKE HALL,REP,70
+Mason,Precinct 26,State House,13,JOSH MCGRATH,DEM,36
+Mason,Precinct 26,State House,13,JOSHUA MARTIN,DEM,36
+Mason,Precinct 26,State House,13,MICHAEL IHLE,REP,42
+Mason,Precinct 26,State House,13,SCOTT CADLE,REP,72
+Mason,Precinct 26,County Commission/County Council,26,RICK HANDLEY,DEM,77
+Mason,Precinct 27,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mason,Precinct 27,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mason,Precinct 27,U.S. Senate,,NATALIE TENNANT,DEM,93
+Mason,Precinct 27,U.S. Senate,,PHIL HUDOK,CST,1
+Mason,Precinct 27,U.S. Senate,,SHELLEY MOORE CAPITO,REP,135
+Mason,Precinct 27,U.S. House,3,EVAN JENKINS,REP,97
+Mason,Precinct 27,U.S. House,3,NICK J. RAHALL II,DEM,122
+Mason,Precinct 27,State Senate,4,MIKE HALL,REP,163
+Mason,Precinct 27,State House,13,JOSH MCGRATH,DEM,58
+Mason,Precinct 27,State House,13,JOSHUA MARTIN,DEM,66
+Mason,Precinct 27,State House,13,MICHAEL IHLE,REP,116
+Mason,Precinct 27,State House,13,SCOTT CADLE,REP,169
+Mason,Precinct 27,County Commission/County Council,26,RICK HANDLEY,DEM,178
+Mason,Precinct 28,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mason,Precinct 28,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mason,Precinct 28,U.S. Senate,,NATALIE TENNANT,DEM,144
+Mason,Precinct 28,U.S. Senate,,PHIL HUDOK,CST,2
+Mason,Precinct 28,U.S. Senate,,SHELLEY MOORE CAPITO,REP,216
+Mason,Precinct 28,U.S. House,3,EVAN JENKINS,REP,167
+Mason,Precinct 28,U.S. House,3,NICK J. RAHALL II,DEM,189
+Mason,Precinct 28,State Senate,4,MIKE HALL,REP,259
+Mason,Precinct 28,State House,13,JOSH MCGRATH,DEM,94
+Mason,Precinct 28,State House,13,JOSHUA MARTIN,DEM,107
+Mason,Precinct 28,State House,13,MICHAEL IHLE,REP,166
+Mason,Precinct 28,State House,13,SCOTT CADLE,REP,274
+Mason,Precinct 28,County Commission/County Council,26,RICK HANDLEY,DEM,300
+Mason,Precinct 29,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mason,Precinct 29,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mason,Precinct 29,U.S. Senate,,NATALIE TENNANT,DEM,93
+Mason,Precinct 29,U.S. Senate,,PHIL HUDOK,CST,0
+Mason,Precinct 29,U.S. Senate,,SHELLEY MOORE CAPITO,REP,206
+Mason,Precinct 29,U.S. House,3,EVAN JENKINS,REP,162
+Mason,Precinct 29,U.S. House,3,NICK J. RAHALL II,DEM,127
+Mason,Precinct 29,State Senate,4,MIKE HALL,REP,242
+Mason,Precinct 29,State House,13,JOSH MCGRATH,DEM,77
+Mason,Precinct 29,State House,13,JOSHUA MARTIN,DEM,72
+Mason,Precinct 29,State House,13,MICHAEL IHLE,REP,159
+Mason,Precinct 29,State House,13,SCOTT CADLE,REP,214
+Mason,Precinct 29,County Commission/County Council,26,RICK HANDLEY,DEM,254
+Mason,Precinct 30,U.S. Senate,,BOB HENRY BABER,MTN,4
+Mason,Precinct 30,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Mason,Precinct 30,U.S. Senate,,NATALIE TENNANT,DEM,159
+Mason,Precinct 30,U.S. Senate,,PHIL HUDOK,CST,0
+Mason,Precinct 30,U.S. Senate,,SHELLEY MOORE CAPITO,REP,292
+Mason,Precinct 30,U.S. House,3,EVAN JENKINS,REP,234
+Mason,Precinct 30,U.S. House,3,NICK J. RAHALL II,DEM,208
+Mason,Precinct 30,State Senate,4,MIKE HALL,REP,374
+Mason,Precinct 30,State House,13,JOSH MCGRATH,DEM,119
+Mason,Precinct 30,State House,13,JOSHUA MARTIN,DEM,123
+Mason,Precinct 30,State House,13,MICHAEL IHLE,REP,214
+Mason,Precinct 30,State House,13,SCOTT CADLE,REP,312
+Mason,Precinct 30,County Commission/County Council,26,RICK HANDLEY,DEM,396

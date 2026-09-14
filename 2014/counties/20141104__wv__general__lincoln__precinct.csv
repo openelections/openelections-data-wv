@@ -1,0 +1,229 @@
+county,precinct,office,district,candidate,party,votes
+Lincoln,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,6
+Lincoln,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,12
+Lincoln,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,175
+Lincoln,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,0
+Lincoln,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,405
+Lincoln,Precinct 1,U.S. House,3,EVAN JENKINS,REP,360
+Lincoln,Precinct 1,U.S. House,3,NICK J. RAHALL II,DEM,216
+Lincoln,Precinct 1,State Senate,7,GARY JOHNGRASS,REP,316
+Lincoln,Precinct 1,State Senate,7,RON STOLLINGS,DEM,262
+Lincoln,Precinct 1,State House,22,GARY MCCALLISTER,DEM,307
+Lincoln,Precinct 1,State House,22,JEFF ELDRIDGE,DEM,293
+Lincoln,Precinct 1,State House,22,JUSTIN MULLINS,REP,215
+Lincoln,Precinct 1,State House,22,MICHEL G. MOFFATT,REP,249
+Lincoln,Precinct 1,County Commission/County Council,22,PHOEBE HARLESS,DEM,342
+Lincoln,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,1
+Lincoln,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Lincoln,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,66
+Lincoln,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,0
+Lincoln,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,123
+Lincoln,Precinct 2,U.S. House,3,EVAN JENKINS,REP,94
+Lincoln,Precinct 2,U.S. House,3,NICK J. RAHALL II,DEM,87
+Lincoln,Precinct 2,State Senate,7,GARY JOHNGRASS,REP,84
+Lincoln,Precinct 2,State Senate,7,RON STOLLINGS,DEM,96
+Lincoln,Precinct 2,State House,22,GARY MCCALLISTER,DEM,106
+Lincoln,Precinct 2,State House,22,JEFF ELDRIDGE,DEM,88
+Lincoln,Precinct 2,State House,22,JUSTIN MULLINS,REP,60
+Lincoln,Precinct 2,State House,22,MICHEL G. MOFFATT,REP,68
+Lincoln,Precinct 2,County Commission/County Council,22,PHOEBE HARLESS,DEM,126
+Lincoln,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,3
+Lincoln,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Lincoln,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,107
+Lincoln,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,0
+Lincoln,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,185
+Lincoln,Precinct 3,U.S. House,3,EVAN JENKINS,REP,153
+Lincoln,Precinct 3,U.S. House,3,NICK J. RAHALL II,DEM,131
+Lincoln,Precinct 3,State Senate,7,GARY JOHNGRASS,REP,127
+Lincoln,Precinct 3,State Senate,7,RON STOLLINGS,DEM,156
+Lincoln,Precinct 3,State House,22,GARY MCCALLISTER,DEM,160
+Lincoln,Precinct 3,State House,22,JEFF ELDRIDGE,DEM,154
+Lincoln,Precinct 3,State House,22,JUSTIN MULLINS,REP,83
+Lincoln,Precinct 3,State House,22,MICHEL G. MOFFATT,REP,123
+Lincoln,Precinct 3,County Commission/County Council,22,PHOEBE HARLESS,DEM,191
+Lincoln,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,3
+Lincoln,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Lincoln,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,133
+Lincoln,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,3
+Lincoln,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,253
+Lincoln,Precinct 4,U.S. House,3,EVAN JENKINS,REP,206
+Lincoln,Precinct 4,U.S. House,3,NICK J. RAHALL II,DEM,173
+Lincoln,Precinct 4,State Senate,7,GARY JOHNGRASS,REP,181
+Lincoln,Precinct 4,State Senate,7,RON STOLLINGS,DEM,193
+Lincoln,Precinct 4,State House,22,GARY MCCALLISTER,DEM,204
+Lincoln,Precinct 4,State House,22,JEFF ELDRIDGE,DEM,177
+Lincoln,Precinct 4,State House,22,JUSTIN MULLINS,REP,149
+Lincoln,Precinct 4,State House,22,MICHEL G. MOFFATT,REP,167
+Lincoln,Precinct 4,County Commission/County Council,22,PHOEBE HARLESS,DEM,259
+Lincoln,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,4
+Lincoln,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Lincoln,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,40
+Lincoln,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,1
+Lincoln,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,88
+Lincoln,Precinct 5,U.S. House,3,EVAN JENKINS,REP,59
+Lincoln,Precinct 5,U.S. House,3,NICK J. RAHALL II,DEM,72
+Lincoln,Precinct 5,State Senate,7,GARY JOHNGRASS,REP,47
+Lincoln,Precinct 5,State Senate,7,RON STOLLINGS,DEM,88
+Lincoln,Precinct 5,State House,22,GARY MCCALLISTER,DEM,67
+Lincoln,Precinct 5,State House,22,JEFF ELDRIDGE,DEM,68
+Lincoln,Precinct 5,State House,22,JUSTIN MULLINS,REP,47
+Lincoln,Precinct 5,State House,22,MICHEL G. MOFFATT,REP,59
+Lincoln,Precinct 5,County Commission/County Council,22,PHOEBE HARLESS,DEM,79
+Lincoln,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,1
+Lincoln,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Lincoln,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,47
+Lincoln,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,2
+Lincoln,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,83
+Lincoln,Precinct 6,U.S. House,3,EVAN JENKINS,REP,63
+Lincoln,Precinct 6,U.S. House,3,NICK J. RAHALL II,DEM,67
+Lincoln,Precinct 6,State Senate,7,GARY JOHNGRASS,REP,44
+Lincoln,Precinct 6,State Senate,7,RON STOLLINGS,DEM,82
+Lincoln,Precinct 6,State House,22,GARY MCCALLISTER,DEM,73
+Lincoln,Precinct 6,State House,22,JEFF ELDRIDGE,DEM,70
+Lincoln,Precinct 6,State House,22,JUSTIN MULLINS,REP,37
+Lincoln,Precinct 6,State House,22,MICHEL G. MOFFATT,REP,46
+Lincoln,Precinct 6,County Commission/County Council,22,PHOEBE HARLESS,DEM,94
+Lincoln,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,2
+Lincoln,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Lincoln,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,34
+Lincoln,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,1
+Lincoln,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,39
+Lincoln,Precinct 7,U.S. House,3,EVAN JENKINS,REP,31
+Lincoln,Precinct 7,U.S. House,3,NICK J. RAHALL II,DEM,41
+Lincoln,Precinct 7,State Senate,7,GARY JOHNGRASS,REP,26
+Lincoln,Precinct 7,State Senate,7,RON STOLLINGS,DEM,39
+Lincoln,Precinct 7,State House,22,GARY MCCALLISTER,DEM,36
+Lincoln,Precinct 7,State House,22,JEFF ELDRIDGE,DEM,46
+Lincoln,Precinct 7,State House,22,JUSTIN MULLINS,REP,29
+Lincoln,Precinct 7,State House,22,MICHEL G. MOFFATT,REP,27
+Lincoln,Precinct 7,County Commission/County Council,22,PHOEBE HARLESS,DEM,38
+Lincoln,Precinct 8,U.S. Senate,,BOB HENRY BABER,MTN,9
+Lincoln,Precinct 8,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Lincoln,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,205
+Lincoln,Precinct 8,U.S. Senate,,PHIL HUDOK,CST,0
+Lincoln,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,348
+Lincoln,Precinct 8,U.S. House,3,EVAN JENKINS,REP,278
+Lincoln,Precinct 8,U.S. House,3,NICK J. RAHALL II,DEM,286
+Lincoln,Precinct 8,State Senate,7,GARY JOHNGRASS,REP,225
+Lincoln,Precinct 8,State Senate,7,RON STOLLINGS,DEM,323
+Lincoln,Precinct 8,State House,22,GARY MCCALLISTER,DEM,232
+Lincoln,Precinct 8,State House,22,JEFF ELDRIDGE,DEM,359
+Lincoln,Precinct 8,State House,22,JUSTIN MULLINS,REP,303
+Lincoln,Precinct 8,State House,22,MICHEL G. MOFFATT,REP,148
+Lincoln,Precinct 8,County Commission/County Council,22,PHOEBE HARLESS,DEM,276
+Lincoln,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,1
+Lincoln,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Lincoln,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,147
+Lincoln,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,1
+Lincoln,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,191
+Lincoln,Precinct 9,U.S. House,3,EVAN JENKINS,REP,148
+Lincoln,Precinct 9,U.S. House,3,NICK J. RAHALL II,DEM,188
+Lincoln,Precinct 9,State Senate,7,GARY JOHNGRASS,REP,154
+Lincoln,Precinct 9,State Senate,7,RON STOLLINGS,DEM,174
+Lincoln,Precinct 9,State House,22,GARY MCCALLISTER,DEM,169
+Lincoln,Precinct 9,State House,22,JEFF ELDRIDGE,DEM,188
+Lincoln,Precinct 9,State House,22,JUSTIN MULLINS,REP,140
+Lincoln,Precinct 9,State House,22,MICHEL G. MOFFATT,REP,102
+Lincoln,Precinct 9,County Commission/County Council,22,PHOEBE HARLESS,DEM,186
+Lincoln,Precinct 10,U.S. Senate,,BOB HENRY BABER,MTN,4
+Lincoln,Precinct 10,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Lincoln,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,113
+Lincoln,Precinct 10,U.S. Senate,,PHIL HUDOK,CST,0
+Lincoln,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,207
+Lincoln,Precinct 10,U.S. House,3,EVAN JENKINS,REP,179
+Lincoln,Precinct 10,U.S. House,3,NICK J. RAHALL II,DEM,146
+Lincoln,Precinct 10,State Senate,7,GARY JOHNGRASS,REP,192
+Lincoln,Precinct 10,State Senate,7,RON STOLLINGS,DEM,130
+Lincoln,Precinct 10,State House,22,GARY MCCALLISTER,DEM,141
+Lincoln,Precinct 10,State House,22,JEFF ELDRIDGE,DEM,152
+Lincoln,Precinct 10,State House,22,JUSTIN MULLINS,REP,157
+Lincoln,Precinct 10,State House,22,MICHEL G. MOFFATT,REP,141
+Lincoln,Precinct 10,County Commission/County Council,22,PHOEBE HARLESS,DEM,162
+Lincoln,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,5
+Lincoln,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Lincoln,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,34
+Lincoln,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,0
+Lincoln,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,52
+Lincoln,Precinct 11,U.S. House,3,EVAN JENKINS,REP,43
+Lincoln,Precinct 11,U.S. House,3,NICK J. RAHALL II,DEM,45
+Lincoln,Precinct 11,State Senate,7,GARY JOHNGRASS,REP,43
+Lincoln,Precinct 11,State Senate,7,RON STOLLINGS,DEM,45
+Lincoln,Precinct 11,State House,22,GARY MCCALLISTER,DEM,44
+Lincoln,Precinct 11,State House,22,JEFF ELDRIDGE,DEM,53
+Lincoln,Precinct 11,State House,22,JUSTIN MULLINS,REP,37
+Lincoln,Precinct 11,State House,22,MICHEL G. MOFFATT,REP,26
+Lincoln,Precinct 11,County Commission/County Council,22,PHOEBE HARLESS,DEM,51
+Lincoln,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,0
+Lincoln,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Lincoln,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,21
+Lincoln,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,1
+Lincoln,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,50
+Lincoln,Precinct 12,U.S. House,3,EVAN JENKINS,REP,40
+Lincoln,Precinct 12,U.S. House,3,NICK J. RAHALL II,DEM,30
+Lincoln,Precinct 12,State Senate,7,GARY JOHNGRASS,REP,34
+Lincoln,Precinct 12,State Senate,7,RON STOLLINGS,DEM,33
+Lincoln,Precinct 12,State House,22,GARY MCCALLISTER,DEM,32
+Lincoln,Precinct 12,State House,22,JEFF ELDRIDGE,DEM,34
+Lincoln,Precinct 12,State House,22,JUSTIN MULLINS,REP,30
+Lincoln,Precinct 12,State House,22,MICHEL G. MOFFATT,REP,30
+Lincoln,Precinct 12,County Commission/County Council,22,PHOEBE HARLESS,DEM,43
+Lincoln,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,5
+Lincoln,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Lincoln,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,105
+Lincoln,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,2
+Lincoln,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,203
+Lincoln,Precinct 13,U.S. House,3,EVAN JENKINS,REP,178
+Lincoln,Precinct 13,U.S. House,3,NICK J. RAHALL II,DEM,136
+Lincoln,Precinct 13,State Senate,7,GARY JOHNGRASS,REP,183
+Lincoln,Precinct 13,State Senate,7,RON STOLLINGS,DEM,132
+Lincoln,Precinct 13,State House,22,GARY MCCALLISTER,DEM,132
+Lincoln,Precinct 13,State House,22,JEFF ELDRIDGE,DEM,155
+Lincoln,Precinct 13,State House,22,JUSTIN MULLINS,REP,152
+Lincoln,Precinct 13,State House,22,MICHEL G. MOFFATT,REP,132
+Lincoln,Precinct 13,County Commission/County Council,22,PHOEBE HARLESS,DEM,163
+Lincoln,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,9
+Lincoln,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,18
+Lincoln,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,325
+Lincoln,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,7
+Lincoln,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,401
+Lincoln,Precinct 14,U.S. House,3,EVAN JENKINS,REP,309
+Lincoln,Precinct 14,U.S. House,3,NICK J. RAHALL II,DEM,435
+Lincoln,Precinct 14,State Senate,7,GARY JOHNGRASS,REP,332
+Lincoln,Precinct 14,State Senate,7,RON STOLLINGS,DEM,408
+Lincoln,Precinct 14,State House,16,CAROL MILLER,REP,413
+Lincoln,Precinct 14,State House,16,DALE ANDERSON II,REP,220
+Lincoln,Precinct 14,State House,16,JIM MORGAN,DEM,404
+Lincoln,Precinct 14,State House,16,LAUREN E. PLYMALE,DEM,355
+Lincoln,Precinct 14,State House,16,PATRICK LUCAS,REP,306
+Lincoln,Precinct 14,State House,16,SEAN HORNBUCKLE,DEM,310
+Lincoln,Precinct 14,County Commission/County Council,22,PHOEBE HARLESS,DEM,442
+Lincoln,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,0
+Lincoln,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Lincoln,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,27
+Lincoln,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,1
+Lincoln,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,38
+Lincoln,Precinct 15,U.S. House,3,EVAN JENKINS,REP,26
+Lincoln,Precinct 15,U.S. House,3,NICK J. RAHALL II,DEM,37
+Lincoln,Precinct 15,State Senate,7,GARY JOHNGRASS,REP,27
+Lincoln,Precinct 15,State Senate,7,RON STOLLINGS,DEM,38
+Lincoln,Precinct 15,State House,22,GARY MCCALLISTER,DEM,43
+Lincoln,Precinct 15,State House,22,JEFF ELDRIDGE,DEM,34
+Lincoln,Precinct 15,State House,22,JUSTIN MULLINS,REP,19
+Lincoln,Precinct 15,State House,22,MICHEL G. MOFFATT,REP,19
+Lincoln,Precinct 15,County Commission/County Council,22,PHOEBE HARLESS,DEM,56
+Lincoln,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,1
+Lincoln,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Lincoln,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,20
+Lincoln,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,0
+Lincoln,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,43
+Lincoln,Precinct 16,U.S. House,3,EVAN JENKINS,REP,23
+Lincoln,Precinct 16,U.S. House,3,NICK J. RAHALL II,DEM,36
+Lincoln,Precinct 16,State Senate,7,GARY JOHNGRASS,REP,32
+Lincoln,Precinct 16,State Senate,7,RON STOLLINGS,DEM,29
+Lincoln,Precinct 16,State House,16,CAROL MILLER,REP,33
+Lincoln,Precinct 16,State House,16,DALE ANDERSON II,REP,26
+Lincoln,Precinct 16,State House,16,JIM MORGAN,DEM,28
+Lincoln,Precinct 16,State House,16,LAUREN E. PLYMALE,DEM,25
+Lincoln,Precinct 16,State House,16,PATRICK LUCAS,REP,31
+Lincoln,Precinct 16,State House,16,SEAN HORNBUCKLE,DEM,24
+Lincoln,Precinct 16,County Commission/County Council,22,PHOEBE HARLESS,DEM,33

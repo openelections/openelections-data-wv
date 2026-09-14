@@ -1,0 +1,169 @@
+county,precinct,office,district,candidate,party,votes
+Gilmer,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,9
+Gilmer,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Gilmer,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,37
+Gilmer,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,1
+Gilmer,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,126
+Gilmer,Precinct 1,U.S. House,1,DAVID B. MCKINLEY,REP,100
+Gilmer,Precinct 1,U.S. House,1,GLEN B GAINER III,DEM,73
+Gilmer,Precinct 1,State Senate,2,JEFFREY FRANK JARRELL,CST,3
+Gilmer,Precinct 1,State Senate,2,KENT LEONHARDT,REP,88
+Gilmer,Precinct 1,State Senate,2,LARRY JOHN EDGELL,DEM,66
+Gilmer,Precinct 1,State House,33,DAVID A. WALKER,DEM,74
+Gilmer,Precinct 1,State House,33,ROGER HANSHAW,REP,100
+Gilmer,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,6
+Gilmer,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Gilmer,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,64
+Gilmer,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,1
+Gilmer,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,101
+Gilmer,Precinct 5,U.S. House,1,DAVID B. MCKINLEY,REP,83
+Gilmer,Precinct 5,U.S. House,1,GLEN B GAINER III,DEM,95
+Gilmer,Precinct 5,State Senate,2,JEFFREY FRANK JARRELL,CST,4
+Gilmer,Precinct 5,State Senate,2,KENT LEONHARDT,REP,76
+Gilmer,Precinct 5,State Senate,2,LARRY JOHN EDGELL,DEM,87
+Gilmer,Precinct 5,State House,34,BRENT BOGGS,DEM,111
+Gilmer,Precinct 5,State House,34,JUNE TURNER,REP,61
+Gilmer,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,2
+Gilmer,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Gilmer,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,31
+Gilmer,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,2
+Gilmer,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,84
+Gilmer,Precinct 6,U.S. House,1,DAVID B. MCKINLEY,REP,74
+Gilmer,Precinct 6,U.S. House,1,GLEN B GAINER III,DEM,47
+Gilmer,Precinct 6,State Senate,2,JEFFREY FRANK JARRELL,CST,4
+Gilmer,Precinct 6,State Senate,2,KENT LEONHARDT,REP,58
+Gilmer,Precinct 6,State Senate,2,LARRY JOHN EDGELL,DEM,47
+Gilmer,Precinct 6,State House,33,DAVID A. WALKER,DEM,58
+Gilmer,Precinct 6,State House,33,ROGER HANSHAW,REP,61
+Gilmer,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,4
+Gilmer,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Gilmer,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,50
+Gilmer,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,1
+Gilmer,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,86
+Gilmer,Precinct 12,U.S. House,1,DAVID B. MCKINLEY,REP,68
+Gilmer,Precinct 12,U.S. House,1,GLEN B GAINER III,DEM,71
+Gilmer,Precinct 12,State Senate,2,JEFFREY FRANK JARRELL,CST,3
+Gilmer,Precinct 12,State Senate,2,KENT LEONHARDT,REP,55
+Gilmer,Precinct 12,State Senate,2,LARRY JOHN EDGELL,DEM,68
+Gilmer,Precinct 12,State House,33,DAVID A. WALKER,DEM,70
+Gilmer,Precinct 12,State House,33,ROGER HANSHAW,REP,66
+Gilmer,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,4
+Gilmer,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Gilmer,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,25
+Gilmer,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,0
+Gilmer,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,68
+Gilmer,Precinct 13,U.S. House,1,DAVID B. MCKINLEY,REP,58
+Gilmer,Precinct 13,U.S. House,1,GLEN B GAINER III,DEM,39
+Gilmer,Precinct 13,State Senate,2,JEFFREY FRANK JARRELL,CST,6
+Gilmer,Precinct 13,State Senate,2,KENT LEONHARDT,REP,52
+Gilmer,Precinct 13,State Senate,2,LARRY JOHN EDGELL,DEM,29
+Gilmer,Precinct 13,State House,33,DAVID A. WALKER,DEM,35
+Gilmer,Precinct 13,State House,33,ROGER HANSHAW,REP,56
+Gilmer,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,0
+Gilmer,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Gilmer,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,4
+Gilmer,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,0
+Gilmer,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,2
+Gilmer,Precinct 14,U.S. House,1,DAVID B. MCKINLEY,REP,3
+Gilmer,Precinct 14,U.S. House,1,GLEN B GAINER III,DEM,4
+Gilmer,Precinct 14,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,1
+Gilmer,Precinct 14,State Senate,12,MIKE ROMANO,DEM,5
+Gilmer,Precinct 14,State Senate,12,PATRICK SHAWN SMITH,LIB,1
+Gilmer,Precinct 14,State House,33,DAVID A. WALKER,DEM,5
+Gilmer,Precinct 14,State House,33,ROGER HANSHAW,REP,2
+Gilmer,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,1
+Gilmer,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Gilmer,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,2
+Gilmer,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,0
+Gilmer,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,6
+Gilmer,Precinct 15,U.S. House,1,DAVID B. MCKINLEY,REP,4
+Gilmer,Precinct 15,U.S. House,1,GLEN B GAINER III,DEM,3
+Gilmer,Precinct 15,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,3
+Gilmer,Precinct 15,State Senate,12,MIKE ROMANO,DEM,5
+Gilmer,Precinct 15,State Senate,12,PATRICK SHAWN SMITH,LIB,1
+Gilmer,Precinct 15,State House,33,DAVID A. WALKER,DEM,3
+Gilmer,Precinct 15,State House,33,ROGER HANSHAW,REP,5
+Gilmer,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,13
+Gilmer,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Gilmer,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,96
+Gilmer,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,1
+Gilmer,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,91
+Gilmer,Precinct 16,U.S. House,1,DAVID B. MCKINLEY,REP,80
+Gilmer,Precinct 16,U.S. House,1,GLEN B GAINER III,DEM,120
+Gilmer,Precinct 16,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,58
+Gilmer,Precinct 16,State Senate,12,MIKE ROMANO,DEM,124
+Gilmer,Precinct 16,State Senate,12,PATRICK SHAWN SMITH,LIB,19
+Gilmer,Precinct 16,State House,34,BRENT BOGGS,DEM,151
+Gilmer,Precinct 16,State House,34,JUNE TURNER,REP,48
+Gilmer,Precinct 17,U.S. Senate,,BOB HENRY BABER,MTN,6
+Gilmer,Precinct 17,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Gilmer,Precinct 17,U.S. Senate,,NATALIE TENNANT,DEM,74
+Gilmer,Precinct 17,U.S. Senate,,PHIL HUDOK,CST,4
+Gilmer,Precinct 17,U.S. Senate,,SHELLEY MOORE CAPITO,REP,85
+Gilmer,Precinct 17,U.S. House,1,DAVID B. MCKINLEY,REP,66
+Gilmer,Precinct 17,U.S. House,1,GLEN B GAINER III,DEM,107
+Gilmer,Precinct 17,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,49
+Gilmer,Precinct 17,State Senate,12,MIKE ROMANO,DEM,102
+Gilmer,Precinct 17,State Senate,12,PATRICK SHAWN SMITH,LIB,22
+Gilmer,Precinct 17,State House,34,BRENT BOGGS,DEM,120
+Gilmer,Precinct 17,State House,34,JUNE TURNER,REP,56
+Gilmer,Precinct 18,U.S. Senate,,BOB HENRY BABER,MTN,7
+Gilmer,Precinct 18,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Gilmer,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,26
+Gilmer,Precinct 18,U.S. Senate,,PHIL HUDOK,CST,1
+Gilmer,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,63
+Gilmer,Precinct 18,U.S. House,1,DAVID B. MCKINLEY,REP,48
+Gilmer,Precinct 18,U.S. House,1,GLEN B GAINER III,DEM,46
+Gilmer,Precinct 18,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,25
+Gilmer,Precinct 18,State Senate,12,MIKE ROMANO,DEM,57
+Gilmer,Precinct 18,State Senate,12,PATRICK SHAWN SMITH,LIB,12
+Gilmer,Precinct 18,State House,34,BRENT BOGGS,DEM,67
+Gilmer,Precinct 18,State House,34,JUNE TURNER,REP,27
+Gilmer,Precinct 20,U.S. Senate,,BOB HENRY BABER,MTN,1
+Gilmer,Precinct 20,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Gilmer,Precinct 20,U.S. Senate,,NATALIE TENNANT,DEM,15
+Gilmer,Precinct 20,U.S. Senate,,PHIL HUDOK,CST,2
+Gilmer,Precinct 20,U.S. Senate,,SHELLEY MOORE CAPITO,REP,31
+Gilmer,Precinct 20,U.S. House,1,DAVID B. MCKINLEY,REP,22
+Gilmer,Precinct 20,U.S. House,1,GLEN B GAINER III,DEM,26
+Gilmer,Precinct 20,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,21
+Gilmer,Precinct 20,State Senate,12,MIKE ROMANO,DEM,28
+Gilmer,Precinct 20,State Senate,12,PATRICK SHAWN SMITH,LIB,0
+Gilmer,Precinct 20,State House,34,BRENT BOGGS,DEM,28
+Gilmer,Precinct 20,State House,34,JUNE TURNER,REP,20
+Gilmer,Precinct 24,U.S. Senate,,BOB HENRY BABER,MTN,13
+Gilmer,Precinct 24,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Gilmer,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,76
+Gilmer,Precinct 24,U.S. Senate,,PHIL HUDOK,CST,0
+Gilmer,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,103
+Gilmer,Precinct 24,U.S. House,1,DAVID B. MCKINLEY,REP,88
+Gilmer,Precinct 24,U.S. House,1,GLEN B GAINER III,DEM,100
+Gilmer,Precinct 24,State Senate,2,JEFFREY FRANK JARRELL,CST,4
+Gilmer,Precinct 24,State Senate,2,KENT LEONHARDT,REP,77
+Gilmer,Precinct 24,State Senate,2,LARRY JOHN EDGELL,DEM,95
+Gilmer,Precinct 24,State House,33,DAVID A. WALKER,DEM,101
+Gilmer,Precinct 24,State House,33,ROGER HANSHAW,REP,83
+Gilmer,Precinct 27,U.S. Senate,,BOB HENRY BABER,MTN,10
+Gilmer,Precinct 27,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Gilmer,Precinct 27,U.S. Senate,,NATALIE TENNANT,DEM,34
+Gilmer,Precinct 27,U.S. Senate,,PHIL HUDOK,CST,0
+Gilmer,Precinct 27,U.S. Senate,,SHELLEY MOORE CAPITO,REP,82
+Gilmer,Precinct 27,U.S. House,1,DAVID B. MCKINLEY,REP,73
+Gilmer,Precinct 27,U.S. House,1,GLEN B GAINER III,DEM,50
+Gilmer,Precinct 27,State Senate,2,JEFFREY FRANK JARRELL,CST,1
+Gilmer,Precinct 27,State Senate,2,KENT LEONHARDT,REP,73
+Gilmer,Precinct 27,State Senate,2,LARRY JOHN EDGELL,DEM,40
+Gilmer,Precinct 27,State House,33,DAVID A. WALKER,DEM,36
+Gilmer,Precinct 27,State House,33,ROGER HANSHAW,REP,80
+Gilmer,Precinct 31,U.S. Senate,,BOB HENRY BABER,MTN,4
+Gilmer,Precinct 31,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Gilmer,Precinct 31,U.S. Senate,,NATALIE TENNANT,DEM,38
+Gilmer,Precinct 31,U.S. Senate,,PHIL HUDOK,CST,0
+Gilmer,Precinct 31,U.S. Senate,,SHELLEY MOORE CAPITO,REP,61
+Gilmer,Precinct 31,U.S. House,1,DAVID B. MCKINLEY,REP,50
+Gilmer,Precinct 31,U.S. House,1,GLEN B GAINER III,DEM,55
+Gilmer,Precinct 31,State Senate,2,JEFFREY FRANK JARRELL,CST,2
+Gilmer,Precinct 31,State Senate,2,KENT LEONHARDT,REP,57
+Gilmer,Precinct 31,State Senate,2,LARRY JOHN EDGELL,DEM,39
+Gilmer,Precinct 31,State House,33,DAVID A. WALKER,DEM,44
+Gilmer,Precinct 31,State House,33,ROGER HANSHAW,REP,57

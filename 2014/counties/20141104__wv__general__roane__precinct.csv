@@ -1,0 +1,288 @@
+county,precinct,office,district,candidate,party,votes
+Roane,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,5
+Roane,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Roane,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,93
+Roane,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,0
+Roane,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,174
+Roane,Precinct 1,U.S. House,2,ALEX X. MOONEY,REP,128
+Roane,Precinct 1,U.S. House,2,DAVY JONES,LIB,11
+Roane,Precinct 1,U.S. House,2,ED RABEL,IND,5
+Roane,Precinct 1,U.S. House,2,NICK CASEY,DEM,116
+Roane,Precinct 1,State Senate,4,MIKE HALL,REP,189
+Roane,Precinct 1,State House,11,BOB ASHLEY,REP,196
+Roane,Precinct 1,State House,11,MARK MYERS,MTN,46
+Roane,Precinct 1,County Commission/County Council,44,MERLIN SHAMBLIN,REP,136
+Roane,Precinct 1,County Commission/County Council,44,RODNEY COX,DEM,124
+Roane,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,1
+Roane,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Roane,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,77
+Roane,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,1
+Roane,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,111
+Roane,Precinct 4,U.S. House,2,ALEX X. MOONEY,REP,72
+Roane,Precinct 4,U.S. House,2,DAVY JONES,LIB,6
+Roane,Precinct 4,U.S. House,2,ED RABEL,IND,8
+Roane,Precinct 4,U.S. House,2,NICK CASEY,DEM,92
+Roane,Precinct 4,State Senate,3,DAVID C. NOHE,REP,66
+Roane,Precinct 4,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,99
+Roane,Precinct 4,State House,11,BOB ASHLEY,REP,127
+Roane,Precinct 4,State House,11,MARK MYERS,MTN,21
+Roane,Precinct 4,County Commission/County Council,44,MERLIN SHAMBLIN,REP,126
+Roane,Precinct 4,County Commission/County Council,44,RODNEY COX,DEM,67
+Roane,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,5
+Roane,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Roane,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,84
+Roane,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,0
+Roane,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,162
+Roane,Precinct 5,U.S. House,2,ALEX X. MOONEY,REP,112
+Roane,Precinct 5,U.S. House,2,DAVY JONES,LIB,7
+Roane,Precinct 5,U.S. House,2,ED RABEL,IND,10
+Roane,Precinct 5,U.S. House,2,NICK CASEY,DEM,108
+Roane,Precinct 5,State Senate,3,DAVID C. NOHE,REP,119
+Roane,Precinct 5,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,112
+Roane,Precinct 5,State House,11,BOB ASHLEY,REP,175
+Roane,Precinct 5,State House,11,MARK MYERS,MTN,43
+Roane,Precinct 5,County Commission/County Council,44,MERLIN SHAMBLIN,REP,172
+Roane,Precinct 5,County Commission/County Council,44,RODNEY COX,DEM,82
+Roane,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,3
+Roane,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Roane,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,79
+Roane,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,0
+Roane,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,102
+Roane,Precinct 6,U.S. House,2,ALEX X. MOONEY,REP,64
+Roane,Precinct 6,U.S. House,2,DAVY JONES,LIB,6
+Roane,Precinct 6,U.S. House,2,ED RABEL,IND,10
+Roane,Precinct 6,U.S. House,2,NICK CASEY,DEM,92
+Roane,Precinct 6,State Senate,3,DAVID C. NOHE,REP,70
+Roane,Precinct 6,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,97
+Roane,Precinct 6,State House,11,BOB ASHLEY,REP,117
+Roane,Precinct 6,State House,11,MARK MYERS,MTN,30
+Roane,Precinct 6,County Commission/County Council,44,MERLIN SHAMBLIN,REP,107
+Roane,Precinct 6,County Commission/County Council,44,RODNEY COX,DEM,74
+Roane,Precinct 10,U.S. Senate,,BOB HENRY BABER,MTN,2
+Roane,Precinct 10,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Roane,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,34
+Roane,Precinct 10,U.S. Senate,,PHIL HUDOK,CST,2
+Roane,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,128
+Roane,Precinct 10,U.S. House,2,ALEX X. MOONEY,REP,91
+Roane,Precinct 10,U.S. House,2,DAVY JONES,LIB,12
+Roane,Precinct 10,U.S. House,2,ED RABEL,IND,8
+Roane,Precinct 10,U.S. House,2,NICK CASEY,DEM,52
+Roane,Precinct 10,State Senate,4,MIKE HALL,REP,134
+Roane,Precinct 10,State House,11,BOB ASHLEY,REP,126
+Roane,Precinct 10,State House,11,MARK MYERS,MTN,29
+Roane,Precinct 10,County Commission/County Council,44,MERLIN SHAMBLIN,REP,107
+Roane,Precinct 10,County Commission/County Council,44,RODNEY COX,DEM,59
+Roane,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,3
+Roane,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Roane,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,102
+Roane,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,0
+Roane,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,161
+Roane,Precinct 11,U.S. House,2,ALEX X. MOONEY,REP,114
+Roane,Precinct 11,U.S. House,2,DAVY JONES,LIB,14
+Roane,Precinct 11,U.S. House,2,ED RABEL,IND,6
+Roane,Precinct 11,U.S. House,2,NICK CASEY,DEM,121
+Roane,Precinct 11,State Senate,4,MIKE HALL,REP,177
+Roane,Precinct 11,State House,11,BOB ASHLEY,REP,191
+Roane,Precinct 11,State House,11,MARK MYERS,MTN,58
+Roane,Precinct 11,County Commission/County Council,44,MERLIN SHAMBLIN,REP,155
+Roane,Precinct 11,County Commission/County Council,44,RODNEY COX,DEM,111
+Roane,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,0
+Roane,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Roane,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,16
+Roane,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,0
+Roane,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,34
+Roane,Precinct 12,U.S. House,2,ALEX X. MOONEY,REP,26
+Roane,Precinct 12,U.S. House,2,DAVY JONES,LIB,2
+Roane,Precinct 12,U.S. House,2,ED RABEL,IND,1
+Roane,Precinct 12,U.S. House,2,NICK CASEY,DEM,21
+Roane,Precinct 12,State Senate,4,MIKE HALL,REP,39
+Roane,Precinct 12,State House,11,BOB ASHLEY,REP,42
+Roane,Precinct 12,State House,11,MARK MYERS,MTN,5
+Roane,Precinct 12,County Commission/County Council,44,MERLIN SHAMBLIN,REP,29
+Roane,Precinct 12,County Commission/County Council,44,RODNEY COX,DEM,20
+Roane,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,5
+Roane,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Roane,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,47
+Roane,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,1
+Roane,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,82
+Roane,Precinct 15,U.S. House,2,ALEX X. MOONEY,REP,62
+Roane,Precinct 15,U.S. House,2,DAVY JONES,LIB,9
+Roane,Precinct 15,U.S. House,2,ED RABEL,IND,4
+Roane,Precinct 15,U.S. House,2,NICK CASEY,DEM,49
+Roane,Precinct 15,State Senate,3,DAVID C. NOHE,REP,47
+Roane,Precinct 15,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,69
+Roane,Precinct 15,State House,11,BOB ASHLEY,REP,88
+Roane,Precinct 15,State House,11,MARK MYERS,MTN,33
+Roane,Precinct 15,County Commission/County Council,44,MERLIN SHAMBLIN,REP,122
+Roane,Precinct 15,County Commission/County Council,44,RODNEY COX,DEM,18
+Roane,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,4
+Roane,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Roane,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,75
+Roane,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,0
+Roane,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,106
+Roane,Precinct 16,U.S. House,2,ALEX X. MOONEY,REP,70
+Roane,Precinct 16,U.S. House,2,DAVY JONES,LIB,8
+Roane,Precinct 16,U.S. House,2,ED RABEL,IND,5
+Roane,Precinct 16,U.S. House,2,NICK CASEY,DEM,99
+Roane,Precinct 16,State Senate,3,DAVID C. NOHE,REP,66
+Roane,Precinct 16,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,108
+Roane,Precinct 16,State House,11,BOB ASHLEY,REP,133
+Roane,Precinct 16,State House,11,MARK MYERS,MTN,29
+Roane,Precinct 16,County Commission/County Council,44,MERLIN SHAMBLIN,REP,130
+Roane,Precinct 16,County Commission/County Council,44,RODNEY COX,DEM,58
+Roane,Precinct 18,U.S. Senate,,BOB HENRY BABER,MTN,3
+Roane,Precinct 18,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Roane,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,69
+Roane,Precinct 18,U.S. Senate,,PHIL HUDOK,CST,0
+Roane,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,71
+Roane,Precinct 18,U.S. House,2,ALEX X. MOONEY,REP,40
+Roane,Precinct 18,U.S. House,2,DAVY JONES,LIB,6
+Roane,Precinct 18,U.S. House,2,ED RABEL,IND,4
+Roane,Precinct 18,U.S. House,2,NICK CASEY,DEM,84
+Roane,Precinct 18,State Senate,4,MIKE HALL,REP,90
+Roane,Precinct 18,State House,11,BOB ASHLEY,REP,99
+Roane,Precinct 18,State House,11,MARK MYERS,MTN,23
+Roane,Precinct 18,County Commission/County Council,44,MERLIN SHAMBLIN,REP,57
+Roane,Precinct 18,County Commission/County Council,44,RODNEY COX,DEM,83
+Roane,Precinct 19,U.S. Senate,,BOB HENRY BABER,MTN,1
+Roane,Precinct 19,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Roane,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,30
+Roane,Precinct 19,U.S. Senate,,PHIL HUDOK,CST,0
+Roane,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,37
+Roane,Precinct 19,U.S. House,2,ALEX X. MOONEY,REP,23
+Roane,Precinct 19,U.S. House,2,DAVY JONES,LIB,4
+Roane,Precinct 19,U.S. House,2,ED RABEL,IND,5
+Roane,Precinct 19,U.S. House,2,NICK CASEY,DEM,32
+Roane,Precinct 19,State Senate,4,MIKE HALL,REP,41
+Roane,Precinct 19,State House,11,BOB ASHLEY,REP,47
+Roane,Precinct 19,State House,11,MARK MYERS,MTN,13
+Roane,Precinct 19,County Commission/County Council,44,MERLIN SHAMBLIN,REP,35
+Roane,Precinct 19,County Commission/County Council,44,RODNEY COX,DEM,34
+Roane,Precinct 20,U.S. Senate,,BOB HENRY BABER,MTN,2
+Roane,Precinct 20,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Roane,Precinct 20,U.S. Senate,,NATALIE TENNANT,DEM,63
+Roane,Precinct 20,U.S. Senate,,PHIL HUDOK,CST,2
+Roane,Precinct 20,U.S. Senate,,SHELLEY MOORE CAPITO,REP,124
+Roane,Precinct 20,U.S. House,2,ALEX X. MOONEY,REP,83
+Roane,Precinct 20,U.S. House,2,DAVY JONES,LIB,7
+Roane,Precinct 20,U.S. House,2,ED RABEL,IND,5
+Roane,Precinct 20,U.S. House,2,NICK CASEY,DEM,78
+Roane,Precinct 20,State Senate,4,MIKE HALL,REP,130
+Roane,Precinct 20,State House,11,BOB ASHLEY,REP,141
+Roane,Precinct 20,State House,11,MARK MYERS,MTN,26
+Roane,Precinct 20,County Commission/County Council,44,MERLIN SHAMBLIN,REP,86
+Roane,Precinct 20,County Commission/County Council,44,RODNEY COX,DEM,97
+Roane,Precinct 21,U.S. Senate,,BOB HENRY BABER,MTN,3
+Roane,Precinct 21,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Roane,Precinct 21,U.S. Senate,,NATALIE TENNANT,DEM,31
+Roane,Precinct 21,U.S. Senate,,PHIL HUDOK,CST,0
+Roane,Precinct 21,U.S. Senate,,SHELLEY MOORE CAPITO,REP,60
+Roane,Precinct 21,U.S. House,2,ALEX X. MOONEY,REP,37
+Roane,Precinct 21,U.S. House,2,DAVY JONES,LIB,6
+Roane,Precinct 21,U.S. House,2,ED RABEL,IND,6
+Roane,Precinct 21,U.S. House,2,NICK CASEY,DEM,41
+Roane,Precinct 21,State Senate,4,MIKE HALL,REP,64
+Roane,Precinct 21,State House,11,BOB ASHLEY,REP,73
+Roane,Precinct 21,State House,11,MARK MYERS,MTN,14
+Roane,Precinct 21,County Commission/County Council,44,MERLIN SHAMBLIN,REP,49
+Roane,Precinct 21,County Commission/County Council,44,RODNEY COX,DEM,40
+Roane,Precinct 22,U.S. Senate,,BOB HENRY BABER,MTN,7
+Roane,Precinct 22,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Roane,Precinct 22,U.S. Senate,,NATALIE TENNANT,DEM,75
+Roane,Precinct 22,U.S. Senate,,PHIL HUDOK,CST,0
+Roane,Precinct 22,U.S. Senate,,SHELLEY MOORE CAPITO,REP,118
+Roane,Precinct 22,U.S. House,2,ALEX X. MOONEY,REP,89
+Roane,Precinct 22,U.S. House,2,DAVY JONES,LIB,8
+Roane,Precinct 22,U.S. House,2,ED RABEL,IND,6
+Roane,Precinct 22,U.S. House,2,NICK CASEY,DEM,93
+Roane,Precinct 22,State Senate,4,MIKE HALL,REP,137
+Roane,Precinct 22,State House,11,BOB ASHLEY,REP,144
+Roane,Precinct 22,State House,11,MARK MYERS,MTN,42
+Roane,Precinct 22,County Commission/County Council,44,MERLIN SHAMBLIN,REP,107
+Roane,Precinct 22,County Commission/County Council,44,RODNEY COX,DEM,95
+Roane,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,10
+Roane,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Roane,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,119
+Roane,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,0
+Roane,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,171
+Roane,Precinct 23,U.S. House,2,ALEX X. MOONEY,REP,98
+Roane,Precinct 23,U.S. House,2,DAVY JONES,LIB,15
+Roane,Precinct 23,U.S. House,2,ED RABEL,IND,15
+Roane,Precinct 23,U.S. House,2,NICK CASEY,DEM,153
+Roane,Precinct 23,State Senate,4,MIKE HALL,REP,195
+Roane,Precinct 23,State House,11,BOB ASHLEY,REP,208
+Roane,Precinct 23,State House,11,MARK MYERS,MTN,53
+Roane,Precinct 23,County Commission/County Council,44,MERLIN SHAMBLIN,REP,150
+Roane,Precinct 23,County Commission/County Council,44,RODNEY COX,DEM,143
+Roane,Precinct 25,U.S. Senate,,BOB HENRY BABER,MTN,11
+Roane,Precinct 25,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Roane,Precinct 25,U.S. Senate,,NATALIE TENNANT,DEM,100
+Roane,Precinct 25,U.S. Senate,,PHIL HUDOK,CST,1
+Roane,Precinct 25,U.S. Senate,,SHELLEY MOORE CAPITO,REP,202
+Roane,Precinct 25,U.S. House,2,ALEX X. MOONEY,REP,146
+Roane,Precinct 25,U.S. House,2,DAVY JONES,LIB,20
+Roane,Precinct 25,U.S. House,2,ED RABEL,IND,17
+Roane,Precinct 25,U.S. House,2,NICK CASEY,DEM,121
+Roane,Precinct 25,State Senate,3,DAVID C. NOHE,REP,131
+Roane,Precinct 25,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,144
+Roane,Precinct 25,State House,11,BOB ASHLEY,REP,216
+Roane,Precinct 25,State House,11,MARK MYERS,MTN,75
+Roane,Precinct 25,County Commission/County Council,44,MERLIN SHAMBLIN,REP,175
+Roane,Precinct 25,County Commission/County Council,44,RODNEY COX,DEM,140
+Roane,Precinct 28,U.S. Senate,,BOB HENRY BABER,MTN,8
+Roane,Precinct 28,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Roane,Precinct 28,U.S. Senate,,NATALIE TENNANT,DEM,100
+Roane,Precinct 28,U.S. Senate,,PHIL HUDOK,CST,1
+Roane,Precinct 28,U.S. Senate,,SHELLEY MOORE CAPITO,REP,140
+Roane,Precinct 28,U.S. House,2,ALEX X. MOONEY,REP,101
+Roane,Precinct 28,U.S. House,2,DAVY JONES,LIB,12
+Roane,Precinct 28,U.S. House,2,ED RABEL,IND,11
+Roane,Precinct 28,U.S. House,2,NICK CASEY,DEM,120
+Roane,Precinct 28,State Senate,3,DAVID C. NOHE,REP,91
+Roane,Precinct 28,State Senate,3,"ROBERT ""ROBIN"" WILSON JR.",DEM,141
+Roane,Precinct 28,State House,11,BOB ASHLEY,REP,178
+Roane,Precinct 28,State House,11,MARK MYERS,MTN,54
+Roane,Precinct 28,County Commission/County Council,44,MERLIN SHAMBLIN,REP,131
+Roane,Precinct 28,County Commission/County Council,44,RODNEY COX,DEM,118
+Roane,Precinct 29,U.S. Senate,,BOB HENRY BABER,MTN,3
+Roane,Precinct 29,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Roane,Precinct 29,U.S. Senate,,NATALIE TENNANT,DEM,69
+Roane,Precinct 29,U.S. Senate,,PHIL HUDOK,CST,0
+Roane,Precinct 29,U.S. Senate,,SHELLEY MOORE CAPITO,REP,151
+Roane,Precinct 29,U.S. House,2,ALEX X. MOONEY,REP,93
+Roane,Precinct 29,U.S. House,2,DAVY JONES,LIB,10
+Roane,Precinct 29,U.S. House,2,ED RABEL,IND,12
+Roane,Precinct 29,U.S. House,2,NICK CASEY,DEM,97
+Roane,Precinct 29,State Senate,4,MIKE HALL,REP,147
+Roane,Precinct 29,State House,11,BOB ASHLEY,REP,159
+Roane,Precinct 29,State House,11,MARK MYERS,MTN,33
+Roane,Precinct 29,County Commission/County Council,44,MERLIN SHAMBLIN,REP,108
+Roane,Precinct 29,County Commission/County Council,44,RODNEY COX,DEM,105
+Roane,Precinct 30,U.S. Senate,,BOB HENRY BABER,MTN,3
+Roane,Precinct 30,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Roane,Precinct 30,U.S. Senate,,NATALIE TENNANT,DEM,89
+Roane,Precinct 30,U.S. Senate,,PHIL HUDOK,CST,0
+Roane,Precinct 30,U.S. Senate,,SHELLEY MOORE CAPITO,REP,196
+Roane,Precinct 30,U.S. House,2,ALEX X. MOONEY,REP,129
+Roane,Precinct 30,U.S. House,2,DAVY JONES,LIB,16
+Roane,Precinct 30,U.S. House,2,ED RABEL,IND,14
+Roane,Precinct 30,U.S. House,2,NICK CASEY,DEM,127
+Roane,Precinct 30,State Senate,4,MIKE HALL,REP,216
+Roane,Precinct 30,State House,11,BOB ASHLEY,REP,226
+Roane,Precinct 30,State House,11,MARK MYERS,MTN,43
+Roane,Precinct 30,County Commission/County Council,44,MERLIN SHAMBLIN,REP,147
+Roane,Precinct 30,County Commission/County Council,44,RODNEY COX,DEM,142
+Roane,Precinct 32,U.S. Senate,,BOB HENRY BABER,MTN,1
+Roane,Precinct 32,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Roane,Precinct 32,U.S. Senate,,NATALIE TENNANT,DEM,56
+Roane,Precinct 32,U.S. Senate,,PHIL HUDOK,CST,0
+Roane,Precinct 32,U.S. Senate,,SHELLEY MOORE CAPITO,REP,88
+Roane,Precinct 32,U.S. House,2,ALEX X. MOONEY,REP,58
+Roane,Precinct 32,U.S. House,2,DAVY JONES,LIB,10
+Roane,Precinct 32,U.S. House,2,ED RABEL,IND,10
+Roane,Precinct 32,U.S. House,2,NICK CASEY,DEM,68
+Roane,Precinct 32,State Senate,4,MIKE HALL,REP,101
+Roane,Precinct 32,State House,11,BOB ASHLEY,REP,97
+Roane,Precinct 32,State House,11,MARK MYERS,MTN,39
+Roane,Precinct 32,County Commission/County Council,44,MERLIN SHAMBLIN,REP,69
+Roane,Precinct 32,County Commission/County Council,44,RODNEY COX,DEM,72

@@ -1,0 +1,539 @@
+county,precinct,office,district,candidate,party,votes
+Ohio,Precinct 4,U.S. Senate,,BOB HENRY BABER,MTN,0
+Ohio,Precinct 4,U.S. Senate,,JOHN S. BUCKLEY,LIB,12
+Ohio,Precinct 4,U.S. Senate,,NATALIE TENNANT,DEM,217
+Ohio,Precinct 4,U.S. Senate,,PHIL HUDOK,CST,0
+Ohio,Precinct 4,U.S. Senate,,SHELLEY MOORE CAPITO,REP,305
+Ohio,Precinct 4,U.S. House,1,DAVID B. MCKINLEY,REP,384
+Ohio,Precinct 4,U.S. House,1,GLEN B GAINER III,DEM,136
+Ohio,Precinct 4,State Senate,1,ROCKY FITZSIMMONS,DEM,356
+Ohio,Precinct 4,State Senate,1,RYAN FERNS,REP,182
+Ohio,Precinct 4,State House,3,DOLPH SANTORINE,REP,133
+Ohio,Precinct 4,State House,3,ERIKKA STORCH,REP,327
+Ohio,Precinct 4,State House,3,HOLLI SMITH,DEM,229
+Ohio,Precinct 4,State House,3,SHAWN FLUHARTY,DEM,302
+Ohio,Precinct 4,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,426
+Ohio,Precinct 4,County Commission/County Council,35,TIM MCCORMICK,DEM,462
+Ohio,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,11
+Ohio,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,11
+Ohio,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,181
+Ohio,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,2
+Ohio,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,243
+Ohio,Precinct 5,U.S. House,1,DAVID B. MCKINLEY,REP,301
+Ohio,Precinct 5,U.S. House,1,GLEN B GAINER III,DEM,140
+Ohio,Precinct 5,State Senate,1,ROCKY FITZSIMMONS,DEM,304
+Ohio,Precinct 5,State Senate,1,RYAN FERNS,REP,147
+Ohio,Precinct 5,State House,3,DOLPH SANTORINE,REP,117
+Ohio,Precinct 5,State House,3,ERIKKA STORCH,REP,236
+Ohio,Precinct 5,State House,3,HOLLI SMITH,DEM,216
+Ohio,Precinct 5,State House,3,SHAWN FLUHARTY,DEM,253
+Ohio,Precinct 5,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,365
+Ohio,Precinct 5,County Commission/County Council,35,TIM MCCORMICK,DEM,379
+Ohio,Precinct 10A,U.S. Senate,,BOB HENRY BABER,MTN,0
+Ohio,Precinct 10A,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Ohio,Precinct 10A,U.S. Senate,,NATALIE TENNANT,DEM,70
+Ohio,Precinct 10A,U.S. Senate,,PHIL HUDOK,CST,1
+Ohio,Precinct 10A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,195
+Ohio,Precinct 10A,U.S. House,1,DAVID B. MCKINLEY,REP,219
+Ohio,Precinct 10A,U.S. House,1,GLEN B GAINER III,DEM,41
+Ohio,Precinct 10A,State Senate,1,ROCKY FITZSIMMONS,DEM,142
+Ohio,Precinct 10A,State Senate,1,RYAN FERNS,REP,122
+Ohio,Precinct 10A,State House,3,DOLPH SANTORINE,REP,92
+Ohio,Precinct 10A,State House,3,ERIKKA STORCH,REP,203
+Ohio,Precinct 10A,State House,3,HOLLI SMITH,DEM,78
+Ohio,Precinct 10A,State House,3,SHAWN FLUHARTY,DEM,112
+Ohio,Precinct 10A,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,196
+Ohio,Precinct 10A,County Commission/County Council,35,TIM MCCORMICK,DEM,226
+Ohio,Precinct 11A,U.S. Senate,,BOB HENRY BABER,MTN,1
+Ohio,Precinct 11A,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Ohio,Precinct 11A,U.S. Senate,,NATALIE TENNANT,DEM,56
+Ohio,Precinct 11A,U.S. Senate,,PHIL HUDOK,CST,1
+Ohio,Precinct 11A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,98
+Ohio,Precinct 11A,U.S. House,1,DAVID B. MCKINLEY,REP,121
+Ohio,Precinct 11A,U.S. House,1,GLEN B GAINER III,DEM,35
+Ohio,Precinct 11A,State Senate,1,ROCKY FITZSIMMONS,DEM,95
+Ohio,Precinct 11A,State Senate,1,RYAN FERNS,REP,65
+Ohio,Precinct 11A,State House,3,DOLPH SANTORINE,REP,52
+Ohio,Precinct 11A,State House,3,ERIKKA STORCH,REP,114
+Ohio,Precinct 11A,State House,3,HOLLI SMITH,DEM,52
+Ohio,Precinct 11A,State House,3,SHAWN FLUHARTY,DEM,68
+Ohio,Precinct 11A,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,132
+Ohio,Precinct 11A,County Commission/County Council,35,TIM MCCORMICK,DEM,135
+Ohio,Precinct 12A,U.S. Senate,,BOB HENRY BABER,MTN,6
+Ohio,Precinct 12A,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Ohio,Precinct 12A,U.S. Senate,,NATALIE TENNANT,DEM,70
+Ohio,Precinct 12A,U.S. Senate,,PHIL HUDOK,CST,2
+Ohio,Precinct 12A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,231
+Ohio,Precinct 12A,U.S. House,1,DAVID B. MCKINLEY,REP,245
+Ohio,Precinct 12A,U.S. House,1,GLEN B GAINER III,DEM,62
+Ohio,Precinct 12A,State Senate,1,ROCKY FITZSIMMONS,DEM,140
+Ohio,Precinct 12A,State Senate,1,RYAN FERNS,REP,172
+Ohio,Precinct 12A,State House,3,DOLPH SANTORINE,REP,135
+Ohio,Precinct 12A,State House,3,ERIKKA STORCH,REP,227
+Ohio,Precinct 12A,State House,3,HOLLI SMITH,DEM,106
+Ohio,Precinct 12A,State House,3,SHAWN FLUHARTY,DEM,95
+Ohio,Precinct 12A,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,211
+Ohio,Precinct 12A,County Commission/County Council,35,TIM MCCORMICK,DEM,225
+Ohio,Precinct 13A,U.S. Senate,,BOB HENRY BABER,MTN,1
+Ohio,Precinct 13A,U.S. Senate,,JOHN S. BUCKLEY,LIB,9
+Ohio,Precinct 13A,U.S. Senate,,NATALIE TENNANT,DEM,138
+Ohio,Precinct 13A,U.S. Senate,,PHIL HUDOK,CST,2
+Ohio,Precinct 13A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,307
+Ohio,Precinct 13A,U.S. House,1,DAVID B. MCKINLEY,REP,346
+Ohio,Precinct 13A,U.S. House,1,GLEN B GAINER III,DEM,93
+Ohio,Precinct 13A,State Senate,1,ROCKY FITZSIMMONS,DEM,225
+Ohio,Precinct 13A,State Senate,1,RYAN FERNS,REP,226
+Ohio,Precinct 13A,State House,3,DOLPH SANTORINE,REP,163
+Ohio,Precinct 13A,State House,3,ERIKKA STORCH,REP,328
+Ohio,Precinct 13A,State House,3,HOLLI SMITH,DEM,168
+Ohio,Precinct 13A,State House,3,SHAWN FLUHARTY,DEM,156
+Ohio,Precinct 13A,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,340
+Ohio,Precinct 13A,County Commission/County Council,35,TIM MCCORMICK,DEM,348
+Ohio,Precinct 16A,U.S. Senate,,BOB HENRY BABER,MTN,5
+Ohio,Precinct 16A,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Ohio,Precinct 16A,U.S. Senate,,NATALIE TENNANT,DEM,101
+Ohio,Precinct 16A,U.S. Senate,,PHIL HUDOK,CST,2
+Ohio,Precinct 16A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,373
+Ohio,Precinct 16A,U.S. House,1,DAVID B. MCKINLEY,REP,383
+Ohio,Precinct 16A,U.S. House,1,GLEN B GAINER III,DEM,87
+Ohio,Precinct 16A,State Senate,1,ROCKY FITZSIMMONS,DEM,164
+Ohio,Precinct 16A,State Senate,1,RYAN FERNS,REP,318
+Ohio,Precinct 16A,State House,3,DOLPH SANTORINE,REP,215
+Ohio,Precinct 16A,State House,3,ERIKKA STORCH,REP,365
+Ohio,Precinct 16A,State House,3,HOLLI SMITH,DEM,138
+Ohio,Precinct 16A,State House,3,SHAWN FLUHARTY,DEM,135
+Ohio,Precinct 16A,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,319
+Ohio,Precinct 16A,County Commission/County Council,35,TIM MCCORMICK,DEM,326
+Ohio,Precinct 20,U.S. Senate,,BOB HENRY BABER,MTN,1
+Ohio,Precinct 20,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Ohio,Precinct 20,U.S. Senate,,NATALIE TENNANT,DEM,123
+Ohio,Precinct 20,U.S. Senate,,PHIL HUDOK,CST,0
+Ohio,Precinct 20,U.S. Senate,,SHELLEY MOORE CAPITO,REP,218
+Ohio,Precinct 20,U.S. House,1,DAVID B. MCKINLEY,REP,255
+Ohio,Precinct 20,U.S. House,1,GLEN B GAINER III,DEM,81
+Ohio,Precinct 20,State Senate,1,ROCKY FITZSIMMONS,DEM,189
+Ohio,Precinct 20,State Senate,1,RYAN FERNS,REP,153
+Ohio,Precinct 20,State House,3,DOLPH SANTORINE,REP,110
+Ohio,Precinct 20,State House,3,ERIKKA STORCH,REP,234
+Ohio,Precinct 20,State House,3,HOLLI SMITH,DEM,125
+Ohio,Precinct 20,State House,3,SHAWN FLUHARTY,DEM,148
+Ohio,Precinct 20,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,255
+Ohio,Precinct 20,County Commission/County Council,35,TIM MCCORMICK,DEM,258
+Ohio,Precinct 24,U.S. Senate,,BOB HENRY BABER,MTN,2
+Ohio,Precinct 24,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Ohio,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,72
+Ohio,Precinct 24,U.S. Senate,,PHIL HUDOK,CST,0
+Ohio,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,72
+Ohio,Precinct 24,U.S. House,1,DAVID B. MCKINLEY,REP,91
+Ohio,Precinct 24,U.S. House,1,GLEN B GAINER III,DEM,46
+Ohio,Precinct 24,State Senate,1,ROCKY FITZSIMMONS,DEM,87
+Ohio,Precinct 24,State Senate,1,RYAN FERNS,REP,58
+Ohio,Precinct 24,State House,3,DOLPH SANTORINE,REP,44
+Ohio,Precinct 24,State House,3,ERIKKA STORCH,REP,81
+Ohio,Precinct 24,State House,3,HOLLI SMITH,DEM,63
+Ohio,Precinct 24,State House,3,SHAWN FLUHARTY,DEM,72
+Ohio,Precinct 24,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,114
+Ohio,Precinct 24,County Commission/County Council,35,TIM MCCORMICK,DEM,123
+Ohio,Precinct 28,U.S. Senate,,BOB HENRY BABER,MTN,6
+Ohio,Precinct 28,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Ohio,Precinct 28,U.S. Senate,,NATALIE TENNANT,DEM,117
+Ohio,Precinct 28,U.S. Senate,,PHIL HUDOK,CST,2
+Ohio,Precinct 28,U.S. Senate,,SHELLEY MOORE CAPITO,REP,72
+Ohio,Precinct 28,U.S. House,1,DAVID B. MCKINLEY,REP,93
+Ohio,Precinct 28,U.S. House,1,GLEN B GAINER III,DEM,92
+Ohio,Precinct 28,State Senate,1,ROCKY FITZSIMMONS,DEM,133
+Ohio,Precinct 28,State Senate,1,RYAN FERNS,REP,62
+Ohio,Precinct 28,State House,3,DOLPH SANTORINE,REP,33
+Ohio,Precinct 28,State House,3,ERIKKA STORCH,REP,92
+Ohio,Precinct 28,State House,3,HOLLI SMITH,DEM,104
+Ohio,Precinct 28,State House,3,SHAWN FLUHARTY,DEM,122
+Ohio,Precinct 28,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,166
+Ohio,Precinct 28,County Commission/County Council,35,TIM MCCORMICK,DEM,168
+Ohio,Precinct 31,U.S. Senate,,BOB HENRY BABER,MTN,1
+Ohio,Precinct 31,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Ohio,Precinct 31,U.S. Senate,,NATALIE TENNANT,DEM,36
+Ohio,Precinct 31,U.S. Senate,,PHIL HUDOK,CST,0
+Ohio,Precinct 31,U.S. Senate,,SHELLEY MOORE CAPITO,REP,63
+Ohio,Precinct 31,U.S. House,1,DAVID B. MCKINLEY,REP,75
+Ohio,Precinct 31,U.S. House,1,GLEN B GAINER III,DEM,21
+Ohio,Precinct 31,State Senate,1,ROCKY FITZSIMMONS,DEM,57
+Ohio,Precinct 31,State Senate,1,RYAN FERNS,REP,43
+Ohio,Precinct 31,State House,3,DOLPH SANTORINE,REP,33
+Ohio,Precinct 31,State House,3,ERIKKA STORCH,REP,71
+Ohio,Precinct 31,State House,3,HOLLI SMITH,DEM,45
+Ohio,Precinct 31,State House,3,SHAWN FLUHARTY,DEM,34
+Ohio,Precinct 31,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,77
+Ohio,Precinct 31,County Commission/County Council,35,TIM MCCORMICK,DEM,82
+Ohio,Precinct 36,U.S. Senate,,BOB HENRY BABER,MTN,4
+Ohio,Precinct 36,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Ohio,Precinct 36,U.S. Senate,,NATALIE TENNANT,DEM,56
+Ohio,Precinct 36,U.S. Senate,,PHIL HUDOK,CST,0
+Ohio,Precinct 36,U.S. Senate,,SHELLEY MOORE CAPITO,REP,43
+Ohio,Precinct 36,U.S. House,1,DAVID B. MCKINLEY,REP,54
+Ohio,Precinct 36,U.S. House,1,GLEN B GAINER III,DEM,44
+Ohio,Precinct 36,State Senate,1,ROCKY FITZSIMMONS,DEM,59
+Ohio,Precinct 36,State Senate,1,RYAN FERNS,REP,47
+Ohio,Precinct 36,State House,3,DOLPH SANTORINE,REP,30
+Ohio,Precinct 36,State House,3,ERIKKA STORCH,REP,50
+Ohio,Precinct 36,State House,3,HOLLI SMITH,DEM,54
+Ohio,Precinct 36,State House,3,SHAWN FLUHARTY,DEM,56
+Ohio,Precinct 36,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,82
+Ohio,Precinct 36,County Commission/County Council,35,TIM MCCORMICK,DEM,87
+Ohio,Precinct 60,U.S. Senate,,BOB HENRY BABER,MTN,1
+Ohio,Precinct 60,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Ohio,Precinct 60,U.S. Senate,,NATALIE TENNANT,DEM,85
+Ohio,Precinct 60,U.S. Senate,,PHIL HUDOK,CST,1
+Ohio,Precinct 60,U.S. Senate,,SHELLEY MOORE CAPITO,REP,116
+Ohio,Precinct 60,U.S. House,1,DAVID B. MCKINLEY,REP,145
+Ohio,Precinct 60,U.S. House,1,GLEN B GAINER III,DEM,58
+Ohio,Precinct 60,State Senate,1,ROCKY FITZSIMMONS,DEM,128
+Ohio,Precinct 60,State Senate,1,RYAN FERNS,REP,79
+Ohio,Precinct 60,State House,3,DOLPH SANTORINE,REP,61
+Ohio,Precinct 60,State House,3,ERIKKA STORCH,REP,124
+Ohio,Precinct 60,State House,3,HOLLI SMITH,DEM,65
+Ohio,Precinct 60,State House,3,SHAWN FLUHARTY,DEM,107
+Ohio,Precinct 60,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,154
+Ohio,Precinct 60,County Commission/County Council,35,TIM MCCORMICK,DEM,157
+Ohio,Precinct 69,U.S. Senate,,BOB HENRY BABER,MTN,2
+Ohio,Precinct 69,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Ohio,Precinct 69,U.S. Senate,,NATALIE TENNANT,DEM,101
+Ohio,Precinct 69,U.S. Senate,,PHIL HUDOK,CST,1
+Ohio,Precinct 69,U.S. Senate,,SHELLEY MOORE CAPITO,REP,124
+Ohio,Precinct 69,U.S. House,1,DAVID B. MCKINLEY,REP,160
+Ohio,Precinct 69,U.S. House,1,GLEN B GAINER III,DEM,67
+Ohio,Precinct 69,State Senate,1,ROCKY FITZSIMMONS,DEM,126
+Ohio,Precinct 69,State Senate,1,RYAN FERNS,REP,108
+Ohio,Precinct 69,State House,3,DOLPH SANTORINE,REP,70
+Ohio,Precinct 69,State House,3,ERIKKA STORCH,REP,135
+Ohio,Precinct 69,State House,3,HOLLI SMITH,DEM,109
+Ohio,Precinct 69,State House,3,SHAWN FLUHARTY,DEM,112
+Ohio,Precinct 69,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,175
+Ohio,Precinct 69,County Commission/County Council,35,TIM MCCORMICK,DEM,196
+Ohio,Precinct 77,U.S. Senate,,BOB HENRY BABER,MTN,0
+Ohio,Precinct 77,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Ohio,Precinct 77,U.S. Senate,,NATALIE TENNANT,DEM,48
+Ohio,Precinct 77,U.S. Senate,,PHIL HUDOK,CST,1
+Ohio,Precinct 77,U.S. Senate,,SHELLEY MOORE CAPITO,REP,44
+Ohio,Precinct 77,U.S. House,1,DAVID B. MCKINLEY,REP,62
+Ohio,Precinct 77,U.S. House,1,GLEN B GAINER III,DEM,30
+Ohio,Precinct 77,State Senate,1,ROCKY FITZSIMMONS,DEM,57
+Ohio,Precinct 77,State Senate,1,RYAN FERNS,REP,35
+Ohio,Precinct 77,State House,3,DOLPH SANTORINE,REP,24
+Ohio,Precinct 77,State House,3,ERIKKA STORCH,REP,43
+Ohio,Precinct 77,State House,3,HOLLI SMITH,DEM,54
+Ohio,Precinct 77,State House,3,SHAWN FLUHARTY,DEM,44
+Ohio,Precinct 77,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,74
+Ohio,Precinct 77,County Commission/County Council,35,TIM MCCORMICK,DEM,74
+Ohio,Precinct 103A,U.S. Senate,,BOB HENRY BABER,MTN,3
+Ohio,Precinct 103A,U.S. Senate,,JOHN S. BUCKLEY,LIB,10
+Ohio,Precinct 103A,U.S. Senate,,NATALIE TENNANT,DEM,79
+Ohio,Precinct 103A,U.S. Senate,,PHIL HUDOK,CST,2
+Ohio,Precinct 103A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,119
+Ohio,Precinct 103A,U.S. House,1,DAVID B. MCKINLEY,REP,148
+Ohio,Precinct 103A,U.S. House,1,GLEN B GAINER III,DEM,60
+Ohio,Precinct 103A,State Senate,1,ROCKY FITZSIMMONS,DEM,120
+Ohio,Precinct 103A,State Senate,1,RYAN FERNS,REP,94
+Ohio,Precinct 103A,State House,4,DAVE HALL,DEM,85
+Ohio,Precinct 103A,State House,4,DAVID A. EVANS,REP,76
+Ohio,Precinct 103A,State House,4,MIKE FERRO,DEM,135
+Ohio,Precinct 103A,State House,4,RON MORRIS,REP,73
+Ohio,Precinct 103A,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,175
+Ohio,Precinct 103A,County Commission/County Council,35,TIM MCCORMICK,DEM,174
+Ohio,Precinct 104A,U.S. Senate,,BOB HENRY BABER,MTN,3
+Ohio,Precinct 104A,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Ohio,Precinct 104A,U.S. Senate,,NATALIE TENNANT,DEM,130
+Ohio,Precinct 104A,U.S. Senate,,PHIL HUDOK,CST,2
+Ohio,Precinct 104A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,178
+Ohio,Precinct 104A,U.S. House,1,DAVID B. MCKINLEY,REP,218
+Ohio,Precinct 104A,U.S. House,1,GLEN B GAINER III,DEM,85
+Ohio,Precinct 104A,State Senate,1,ROCKY FITZSIMMONS,DEM,164
+Ohio,Precinct 104A,State Senate,1,RYAN FERNS,REP,143
+Ohio,Precinct 104A,State House,3,DOLPH SANTORINE,REP,87
+Ohio,Precinct 104A,State House,3,ERIKKA STORCH,REP,190
+Ohio,Precinct 104A,State House,3,HOLLI SMITH,DEM,135
+Ohio,Precinct 104A,State House,3,SHAWN FLUHARTY,DEM,141
+Ohio,Precinct 104A,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,245
+Ohio,Precinct 104A,County Commission/County Council,35,TIM MCCORMICK,DEM,263
+Ohio,Precinct 107A,U.S. Senate,,BOB HENRY BABER,MTN,1
+Ohio,Precinct 107A,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Ohio,Precinct 107A,U.S. Senate,,NATALIE TENNANT,DEM,144
+Ohio,Precinct 107A,U.S. Senate,,PHIL HUDOK,CST,2
+Ohio,Precinct 107A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,356
+Ohio,Precinct 107A,U.S. House,1,DAVID B. MCKINLEY,REP,393
+Ohio,Precinct 107A,U.S. House,1,GLEN B GAINER III,DEM,104
+Ohio,Precinct 107A,State Senate,1,ROCKY FITZSIMMONS,DEM,200
+Ohio,Precinct 107A,State Senate,1,RYAN FERNS,REP,302
+Ohio,Precinct 107A,State House,3,DOLPH SANTORINE,REP,189
+Ohio,Precinct 107A,State House,3,ERIKKA STORCH,REP,380
+Ohio,Precinct 107A,State House,3,HOLLI SMITH,DEM,168
+Ohio,Precinct 107A,State House,3,SHAWN FLUHARTY,DEM,167
+Ohio,Precinct 107A,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,348
+Ohio,Precinct 107A,County Commission/County Council,35,TIM MCCORMICK,DEM,376
+Ohio,Precinct 108A,U.S. Senate,,BOB HENRY BABER,MTN,3
+Ohio,Precinct 108A,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Ohio,Precinct 108A,U.S. Senate,,NATALIE TENNANT,DEM,129
+Ohio,Precinct 108A,U.S. Senate,,PHIL HUDOK,CST,0
+Ohio,Precinct 108A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,324
+Ohio,Precinct 108A,U.S. House,1,DAVID B. MCKINLEY,REP,352
+Ohio,Precinct 108A,U.S. House,1,GLEN B GAINER III,DEM,82
+Ohio,Precinct 108A,State Senate,1,ROCKY FITZSIMMONS,DEM,216
+Ohio,Precinct 108A,State Senate,1,RYAN FERNS,REP,233
+Ohio,Precinct 108A,State House,3,DOLPH SANTORINE,REP,174
+Ohio,Precinct 108A,State House,3,ERIKKA STORCH,REP,339
+Ohio,Precinct 108A,State House,3,HOLLI SMITH,DEM,147
+Ohio,Precinct 108A,State House,3,SHAWN FLUHARTY,DEM,159
+Ohio,Precinct 108A,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,316
+Ohio,Precinct 108A,County Commission/County Council,35,TIM MCCORMICK,DEM,331
+Ohio,Precinct 113,U.S. Senate,,BOB HENRY BABER,MTN,6
+Ohio,Precinct 113,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Ohio,Precinct 113,U.S. Senate,,NATALIE TENNANT,DEM,118
+Ohio,Precinct 113,U.S. Senate,,PHIL HUDOK,CST,0
+Ohio,Precinct 113,U.S. Senate,,SHELLEY MOORE CAPITO,REP,327
+Ohio,Precinct 113,U.S. House,1,DAVID B. MCKINLEY,REP,343
+Ohio,Precinct 113,U.S. House,1,GLEN B GAINER III,DEM,94
+Ohio,Precinct 113,State Senate,1,ROCKY FITZSIMMONS,DEM,185
+Ohio,Precinct 113,State Senate,1,RYAN FERNS,REP,271
+Ohio,Precinct 113,State House,3,DOLPH SANTORINE,REP,192
+Ohio,Precinct 113,State House,3,ERIKKA STORCH,REP,349
+Ohio,Precinct 113,State House,3,HOLLI SMITH,DEM,127
+Ohio,Precinct 113,State House,3,SHAWN FLUHARTY,DEM,124
+Ohio,Precinct 113,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,295
+Ohio,Precinct 113,County Commission/County Council,35,TIM MCCORMICK,DEM,294
+Ohio,Precinct 115,U.S. Senate,,BOB HENRY BABER,MTN,3
+Ohio,Precinct 115,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Ohio,Precinct 115,U.S. Senate,,NATALIE TENNANT,DEM,122
+Ohio,Precinct 115,U.S. Senate,,PHIL HUDOK,CST,0
+Ohio,Precinct 115,U.S. Senate,,SHELLEY MOORE CAPITO,REP,200
+Ohio,Precinct 115,U.S. House,1,DAVID B. MCKINLEY,REP,213
+Ohio,Precinct 115,U.S. House,1,GLEN B GAINER III,DEM,96
+Ohio,Precinct 115,State Senate,1,ROCKY FITZSIMMONS,DEM,175
+Ohio,Precinct 115,State Senate,1,RYAN FERNS,REP,143
+Ohio,Precinct 115,State House,3,DOLPH SANTORINE,REP,100
+Ohio,Precinct 115,State House,3,ERIKKA STORCH,REP,212
+Ohio,Precinct 115,State House,3,HOLLI SMITH,DEM,155
+Ohio,Precinct 115,State House,3,SHAWN FLUHARTY,DEM,119
+Ohio,Precinct 115,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,260
+Ohio,Precinct 115,County Commission/County Council,35,TIM MCCORMICK,DEM,256
+Ohio,Precinct 116,U.S. Senate,,BOB HENRY BABER,MTN,3
+Ohio,Precinct 116,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Ohio,Precinct 116,U.S. Senate,,NATALIE TENNANT,DEM,120
+Ohio,Precinct 116,U.S. Senate,,PHIL HUDOK,CST,0
+Ohio,Precinct 116,U.S. Senate,,SHELLEY MOORE CAPITO,REP,175
+Ohio,Precinct 116,U.S. House,1,DAVID B. MCKINLEY,REP,213
+Ohio,Precinct 116,U.S. House,1,GLEN B GAINER III,DEM,85
+Ohio,Precinct 116,State Senate,1,ROCKY FITZSIMMONS,DEM,170
+Ohio,Precinct 116,State Senate,1,RYAN FERNS,REP,132
+Ohio,Precinct 116,State House,3,DOLPH SANTORINE,REP,94
+Ohio,Precinct 116,State House,3,ERIKKA STORCH,REP,182
+Ohio,Precinct 116,State House,3,HOLLI SMITH,DEM,130
+Ohio,Precinct 116,State House,3,SHAWN FLUHARTY,DEM,133
+Ohio,Precinct 116,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,245
+Ohio,Precinct 116,County Commission/County Council,35,TIM MCCORMICK,DEM,242
+Ohio,Precinct 120,U.S. Senate,,BOB HENRY BABER,MTN,7
+Ohio,Precinct 120,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Ohio,Precinct 120,U.S. Senate,,NATALIE TENNANT,DEM,155
+Ohio,Precinct 120,U.S. Senate,,PHIL HUDOK,CST,1
+Ohio,Precinct 120,U.S. Senate,,SHELLEY MOORE CAPITO,REP,253
+Ohio,Precinct 120,U.S. House,1,DAVID B. MCKINLEY,REP,279
+Ohio,Precinct 120,U.S. House,1,GLEN B GAINER III,DEM,118
+Ohio,Precinct 120,State Senate,1,ROCKY FITZSIMMONS,DEM,244
+Ohio,Precinct 120,State Senate,1,RYAN FERNS,REP,170
+Ohio,Precinct 120,State House,3,DOLPH SANTORINE,REP,123
+Ohio,Precinct 120,State House,3,ERIKKA STORCH,REP,262
+Ohio,Precinct 120,State House,3,HOLLI SMITH,DEM,180
+Ohio,Precinct 120,State House,3,SHAWN FLUHARTY,DEM,168
+Ohio,Precinct 120,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,310
+Ohio,Precinct 120,County Commission/County Council,35,TIM MCCORMICK,DEM,316
+Ohio,Precinct 124,U.S. Senate,,BOB HENRY BABER,MTN,5
+Ohio,Precinct 124,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Ohio,Precinct 124,U.S. Senate,,NATALIE TENNANT,DEM,160
+Ohio,Precinct 124,U.S. Senate,,PHIL HUDOK,CST,4
+Ohio,Precinct 124,U.S. Senate,,SHELLEY MOORE CAPITO,REP,347
+Ohio,Precinct 124,U.S. House,1,DAVID B. MCKINLEY,REP,383
+Ohio,Precinct 124,U.S. House,1,GLEN B GAINER III,DEM,121
+Ohio,Precinct 124,State Senate,1,ROCKY FITZSIMMONS,DEM,234
+Ohio,Precinct 124,State Senate,1,RYAN FERNS,REP,282
+Ohio,Precinct 124,State House,3,DOLPH SANTORINE,REP,183
+Ohio,Precinct 124,State House,3,ERIKKA STORCH,REP,349
+Ohio,Precinct 124,State House,3,HOLLI SMITH,DEM,197
+Ohio,Precinct 124,State House,3,SHAWN FLUHARTY,DEM,181
+Ohio,Precinct 124,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,376
+Ohio,Precinct 124,County Commission/County Council,35,TIM MCCORMICK,DEM,377
+Ohio,Precinct 125,U.S. Senate,,BOB HENRY BABER,MTN,2
+Ohio,Precinct 125,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Ohio,Precinct 125,U.S. Senate,,NATALIE TENNANT,DEM,102
+Ohio,Precinct 125,U.S. Senate,,PHIL HUDOK,CST,1
+Ohio,Precinct 125,U.S. Senate,,SHELLEY MOORE CAPITO,REP,309
+Ohio,Precinct 125,U.S. House,1,DAVID B. MCKINLEY,REP,322
+Ohio,Precinct 125,U.S. House,1,GLEN B GAINER III,DEM,79
+Ohio,Precinct 125,State Senate,1,ROCKY FITZSIMMONS,DEM,168
+Ohio,Precinct 125,State Senate,1,RYAN FERNS,REP,246
+Ohio,Precinct 125,State House,3,DOLPH SANTORINE,REP,144
+Ohio,Precinct 125,State House,3,ERIKKA STORCH,REP,300
+Ohio,Precinct 125,State House,3,HOLLI SMITH,DEM,169
+Ohio,Precinct 125,State House,3,SHAWN FLUHARTY,DEM,121
+Ohio,Precinct 125,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,299
+Ohio,Precinct 125,County Commission/County Council,35,TIM MCCORMICK,DEM,295
+Ohio,Precinct 127,U.S. Senate,,BOB HENRY BABER,MTN,6
+Ohio,Precinct 127,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Ohio,Precinct 127,U.S. Senate,,NATALIE TENNANT,DEM,157
+Ohio,Precinct 127,U.S. Senate,,PHIL HUDOK,CST,0
+Ohio,Precinct 127,U.S. Senate,,SHELLEY MOORE CAPITO,REP,251
+Ohio,Precinct 127,U.S. House,1,DAVID B. MCKINLEY,REP,289
+Ohio,Precinct 127,U.S. House,1,GLEN B GAINER III,DEM,109
+Ohio,Precinct 127,State Senate,1,ROCKY FITZSIMMONS,DEM,244
+Ohio,Precinct 127,State Senate,1,RYAN FERNS,REP,168
+Ohio,Precinct 127,State House,3,DOLPH SANTORINE,REP,121
+Ohio,Precinct 127,State House,3,ERIKKA STORCH,REP,269
+Ohio,Precinct 127,State House,3,HOLLI SMITH,DEM,176
+Ohio,Precinct 127,State House,3,SHAWN FLUHARTY,DEM,182
+Ohio,Precinct 127,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,324
+Ohio,Precinct 127,County Commission/County Council,35,TIM MCCORMICK,DEM,340
+Ohio,Precinct 129,U.S. Senate,,BOB HENRY BABER,MTN,4
+Ohio,Precinct 129,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Ohio,Precinct 129,U.S. Senate,,NATALIE TENNANT,DEM,115
+Ohio,Precinct 129,U.S. Senate,,PHIL HUDOK,CST,0
+Ohio,Precinct 129,U.S. Senate,,SHELLEY MOORE CAPITO,REP,437
+Ohio,Precinct 129,U.S. House,1,DAVID B. MCKINLEY,REP,452
+Ohio,Precinct 129,U.S. House,1,GLEN B GAINER III,DEM,85
+Ohio,Precinct 129,State Senate,1,ROCKY FITZSIMMONS,DEM,208
+Ohio,Precinct 129,State Senate,1,RYAN FERNS,REP,341
+Ohio,Precinct 129,State House,3,DOLPH SANTORINE,REP,207
+Ohio,Precinct 129,State House,3,ERIKKA STORCH,REP,410
+Ohio,Precinct 129,State House,3,HOLLI SMITH,DEM,227
+Ohio,Precinct 129,State House,3,SHAWN FLUHARTY,DEM,132
+Ohio,Precinct 129,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,390
+Ohio,Precinct 129,County Commission/County Council,35,TIM MCCORMICK,DEM,407
+Ohio,Precinct 130,U.S. Senate,,BOB HENRY BABER,MTN,7
+Ohio,Precinct 130,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Ohio,Precinct 130,U.S. Senate,,NATALIE TENNANT,DEM,107
+Ohio,Precinct 130,U.S. Senate,,PHIL HUDOK,CST,2
+Ohio,Precinct 130,U.S. Senate,,SHELLEY MOORE CAPITO,REP,205
+Ohio,Precinct 130,U.S. House,1,DAVID B. MCKINLEY,REP,243
+Ohio,Precinct 130,U.S. House,1,GLEN B GAINER III,DEM,72
+Ohio,Precinct 130,State Senate,1,ROCKY FITZSIMMONS,DEM,168
+Ohio,Precinct 130,State Senate,1,RYAN FERNS,REP,150
+Ohio,Precinct 130,State House,3,DOLPH SANTORINE,REP,92
+Ohio,Precinct 130,State House,3,ERIKKA STORCH,REP,217
+Ohio,Precinct 130,State House,3,HOLLI SMITH,DEM,122
+Ohio,Precinct 130,State House,3,SHAWN FLUHARTY,DEM,131
+Ohio,Precinct 130,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,232
+Ohio,Precinct 130,County Commission/County Council,35,TIM MCCORMICK,DEM,243
+Ohio,Precinct 135,U.S. Senate,,BOB HENRY BABER,MTN,1
+Ohio,Precinct 135,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Ohio,Precinct 135,U.S. Senate,,NATALIE TENNANT,DEM,106
+Ohio,Precinct 135,U.S. Senate,,PHIL HUDOK,CST,3
+Ohio,Precinct 135,U.S. Senate,,SHELLEY MOORE CAPITO,REP,161
+Ohio,Precinct 135,U.S. House,1,DAVID B. MCKINLEY,REP,197
+Ohio,Precinct 135,U.S. House,1,GLEN B GAINER III,DEM,73
+Ohio,Precinct 135,State Senate,1,ROCKY FITZSIMMONS,DEM,137
+Ohio,Precinct 135,State Senate,1,RYAN FERNS,REP,137
+Ohio,Precinct 135,State House,3,DOLPH SANTORINE,REP,88
+Ohio,Precinct 135,State House,3,ERIKKA STORCH,REP,161
+Ohio,Precinct 135,State House,3,HOLLI SMITH,DEM,124
+Ohio,Precinct 135,State House,3,SHAWN FLUHARTY,DEM,121
+Ohio,Precinct 135,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,203
+Ohio,Precinct 135,County Commission/County Council,35,TIM MCCORMICK,DEM,213
+Ohio,Precinct 137A,U.S. Senate,,BOB HENRY BABER,MTN,5
+Ohio,Precinct 137A,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Ohio,Precinct 137A,U.S. Senate,,NATALIE TENNANT,DEM,63
+Ohio,Precinct 137A,U.S. Senate,,PHIL HUDOK,CST,0
+Ohio,Precinct 137A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,99
+Ohio,Precinct 137A,U.S. House,1,DAVID B. MCKINLEY,REP,118
+Ohio,Precinct 137A,U.S. House,1,GLEN B GAINER III,DEM,44
+Ohio,Precinct 137A,State Senate,1,ROCKY FITZSIMMONS,DEM,99
+Ohio,Precinct 137A,State Senate,1,RYAN FERNS,REP,66
+Ohio,Precinct 137A,State House,4,DAVE HALL,DEM,74
+Ohio,Precinct 137A,State House,4,DAVID A. EVANS,REP,79
+Ohio,Precinct 137A,State House,4,MIKE FERRO,DEM,78
+Ohio,Precinct 137A,State House,4,RON MORRIS,REP,63
+Ohio,Precinct 137A,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,127
+Ohio,Precinct 137A,County Commission/County Council,35,TIM MCCORMICK,DEM,128
+Ohio,Precinct 141A,U.S. Senate,,BOB HENRY BABER,MTN,1
+Ohio,Precinct 141A,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Ohio,Precinct 141A,U.S. Senate,,NATALIE TENNANT,DEM,79
+Ohio,Precinct 141A,U.S. Senate,,PHIL HUDOK,CST,1
+Ohio,Precinct 141A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,121
+Ohio,Precinct 141A,U.S. House,1,DAVID B. MCKINLEY,REP,149
+Ohio,Precinct 141A,U.S. House,1,GLEN B GAINER III,DEM,52
+Ohio,Precinct 141A,State Senate,1,ROCKY FITZSIMMONS,DEM,104
+Ohio,Precinct 141A,State Senate,1,RYAN FERNS,REP,100
+Ohio,Precinct 141A,State House,3,DOLPH SANTORINE,REP,66
+Ohio,Precinct 141A,State House,3,ERIKKA STORCH,REP,136
+Ohio,Precinct 141A,State House,3,HOLLI SMITH,DEM,84
+Ohio,Precinct 141A,State House,3,SHAWN FLUHARTY,DEM,81
+Ohio,Precinct 141A,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,170
+Ohio,Precinct 141A,County Commission/County Council,35,TIM MCCORMICK,DEM,170
+Ohio,Precinct 143A,U.S. Senate,,BOB HENRY BABER,MTN,6
+Ohio,Precinct 143A,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Ohio,Precinct 143A,U.S. Senate,,NATALIE TENNANT,DEM,93
+Ohio,Precinct 143A,U.S. Senate,,PHIL HUDOK,CST,0
+Ohio,Precinct 143A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,240
+Ohio,Precinct 143A,U.S. House,1,DAVID B. MCKINLEY,REP,268
+Ohio,Precinct 143A,U.S. House,1,GLEN B GAINER III,DEM,65
+Ohio,Precinct 143A,State Senate,1,ROCKY FITZSIMMONS,DEM,166
+Ohio,Precinct 143A,State Senate,1,RYAN FERNS,REP,173
+Ohio,Precinct 143A,State House,3,DOLPH SANTORINE,REP,144
+Ohio,Precinct 143A,State House,3,ERIKKA STORCH,REP,246
+Ohio,Precinct 143A,State House,3,HOLLI SMITH,DEM,119
+Ohio,Precinct 143A,State House,3,SHAWN FLUHARTY,DEM,112
+Ohio,Precinct 143A,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,234
+Ohio,Precinct 143A,County Commission/County Council,35,TIM MCCORMICK,DEM,243
+Ohio,Precinct 146A,U.S. Senate,,BOB HENRY BABER,MTN,4
+Ohio,Precinct 146A,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Ohio,Precinct 146A,U.S. Senate,,NATALIE TENNANT,DEM,88
+Ohio,Precinct 146A,U.S. Senate,,PHIL HUDOK,CST,2
+Ohio,Precinct 146A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,240
+Ohio,Precinct 146A,U.S. House,1,DAVID B. MCKINLEY,REP,275
+Ohio,Precinct 146A,U.S. House,1,GLEN B GAINER III,DEM,52
+Ohio,Precinct 146A,State Senate,1,ROCKY FITZSIMMONS,DEM,140
+Ohio,Precinct 146A,State Senate,1,RYAN FERNS,REP,197
+Ohio,Precinct 146A,State House,4,DAVE HALL,DEM,89
+Ohio,Precinct 146A,State House,4,DAVID A. EVANS,REP,204
+Ohio,Precinct 146A,State House,4,MIKE FERRO,DEM,121
+Ohio,Precinct 146A,State House,4,RON MORRIS,REP,166
+Ohio,Precinct 146A,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,233
+Ohio,Precinct 146A,County Commission/County Council,35,TIM MCCORMICK,DEM,249
+Ohio,Precinct 148,U.S. Senate,,BOB HENRY BABER,MTN,5
+Ohio,Precinct 148,U.S. Senate,,JOHN S. BUCKLEY,LIB,10
+Ohio,Precinct 148,U.S. Senate,,NATALIE TENNANT,DEM,174
+Ohio,Precinct 148,U.S. Senate,,PHIL HUDOK,CST,0
+Ohio,Precinct 148,U.S. Senate,,SHELLEY MOORE CAPITO,REP,359
+Ohio,Precinct 148,U.S. House,1,DAVID B. MCKINLEY,REP,425
+Ohio,Precinct 148,U.S. House,1,GLEN B GAINER III,DEM,110
+Ohio,Precinct 148,State Senate,1,ROCKY FITZSIMMONS,DEM,245
+Ohio,Precinct 148,State Senate,1,RYAN FERNS,REP,299
+Ohio,Precinct 148,State House,3,DOLPH SANTORINE,REP,182
+Ohio,Precinct 148,State House,3,ERIKKA STORCH,REP,387
+Ohio,Precinct 148,State House,3,HOLLI SMITH,DEM,208
+Ohio,Precinct 148,State House,3,SHAWN FLUHARTY,DEM,206
+Ohio,Precinct 148,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,417
+Ohio,Precinct 148,County Commission/County Council,35,TIM MCCORMICK,DEM,431
+Ohio,Precinct 158A,U.S. Senate,,BOB HENRY BABER,MTN,0
+Ohio,Precinct 158A,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Ohio,Precinct 158A,U.S. Senate,,NATALIE TENNANT,DEM,55
+Ohio,Precinct 158A,U.S. Senate,,PHIL HUDOK,CST,3
+Ohio,Precinct 158A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,117
+Ohio,Precinct 158A,U.S. House,1,DAVID B. MCKINLEY,REP,140
+Ohio,Precinct 158A,U.S. House,1,GLEN B GAINER III,DEM,35
+Ohio,Precinct 158A,State Senate,1,ROCKY FITZSIMMONS,DEM,92
+Ohio,Precinct 158A,State Senate,1,RYAN FERNS,REP,90
+Ohio,Precinct 158A,State House,2,PHILLIP W DISERIO,DEM,63
+Ohio,Precinct 158A,State House,2,RYAN W. WELD,REP,111
+Ohio,Precinct 158A,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,129
+Ohio,Precinct 158A,County Commission/County Council,35,TIM MCCORMICK,DEM,147
+Ohio,Precinct 161A,U.S. Senate,,BOB HENRY BABER,MTN,4
+Ohio,Precinct 161A,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Ohio,Precinct 161A,U.S. Senate,,NATALIE TENNANT,DEM,122
+Ohio,Precinct 161A,U.S. Senate,,PHIL HUDOK,CST,0
+Ohio,Precinct 161A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,334
+Ohio,Precinct 161A,U.S. House,1,DAVID B. MCKINLEY,REP,370
+Ohio,Precinct 161A,U.S. House,1,GLEN B GAINER III,DEM,84
+Ohio,Precinct 161A,State Senate,1,ROCKY FITZSIMMONS,DEM,199
+Ohio,Precinct 161A,State Senate,1,RYAN FERNS,REP,253
+Ohio,Precinct 161A,State House,3,DOLPH SANTORINE,REP,192
+Ohio,Precinct 161A,State House,3,ERIKKA STORCH,REP,345
+Ohio,Precinct 161A,State House,3,HOLLI SMITH,DEM,134
+Ohio,Precinct 161A,State House,3,SHAWN FLUHARTY,DEM,153
+Ohio,Precinct 161A,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,316
+Ohio,Precinct 161A,County Commission/County Council,35,TIM MCCORMICK,DEM,347

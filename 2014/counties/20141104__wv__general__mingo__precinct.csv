@@ -1,0 +1,664 @@
+county,precinct,office,district,candidate,party,votes
+Mingo,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mingo,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,58
+Mingo,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,102
+Mingo,Precinct 1,U.S. House,3,EVAN JENKINS,REP,65
+Mingo,Precinct 1,U.S. House,3,NICK J. RAHALL II,DEM,84
+Mingo,Precinct 1,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,128
+Mingo,Precinct 1,State Senate,6,H. TRUMAN CHAFIN,DEM,108
+Mingo,Precinct 1,State Senate,6,MARK R. MAYNARD,REP,46
+Mingo,Precinct 1,State House,20,JUSTIN J. MARCUM,DEM,117
+Mingo,Precinct 1,State House,20,RUSSELL LEE DESKINS,REP,34
+Mingo,Precinct 1,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,119
+Mingo,Precinct 1,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,114
+Mingo,Precinct 1,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,104
+Mingo,Precinct 1,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,42
+Mingo,Precinct 1,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,136
+Mingo,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mingo,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,84
+Mingo,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,1
+Mingo,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,26
+Mingo,Precinct 3,U.S. House,3,EVAN JENKINS,REP,22
+Mingo,Precinct 3,U.S. House,3,NICK J. RAHALL II,DEM,90
+Mingo,Precinct 3,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,80
+Mingo,Precinct 3,State Senate,6,H. TRUMAN CHAFIN,DEM,79
+Mingo,Precinct 3,State Senate,6,MARK R. MAYNARD,REP,17
+Mingo,Precinct 3,State House,20,JUSTIN J. MARCUM,DEM,97
+Mingo,Precinct 3,State House,20,RUSSELL LEE DESKINS,REP,13
+Mingo,Precinct 3,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,83
+Mingo,Precinct 3,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,87
+Mingo,Precinct 3,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,53
+Mingo,Precinct 3,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,50
+Mingo,Precinct 3,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,85
+Mingo,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Mingo,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,17
+Mingo,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,14
+Mingo,Precinct 5,U.S. House,3,EVAN JENKINS,REP,11
+Mingo,Precinct 5,U.S. House,3,NICK J. RAHALL II,DEM,19
+Mingo,Precinct 5,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,22
+Mingo,Precinct 5,State Senate,6,H. TRUMAN CHAFIN,DEM,23
+Mingo,Precinct 5,State Senate,6,MARK R. MAYNARD,REP,4
+Mingo,Precinct 5,State House,20,JUSTIN J. MARCUM,DEM,21
+Mingo,Precinct 5,State House,20,RUSSELL LEE DESKINS,REP,9
+Mingo,Precinct 5,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,26
+Mingo,Precinct 5,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,20
+Mingo,Precinct 5,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,19
+Mingo,Precinct 5,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,11
+Mingo,Precinct 5,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,26
+Mingo,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mingo,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Mingo,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,88
+Mingo,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,85
+Mingo,Precinct 7,U.S. House,3,EVAN JENKINS,REP,69
+Mingo,Precinct 7,U.S. House,3,NICK J. RAHALL II,DEM,102
+Mingo,Precinct 7,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,129
+Mingo,Precinct 7,State Senate,6,H. TRUMAN CHAFIN,DEM,110
+Mingo,Precinct 7,State Senate,6,MARK R. MAYNARD,REP,51
+Mingo,Precinct 7,State House,20,JUSTIN J. MARCUM,DEM,125
+Mingo,Precinct 7,State House,20,RUSSELL LEE DESKINS,REP,39
+Mingo,Precinct 7,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,125
+Mingo,Precinct 7,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,121
+Mingo,Precinct 7,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,106
+Mingo,Precinct 7,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,56
+Mingo,Precinct 7,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,141
+Mingo,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,6
+Mingo,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mingo,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,84
+Mingo,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,1
+Mingo,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,182
+Mingo,Precinct 9,U.S. House,3,EVAN JENKINS,REP,142
+Mingo,Precinct 9,U.S. House,3,NICK J. RAHALL II,DEM,122
+Mingo,Precinct 9,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,199
+Mingo,Precinct 9,State Senate,6,H. TRUMAN CHAFIN,DEM,153
+Mingo,Precinct 9,State Senate,6,MARK R. MAYNARD,REP,99
+Mingo,Precinct 9,State House,20,JUSTIN J. MARCUM,DEM,172
+Mingo,Precinct 9,State House,20,RUSSELL LEE DESKINS,REP,89
+Mingo,Precinct 9,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,189
+Mingo,Precinct 9,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,184
+Mingo,Precinct 9,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,171
+Mingo,Precinct 9,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,83
+Mingo,Precinct 9,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,216
+Mingo,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mingo,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mingo,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,75
+Mingo,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,2
+Mingo,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,101
+Mingo,Precinct 23,U.S. House,3,EVAN JENKINS,REP,81
+Mingo,Precinct 23,U.S. House,3,NICK J. RAHALL II,DEM,93
+Mingo,Precinct 23,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,130
+Mingo,Precinct 23,State Senate,6,H. TRUMAN CHAFIN,DEM,103
+Mingo,Precinct 23,State Senate,6,MARK R. MAYNARD,REP,65
+Mingo,Precinct 23,State House,20,JUSTIN J. MARCUM,DEM,148
+Mingo,Precinct 23,State House,20,RUSSELL LEE DESKINS,REP,30
+Mingo,Precinct 23,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,146
+Mingo,Precinct 23,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,142
+Mingo,Precinct 23,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,101
+Mingo,Precinct 23,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,76
+Mingo,Precinct 23,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,155
+Mingo,Precinct 26,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 26,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mingo,Precinct 26,U.S. Senate,,NATALIE TENNANT,DEM,60
+Mingo,Precinct 26,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 26,U.S. Senate,,SHELLEY MOORE CAPITO,REP,71
+Mingo,Precinct 26,U.S. House,3,EVAN JENKINS,REP,57
+Mingo,Precinct 26,U.S. House,3,NICK J. RAHALL II,DEM,72
+Mingo,Precinct 26,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,100
+Mingo,Precinct 26,State Senate,6,H. TRUMAN CHAFIN,DEM,92
+Mingo,Precinct 26,State Senate,6,MARK R. MAYNARD,REP,38
+Mingo,Precinct 26,State House,20,JUSTIN J. MARCUM,DEM,97
+Mingo,Precinct 26,State House,20,RUSSELL LEE DESKINS,REP,34
+Mingo,Precinct 26,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,97
+Mingo,Precinct 26,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,99
+Mingo,Precinct 26,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,92
+Mingo,Precinct 26,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,28
+Mingo,Precinct 26,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,110
+Mingo,Precinct 28,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mingo,Precinct 28,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Mingo,Precinct 28,U.S. Senate,,NATALIE TENNANT,DEM,82
+Mingo,Precinct 28,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 28,U.S. Senate,,SHELLEY MOORE CAPITO,REP,164
+Mingo,Precinct 28,U.S. House,3,EVAN JENKINS,REP,127
+Mingo,Precinct 28,U.S. House,3,NICK J. RAHALL II,DEM,116
+Mingo,Precinct 28,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,169
+Mingo,Precinct 28,State Senate,7,GARY JOHNGRASS,REP,74
+Mingo,Precinct 28,State Senate,7,RON STOLLINGS,DEM,124
+Mingo,Precinct 28,State House,20,JUSTIN J. MARCUM,DEM,173
+Mingo,Precinct 28,State House,20,RUSSELL LEE DESKINS,REP,70
+Mingo,Precinct 28,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,181
+Mingo,Precinct 28,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,160
+Mingo,Precinct 28,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,149
+Mingo,Precinct 28,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,91
+Mingo,Precinct 28,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,191
+Mingo,Precinct 30,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mingo,Precinct 30,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Mingo,Precinct 30,U.S. Senate,,NATALIE TENNANT,DEM,72
+Mingo,Precinct 30,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 30,U.S. Senate,,SHELLEY MOORE CAPITO,REP,145
+Mingo,Precinct 30,U.S. House,3,EVAN JENKINS,REP,119
+Mingo,Precinct 30,U.S. House,3,NICK J. RAHALL II,DEM,99
+Mingo,Precinct 30,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,145
+Mingo,Precinct 30,State Senate,6,H. TRUMAN CHAFIN,DEM,124
+Mingo,Precinct 30,State Senate,6,MARK R. MAYNARD,REP,81
+Mingo,Precinct 30,State House,21,HARRY KEITH WHITE,DEM,140
+Mingo,Precinct 30,State House,21,MARK DEAN,REP,60
+Mingo,Precinct 30,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,159
+Mingo,Precinct 30,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,137
+Mingo,Precinct 30,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,170
+Mingo,Precinct 30,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,48
+Mingo,Precinct 30,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,156
+Mingo,Precinct 41,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mingo,Precinct 41,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mingo,Precinct 41,U.S. Senate,,NATALIE TENNANT,DEM,54
+Mingo,Precinct 41,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 41,U.S. Senate,,SHELLEY MOORE CAPITO,REP,80
+Mingo,Precinct 41,U.S. House,3,EVAN JENKINS,REP,55
+Mingo,Precinct 41,U.S. House,3,NICK J. RAHALL II,DEM,88
+Mingo,Precinct 41,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,113
+Mingo,Precinct 41,State Senate,6,H. TRUMAN CHAFIN,DEM,83
+Mingo,Precinct 41,State Senate,6,MARK R. MAYNARD,REP,49
+Mingo,Precinct 41,State House,20,JUSTIN J. MARCUM,DEM,106
+Mingo,Precinct 41,State House,20,RUSSELL LEE DESKINS,REP,32
+Mingo,Precinct 41,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,126
+Mingo,Precinct 41,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,107
+Mingo,Precinct 41,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,68
+Mingo,Precinct 41,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,62
+Mingo,Precinct 41,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,131
+Mingo,Precinct 43,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 43,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mingo,Precinct 43,U.S. Senate,,NATALIE TENNANT,DEM,40
+Mingo,Precinct 43,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 43,U.S. Senate,,SHELLEY MOORE CAPITO,REP,148
+Mingo,Precinct 43,U.S. House,3,EVAN JENKINS,REP,121
+Mingo,Precinct 43,U.S. House,3,NICK J. RAHALL II,DEM,66
+Mingo,Precinct 43,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,91
+Mingo,Precinct 43,State Senate,6,H. TRUMAN CHAFIN,DEM,102
+Mingo,Precinct 43,State Senate,6,MARK R. MAYNARD,REP,69
+Mingo,Precinct 43,State House,20,JUSTIN J. MARCUM,DEM,104
+Mingo,Precinct 43,State House,20,RUSSELL LEE DESKINS,REP,52
+Mingo,Precinct 43,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,102
+Mingo,Precinct 43,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,91
+Mingo,Precinct 43,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,118
+Mingo,Precinct 43,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,36
+Mingo,Precinct 43,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,145
+Mingo,Precinct 45,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 45,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mingo,Precinct 45,U.S. Senate,,NATALIE TENNANT,DEM,28
+Mingo,Precinct 45,U.S. Senate,,PHIL HUDOK,CST,1
+Mingo,Precinct 45,U.S. Senate,,SHELLEY MOORE CAPITO,REP,106
+Mingo,Precinct 45,U.S. House,3,EVAN JENKINS,REP,80
+Mingo,Precinct 45,U.S. House,3,NICK J. RAHALL II,DEM,48
+Mingo,Precinct 45,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,52
+Mingo,Precinct 45,State Senate,7,GARY JOHNGRASS,REP,44
+Mingo,Precinct 45,State Senate,7,RON STOLLINGS,DEM,37
+Mingo,Precinct 45,State House,20,JUSTIN J. MARCUM,DEM,72
+Mingo,Precinct 45,State House,20,RUSSELL LEE DESKINS,REP,55
+Mingo,Precinct 45,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,38
+Mingo,Precinct 45,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,52
+Mingo,Precinct 45,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,78
+Mingo,Precinct 45,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,35
+Mingo,Precinct 45,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,71
+Mingo,Precinct 50,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 50,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Mingo,Precinct 50,U.S. Senate,,NATALIE TENNANT,DEM,35
+Mingo,Precinct 50,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 50,U.S. Senate,,SHELLEY MOORE CAPITO,REP,27
+Mingo,Precinct 50,U.S. House,3,EVAN JENKINS,REP,21
+Mingo,Precinct 50,U.S. House,3,NICK J. RAHALL II,DEM,38
+Mingo,Precinct 50,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,47
+Mingo,Precinct 50,State Senate,6,H. TRUMAN CHAFIN,DEM,38
+Mingo,Precinct 50,State Senate,6,MARK R. MAYNARD,REP,21
+Mingo,Precinct 50,State House,21,HARRY KEITH WHITE,DEM,34
+Mingo,Precinct 50,State House,21,MARK DEAN,REP,25
+Mingo,Precinct 50,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,49
+Mingo,Precinct 50,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,48
+Mingo,Precinct 50,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,35
+Mingo,Precinct 50,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,22
+Mingo,Precinct 50,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,51
+Mingo,Precinct 55,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 55,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Mingo,Precinct 55,U.S. Senate,,NATALIE TENNANT,DEM,90
+Mingo,Precinct 55,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 55,U.S. Senate,,SHELLEY MOORE CAPITO,REP,67
+Mingo,Precinct 55,U.S. House,3,EVAN JENKINS,REP,49
+Mingo,Precinct 55,U.S. House,3,NICK J. RAHALL II,DEM,98
+Mingo,Precinct 55,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,108
+Mingo,Precinct 55,State Senate,6,H. TRUMAN CHAFIN,DEM,116
+Mingo,Precinct 55,State Senate,6,MARK R. MAYNARD,REP,31
+Mingo,Precinct 55,State House,21,HARRY KEITH WHITE,DEM,107
+Mingo,Precinct 55,State House,21,MARK DEAN,REP,30
+Mingo,Precinct 55,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,88
+Mingo,Precinct 55,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,95
+Mingo,Precinct 55,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,112
+Mingo,Precinct 55,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,37
+Mingo,Precinct 55,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,115
+Mingo,Precinct 56,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 56,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mingo,Precinct 56,U.S. Senate,,NATALIE TENNANT,DEM,33
+Mingo,Precinct 56,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 56,U.S. Senate,,SHELLEY MOORE CAPITO,REP,37
+Mingo,Precinct 56,U.S. House,3,EVAN JENKINS,REP,32
+Mingo,Precinct 56,U.S. House,3,NICK J. RAHALL II,DEM,40
+Mingo,Precinct 56,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,54
+Mingo,Precinct 56,State Senate,6,H. TRUMAN CHAFIN,DEM,41
+Mingo,Precinct 56,State Senate,6,MARK R. MAYNARD,REP,29
+Mingo,Precinct 56,State House,21,HARRY KEITH WHITE,DEM,59
+Mingo,Precinct 56,State House,21,MARK DEAN,REP,13
+Mingo,Precinct 56,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,52
+Mingo,Precinct 56,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,57
+Mingo,Precinct 56,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,31
+Mingo,Precinct 56,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,33
+Mingo,Precinct 56,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,55
+Mingo,Precinct 57,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mingo,Precinct 57,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Mingo,Precinct 57,U.S. Senate,,NATALIE TENNANT,DEM,94
+Mingo,Precinct 57,U.S. Senate,,PHIL HUDOK,CST,2
+Mingo,Precinct 57,U.S. Senate,,SHELLEY MOORE CAPITO,REP,93
+Mingo,Precinct 57,U.S. House,3,EVAN JENKINS,REP,65
+Mingo,Precinct 57,U.S. House,3,NICK J. RAHALL II,DEM,131
+Mingo,Precinct 57,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,140
+Mingo,Precinct 57,State Senate,6,H. TRUMAN CHAFIN,DEM,141
+Mingo,Precinct 57,State Senate,6,MARK R. MAYNARD,REP,44
+Mingo,Precinct 57,State House,21,HARRY KEITH WHITE,DEM,129
+Mingo,Precinct 57,State House,21,MARK DEAN,REP,60
+Mingo,Precinct 57,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,156
+Mingo,Precinct 57,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,133
+Mingo,Precinct 57,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,129
+Mingo,Precinct 57,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,57
+Mingo,Precinct 57,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,172
+Mingo,Precinct 72,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 72,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mingo,Precinct 72,U.S. Senate,,NATALIE TENNANT,DEM,28
+Mingo,Precinct 72,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 72,U.S. Senate,,SHELLEY MOORE CAPITO,REP,72
+Mingo,Precinct 72,U.S. House,3,EVAN JENKINS,REP,56
+Mingo,Precinct 72,U.S. House,3,NICK J. RAHALL II,DEM,43
+Mingo,Precinct 72,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,56
+Mingo,Precinct 72,State Senate,6,H. TRUMAN CHAFIN,DEM,59
+Mingo,Precinct 72,State Senate,6,MARK R. MAYNARD,REP,31
+Mingo,Precinct 72,State House,21,HARRY KEITH WHITE,DEM,55
+Mingo,Precinct 72,State House,21,MARK DEAN,REP,44
+Mingo,Precinct 72,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,65
+Mingo,Precinct 72,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,54
+Mingo,Precinct 72,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,56
+Mingo,Precinct 72,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,27
+Mingo,Precinct 72,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,70
+Mingo,Precinct 73,U.S. Senate,,BOB HENRY BABER,MTN,5
+Mingo,Precinct 73,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mingo,Precinct 73,U.S. Senate,,NATALIE TENNANT,DEM,47
+Mingo,Precinct 73,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 73,U.S. Senate,,SHELLEY MOORE CAPITO,REP,97
+Mingo,Precinct 73,U.S. House,3,EVAN JENKINS,REP,66
+Mingo,Precinct 73,U.S. House,3,NICK J. RAHALL II,DEM,79
+Mingo,Precinct 73,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,110
+Mingo,Precinct 73,State Senate,6,H. TRUMAN CHAFIN,DEM,91
+Mingo,Precinct 73,State Senate,6,MARK R. MAYNARD,REP,48
+Mingo,Precinct 73,State House,21,HARRY KEITH WHITE,DEM,83
+Mingo,Precinct 73,State House,21,MARK DEAN,REP,59
+Mingo,Precinct 73,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,106
+Mingo,Precinct 73,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,107
+Mingo,Precinct 73,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,97
+Mingo,Precinct 73,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,46
+Mingo,Precinct 73,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,114
+Mingo,Precinct 75,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mingo,Precinct 75,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Mingo,Precinct 75,U.S. Senate,,NATALIE TENNANT,DEM,56
+Mingo,Precinct 75,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 75,U.S. Senate,,SHELLEY MOORE CAPITO,REP,155
+Mingo,Precinct 75,U.S. House,3,EVAN JENKINS,REP,121
+Mingo,Precinct 75,U.S. House,3,NICK J. RAHALL II,DEM,84
+Mingo,Precinct 75,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,132
+Mingo,Precinct 75,State Senate,7,GARY JOHNGRASS,REP,76
+Mingo,Precinct 75,State Senate,7,RON STOLLINGS,DEM,78
+Mingo,Precinct 75,State House,21,HARRY KEITH WHITE,DEM,125
+Mingo,Precinct 75,State House,21,MARK DEAN,REP,82
+Mingo,Precinct 75,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,145
+Mingo,Precinct 75,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,147
+Mingo,Precinct 75,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,121
+Mingo,Precinct 75,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,57
+Mingo,Precinct 75,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,154
+Mingo,Precinct 221,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mingo,Precinct 221,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mingo,Precinct 221,U.S. Senate,,NATALIE TENNANT,DEM,46
+Mingo,Precinct 221,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 221,U.S. Senate,,SHELLEY MOORE CAPITO,REP,116
+Mingo,Precinct 221,U.S. House,3,EVAN JENKINS,REP,106
+Mingo,Precinct 221,U.S. House,3,NICK J. RAHALL II,DEM,54
+Mingo,Precinct 221,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,133
+Mingo,Precinct 221,State Senate,6,H. TRUMAN CHAFIN,DEM,94
+Mingo,Precinct 221,State Senate,6,MARK R. MAYNARD,REP,62
+Mingo,Precinct 221,State House,20,JUSTIN J. MARCUM,DEM,115
+Mingo,Precinct 221,State House,20,RUSSELL LEE DESKINS,REP,43
+Mingo,Precinct 221,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,115
+Mingo,Precinct 221,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,98
+Mingo,Precinct 221,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,128
+Mingo,Precinct 221,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,27
+Mingo,Precinct 221,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,134
+Mingo,Precinct 222,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mingo,Precinct 222,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Mingo,Precinct 222,U.S. Senate,,NATALIE TENNANT,DEM,53
+Mingo,Precinct 222,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 222,U.S. Senate,,SHELLEY MOORE CAPITO,REP,106
+Mingo,Precinct 222,U.S. House,3,EVAN JENKINS,REP,99
+Mingo,Precinct 222,U.S. House,3,NICK J. RAHALL II,DEM,67
+Mingo,Precinct 222,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,132
+Mingo,Precinct 222,State Senate,6,H. TRUMAN CHAFIN,DEM,94
+Mingo,Precinct 222,State Senate,6,MARK R. MAYNARD,REP,67
+Mingo,Precinct 222,State House,20,JUSTIN J. MARCUM,DEM,114
+Mingo,Precinct 222,State House,20,RUSSELL LEE DESKINS,REP,56
+Mingo,Precinct 222,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,117
+Mingo,Precinct 222,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,112
+Mingo,Precinct 222,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,116
+Mingo,Precinct 222,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,44
+Mingo,Precinct 222,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,137
+Mingo,Precinct 271,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mingo,Precinct 271,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mingo,Precinct 271,U.S. Senate,,NATALIE TENNANT,DEM,53
+Mingo,Precinct 271,U.S. Senate,,PHIL HUDOK,CST,1
+Mingo,Precinct 271,U.S. Senate,,SHELLEY MOORE CAPITO,REP,84
+Mingo,Precinct 271,U.S. House,3,EVAN JENKINS,REP,77
+Mingo,Precinct 271,U.S. House,3,NICK J. RAHALL II,DEM,65
+Mingo,Precinct 271,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,108
+Mingo,Precinct 271,State Senate,6,H. TRUMAN CHAFIN,DEM,96
+Mingo,Precinct 271,State Senate,6,MARK R. MAYNARD,REP,38
+Mingo,Precinct 271,State House,20,JUSTIN J. MARCUM,DEM,98
+Mingo,Precinct 271,State House,20,RUSSELL LEE DESKINS,REP,41
+Mingo,Precinct 271,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,106
+Mingo,Precinct 271,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,89
+Mingo,Precinct 271,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,102
+Mingo,Precinct 271,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,41
+Mingo,Precinct 271,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,120
+Mingo,Precinct 272,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mingo,Precinct 272,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mingo,Precinct 272,U.S. Senate,,NATALIE TENNANT,DEM,44
+Mingo,Precinct 272,U.S. Senate,,PHIL HUDOK,CST,1
+Mingo,Precinct 272,U.S. Senate,,SHELLEY MOORE CAPITO,REP,105
+Mingo,Precinct 272,U.S. House,3,EVAN JENKINS,REP,76
+Mingo,Precinct 272,U.S. House,3,NICK J. RAHALL II,DEM,71
+Mingo,Precinct 272,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,106
+Mingo,Precinct 272,State Senate,6,H. TRUMAN CHAFIN,DEM,84
+Mingo,Precinct 272,State Senate,6,MARK R. MAYNARD,REP,56
+Mingo,Precinct 272,State House,20,JUSTIN J. MARCUM,DEM,106
+Mingo,Precinct 272,State House,20,RUSSELL LEE DESKINS,REP,41
+Mingo,Precinct 272,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,109
+Mingo,Precinct 272,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,103
+Mingo,Precinct 272,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,102
+Mingo,Precinct 272,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,44
+Mingo,Precinct 272,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,121
+Mingo,Precinct 441,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mingo,Precinct 441,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mingo,Precinct 441,U.S. Senate,,NATALIE TENNANT,DEM,32
+Mingo,Precinct 441,U.S. Senate,,PHIL HUDOK,CST,1
+Mingo,Precinct 441,U.S. Senate,,SHELLEY MOORE CAPITO,REP,96
+Mingo,Precinct 441,U.S. House,3,EVAN JENKINS,REP,78
+Mingo,Precinct 441,U.S. House,3,NICK J. RAHALL II,DEM,50
+Mingo,Precinct 441,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,72
+Mingo,Precinct 441,State Senate,6,H. TRUMAN CHAFIN,DEM,80
+Mingo,Precinct 441,State Senate,6,MARK R. MAYNARD,REP,41
+Mingo,Precinct 441,State House,20,JUSTIN J. MARCUM,DEM,82
+Mingo,Precinct 441,State House,20,RUSSELL LEE DESKINS,REP,26
+Mingo,Precinct 441,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,78
+Mingo,Precinct 441,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,63
+Mingo,Precinct 441,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,94
+Mingo,Precinct 441,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,29
+Mingo,Precinct 441,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,109
+Mingo,Precinct 442,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mingo,Precinct 442,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mingo,Precinct 442,U.S. Senate,,NATALIE TENNANT,DEM,50
+Mingo,Precinct 442,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 442,U.S. Senate,,SHELLEY MOORE CAPITO,REP,119
+Mingo,Precinct 442,U.S. House,3,EVAN JENKINS,REP,86
+Mingo,Precinct 442,U.S. House,3,NICK J. RAHALL II,DEM,83
+Mingo,Precinct 442,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,89
+Mingo,Precinct 442,State Senate,6,H. TRUMAN CHAFIN,DEM,118
+Mingo,Precinct 442,State Senate,6,MARK R. MAYNARD,REP,36
+Mingo,Precinct 442,State House,20,JUSTIN J. MARCUM,DEM,118
+Mingo,Precinct 442,State House,20,RUSSELL LEE DESKINS,REP,30
+Mingo,Precinct 442,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,95
+Mingo,Precinct 442,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,94
+Mingo,Precinct 442,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,118
+Mingo,Precinct 442,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,57
+Mingo,Precinct 442,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,144
+Mingo,Precinct 461,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 461,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mingo,Precinct 461,U.S. Senate,,NATALIE TENNANT,DEM,71
+Mingo,Precinct 461,U.S. Senate,,PHIL HUDOK,CST,1
+Mingo,Precinct 461,U.S. Senate,,SHELLEY MOORE CAPITO,REP,94
+Mingo,Precinct 461,U.S. House,3,EVAN JENKINS,REP,80
+Mingo,Precinct 461,U.S. House,3,NICK J. RAHALL II,DEM,86
+Mingo,Precinct 461,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,104
+Mingo,Precinct 461,State Senate,7,GARY JOHNGRASS,REP,41
+Mingo,Precinct 461,State Senate,7,RON STOLLINGS,DEM,85
+Mingo,Precinct 461,State House,20,JUSTIN J. MARCUM,DEM,108
+Mingo,Precinct 461,State House,20,RUSSELL LEE DESKINS,REP,59
+Mingo,Precinct 461,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,100
+Mingo,Precinct 461,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,99
+Mingo,Precinct 461,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,96
+Mingo,Precinct 461,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,55
+Mingo,Precinct 461,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,129
+Mingo,Precinct 462,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mingo,Precinct 462,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mingo,Precinct 462,U.S. Senate,,NATALIE TENNANT,DEM,57
+Mingo,Precinct 462,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 462,U.S. Senate,,SHELLEY MOORE CAPITO,REP,135
+Mingo,Precinct 462,U.S. House,3,EVAN JENKINS,REP,113
+Mingo,Precinct 462,U.S. House,3,NICK J. RAHALL II,DEM,72
+Mingo,Precinct 462,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,103
+Mingo,Precinct 462,State Senate,7,GARY JOHNGRASS,REP,56
+Mingo,Precinct 462,State Senate,7,RON STOLLINGS,DEM,83
+Mingo,Precinct 462,State House,20,JUSTIN J. MARCUM,DEM,95
+Mingo,Precinct 462,State House,20,RUSSELL LEE DESKINS,REP,82
+Mingo,Precinct 462,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,108
+Mingo,Precinct 462,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,98
+Mingo,Precinct 462,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,123
+Mingo,Precinct 462,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,54
+Mingo,Precinct 462,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,135
+Mingo,Precinct 471,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mingo,Precinct 471,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mingo,Precinct 471,U.S. Senate,,NATALIE TENNANT,DEM,80
+Mingo,Precinct 471,U.S. Senate,,PHIL HUDOK,CST,2
+Mingo,Precinct 471,U.S. Senate,,SHELLEY MOORE CAPITO,REP,160
+Mingo,Precinct 471,U.S. House,3,EVAN JENKINS,REP,142
+Mingo,Precinct 471,U.S. House,3,NICK J. RAHALL II,DEM,91
+Mingo,Precinct 471,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,144
+Mingo,Precinct 471,State Senate,6,H. TRUMAN CHAFIN,DEM,101
+Mingo,Precinct 471,State Senate,6,MARK R. MAYNARD,REP,108
+Mingo,Precinct 471,State House,20,JUSTIN J. MARCUM,DEM,169
+Mingo,Precinct 471,State House,20,RUSSELL LEE DESKINS,REP,63
+Mingo,Precinct 471,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,186
+Mingo,Precinct 471,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,150
+Mingo,Precinct 471,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,137
+Mingo,Precinct 471,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,80
+Mingo,Precinct 471,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,188
+Mingo,Precinct 472,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mingo,Precinct 472,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mingo,Precinct 472,U.S. Senate,,NATALIE TENNANT,DEM,55
+Mingo,Precinct 472,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 472,U.S. Senate,,SHELLEY MOORE CAPITO,REP,126
+Mingo,Precinct 472,U.S. House,3,EVAN JENKINS,REP,114
+Mingo,Precinct 472,U.S. House,3,NICK J. RAHALL II,DEM,66
+Mingo,Precinct 472,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,116
+Mingo,Precinct 472,State Senate,6,H. TRUMAN CHAFIN,DEM,68
+Mingo,Precinct 472,State Senate,6,MARK R. MAYNARD,REP,96
+Mingo,Precinct 472,State House,20,JUSTIN J. MARCUM,DEM,118
+Mingo,Precinct 472,State House,20,RUSSELL LEE DESKINS,REP,63
+Mingo,Precinct 472,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,138
+Mingo,Precinct 472,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,124
+Mingo,Precinct 472,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,100
+Mingo,Precinct 472,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,72
+Mingo,Precinct 472,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,152
+Mingo,Precinct 481,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mingo,Precinct 481,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Mingo,Precinct 481,U.S. Senate,,NATALIE TENNANT,DEM,43
+Mingo,Precinct 481,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 481,U.S. Senate,,SHELLEY MOORE CAPITO,REP,80
+Mingo,Precinct 481,U.S. House,3,EVAN JENKINS,REP,72
+Mingo,Precinct 481,U.S. House,3,NICK J. RAHALL II,DEM,50
+Mingo,Precinct 481,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,75
+Mingo,Precinct 481,State Senate,7,GARY JOHNGRASS,REP,39
+Mingo,Precinct 481,State Senate,7,RON STOLLINGS,DEM,55
+Mingo,Precinct 481,State House,20,JUSTIN J. MARCUM,DEM,84
+Mingo,Precinct 481,State House,20,RUSSELL LEE DESKINS,REP,40
+Mingo,Precinct 481,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,82
+Mingo,Precinct 481,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,69
+Mingo,Precinct 481,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,70
+Mingo,Precinct 481,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,38
+Mingo,Precinct 481,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,91
+Mingo,Precinct 482,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 482,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mingo,Precinct 482,U.S. Senate,,NATALIE TENNANT,DEM,69
+Mingo,Precinct 482,U.S. Senate,,PHIL HUDOK,CST,1
+Mingo,Precinct 482,U.S. Senate,,SHELLEY MOORE CAPITO,REP,88
+Mingo,Precinct 482,U.S. House,3,EVAN JENKINS,REP,75
+Mingo,Precinct 482,U.S. House,3,NICK J. RAHALL II,DEM,83
+Mingo,Precinct 482,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,108
+Mingo,Precinct 482,State Senate,7,GARY JOHNGRASS,REP,42
+Mingo,Precinct 482,State Senate,7,RON STOLLINGS,DEM,89
+Mingo,Precinct 482,State House,20,JUSTIN J. MARCUM,DEM,105
+Mingo,Precinct 482,State House,20,RUSSELL LEE DESKINS,REP,48
+Mingo,Precinct 482,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,110
+Mingo,Precinct 482,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,86
+Mingo,Precinct 482,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,96
+Mingo,Precinct 482,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,45
+Mingo,Precinct 482,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,115
+Mingo,Precinct 511,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 511,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Mingo,Precinct 511,U.S. Senate,,NATALIE TENNANT,DEM,33
+Mingo,Precinct 511,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 511,U.S. Senate,,SHELLEY MOORE CAPITO,REP,48
+Mingo,Precinct 511,U.S. House,3,EVAN JENKINS,REP,36
+Mingo,Precinct 511,U.S. House,3,NICK J. RAHALL II,DEM,38
+Mingo,Precinct 511,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,53
+Mingo,Precinct 511,State Senate,6,H. TRUMAN CHAFIN,DEM,47
+Mingo,Precinct 511,State Senate,6,MARK R. MAYNARD,REP,27
+Mingo,Precinct 511,State House,21,HARRY KEITH WHITE,DEM,48
+Mingo,Precinct 511,State House,21,MARK DEAN,REP,25
+Mingo,Precinct 511,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,52
+Mingo,Precinct 511,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,54
+Mingo,Precinct 511,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,48
+Mingo,Precinct 511,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,22
+Mingo,Precinct 511,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,57
+Mingo,Precinct 512,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mingo,Precinct 512,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mingo,Precinct 512,U.S. Senate,,NATALIE TENNANT,DEM,46
+Mingo,Precinct 512,U.S. Senate,,PHIL HUDOK,CST,2
+Mingo,Precinct 512,U.S. Senate,,SHELLEY MOORE CAPITO,REP,53
+Mingo,Precinct 512,U.S. House,3,EVAN JENKINS,REP,40
+Mingo,Precinct 512,U.S. House,3,NICK J. RAHALL II,DEM,60
+Mingo,Precinct 512,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,73
+Mingo,Precinct 512,State Senate,6,H. TRUMAN CHAFIN,DEM,67
+Mingo,Precinct 512,State Senate,6,MARK R. MAYNARD,REP,30
+Mingo,Precinct 512,State House,21,HARRY KEITH WHITE,DEM,65
+Mingo,Precinct 512,State House,21,MARK DEAN,REP,31
+Mingo,Precinct 512,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,75
+Mingo,Precinct 512,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,72
+Mingo,Precinct 512,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,63
+Mingo,Precinct 512,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,28
+Mingo,Precinct 512,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,89
+Mingo,Precinct 591,U.S. Senate,,BOB HENRY BABER,MTN,2
+Mingo,Precinct 591,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Mingo,Precinct 591,U.S. Senate,,NATALIE TENNANT,DEM,79
+Mingo,Precinct 591,U.S. Senate,,PHIL HUDOK,CST,2
+Mingo,Precinct 591,U.S. Senate,,SHELLEY MOORE CAPITO,REP,129
+Mingo,Precinct 591,U.S. House,3,EVAN JENKINS,REP,107
+Mingo,Precinct 591,U.S. House,3,NICK J. RAHALL II,DEM,105
+Mingo,Precinct 591,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,120
+Mingo,Precinct 591,State Senate,7,GARY JOHNGRASS,REP,68
+Mingo,Precinct 591,State Senate,7,RON STOLLINGS,DEM,100
+Mingo,Precinct 591,State House,21,HARRY KEITH WHITE,DEM,123
+Mingo,Precinct 591,State House,21,MARK DEAN,REP,78
+Mingo,Precinct 591,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,134
+Mingo,Precinct 591,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,125
+Mingo,Precinct 591,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,150
+Mingo,Precinct 591,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,67
+Mingo,Precinct 591,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,157
+Mingo,Precinct 592,U.S. Senate,,BOB HENRY BABER,MTN,3
+Mingo,Precinct 592,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Mingo,Precinct 592,U.S. Senate,,NATALIE TENNANT,DEM,74
+Mingo,Precinct 592,U.S. Senate,,PHIL HUDOK,CST,1
+Mingo,Precinct 592,U.S. Senate,,SHELLEY MOORE CAPITO,REP,152
+Mingo,Precinct 592,U.S. House,3,EVAN JENKINS,REP,122
+Mingo,Precinct 592,U.S. House,3,NICK J. RAHALL II,DEM,96
+Mingo,Precinct 592,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,152
+Mingo,Precinct 592,State Senate,7,GARY JOHNGRASS,REP,66
+Mingo,Precinct 592,State Senate,7,RON STOLLINGS,DEM,123
+Mingo,Precinct 592,State House,21,HARRY KEITH WHITE,DEM,128
+Mingo,Precinct 592,State House,21,MARK DEAN,REP,93
+Mingo,Precinct 592,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,158
+Mingo,Precinct 592,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,133
+Mingo,Precinct 592,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,166
+Mingo,Precinct 592,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,64
+Mingo,Precinct 592,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,167
+Mingo,Precinct 741,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 741,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mingo,Precinct 741,U.S. Senate,,NATALIE TENNANT,DEM,61
+Mingo,Precinct 741,U.S. Senate,,PHIL HUDOK,CST,1
+Mingo,Precinct 741,U.S. Senate,,SHELLEY MOORE CAPITO,REP,61
+Mingo,Precinct 741,U.S. House,3,EVAN JENKINS,REP,42
+Mingo,Precinct 741,U.S. House,3,NICK J. RAHALL II,DEM,78
+Mingo,Precinct 741,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,78
+Mingo,Precinct 741,State Senate,6,H. TRUMAN CHAFIN,DEM,82
+Mingo,Precinct 741,State Senate,6,MARK R. MAYNARD,REP,28
+Mingo,Precinct 741,State House,21,HARRY KEITH WHITE,DEM,80
+Mingo,Precinct 741,State House,21,MARK DEAN,REP,36
+Mingo,Precinct 741,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,87
+Mingo,Precinct 741,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,84
+Mingo,Precinct 741,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,60
+Mingo,Precinct 741,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,43
+Mingo,Precinct 741,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,93
+Mingo,Precinct 742,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 742,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Mingo,Precinct 742,U.S. Senate,,NATALIE TENNANT,DEM,38
+Mingo,Precinct 742,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 742,U.S. Senate,,SHELLEY MOORE CAPITO,REP,70
+Mingo,Precinct 742,U.S. House,3,EVAN JENKINS,REP,50
+Mingo,Precinct 742,U.S. House,3,NICK J. RAHALL II,DEM,59
+Mingo,Precinct 742,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,70
+Mingo,Precinct 742,State Senate,6,H. TRUMAN CHAFIN,DEM,55
+Mingo,Precinct 742,State Senate,6,MARK R. MAYNARD,REP,30
+Mingo,Precinct 742,State House,21,HARRY KEITH WHITE,DEM,72
+Mingo,Precinct 742,State House,21,MARK DEAN,REP,35
+Mingo,Precinct 742,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,72
+Mingo,Precinct 742,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,75
+Mingo,Precinct 742,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,52
+Mingo,Precinct 742,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,41
+Mingo,Precinct 742,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,82
+Mingo,Precinct 761,U.S. Senate,,BOB HENRY BABER,MTN,1
+Mingo,Precinct 761,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Mingo,Precinct 761,U.S. Senate,,NATALIE TENNANT,DEM,33
+Mingo,Precinct 761,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 761,U.S. Senate,,SHELLEY MOORE CAPITO,REP,91
+Mingo,Precinct 761,U.S. House,3,EVAN JENKINS,REP,77
+Mingo,Precinct 761,U.S. House,3,NICK J. RAHALL II,DEM,49
+Mingo,Precinct 761,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,81
+Mingo,Precinct 761,State Senate,7,GARY JOHNGRASS,REP,48
+Mingo,Precinct 761,State Senate,7,RON STOLLINGS,DEM,55
+Mingo,Precinct 761,State House,21,HARRY KEITH WHITE,DEM,64
+Mingo,Precinct 761,State House,21,MARK DEAN,REP,62
+Mingo,Precinct 761,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,82
+Mingo,Precinct 761,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,79
+Mingo,Precinct 761,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,71
+Mingo,Precinct 761,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,39
+Mingo,Precinct 761,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,100
+Mingo,Precinct 762,U.S. Senate,,BOB HENRY BABER,MTN,0
+Mingo,Precinct 762,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Mingo,Precinct 762,U.S. Senate,,NATALIE TENNANT,DEM,38
+Mingo,Precinct 762,U.S. Senate,,PHIL HUDOK,CST,0
+Mingo,Precinct 762,U.S. Senate,,SHELLEY MOORE CAPITO,REP,104
+Mingo,Precinct 762,U.S. House,3,EVAN JENKINS,REP,87
+Mingo,Precinct 762,U.S. House,3,NICK J. RAHALL II,DEM,53
+Mingo,Precinct 762,FOR MAGISTRATE - UNEXPIRED TERM,30,JIM HARVEY,DEM,96
+Mingo,Precinct 762,State Senate,7,GARY JOHNGRASS,REP,51
+Mingo,Precinct 762,State Senate,7,RON STOLLINGS,DEM,71
+Mingo,Precinct 762,State House,21,HARRY KEITH WHITE,DEM,71
+Mingo,Precinct 762,State House,21,MARK DEAN,REP,72
+Mingo,Precinct 762,FOR PROSECUTING ATTORNEY - UNEXPIRED TERM,30,TERESA D. (HALL) MAYNARD,DEM,102
+Mingo,Precinct 762,County Commission/County Council,30,"GREG ""HOOTIE"" SMITH",DEM,99
+Mingo,Precinct 762,County Commission/County Council - Unexpired Term,30,DIANN HANNAH,IND,90
+Mingo,Precinct 762,County Commission/County Council - Unexpired Term,30,"WILLIAM ""BILL"" DUTY",,43
+Mingo,Precinct 762,FOR SHERIFF - UNEXPIRED TERM,30,JAMES M. SMITH,DEM,111

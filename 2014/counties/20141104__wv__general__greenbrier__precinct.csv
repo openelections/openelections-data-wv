@@ -1,0 +1,376 @@
+county,precinct,office,district,candidate,party,votes
+Greenbrier,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,3
+Greenbrier,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Greenbrier,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,69
+Greenbrier,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,4
+Greenbrier,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,142
+Greenbrier,Precinct 1,U.S. House,3,EVAN JENKINS,REP,132
+Greenbrier,Precinct 1,U.S. House,3,NICK J. RAHALL II,DEM,85
+Greenbrier,Precinct 1,State Senate,10,DUANE ZOBRIST,REP,126
+Greenbrier,Precinct 1,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,95
+Greenbrier,Precinct 1,State House,42,COURTNEY M. JESSER,DEM,65
+Greenbrier,Precinct 1,State House,42,COY A. FLOWERS,DEM,53
+Greenbrier,Precinct 1,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,124
+Greenbrier,Precinct 1,State House,42,RAY CANTERBURY,REP,138
+Greenbrier,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,5
+Greenbrier,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Greenbrier,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,97
+Greenbrier,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,1
+Greenbrier,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,127
+Greenbrier,Precinct 7,U.S. House,3,EVAN JENKINS,REP,116
+Greenbrier,Precinct 7,U.S. House,3,NICK J. RAHALL II,DEM,112
+Greenbrier,Precinct 7,State Senate,10,DUANE ZOBRIST,REP,84
+Greenbrier,Precinct 7,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,152
+Greenbrier,Precinct 7,State House,42,COURTNEY M. JESSER,DEM,86
+Greenbrier,Precinct 7,State House,42,COY A. FLOWERS,DEM,72
+Greenbrier,Precinct 7,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,140
+Greenbrier,Precinct 7,State House,42,RAY CANTERBURY,REP,126
+Greenbrier,Precinct 8,U.S. Senate,,BOB HENRY BABER,MTN,10
+Greenbrier,Precinct 8,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Greenbrier,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,183
+Greenbrier,Precinct 8,U.S. Senate,,PHIL HUDOK,CST,4
+Greenbrier,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,235
+Greenbrier,Precinct 8,U.S. House,3,EVAN JENKINS,REP,223
+Greenbrier,Precinct 8,U.S. House,3,NICK J. RAHALL II,DEM,200
+Greenbrier,Precinct 8,State Senate,10,DUANE ZOBRIST,REP,161
+Greenbrier,Precinct 8,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,270
+Greenbrier,Precinct 8,State House,42,COURTNEY M. JESSER,DEM,166
+Greenbrier,Precinct 8,State House,42,COY A. FLOWERS,DEM,129
+Greenbrier,Precinct 8,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,266
+Greenbrier,Precinct 8,State House,42,RAY CANTERBURY,REP,230
+Greenbrier,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,12
+Greenbrier,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Greenbrier,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,122
+Greenbrier,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,5
+Greenbrier,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,219
+Greenbrier,Precinct 14,U.S. House,3,EVAN JENKINS,REP,214
+Greenbrier,Precinct 14,U.S. House,3,NICK J. RAHALL II,DEM,138
+Greenbrier,Precinct 14,State Senate,10,DUANE ZOBRIST,REP,151
+Greenbrier,Precinct 14,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,206
+Greenbrier,Precinct 14,State House,42,COURTNEY M. JESSER,DEM,118
+Greenbrier,Precinct 14,State House,42,COY A. FLOWERS,DEM,135
+Greenbrier,Precinct 14,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,182
+Greenbrier,Precinct 14,State House,42,RAY CANTERBURY,REP,210
+Greenbrier,Precinct 21,U.S. Senate,,BOB HENRY BABER,MTN,6
+Greenbrier,Precinct 21,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Greenbrier,Precinct 21,U.S. Senate,,NATALIE TENNANT,DEM,98
+Greenbrier,Precinct 21,U.S. Senate,,PHIL HUDOK,CST,1
+Greenbrier,Precinct 21,U.S. Senate,,SHELLEY MOORE CAPITO,REP,113
+Greenbrier,Precinct 21,U.S. House,3,EVAN JENKINS,REP,109
+Greenbrier,Precinct 21,U.S. House,3,NICK J. RAHALL II,DEM,109
+Greenbrier,Precinct 21,State Senate,10,DUANE ZOBRIST,REP,93
+Greenbrier,Precinct 21,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,129
+Greenbrier,Precinct 21,State House,42,COURTNEY M. JESSER,DEM,83
+Greenbrier,Precinct 21,State House,42,COY A. FLOWERS,DEM,88
+Greenbrier,Precinct 21,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,109
+Greenbrier,Precinct 21,State House,42,RAY CANTERBURY,REP,130
+Greenbrier,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,11
+Greenbrier,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,11
+Greenbrier,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,195
+Greenbrier,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,4
+Greenbrier,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,365
+Greenbrier,Precinct 23,U.S. House,3,EVAN JENKINS,REP,319
+Greenbrier,Precinct 23,U.S. House,3,NICK J. RAHALL II,DEM,256
+Greenbrier,Precinct 23,State Senate,10,DUANE ZOBRIST,REP,249
+Greenbrier,Precinct 23,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,344
+Greenbrier,Precinct 23,State House,42,COURTNEY M. JESSER,DEM,205
+Greenbrier,Precinct 23,State House,42,COY A. FLOWERS,DEM,191
+Greenbrier,Precinct 23,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,322
+Greenbrier,Precinct 23,State House,42,RAY CANTERBURY,REP,362
+Greenbrier,Precinct 24,U.S. Senate,,BOB HENRY BABER,MTN,2
+Greenbrier,Precinct 24,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Greenbrier,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,152
+Greenbrier,Precinct 24,U.S. Senate,,PHIL HUDOK,CST,1
+Greenbrier,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,196
+Greenbrier,Precinct 24,U.S. House,3,EVAN JENKINS,REP,146
+Greenbrier,Precinct 24,U.S. House,3,NICK J. RAHALL II,DEM,201
+Greenbrier,Precinct 24,State Senate,10,DUANE ZOBRIST,REP,121
+Greenbrier,Precinct 24,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,238
+Greenbrier,Precinct 24,State House,42,COURTNEY M. JESSER,DEM,137
+Greenbrier,Precinct 24,State House,42,COY A. FLOWERS,DEM,116
+Greenbrier,Precinct 24,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,194
+Greenbrier,Precinct 24,State House,42,RAY CANTERBURY,REP,223
+Greenbrier,Precinct 29,U.S. Senate,,BOB HENRY BABER,MTN,8
+Greenbrier,Precinct 29,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Greenbrier,Precinct 29,U.S. Senate,,NATALIE TENNANT,DEM,140
+Greenbrier,Precinct 29,U.S. Senate,,PHIL HUDOK,CST,1
+Greenbrier,Precinct 29,U.S. Senate,,SHELLEY MOORE CAPITO,REP,194
+Greenbrier,Precinct 29,U.S. House,3,EVAN JENKINS,REP,178
+Greenbrier,Precinct 29,U.S. House,3,NICK J. RAHALL II,DEM,166
+Greenbrier,Precinct 29,State Senate,10,DUANE ZOBRIST,REP,124
+Greenbrier,Precinct 29,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,228
+Greenbrier,Precinct 29,State House,42,COURTNEY M. JESSER,DEM,143
+Greenbrier,Precinct 29,State House,42,COY A. FLOWERS,DEM,135
+Greenbrier,Precinct 29,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,172
+Greenbrier,Precinct 29,State House,42,RAY CANTERBURY,REP,185
+Greenbrier,Precinct 31,U.S. Senate,,BOB HENRY BABER,MTN,4
+Greenbrier,Precinct 31,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Greenbrier,Precinct 31,U.S. Senate,,NATALIE TENNANT,DEM,105
+Greenbrier,Precinct 31,U.S. Senate,,PHIL HUDOK,CST,5
+Greenbrier,Precinct 31,U.S. Senate,,SHELLEY MOORE CAPITO,REP,170
+Greenbrier,Precinct 31,U.S. House,3,EVAN JENKINS,REP,143
+Greenbrier,Precinct 31,U.S. House,3,NICK J. RAHALL II,DEM,130
+Greenbrier,Precinct 31,State Senate,10,DUANE ZOBRIST,REP,116
+Greenbrier,Precinct 31,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,166
+Greenbrier,Precinct 31,State House,42,COURTNEY M. JESSER,DEM,108
+Greenbrier,Precinct 31,State House,42,COY A. FLOWERS,DEM,92
+Greenbrier,Precinct 31,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,142
+Greenbrier,Precinct 31,State House,42,RAY CANTERBURY,REP,164
+Greenbrier,Precinct 34,U.S. Senate,,BOB HENRY BABER,MTN,7
+Greenbrier,Precinct 34,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Greenbrier,Precinct 34,U.S. Senate,,NATALIE TENNANT,DEM,158
+Greenbrier,Precinct 34,U.S. Senate,,PHIL HUDOK,CST,4
+Greenbrier,Precinct 34,U.S. Senate,,SHELLEY MOORE CAPITO,REP,407
+Greenbrier,Precinct 34,U.S. House,3,EVAN JENKINS,REP,370
+Greenbrier,Precinct 34,U.S. House,3,NICK J. RAHALL II,DEM,190
+Greenbrier,Precinct 34,State Senate,10,DUANE ZOBRIST,REP,333
+Greenbrier,Precinct 34,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,244
+Greenbrier,Precinct 34,State House,42,COURTNEY M. JESSER,DEM,162
+Greenbrier,Precinct 34,State House,42,COY A. FLOWERS,DEM,121
+Greenbrier,Precinct 34,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,362
+Greenbrier,Precinct 34,State House,42,RAY CANTERBURY,REP,424
+Greenbrier,Precinct 41,U.S. Senate,,BOB HENRY BABER,MTN,6
+Greenbrier,Precinct 41,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Greenbrier,Precinct 41,U.S. Senate,,NATALIE TENNANT,DEM,253
+Greenbrier,Precinct 41,U.S. Senate,,PHIL HUDOK,CST,2
+Greenbrier,Precinct 41,U.S. Senate,,SHELLEY MOORE CAPITO,REP,196
+Greenbrier,Precinct 41,U.S. House,3,EVAN JENKINS,REP,170
+Greenbrier,Precinct 41,U.S. House,3,NICK J. RAHALL II,DEM,271
+Greenbrier,Precinct 41,State Senate,10,DUANE ZOBRIST,REP,134
+Greenbrier,Precinct 41,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,328
+Greenbrier,Precinct 41,State House,42,COURTNEY M. JESSER,DEM,223
+Greenbrier,Precinct 41,State House,42,COY A. FLOWERS,DEM,250
+Greenbrier,Precinct 41,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,168
+Greenbrier,Precinct 41,State House,42,RAY CANTERBURY,REP,201
+Greenbrier,Precinct 42,U.S. Senate,,BOB HENRY BABER,MTN,1
+Greenbrier,Precinct 42,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Greenbrier,Precinct 42,U.S. Senate,,NATALIE TENNANT,DEM,97
+Greenbrier,Precinct 42,U.S. Senate,,PHIL HUDOK,CST,0
+Greenbrier,Precinct 42,U.S. Senate,,SHELLEY MOORE CAPITO,REP,141
+Greenbrier,Precinct 42,U.S. House,3,EVAN JENKINS,REP,131
+Greenbrier,Precinct 42,U.S. House,3,NICK J. RAHALL II,DEM,112
+Greenbrier,Precinct 42,State Senate,10,DUANE ZOBRIST,REP,90
+Greenbrier,Precinct 42,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,155
+Greenbrier,Precinct 42,State House,42,COURTNEY M. JESSER,DEM,96
+Greenbrier,Precinct 42,State House,42,COY A. FLOWERS,DEM,96
+Greenbrier,Precinct 42,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,125
+Greenbrier,Precinct 42,State House,42,RAY CANTERBURY,REP,141
+Greenbrier,Precinct 43,U.S. Senate,,BOB HENRY BABER,MTN,4
+Greenbrier,Precinct 43,U.S. Senate,,JOHN S. BUCKLEY,LIB,12
+Greenbrier,Precinct 43,U.S. Senate,,NATALIE TENNANT,DEM,268
+Greenbrier,Precinct 43,U.S. Senate,,PHIL HUDOK,CST,5
+Greenbrier,Precinct 43,U.S. Senate,,SHELLEY MOORE CAPITO,REP,414
+Greenbrier,Precinct 43,U.S. House,3,EVAN JENKINS,REP,375
+Greenbrier,Precinct 43,U.S. House,3,NICK J. RAHALL II,DEM,306
+Greenbrier,Precinct 43,State Senate,10,DUANE ZOBRIST,REP,288
+Greenbrier,Precinct 43,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,418
+Greenbrier,Precinct 43,State House,42,COURTNEY M. JESSER,DEM,261
+Greenbrier,Precinct 43,State House,42,COY A. FLOWERS,DEM,238
+Greenbrier,Precinct 43,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,370
+Greenbrier,Precinct 43,State House,42,RAY CANTERBURY,REP,399
+Greenbrier,Precinct 45,U.S. Senate,,BOB HENRY BABER,MTN,6
+Greenbrier,Precinct 45,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Greenbrier,Precinct 45,U.S. Senate,,NATALIE TENNANT,DEM,226
+Greenbrier,Precinct 45,U.S. Senate,,PHIL HUDOK,CST,0
+Greenbrier,Precinct 45,U.S. Senate,,SHELLEY MOORE CAPITO,REP,199
+Greenbrier,Precinct 45,U.S. House,3,EVAN JENKINS,REP,171
+Greenbrier,Precinct 45,U.S. House,3,NICK J. RAHALL II,DEM,244
+Greenbrier,Precinct 45,State Senate,10,DUANE ZOBRIST,REP,143
+Greenbrier,Precinct 45,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,285
+Greenbrier,Precinct 45,State House,42,COURTNEY M. JESSER,DEM,211
+Greenbrier,Precinct 45,State House,42,COY A. FLOWERS,DEM,239
+Greenbrier,Precinct 45,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,163
+Greenbrier,Precinct 45,State House,42,RAY CANTERBURY,REP,192
+Greenbrier,Precinct 46,U.S. Senate,,BOB HENRY BABER,MTN,8
+Greenbrier,Precinct 46,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Greenbrier,Precinct 46,U.S. Senate,,NATALIE TENNANT,DEM,289
+Greenbrier,Precinct 46,U.S. Senate,,PHIL HUDOK,CST,3
+Greenbrier,Precinct 46,U.S. Senate,,SHELLEY MOORE CAPITO,REP,388
+Greenbrier,Precinct 46,U.S. House,3,EVAN JENKINS,REP,350
+Greenbrier,Precinct 46,U.S. House,3,NICK J. RAHALL II,DEM,329
+Greenbrier,Precinct 46,State Senate,10,DUANE ZOBRIST,REP,290
+Greenbrier,Precinct 46,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,397
+Greenbrier,Precinct 46,State House,42,COURTNEY M. JESSER,DEM,276
+Greenbrier,Precinct 46,State House,42,COY A. FLOWERS,DEM,319
+Greenbrier,Precinct 46,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,325
+Greenbrier,Precinct 46,State House,42,RAY CANTERBURY,REP,352
+Greenbrier,Precinct 47,U.S. Senate,,BOB HENRY BABER,MTN,4
+Greenbrier,Precinct 47,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Greenbrier,Precinct 47,U.S. Senate,,NATALIE TENNANT,DEM,113
+Greenbrier,Precinct 47,U.S. Senate,,PHIL HUDOK,CST,3
+Greenbrier,Precinct 47,U.S. Senate,,SHELLEY MOORE CAPITO,REP,298
+Greenbrier,Precinct 47,U.S. House,3,EVAN JENKINS,REP,287
+Greenbrier,Precinct 47,U.S. House,3,NICK J. RAHALL II,DEM,122
+Greenbrier,Precinct 47,State Senate,10,DUANE ZOBRIST,REP,229
+Greenbrier,Precinct 47,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,192
+Greenbrier,Precinct 47,State House,42,COURTNEY M. JESSER,DEM,101
+Greenbrier,Precinct 47,State House,42,COY A. FLOWERS,DEM,107
+Greenbrier,Precinct 47,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,252
+Greenbrier,Precinct 47,State House,42,RAY CANTERBURY,REP,283
+Greenbrier,Precinct 50,U.S. Senate,,BOB HENRY BABER,MTN,5
+Greenbrier,Precinct 50,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Greenbrier,Precinct 50,U.S. Senate,,NATALIE TENNANT,DEM,34
+Greenbrier,Precinct 50,U.S. Senate,,PHIL HUDOK,CST,0
+Greenbrier,Precinct 50,U.S. Senate,,SHELLEY MOORE CAPITO,REP,47
+Greenbrier,Precinct 50,U.S. House,3,EVAN JENKINS,REP,46
+Greenbrier,Precinct 50,U.S. House,3,NICK J. RAHALL II,DEM,37
+Greenbrier,Precinct 50,State Senate,10,DUANE ZOBRIST,REP,32
+Greenbrier,Precinct 50,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,53
+Greenbrier,Precinct 50,State House,42,COURTNEY M. JESSER,DEM,35
+Greenbrier,Precinct 50,State House,42,COY A. FLOWERS,DEM,30
+Greenbrier,Precinct 50,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,37
+Greenbrier,Precinct 50,State House,42,RAY CANTERBURY,REP,45
+Greenbrier,Precinct 51,U.S. Senate,,BOB HENRY BABER,MTN,1
+Greenbrier,Precinct 51,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Greenbrier,Precinct 51,U.S. Senate,,NATALIE TENNANT,DEM,22
+Greenbrier,Precinct 51,U.S. Senate,,PHIL HUDOK,CST,0
+Greenbrier,Precinct 51,U.S. Senate,,SHELLEY MOORE CAPITO,REP,68
+Greenbrier,Precinct 51,U.S. House,3,EVAN JENKINS,REP,55
+Greenbrier,Precinct 51,U.S. House,3,NICK J. RAHALL II,DEM,34
+Greenbrier,Precinct 51,State Senate,10,DUANE ZOBRIST,REP,39
+Greenbrier,Precinct 51,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,52
+Greenbrier,Precinct 51,State House,42,COURTNEY M. JESSER,DEM,21
+Greenbrier,Precinct 51,State House,42,COY A. FLOWERS,DEM,24
+Greenbrier,Precinct 51,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,48
+Greenbrier,Precinct 51,State House,42,RAY CANTERBURY,REP,57
+Greenbrier,Precinct 52,U.S. Senate,,BOB HENRY BABER,MTN,5
+Greenbrier,Precinct 52,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Greenbrier,Precinct 52,U.S. Senate,,NATALIE TENNANT,DEM,65
+Greenbrier,Precinct 52,U.S. Senate,,PHIL HUDOK,CST,1
+Greenbrier,Precinct 52,U.S. Senate,,SHELLEY MOORE CAPITO,REP,126
+Greenbrier,Precinct 52,U.S. House,3,EVAN JENKINS,REP,109
+Greenbrier,Precinct 52,U.S. House,3,NICK J. RAHALL II,DEM,87
+Greenbrier,Precinct 52,State Senate,10,DUANE ZOBRIST,REP,101
+Greenbrier,Precinct 52,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,96
+Greenbrier,Precinct 52,State House,42,COURTNEY M. JESSER,DEM,53
+Greenbrier,Precinct 52,State House,42,COY A. FLOWERS,DEM,55
+Greenbrier,Precinct 52,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,113
+Greenbrier,Precinct 52,State House,42,RAY CANTERBURY,REP,130
+Greenbrier,Precinct 56,U.S. Senate,,BOB HENRY BABER,MTN,5
+Greenbrier,Precinct 56,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Greenbrier,Precinct 56,U.S. Senate,,NATALIE TENNANT,DEM,83
+Greenbrier,Precinct 56,U.S. Senate,,PHIL HUDOK,CST,1
+Greenbrier,Precinct 56,U.S. Senate,,SHELLEY MOORE CAPITO,REP,122
+Greenbrier,Precinct 56,U.S. House,3,EVAN JENKINS,REP,101
+Greenbrier,Precinct 56,U.S. House,3,NICK J. RAHALL II,DEM,104
+Greenbrier,Precinct 56,State Senate,10,DUANE ZOBRIST,REP,104
+Greenbrier,Precinct 56,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,110
+Greenbrier,Precinct 56,State House,41,ADAM R. YOUNG,DEM,97
+Greenbrier,Precinct 56,State House,41,JORDAN HILL,REP,110
+Greenbrier,Precinct 63,U.S. Senate,,BOB HENRY BABER,MTN,1
+Greenbrier,Precinct 63,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Greenbrier,Precinct 63,U.S. Senate,,NATALIE TENNANT,DEM,40
+Greenbrier,Precinct 63,U.S. Senate,,PHIL HUDOK,CST,1
+Greenbrier,Precinct 63,U.S. Senate,,SHELLEY MOORE CAPITO,REP,50
+Greenbrier,Precinct 63,U.S. House,3,EVAN JENKINS,REP,45
+Greenbrier,Precinct 63,U.S. House,3,NICK J. RAHALL II,DEM,46
+Greenbrier,Precinct 63,State Senate,10,DUANE ZOBRIST,REP,39
+Greenbrier,Precinct 63,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,52
+Greenbrier,Precinct 63,State House,42,COURTNEY M. JESSER,DEM,37
+Greenbrier,Precinct 63,State House,42,COY A. FLOWERS,DEM,32
+Greenbrier,Precinct 63,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,38
+Greenbrier,Precinct 63,State House,42,RAY CANTERBURY,REP,47
+Greenbrier,Precinct 64,U.S. Senate,,BOB HENRY BABER,MTN,6
+Greenbrier,Precinct 64,U.S. Senate,,JOHN S. BUCKLEY,LIB,9
+Greenbrier,Precinct 64,U.S. Senate,,NATALIE TENNANT,DEM,142
+Greenbrier,Precinct 64,U.S. Senate,,PHIL HUDOK,CST,3
+Greenbrier,Precinct 64,U.S. Senate,,SHELLEY MOORE CAPITO,REP,258
+Greenbrier,Precinct 64,U.S. House,3,EVAN JENKINS,REP,230
+Greenbrier,Precinct 64,U.S. House,3,NICK J. RAHALL II,DEM,167
+Greenbrier,Precinct 64,State Senate,10,DUANE ZOBRIST,REP,201
+Greenbrier,Precinct 64,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,210
+Greenbrier,Precinct 64,State House,42,COURTNEY M. JESSER,DEM,116
+Greenbrier,Precinct 64,State House,42,COY A. FLOWERS,DEM,132
+Greenbrier,Precinct 64,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,221
+Greenbrier,Precinct 64,State House,42,RAY CANTERBURY,REP,243
+Greenbrier,Precinct 65,U.S. Senate,,BOB HENRY BABER,MTN,4
+Greenbrier,Precinct 65,U.S. Senate,,JOHN S. BUCKLEY,LIB,11
+Greenbrier,Precinct 65,U.S. Senate,,NATALIE TENNANT,DEM,136
+Greenbrier,Precinct 65,U.S. Senate,,PHIL HUDOK,CST,0
+Greenbrier,Precinct 65,U.S. Senate,,SHELLEY MOORE CAPITO,REP,207
+Greenbrier,Precinct 65,U.S. House,3,EVAN JENKINS,REP,183
+Greenbrier,Precinct 65,U.S. House,3,NICK J. RAHALL II,DEM,159
+Greenbrier,Precinct 65,State Senate,10,DUANE ZOBRIST,REP,167
+Greenbrier,Precinct 65,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,188
+Greenbrier,Precinct 65,State House,42,COURTNEY M. JESSER,DEM,120
+Greenbrier,Precinct 65,State House,42,COY A. FLOWERS,DEM,129
+Greenbrier,Precinct 65,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,174
+Greenbrier,Precinct 65,State House,42,RAY CANTERBURY,REP,204
+Greenbrier,Precinct 72,U.S. Senate,,BOB HENRY BABER,MTN,8
+Greenbrier,Precinct 72,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Greenbrier,Precinct 72,U.S. Senate,,NATALIE TENNANT,DEM,116
+Greenbrier,Precinct 72,U.S. Senate,,PHIL HUDOK,CST,1
+Greenbrier,Precinct 72,U.S. Senate,,SHELLEY MOORE CAPITO,REP,147
+Greenbrier,Precinct 72,U.S. House,3,EVAN JENKINS,REP,139
+Greenbrier,Precinct 72,U.S. House,3,NICK J. RAHALL II,DEM,121
+Greenbrier,Precinct 72,State Senate,10,DUANE ZOBRIST,REP,125
+Greenbrier,Precinct 72,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,148
+Greenbrier,Precinct 72,State House,42,COURTNEY M. JESSER,DEM,95
+Greenbrier,Precinct 72,State House,42,COY A. FLOWERS,DEM,123
+Greenbrier,Precinct 72,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,123
+Greenbrier,Precinct 72,State House,42,RAY CANTERBURY,REP,152
+Greenbrier,Precinct 73,U.S. Senate,,BOB HENRY BABER,MTN,1
+Greenbrier,Precinct 73,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Greenbrier,Precinct 73,U.S. Senate,,NATALIE TENNANT,DEM,124
+Greenbrier,Precinct 73,U.S. Senate,,PHIL HUDOK,CST,0
+Greenbrier,Precinct 73,U.S. Senate,,SHELLEY MOORE CAPITO,REP,114
+Greenbrier,Precinct 73,U.S. House,3,EVAN JENKINS,REP,102
+Greenbrier,Precinct 73,U.S. House,3,NICK J. RAHALL II,DEM,138
+Greenbrier,Precinct 73,State Senate,10,DUANE ZOBRIST,REP,109
+Greenbrier,Precinct 73,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,137
+Greenbrier,Precinct 73,State House,42,COURTNEY M. JESSER,DEM,113
+Greenbrier,Precinct 73,State House,42,COY A. FLOWERS,DEM,108
+Greenbrier,Precinct 73,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,109
+Greenbrier,Precinct 73,State House,42,RAY CANTERBURY,REP,116
+Greenbrier,Precinct 74,U.S. Senate,,BOB HENRY BABER,MTN,3
+Greenbrier,Precinct 74,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Greenbrier,Precinct 74,U.S. Senate,,NATALIE TENNANT,DEM,73
+Greenbrier,Precinct 74,U.S. Senate,,PHIL HUDOK,CST,1
+Greenbrier,Precinct 74,U.S. Senate,,SHELLEY MOORE CAPITO,REP,114
+Greenbrier,Precinct 74,U.S. House,3,EVAN JENKINS,REP,102
+Greenbrier,Precinct 74,U.S. House,3,NICK J. RAHALL II,DEM,87
+Greenbrier,Precinct 74,State Senate,10,DUANE ZOBRIST,REP,98
+Greenbrier,Precinct 74,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,86
+Greenbrier,Precinct 74,State House,42,COURTNEY M. JESSER,DEM,70
+Greenbrier,Precinct 74,State House,42,COY A. FLOWERS,DEM,65
+Greenbrier,Precinct 74,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,98
+Greenbrier,Precinct 74,State House,42,RAY CANTERBURY,REP,120
+Greenbrier,Precinct 75,U.S. Senate,,BOB HENRY BABER,MTN,8
+Greenbrier,Precinct 75,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Greenbrier,Precinct 75,U.S. Senate,,NATALIE TENNANT,DEM,138
+Greenbrier,Precinct 75,U.S. Senate,,PHIL HUDOK,CST,1
+Greenbrier,Precinct 75,U.S. Senate,,SHELLEY MOORE CAPITO,REP,223
+Greenbrier,Precinct 75,U.S. House,3,EVAN JENKINS,REP,201
+Greenbrier,Precinct 75,U.S. House,3,NICK J. RAHALL II,DEM,164
+Greenbrier,Precinct 75,State Senate,10,DUANE ZOBRIST,REP,194
+Greenbrier,Precinct 75,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,181
+Greenbrier,Precinct 75,State House,42,COURTNEY M. JESSER,DEM,126
+Greenbrier,Precinct 75,State House,42,COY A. FLOWERS,DEM,121
+Greenbrier,Precinct 75,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,201
+Greenbrier,Precinct 75,State House,42,RAY CANTERBURY,REP,234
+Greenbrier,Precinct 78,U.S. Senate,,BOB HENRY BABER,MTN,6
+Greenbrier,Precinct 78,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Greenbrier,Precinct 78,U.S. Senate,,NATALIE TENNANT,DEM,42
+Greenbrier,Precinct 78,U.S. Senate,,PHIL HUDOK,CST,0
+Greenbrier,Precinct 78,U.S. Senate,,SHELLEY MOORE CAPITO,REP,106
+Greenbrier,Precinct 78,U.S. House,3,EVAN JENKINS,REP,105
+Greenbrier,Precinct 78,U.S. House,3,NICK J. RAHALL II,DEM,49
+Greenbrier,Precinct 78,State Senate,10,DUANE ZOBRIST,REP,78
+Greenbrier,Precinct 78,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,82
+Greenbrier,Precinct 78,State House,42,COURTNEY M. JESSER,DEM,33
+Greenbrier,Precinct 78,State House,42,COY A. FLOWERS,DEM,28
+Greenbrier,Precinct 78,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,105
+Greenbrier,Precinct 78,State House,42,RAY CANTERBURY,REP,116
+Greenbrier,Precinct 79,U.S. Senate,,BOB HENRY BABER,MTN,5
+Greenbrier,Precinct 79,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Greenbrier,Precinct 79,U.S. Senate,,NATALIE TENNANT,DEM,83
+Greenbrier,Precinct 79,U.S. Senate,,PHIL HUDOK,CST,2
+Greenbrier,Precinct 79,U.S. Senate,,SHELLEY MOORE CAPITO,REP,129
+Greenbrier,Precinct 79,U.S. House,3,EVAN JENKINS,REP,129
+Greenbrier,Precinct 79,U.S. House,3,NICK J. RAHALL II,DEM,82
+Greenbrier,Precinct 79,State Senate,10,DUANE ZOBRIST,REP,91
+Greenbrier,Precinct 79,State Senate,10,"RONALD F. ""RON"" MILLER",DEM,126
+Greenbrier,Precinct 79,State House,42,COURTNEY M. JESSER,DEM,67
+Greenbrier,Precinct 79,State House,42,COY A. FLOWERS,DEM,67
+Greenbrier,Precinct 79,State House,42,"GEORGE ""BOOGIE"" AMBLER",REP,129
+Greenbrier,Precinct 79,State House,42,RAY CANTERBURY,REP,131

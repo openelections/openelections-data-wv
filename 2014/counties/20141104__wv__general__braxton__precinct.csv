@@ -1,0 +1,392 @@
+county,precinct,office,district,candidate,party,votes
+Braxton,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,3
+Braxton,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Braxton,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,44
+Braxton,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,0
+Braxton,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,62
+Braxton,Precinct 1,U.S. House,2,ALEX X. MOONEY,REP,33
+Braxton,Precinct 1,U.S. House,2,DAVY JONES,LIB,5
+Braxton,Precinct 1,U.S. House,2,ED RABEL,IND,2
+Braxton,Precinct 1,U.S. House,2,NICK CASEY,DEM,60
+Braxton,Precinct 1,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,77
+Braxton,Precinct 1,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,24
+Braxton,Precinct 1,State Senate,12,MIKE ROMANO,DEM,63
+Braxton,Precinct 1,State Senate,12,PATRICK SHAWN SMITH,LIB,13
+Braxton,Precinct 1,State House,34,BRENT BOGGS,DEM,83
+Braxton,Precinct 1,State House,34,JUNE TURNER,REP,23
+Braxton,Precinct 1,County Commission/County Council,4,GEORGE SKIDMORE,DEM,58
+Braxton,Precinct 1,County Commission/County Council,4,KEVIN KNICELEY,REP,43
+Braxton,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,2
+Braxton,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Braxton,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,54
+Braxton,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,1
+Braxton,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,57
+Braxton,Precinct 3,U.S. House,2,ALEX X. MOONEY,REP,42
+Braxton,Precinct 3,U.S. House,2,DAVY JONES,LIB,3
+Braxton,Precinct 3,U.S. House,2,ED RABEL,IND,1
+Braxton,Precinct 3,U.S. House,2,NICK CASEY,DEM,58
+Braxton,Precinct 3,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,74
+Braxton,Precinct 3,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,36
+Braxton,Precinct 3,State Senate,12,MIKE ROMANO,DEM,57
+Braxton,Precinct 3,State Senate,12,PATRICK SHAWN SMITH,LIB,10
+Braxton,Precinct 3,State House,34,BRENT BOGGS,DEM,80
+Braxton,Precinct 3,State House,34,JUNE TURNER,REP,28
+Braxton,Precinct 3,County Commission/County Council,4,GEORGE SKIDMORE,DEM,65
+Braxton,Precinct 3,County Commission/County Council,4,KEVIN KNICELEY,REP,38
+Braxton,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,1
+Braxton,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Braxton,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,51
+Braxton,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,2
+Braxton,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,85
+Braxton,Precinct 6,U.S. House,2,ALEX X. MOONEY,REP,54
+Braxton,Precinct 6,U.S. House,2,DAVY JONES,LIB,4
+Braxton,Precinct 6,U.S. House,2,ED RABEL,IND,2
+Braxton,Precinct 6,U.S. House,2,NICK CASEY,DEM,70
+Braxton,Precinct 6,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,90
+Braxton,Precinct 6,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,56
+Braxton,Precinct 6,State Senate,12,MIKE ROMANO,DEM,60
+Braxton,Precinct 6,State Senate,12,PATRICK SHAWN SMITH,LIB,10
+Braxton,Precinct 6,State House,34,BRENT BOGGS,DEM,94
+Braxton,Precinct 6,State House,34,JUNE TURNER,REP,43
+Braxton,Precinct 6,County Commission/County Council,4,GEORGE SKIDMORE,DEM,71
+Braxton,Precinct 6,County Commission/County Council,4,KEVIN KNICELEY,REP,62
+Braxton,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,5
+Braxton,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Braxton,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,91
+Braxton,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,0
+Braxton,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,136
+Braxton,Precinct 9,U.S. House,2,ALEX X. MOONEY,REP,87
+Braxton,Precinct 9,U.S. House,2,DAVY JONES,LIB,11
+Braxton,Precinct 9,U.S. House,2,ED RABEL,IND,6
+Braxton,Precinct 9,U.S. House,2,NICK CASEY,DEM,103
+Braxton,Precinct 9,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,158
+Braxton,Precinct 9,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,91
+Braxton,Precinct 9,State Senate,12,MIKE ROMANO,DEM,106
+Braxton,Precinct 9,State Senate,12,PATRICK SHAWN SMITH,LIB,20
+Braxton,Precinct 9,State House,34,BRENT BOGGS,DEM,171
+Braxton,Precinct 9,State House,34,JUNE TURNER,REP,61
+Braxton,Precinct 9,County Commission/County Council,4,GEORGE SKIDMORE,DEM,111
+Braxton,Precinct 9,County Commission/County Council,4,KEVIN KNICELEY,REP,110
+Braxton,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,8
+Braxton,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Braxton,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,70
+Braxton,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,0
+Braxton,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,80
+Braxton,Precinct 12,U.S. House,2,ALEX X. MOONEY,REP,49
+Braxton,Precinct 12,U.S. House,2,DAVY JONES,LIB,6
+Braxton,Precinct 12,U.S. House,2,ED RABEL,IND,2
+Braxton,Precinct 12,U.S. House,2,NICK CASEY,DEM,81
+Braxton,Precinct 12,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,112
+Braxton,Precinct 12,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,39
+Braxton,Precinct 12,State Senate,12,MIKE ROMANO,DEM,94
+Braxton,Precinct 12,State Senate,12,PATRICK SHAWN SMITH,LIB,10
+Braxton,Precinct 12,State House,34,BRENT BOGGS,DEM,126
+Braxton,Precinct 12,State House,34,JUNE TURNER,REP,31
+Braxton,Precinct 12,County Commission/County Council,4,GEORGE SKIDMORE,DEM,101
+Braxton,Precinct 12,County Commission/County Council,4,KEVIN KNICELEY,REP,53
+Braxton,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,2
+Braxton,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Braxton,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,74
+Braxton,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,1
+Braxton,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,94
+Braxton,Precinct 13,U.S. House,2,ALEX X. MOONEY,REP,52
+Braxton,Precinct 13,U.S. House,2,DAVY JONES,LIB,4
+Braxton,Precinct 13,U.S. House,2,ED RABEL,IND,3
+Braxton,Precinct 13,U.S. House,2,NICK CASEY,DEM,90
+Braxton,Precinct 13,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,110
+Braxton,Precinct 13,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,40
+Braxton,Precinct 13,State Senate,12,MIKE ROMANO,DEM,94
+Braxton,Precinct 13,State Senate,12,PATRICK SHAWN SMITH,LIB,12
+Braxton,Precinct 13,State House,34,BRENT BOGGS,DEM,132
+Braxton,Precinct 13,State House,34,JUNE TURNER,REP,32
+Braxton,Precinct 13,County Commission/County Council,4,GEORGE SKIDMORE,DEM,97
+Braxton,Precinct 13,County Commission/County Council,4,KEVIN KNICELEY,REP,68
+Braxton,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,1
+Braxton,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Braxton,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,28
+Braxton,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,0
+Braxton,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,48
+Braxton,Precinct 14,U.S. House,2,ALEX X. MOONEY,REP,28
+Braxton,Precinct 14,U.S. House,2,DAVY JONES,LIB,6
+Braxton,Precinct 14,U.S. House,2,ED RABEL,IND,0
+Braxton,Precinct 14,U.S. House,2,NICK CASEY,DEM,33
+Braxton,Precinct 14,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,59
+Braxton,Precinct 14,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,19
+Braxton,Precinct 14,State Senate,12,MIKE ROMANO,DEM,37
+Braxton,Precinct 14,State Senate,12,PATRICK SHAWN SMITH,LIB,9
+Braxton,Precinct 14,State House,34,BRENT BOGGS,DEM,64
+Braxton,Precinct 14,State House,34,JUNE TURNER,REP,15
+Braxton,Precinct 14,County Commission/County Council,4,GEORGE SKIDMORE,DEM,63
+Braxton,Precinct 14,County Commission/County Council,4,KEVIN KNICELEY,REP,19
+Braxton,Precinct 15,U.S. Senate,,BOB HENRY BABER,MTN,4
+Braxton,Precinct 15,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Braxton,Precinct 15,U.S. Senate,,NATALIE TENNANT,DEM,82
+Braxton,Precinct 15,U.S. Senate,,PHIL HUDOK,CST,1
+Braxton,Precinct 15,U.S. Senate,,SHELLEY MOORE CAPITO,REP,79
+Braxton,Precinct 15,U.S. House,2,ALEX X. MOONEY,REP,46
+Braxton,Precinct 15,U.S. House,2,DAVY JONES,LIB,8
+Braxton,Precinct 15,U.S. House,2,ED RABEL,IND,1
+Braxton,Precinct 15,U.S. House,2,NICK CASEY,DEM,95
+Braxton,Precinct 15,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,128
+Braxton,Precinct 15,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,27
+Braxton,Precinct 15,State Senate,12,MIKE ROMANO,DEM,97
+Braxton,Precinct 15,State Senate,12,PATRICK SHAWN SMITH,LIB,16
+Braxton,Precinct 15,State House,34,BRENT BOGGS,DEM,123
+Braxton,Precinct 15,State House,34,JUNE TURNER,REP,39
+Braxton,Precinct 15,County Commission/County Council,4,GEORGE SKIDMORE,DEM,107
+Braxton,Precinct 15,County Commission/County Council,4,KEVIN KNICELEY,REP,50
+Braxton,Precinct 15A,U.S. Senate,,BOB HENRY BABER,MTN,0
+Braxton,Precinct 15A,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Braxton,Precinct 15A,U.S. Senate,,NATALIE TENNANT,DEM,34
+Braxton,Precinct 15A,U.S. Senate,,PHIL HUDOK,CST,0
+Braxton,Precinct 15A,U.S. Senate,,SHELLEY MOORE CAPITO,REP,43
+Braxton,Precinct 15A,U.S. House,2,ALEX X. MOONEY,REP,30
+Braxton,Precinct 15A,U.S. House,2,DAVY JONES,LIB,0
+Braxton,Precinct 15A,U.S. House,2,ED RABEL,IND,2
+Braxton,Precinct 15A,U.S. House,2,NICK CASEY,DEM,38
+Braxton,Precinct 15A,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,48
+Braxton,Precinct 15A,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,29
+Braxton,Precinct 15A,State Senate,12,MIKE ROMANO,DEM,35
+Braxton,Precinct 15A,State Senate,12,PATRICK SHAWN SMITH,LIB,5
+Braxton,Precinct 15A,State House,34,BRENT BOGGS,DEM,53
+Braxton,Precinct 15A,State House,34,JUNE TURNER,REP,21
+Braxton,Precinct 15A,County Commission/County Council,4,GEORGE SKIDMORE,DEM,48
+Braxton,Precinct 15A,County Commission/County Council,4,KEVIN KNICELEY,REP,28
+Braxton,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,4
+Braxton,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Braxton,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,123
+Braxton,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,2
+Braxton,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,154
+Braxton,Precinct 16,U.S. House,2,ALEX X. MOONEY,REP,84
+Braxton,Precinct 16,U.S. House,2,DAVY JONES,LIB,13
+Braxton,Precinct 16,U.S. House,2,ED RABEL,IND,5
+Braxton,Precinct 16,U.S. House,2,NICK CASEY,DEM,142
+Braxton,Precinct 16,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,201
+Braxton,Precinct 16,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,75
+Braxton,Precinct 16,State Senate,12,MIKE ROMANO,DEM,152
+Braxton,Precinct 16,State Senate,12,PATRICK SHAWN SMITH,LIB,24
+Braxton,Precinct 16,State House,34,BRENT BOGGS,DEM,230
+Braxton,Precinct 16,State House,34,JUNE TURNER,REP,52
+Braxton,Precinct 16,County Commission/County Council,4,GEORGE SKIDMORE,DEM,157
+Braxton,Precinct 16,County Commission/County Council,4,KEVIN KNICELEY,REP,115
+Braxton,Precinct 19,U.S. Senate,,BOB HENRY BABER,MTN,4
+Braxton,Precinct 19,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Braxton,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,106
+Braxton,Precinct 19,U.S. Senate,,PHIL HUDOK,CST,1
+Braxton,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,98
+Braxton,Precinct 19,U.S. House,2,ALEX X. MOONEY,REP,48
+Braxton,Precinct 19,U.S. House,2,DAVY JONES,LIB,5
+Braxton,Precinct 19,U.S. House,2,ED RABEL,IND,4
+Braxton,Precinct 19,U.S. House,2,NICK CASEY,DEM,136
+Braxton,Precinct 19,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,156
+Braxton,Precinct 19,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,48
+Braxton,Precinct 19,State Senate,12,MIKE ROMANO,DEM,128
+Braxton,Precinct 19,State Senate,12,PATRICK SHAWN SMITH,LIB,8
+Braxton,Precinct 19,State House,34,BRENT BOGGS,DEM,169
+Braxton,Precinct 19,State House,34,JUNE TURNER,REP,36
+Braxton,Precinct 19,County Commission/County Council,4,GEORGE SKIDMORE,DEM,136
+Braxton,Precinct 19,County Commission/County Council,4,KEVIN KNICELEY,REP,69
+Braxton,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,4
+Braxton,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,2
+Braxton,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,81
+Braxton,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,0
+Braxton,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,124
+Braxton,Precinct 23,U.S. House,2,ALEX X. MOONEY,REP,68
+Braxton,Precinct 23,U.S. House,2,DAVY JONES,LIB,7
+Braxton,Precinct 23,U.S. House,2,ED RABEL,IND,3
+Braxton,Precinct 23,U.S. House,2,NICK CASEY,DEM,109
+Braxton,Precinct 23,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,154
+Braxton,Precinct 23,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,77
+Braxton,Precinct 23,State Senate,12,MIKE ROMANO,DEM,99
+Braxton,Precinct 23,State Senate,12,PATRICK SHAWN SMITH,LIB,11
+Braxton,Precinct 23,State House,34,BRENT BOGGS,DEM,164
+Braxton,Precinct 23,State House,34,JUNE TURNER,REP,42
+Braxton,Precinct 23,County Commission/County Council,4,GEORGE SKIDMORE,DEM,116
+Braxton,Precinct 23,County Commission/County Council,4,KEVIN KNICELEY,REP,84
+Braxton,Precinct 24,U.S. Senate,,BOB HENRY BABER,MTN,6
+Braxton,Precinct 24,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Braxton,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,89
+Braxton,Precinct 24,U.S. Senate,,PHIL HUDOK,CST,0
+Braxton,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,147
+Braxton,Precinct 24,U.S. House,2,ALEX X. MOONEY,REP,88
+Braxton,Precinct 24,U.S. House,2,DAVY JONES,LIB,19
+Braxton,Precinct 24,U.S. House,2,ED RABEL,IND,0
+Braxton,Precinct 24,U.S. House,2,NICK CASEY,DEM,110
+Braxton,Precinct 24,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,182
+Braxton,Precinct 24,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,75
+Braxton,Precinct 24,State Senate,12,MIKE ROMANO,DEM,120
+Braxton,Precinct 24,State Senate,12,PATRICK SHAWN SMITH,LIB,21
+Braxton,Precinct 24,State House,34,BRENT BOGGS,DEM,190
+Braxton,Precinct 24,State House,34,JUNE TURNER,REP,50
+Braxton,Precinct 24,County Commission/County Council,4,GEORGE SKIDMORE,DEM,151
+Braxton,Precinct 24,County Commission/County Council,4,KEVIN KNICELEY,REP,89
+Braxton,Precinct 25,U.S. Senate,,BOB HENRY BABER,MTN,1
+Braxton,Precinct 25,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Braxton,Precinct 25,U.S. Senate,,NATALIE TENNANT,DEM,32
+Braxton,Precinct 25,U.S. Senate,,PHIL HUDOK,CST,0
+Braxton,Precinct 25,U.S. Senate,,SHELLEY MOORE CAPITO,REP,49
+Braxton,Precinct 25,U.S. House,2,ALEX X. MOONEY,REP,37
+Braxton,Precinct 25,U.S. House,2,DAVY JONES,LIB,7
+Braxton,Precinct 25,U.S. House,2,ED RABEL,IND,3
+Braxton,Precinct 25,U.S. House,2,NICK CASEY,DEM,38
+Braxton,Precinct 25,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,55
+Braxton,Precinct 25,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,34
+Braxton,Precinct 25,State Senate,12,MIKE ROMANO,DEM,40
+Braxton,Precinct 25,State Senate,12,PATRICK SHAWN SMITH,LIB,7
+Braxton,Precinct 25,State House,34,BRENT BOGGS,DEM,56
+Braxton,Precinct 25,State House,34,JUNE TURNER,REP,26
+Braxton,Precinct 25,County Commission/County Council,4,GEORGE SKIDMORE,DEM,54
+Braxton,Precinct 25,County Commission/County Council,4,KEVIN KNICELEY,REP,32
+Braxton,Precinct 26,U.S. Senate,,BOB HENRY BABER,MTN,2
+Braxton,Precinct 26,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Braxton,Precinct 26,U.S. Senate,,NATALIE TENNANT,DEM,59
+Braxton,Precinct 26,U.S. Senate,,PHIL HUDOK,CST,0
+Braxton,Precinct 26,U.S. Senate,,SHELLEY MOORE CAPITO,REP,81
+Braxton,Precinct 26,U.S. House,2,ALEX X. MOONEY,REP,44
+Braxton,Precinct 26,U.S. House,2,DAVY JONES,LIB,4
+Braxton,Precinct 26,U.S. House,2,ED RABEL,IND,4
+Braxton,Precinct 26,U.S. House,2,NICK CASEY,DEM,75
+Braxton,Precinct 26,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,112
+Braxton,Precinct 26,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,45
+Braxton,Precinct 26,State Senate,12,MIKE ROMANO,DEM,66
+Braxton,Precinct 26,State Senate,12,PATRICK SHAWN SMITH,LIB,40
+Braxton,Precinct 26,State House,34,BRENT BOGGS,DEM,120
+Braxton,Precinct 26,State House,34,JUNE TURNER,REP,22
+Braxton,Precinct 26,County Commission/County Council,4,GEORGE SKIDMORE,DEM,87
+Braxton,Precinct 26,County Commission/County Council,4,KEVIN KNICELEY,REP,46
+Braxton,Precinct 27,U.S. Senate,,BOB HENRY BABER,MTN,4
+Braxton,Precinct 27,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Braxton,Precinct 27,U.S. Senate,,NATALIE TENNANT,DEM,48
+Braxton,Precinct 27,U.S. Senate,,PHIL HUDOK,CST,0
+Braxton,Precinct 27,U.S. Senate,,SHELLEY MOORE CAPITO,REP,117
+Braxton,Precinct 27,U.S. House,2,ALEX X. MOONEY,REP,77
+Braxton,Precinct 27,U.S. House,2,DAVY JONES,LIB,3
+Braxton,Precinct 27,U.S. House,2,ED RABEL,IND,1
+Braxton,Precinct 27,U.S. House,2,NICK CASEY,DEM,61
+Braxton,Precinct 27,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,108
+Braxton,Precinct 27,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,75
+Braxton,Precinct 27,State Senate,12,MIKE ROMANO,DEM,59
+Braxton,Precinct 27,State Senate,12,PATRICK SHAWN SMITH,LIB,6
+Braxton,Precinct 27,State House,34,BRENT BOGGS,DEM,120
+Braxton,Precinct 27,State House,34,JUNE TURNER,REP,49
+Braxton,Precinct 27,County Commission/County Council,4,GEORGE SKIDMORE,DEM,68
+Braxton,Precinct 27,County Commission/County Council,4,KEVIN KNICELEY,REP,80
+Braxton,Precinct 28,U.S. Senate,,BOB HENRY BABER,MTN,1
+Braxton,Precinct 28,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Braxton,Precinct 28,U.S. Senate,,NATALIE TENNANT,DEM,66
+Braxton,Precinct 28,U.S. Senate,,PHIL HUDOK,CST,0
+Braxton,Precinct 28,U.S. Senate,,SHELLEY MOORE CAPITO,REP,100
+Braxton,Precinct 28,U.S. House,2,ALEX X. MOONEY,REP,65
+Braxton,Precinct 28,U.S. House,2,DAVY JONES,LIB,6
+Braxton,Precinct 28,U.S. House,2,ED RABEL,IND,1
+Braxton,Precinct 28,U.S. House,2,NICK CASEY,DEM,75
+Braxton,Precinct 28,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,131
+Braxton,Precinct 28,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,56
+Braxton,Precinct 28,State Senate,12,MIKE ROMANO,DEM,74
+Braxton,Precinct 28,State Senate,12,PATRICK SHAWN SMITH,LIB,12
+Braxton,Precinct 28,State House,34,BRENT BOGGS,DEM,132
+Braxton,Precinct 28,State House,34,JUNE TURNER,REP,32
+Braxton,Precinct 28,County Commission/County Council,4,GEORGE SKIDMORE,DEM,99
+Braxton,Precinct 28,County Commission/County Council,4,KEVIN KNICELEY,REP,59
+Braxton,Precinct 32,U.S. Senate,,BOB HENRY BABER,MTN,5
+Braxton,Precinct 32,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Braxton,Precinct 32,U.S. Senate,,NATALIE TENNANT,DEM,99
+Braxton,Precinct 32,U.S. Senate,,PHIL HUDOK,CST,1
+Braxton,Precinct 32,U.S. Senate,,SHELLEY MOORE CAPITO,REP,115
+Braxton,Precinct 32,U.S. House,2,ALEX X. MOONEY,REP,74
+Braxton,Precinct 32,U.S. House,2,DAVY JONES,LIB,15
+Braxton,Precinct 32,U.S. House,2,ED RABEL,IND,6
+Braxton,Precinct 32,U.S. House,2,NICK CASEY,DEM,103
+Braxton,Precinct 32,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,177
+Braxton,Precinct 32,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,63
+Braxton,Precinct 32,State Senate,12,MIKE ROMANO,DEM,108
+Braxton,Precinct 32,State Senate,12,PATRICK SHAWN SMITH,LIB,28
+Braxton,Precinct 32,State House,34,BRENT BOGGS,DEM,179
+Braxton,Precinct 32,State House,34,JUNE TURNER,REP,43
+Braxton,Precinct 32,County Commission/County Council,4,GEORGE SKIDMORE,DEM,134
+Braxton,Precinct 32,County Commission/County Council,4,KEVIN KNICELEY,REP,79
+Braxton,Precinct 36,U.S. Senate,,BOB HENRY BABER,MTN,1
+Braxton,Precinct 36,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Braxton,Precinct 36,U.S. Senate,,NATALIE TENNANT,DEM,81
+Braxton,Precinct 36,U.S. Senate,,PHIL HUDOK,CST,1
+Braxton,Precinct 36,U.S. Senate,,SHELLEY MOORE CAPITO,REP,81
+Braxton,Precinct 36,U.S. House,2,ALEX X. MOONEY,REP,47
+Braxton,Precinct 36,U.S. House,2,DAVY JONES,LIB,2
+Braxton,Precinct 36,U.S. House,2,ED RABEL,IND,2
+Braxton,Precinct 36,U.S. House,2,NICK CASEY,DEM,88
+Braxton,Precinct 36,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,107
+Braxton,Precinct 36,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,32
+Braxton,Precinct 36,State Senate,12,MIKE ROMANO,DEM,99
+Braxton,Precinct 36,State Senate,12,PATRICK SHAWN SMITH,LIB,13
+Braxton,Precinct 36,State House,34,BRENT BOGGS,DEM,128
+Braxton,Precinct 36,State House,34,JUNE TURNER,REP,31
+Braxton,Precinct 36,County Commission/County Council,4,GEORGE SKIDMORE,DEM,88
+Braxton,Precinct 36,County Commission/County Council,4,KEVIN KNICELEY,REP,61
+Braxton,Precinct 37,U.S. Senate,,BOB HENRY BABER,MTN,2
+Braxton,Precinct 37,U.S. Senate,,JOHN S. BUCKLEY,LIB,0
+Braxton,Precinct 37,U.S. Senate,,NATALIE TENNANT,DEM,20
+Braxton,Precinct 37,U.S. Senate,,PHIL HUDOK,CST,0
+Braxton,Precinct 37,U.S. Senate,,SHELLEY MOORE CAPITO,REP,34
+Braxton,Precinct 37,U.S. House,2,ALEX X. MOONEY,REP,15
+Braxton,Precinct 37,U.S. House,2,DAVY JONES,LIB,4
+Braxton,Precinct 37,U.S. House,2,ED RABEL,IND,1
+Braxton,Precinct 37,U.S. House,2,NICK CASEY,DEM,23
+Braxton,Precinct 37,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,40
+Braxton,Precinct 37,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,8
+Braxton,Precinct 37,State Senate,12,MIKE ROMANO,DEM,39
+Braxton,Precinct 37,State Senate,12,PATRICK SHAWN SMITH,LIB,5
+Braxton,Precinct 37,State House,34,BRENT BOGGS,DEM,39
+Braxton,Precinct 37,State House,34,JUNE TURNER,REP,17
+Braxton,Precinct 37,County Commission/County Council,4,GEORGE SKIDMORE,DEM,41
+Braxton,Precinct 37,County Commission/County Council,4,KEVIN KNICELEY,REP,16
+Braxton,Precinct 38,U.S. Senate,,BOB HENRY BABER,MTN,0
+Braxton,Precinct 38,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Braxton,Precinct 38,U.S. Senate,,NATALIE TENNANT,DEM,80
+Braxton,Precinct 38,U.S. Senate,,PHIL HUDOK,CST,2
+Braxton,Precinct 38,U.S. Senate,,SHELLEY MOORE CAPITO,REP,119
+Braxton,Precinct 38,U.S. House,2,ALEX X. MOONEY,REP,73
+Braxton,Precinct 38,U.S. House,2,DAVY JONES,LIB,4
+Braxton,Precinct 38,U.S. House,2,ED RABEL,IND,3
+Braxton,Precinct 38,U.S. House,2,NICK CASEY,DEM,101
+Braxton,Precinct 38,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,128
+Braxton,Precinct 38,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,74
+Braxton,Precinct 38,State Senate,12,MIKE ROMANO,DEM,85
+Braxton,Precinct 38,State Senate,12,PATRICK SHAWN SMITH,LIB,18
+Braxton,Precinct 38,State House,34,BRENT BOGGS,DEM,140
+Braxton,Precinct 38,State House,34,JUNE TURNER,REP,59
+Braxton,Precinct 38,County Commission/County Council,4,GEORGE SKIDMORE,DEM,93
+Braxton,Precinct 38,County Commission/County Council,4,KEVIN KNICELEY,REP,100
+Braxton,Precinct 43,U.S. Senate,,BOB HENRY BABER,MTN,1
+Braxton,Precinct 43,U.S. Senate,,JOHN S. BUCKLEY,LIB,1
+Braxton,Precinct 43,U.S. Senate,,NATALIE TENNANT,DEM,45
+Braxton,Precinct 43,U.S. Senate,,PHIL HUDOK,CST,0
+Braxton,Precinct 43,U.S. Senate,,SHELLEY MOORE CAPITO,REP,65
+Braxton,Precinct 43,U.S. House,2,ALEX X. MOONEY,REP,39
+Braxton,Precinct 43,U.S. House,2,DAVY JONES,LIB,1
+Braxton,Precinct 43,U.S. House,2,ED RABEL,IND,3
+Braxton,Precinct 43,U.S. House,2,NICK CASEY,DEM,46
+Braxton,Precinct 43,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,59
+Braxton,Precinct 43,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,36
+Braxton,Precinct 43,State Senate,12,MIKE ROMANO,DEM,47
+Braxton,Precinct 43,State Senate,12,PATRICK SHAWN SMITH,LIB,6
+Braxton,Precinct 43,State House,34,BRENT BOGGS,DEM,72
+Braxton,Precinct 43,State House,34,JUNE TURNER,REP,34
+Braxton,Precinct 43,County Commission/County Council,4,GEORGE SKIDMORE,DEM,47
+Braxton,Precinct 43,County Commission/County Council,4,KEVIN KNICELEY,REP,47
+Braxton,Precinct 45,U.S. Senate,,BOB HENRY BABER,MTN,3
+Braxton,Precinct 45,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Braxton,Precinct 45,U.S. Senate,,NATALIE TENNANT,DEM,52
+Braxton,Precinct 45,U.S. Senate,,PHIL HUDOK,CST,2
+Braxton,Precinct 45,U.S. Senate,,SHELLEY MOORE CAPITO,REP,82
+Braxton,Precinct 45,U.S. House,2,ALEX X. MOONEY,REP,50
+Braxton,Precinct 45,U.S. House,2,DAVY JONES,LIB,8
+Braxton,Precinct 45,U.S. House,2,ED RABEL,IND,4
+Braxton,Precinct 45,U.S. House,2,NICK CASEY,DEM,64
+Braxton,Precinct 45,FOR MAGISTRATE - UNEXPIRED TERM,4,DAVID ROBERT SINGLETON,DEM,92
+Braxton,Precinct 45,State Senate,12,"MICHAEL L. ""MIKE"" QUEEN",REP,46
+Braxton,Precinct 45,State Senate,12,MIKE ROMANO,DEM,66
+Braxton,Precinct 45,State Senate,12,PATRICK SHAWN SMITH,LIB,13
+Braxton,Precinct 45,State House,34,BRENT BOGGS,DEM,102
+Braxton,Precinct 45,State House,34,JUNE TURNER,REP,39
+Braxton,Precinct 45,County Commission/County Council,4,GEORGE SKIDMORE,DEM,70
+Braxton,Precinct 45,County Commission/County Council,4,KEVIN KNICELEY,REP,60

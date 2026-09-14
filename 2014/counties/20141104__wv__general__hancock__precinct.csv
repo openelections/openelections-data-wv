@@ -1,0 +1,351 @@
+county,precinct,office,district,candidate,party,votes
+Hancock,Precinct 1,U.S. Senate,,BOB HENRY BABER,MTN,4
+Hancock,Precinct 1,U.S. Senate,,JOHN S. BUCKLEY,LIB,11
+Hancock,Precinct 1,U.S. Senate,,NATALIE TENNANT,DEM,93
+Hancock,Precinct 1,U.S. Senate,,PHIL HUDOK,CST,3
+Hancock,Precinct 1,U.S. Senate,,SHELLEY MOORE CAPITO,REP,197
+Hancock,Precinct 1,U.S. House,1,DAVID B. MCKINLEY,REP,215
+Hancock,Precinct 1,U.S. House,1,GLEN B GAINER III,DEM,75
+Hancock,Precinct 1,State Senate,1,ROCKY FITZSIMMONS,DEM,139
+Hancock,Precinct 1,State Senate,1,RYAN FERNS,REP,171
+Hancock,Precinct 1,State House,1,MARK ZATEZALO,REP,119
+Hancock,Precinct 1,State House,1,PAT MCGEEHAN,REP,186
+Hancock,Precinct 1,State House,1,RANDY SWARTZMILLER,DEM,161
+Hancock,Precinct 1,State House,1,RONNIE D. JONES,DEM,82
+Hancock,Precinct 1,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,166
+Hancock,Precinct 2,U.S. Senate,,BOB HENRY BABER,MTN,1
+Hancock,Precinct 2,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Hancock,Precinct 2,U.S. Senate,,NATALIE TENNANT,DEM,77
+Hancock,Precinct 2,U.S. Senate,,PHIL HUDOK,CST,3
+Hancock,Precinct 2,U.S. Senate,,SHELLEY MOORE CAPITO,REP,148
+Hancock,Precinct 2,U.S. House,1,DAVID B. MCKINLEY,REP,153
+Hancock,Precinct 2,U.S. House,1,GLEN B GAINER III,DEM,68
+Hancock,Precinct 2,State Senate,1,ROCKY FITZSIMMONS,DEM,109
+Hancock,Precinct 2,State Senate,1,RYAN FERNS,REP,128
+Hancock,Precinct 2,State House,1,MARK ZATEZALO,REP,78
+Hancock,Precinct 2,State House,1,PAT MCGEEHAN,REP,139
+Hancock,Precinct 2,State House,1,RANDY SWARTZMILLER,DEM,140
+Hancock,Precinct 2,State House,1,RONNIE D. JONES,DEM,78
+Hancock,Precinct 2,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,159
+Hancock,Precinct 3,U.S. Senate,,BOB HENRY BABER,MTN,9
+Hancock,Precinct 3,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Hancock,Precinct 3,U.S. Senate,,NATALIE TENNANT,DEM,102
+Hancock,Precinct 3,U.S. Senate,,PHIL HUDOK,CST,4
+Hancock,Precinct 3,U.S. Senate,,SHELLEY MOORE CAPITO,REP,190
+Hancock,Precinct 3,U.S. House,1,DAVID B. MCKINLEY,REP,203
+Hancock,Precinct 3,U.S. House,1,GLEN B GAINER III,DEM,77
+Hancock,Precinct 3,State Senate,1,ROCKY FITZSIMMONS,DEM,156
+Hancock,Precinct 3,State Senate,1,RYAN FERNS,REP,157
+Hancock,Precinct 3,State House,1,MARK ZATEZALO,REP,113
+Hancock,Precinct 3,State House,1,PAT MCGEEHAN,REP,174
+Hancock,Precinct 3,State House,1,RANDY SWARTZMILLER,DEM,156
+Hancock,Precinct 3,State House,1,RONNIE D. JONES,DEM,93
+Hancock,Precinct 3,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,198
+Hancock,Precinct 5,U.S. Senate,,BOB HENRY BABER,MTN,4
+Hancock,Precinct 5,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Hancock,Precinct 5,U.S. Senate,,NATALIE TENNANT,DEM,81
+Hancock,Precinct 5,U.S. Senate,,PHIL HUDOK,CST,4
+Hancock,Precinct 5,U.S. Senate,,SHELLEY MOORE CAPITO,REP,122
+Hancock,Precinct 5,U.S. House,1,DAVID B. MCKINLEY,REP,119
+Hancock,Precinct 5,U.S. House,1,GLEN B GAINER III,DEM,74
+Hancock,Precinct 5,State Senate,1,ROCKY FITZSIMMONS,DEM,107
+Hancock,Precinct 5,State Senate,1,RYAN FERNS,REP,104
+Hancock,Precinct 5,State House,1,MARK ZATEZALO,REP,70
+Hancock,Precinct 5,State House,1,PAT MCGEEHAN,REP,124
+Hancock,Precinct 5,State House,1,RANDY SWARTZMILLER,DEM,115
+Hancock,Precinct 5,State House,1,RONNIE D. JONES,DEM,67
+Hancock,Precinct 5,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,134
+Hancock,Precinct 6,U.S. Senate,,BOB HENRY BABER,MTN,4
+Hancock,Precinct 6,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Hancock,Precinct 6,U.S. Senate,,NATALIE TENNANT,DEM,117
+Hancock,Precinct 6,U.S. Senate,,PHIL HUDOK,CST,5
+Hancock,Precinct 6,U.S. Senate,,SHELLEY MOORE CAPITO,REP,256
+Hancock,Precinct 6,U.S. House,1,DAVID B. MCKINLEY,REP,284
+Hancock,Precinct 6,U.S. House,1,GLEN B GAINER III,DEM,94
+Hancock,Precinct 6,State Senate,1,ROCKY FITZSIMMONS,DEM,147
+Hancock,Precinct 6,State Senate,1,RYAN FERNS,REP,237
+Hancock,Precinct 6,State House,1,MARK ZATEZALO,REP,179
+Hancock,Precinct 6,State House,1,PAT MCGEEHAN,REP,226
+Hancock,Precinct 6,State House,1,RANDY SWARTZMILLER,DEM,192
+Hancock,Precinct 6,State House,1,RONNIE D. JONES,DEM,91
+Hancock,Precinct 6,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,228
+Hancock,Precinct 7,U.S. Senate,,BOB HENRY BABER,MTN,4
+Hancock,Precinct 7,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Hancock,Precinct 7,U.S. Senate,,NATALIE TENNANT,DEM,51
+Hancock,Precinct 7,U.S. Senate,,PHIL HUDOK,CST,1
+Hancock,Precinct 7,U.S. Senate,,SHELLEY MOORE CAPITO,REP,100
+Hancock,Precinct 7,U.S. House,1,DAVID B. MCKINLEY,REP,111
+Hancock,Precinct 7,U.S. House,1,GLEN B GAINER III,DEM,37
+Hancock,Precinct 7,State Senate,1,ROCKY FITZSIMMONS,DEM,69
+Hancock,Precinct 7,State Senate,1,RYAN FERNS,REP,90
+Hancock,Precinct 7,State House,1,MARK ZATEZALO,REP,68
+Hancock,Precinct 7,State House,1,PAT MCGEEHAN,REP,79
+Hancock,Precinct 7,State House,1,RANDY SWARTZMILLER,DEM,80
+Hancock,Precinct 7,State House,1,RONNIE D. JONES,DEM,59
+Hancock,Precinct 7,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,101
+Hancock,Precinct 8,U.S. Senate,,BOB HENRY BABER,MTN,8
+Hancock,Precinct 8,U.S. Senate,,JOHN S. BUCKLEY,LIB,9
+Hancock,Precinct 8,U.S. Senate,,NATALIE TENNANT,DEM,94
+Hancock,Precinct 8,U.S. Senate,,PHIL HUDOK,CST,10
+Hancock,Precinct 8,U.S. Senate,,SHELLEY MOORE CAPITO,REP,324
+Hancock,Precinct 8,U.S. House,1,DAVID B. MCKINLEY,REP,322
+Hancock,Precinct 8,U.S. House,1,GLEN B GAINER III,DEM,84
+Hancock,Precinct 8,State Senate,1,ROCKY FITZSIMMONS,DEM,160
+Hancock,Precinct 8,State Senate,1,RYAN FERNS,REP,277
+Hancock,Precinct 8,State House,1,MARK ZATEZALO,REP,211
+Hancock,Precinct 8,State House,1,PAT MCGEEHAN,REP,258
+Hancock,Precinct 8,State House,1,RANDY SWARTZMILLER,DEM,194
+Hancock,Precinct 8,State House,1,RONNIE D. JONES,DEM,116
+Hancock,Precinct 8,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,214
+Hancock,Precinct 9,U.S. Senate,,BOB HENRY BABER,MTN,7
+Hancock,Precinct 9,U.S. Senate,,JOHN S. BUCKLEY,LIB,9
+Hancock,Precinct 9,U.S. Senate,,NATALIE TENNANT,DEM,89
+Hancock,Precinct 9,U.S. Senate,,PHIL HUDOK,CST,6
+Hancock,Precinct 9,U.S. Senate,,SHELLEY MOORE CAPITO,REP,253
+Hancock,Precinct 9,U.S. House,1,DAVID B. MCKINLEY,REP,263
+Hancock,Precinct 9,U.S. House,1,GLEN B GAINER III,DEM,77
+Hancock,Precinct 9,State Senate,1,ROCKY FITZSIMMONS,DEM,140
+Hancock,Precinct 9,State Senate,1,RYAN FERNS,REP,223
+Hancock,Precinct 9,State House,1,MARK ZATEZALO,REP,153
+Hancock,Precinct 9,State House,1,PAT MCGEEHAN,REP,209
+Hancock,Precinct 9,State House,1,RANDY SWARTZMILLER,DEM,189
+Hancock,Precinct 9,State House,1,RONNIE D. JONES,DEM,101
+Hancock,Precinct 9,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,225
+Hancock,Precinct 10,U.S. Senate,,BOB HENRY BABER,MTN,7
+Hancock,Precinct 10,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Hancock,Precinct 10,U.S. Senate,,NATALIE TENNANT,DEM,86
+Hancock,Precinct 10,U.S. Senate,,PHIL HUDOK,CST,13
+Hancock,Precinct 10,U.S. Senate,,SHELLEY MOORE CAPITO,REP,159
+Hancock,Precinct 10,U.S. House,1,DAVID B. MCKINLEY,REP,180
+Hancock,Precinct 10,U.S. House,1,GLEN B GAINER III,DEM,70
+Hancock,Precinct 10,State Senate,1,ROCKY FITZSIMMONS,DEM,120
+Hancock,Precinct 10,State Senate,1,RYAN FERNS,REP,142
+Hancock,Precinct 10,State House,1,MARK ZATEZALO,REP,111
+Hancock,Precinct 10,State House,1,PAT MCGEEHAN,REP,121
+Hancock,Precinct 10,State House,1,RANDY SWARTZMILLER,DEM,143
+Hancock,Precinct 10,State House,1,RONNIE D. JONES,DEM,87
+Hancock,Precinct 10,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,149
+Hancock,Precinct 11,U.S. Senate,,BOB HENRY BABER,MTN,6
+Hancock,Precinct 11,U.S. Senate,,JOHN S. BUCKLEY,LIB,12
+Hancock,Precinct 11,U.S. Senate,,NATALIE TENNANT,DEM,84
+Hancock,Precinct 11,U.S. Senate,,PHIL HUDOK,CST,4
+Hancock,Precinct 11,U.S. Senate,,SHELLEY MOORE CAPITO,REP,203
+Hancock,Precinct 11,U.S. House,1,DAVID B. MCKINLEY,REP,237
+Hancock,Precinct 11,U.S. House,1,GLEN B GAINER III,DEM,64
+Hancock,Precinct 11,State Senate,1,ROCKY FITZSIMMONS,DEM,117
+Hancock,Precinct 11,State Senate,1,RYAN FERNS,REP,194
+Hancock,Precinct 11,State House,1,MARK ZATEZALO,REP,185
+Hancock,Precinct 11,State House,1,PAT MCGEEHAN,REP,176
+Hancock,Precinct 11,State House,1,RANDY SWARTZMILLER,DEM,134
+Hancock,Precinct 11,State House,1,RONNIE D. JONES,DEM,75
+Hancock,Precinct 11,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,170
+Hancock,Precinct 12,U.S. Senate,,BOB HENRY BABER,MTN,6
+Hancock,Precinct 12,U.S. Senate,,JOHN S. BUCKLEY,LIB,15
+Hancock,Precinct 12,U.S. Senate,,NATALIE TENNANT,DEM,122
+Hancock,Precinct 12,U.S. Senate,,PHIL HUDOK,CST,6
+Hancock,Precinct 12,U.S. Senate,,SHELLEY MOORE CAPITO,REP,282
+Hancock,Precinct 12,U.S. House,1,DAVID B. MCKINLEY,REP,326
+Hancock,Precinct 12,U.S. House,1,GLEN B GAINER III,DEM,88
+Hancock,Precinct 12,State Senate,1,ROCKY FITZSIMMONS,DEM,163
+Hancock,Precinct 12,State Senate,1,RYAN FERNS,REP,262
+Hancock,Precinct 12,State House,1,MARK ZATEZALO,REP,273
+Hancock,Precinct 12,State House,1,PAT MCGEEHAN,REP,227
+Hancock,Precinct 12,State House,1,RANDY SWARTZMILLER,DEM,175
+Hancock,Precinct 12,State House,1,RONNIE D. JONES,DEM,114
+Hancock,Precinct 12,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,263
+Hancock,Precinct 13,U.S. Senate,,BOB HENRY BABER,MTN,4
+Hancock,Precinct 13,U.S. Senate,,JOHN S. BUCKLEY,LIB,7
+Hancock,Precinct 13,U.S. Senate,,NATALIE TENNANT,DEM,76
+Hancock,Precinct 13,U.S. Senate,,PHIL HUDOK,CST,2
+Hancock,Precinct 13,U.S. Senate,,SHELLEY MOORE CAPITO,REP,179
+Hancock,Precinct 13,U.S. House,1,DAVID B. MCKINLEY,REP,188
+Hancock,Precinct 13,U.S. House,1,GLEN B GAINER III,DEM,68
+Hancock,Precinct 13,State Senate,1,ROCKY FITZSIMMONS,DEM,99
+Hancock,Precinct 13,State Senate,1,RYAN FERNS,REP,167
+Hancock,Precinct 13,State House,1,MARK ZATEZALO,REP,173
+Hancock,Precinct 13,State House,1,PAT MCGEEHAN,REP,136
+Hancock,Precinct 13,State House,1,RANDY SWARTZMILLER,DEM,108
+Hancock,Precinct 13,State House,1,RONNIE D. JONES,DEM,72
+Hancock,Precinct 13,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,160
+Hancock,Precinct 14,U.S. Senate,,BOB HENRY BABER,MTN,2
+Hancock,Precinct 14,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Hancock,Precinct 14,U.S. Senate,,NATALIE TENNANT,DEM,75
+Hancock,Precinct 14,U.S. Senate,,PHIL HUDOK,CST,3
+Hancock,Precinct 14,U.S. Senate,,SHELLEY MOORE CAPITO,REP,126
+Hancock,Precinct 14,U.S. House,1,DAVID B. MCKINLEY,REP,138
+Hancock,Precinct 14,U.S. House,1,GLEN B GAINER III,DEM,55
+Hancock,Precinct 14,State Senate,1,ROCKY FITZSIMMONS,DEM,95
+Hancock,Precinct 14,State Senate,1,RYAN FERNS,REP,106
+Hancock,Precinct 14,State House,1,MARK ZATEZALO,REP,127
+Hancock,Precinct 14,State House,1,PAT MCGEEHAN,REP,94
+Hancock,Precinct 14,State House,1,RANDY SWARTZMILLER,DEM,89
+Hancock,Precinct 14,State House,1,RONNIE D. JONES,DEM,73
+Hancock,Precinct 14,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,129
+Hancock,Precinct 16,U.S. Senate,,BOB HENRY BABER,MTN,1
+Hancock,Precinct 16,U.S. Senate,,JOHN S. BUCKLEY,LIB,12
+Hancock,Precinct 16,U.S. Senate,,NATALIE TENNANT,DEM,93
+Hancock,Precinct 16,U.S. Senate,,PHIL HUDOK,CST,4
+Hancock,Precinct 16,U.S. Senate,,SHELLEY MOORE CAPITO,REP,86
+Hancock,Precinct 16,U.S. House,1,DAVID B. MCKINLEY,REP,92
+Hancock,Precinct 16,U.S. House,1,GLEN B GAINER III,DEM,86
+Hancock,Precinct 16,State Senate,1,ROCKY FITZSIMMONS,DEM,100
+Hancock,Precinct 16,State Senate,1,RYAN FERNS,REP,90
+Hancock,Precinct 16,State House,1,MARK ZATEZALO,REP,91
+Hancock,Precinct 16,State House,1,PAT MCGEEHAN,REP,69
+Hancock,Precinct 16,State House,1,RANDY SWARTZMILLER,DEM,99
+Hancock,Precinct 16,State House,1,RONNIE D. JONES,DEM,90
+Hancock,Precinct 16,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,133
+Hancock,Precinct 17,U.S. Senate,,BOB HENRY BABER,MTN,1
+Hancock,Precinct 17,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Hancock,Precinct 17,U.S. Senate,,NATALIE TENNANT,DEM,76
+Hancock,Precinct 17,U.S. Senate,,PHIL HUDOK,CST,0
+Hancock,Precinct 17,U.S. Senate,,SHELLEY MOORE CAPITO,REP,180
+Hancock,Precinct 17,U.S. House,1,DAVID B. MCKINLEY,REP,183
+Hancock,Precinct 17,U.S. House,1,GLEN B GAINER III,DEM,68
+Hancock,Precinct 17,State Senate,1,ROCKY FITZSIMMONS,DEM,91
+Hancock,Precinct 17,State Senate,1,RYAN FERNS,REP,171
+Hancock,Precinct 17,State House,1,MARK ZATEZALO,REP,185
+Hancock,Precinct 17,State House,1,PAT MCGEEHAN,REP,157
+Hancock,Precinct 17,State House,1,RANDY SWARTZMILLER,DEM,82
+Hancock,Precinct 17,State House,1,RONNIE D. JONES,DEM,63
+Hancock,Precinct 17,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,120
+Hancock,Precinct 18,U.S. Senate,,BOB HENRY BABER,MTN,0
+Hancock,Precinct 18,U.S. Senate,,JOHN S. BUCKLEY,LIB,3
+Hancock,Precinct 18,U.S. Senate,,NATALIE TENNANT,DEM,88
+Hancock,Precinct 18,U.S. Senate,,PHIL HUDOK,CST,2
+Hancock,Precinct 18,U.S. Senate,,SHELLEY MOORE CAPITO,REP,165
+Hancock,Precinct 18,U.S. House,1,DAVID B. MCKINLEY,REP,183
+Hancock,Precinct 18,U.S. House,1,GLEN B GAINER III,DEM,73
+Hancock,Precinct 18,State Senate,1,ROCKY FITZSIMMONS,DEM,122
+Hancock,Precinct 18,State Senate,1,RYAN FERNS,REP,136
+Hancock,Precinct 18,State House,1,MARK ZATEZALO,REP,169
+Hancock,Precinct 18,State House,1,PAT MCGEEHAN,REP,124
+Hancock,Precinct 18,State House,1,RANDY SWARTZMILLER,DEM,110
+Hancock,Precinct 18,State House,1,RONNIE D. JONES,DEM,70
+Hancock,Precinct 18,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,152
+Hancock,Precinct 19,U.S. Senate,,BOB HENRY BABER,MTN,2
+Hancock,Precinct 19,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Hancock,Precinct 19,U.S. Senate,,NATALIE TENNANT,DEM,107
+Hancock,Precinct 19,U.S. Senate,,PHIL HUDOK,CST,6
+Hancock,Precinct 19,U.S. Senate,,SHELLEY MOORE CAPITO,REP,136
+Hancock,Precinct 19,U.S. House,1,DAVID B. MCKINLEY,REP,166
+Hancock,Precinct 19,U.S. House,1,GLEN B GAINER III,DEM,71
+Hancock,Precinct 19,State Senate,1,ROCKY FITZSIMMONS,DEM,126
+Hancock,Precinct 19,State Senate,1,RYAN FERNS,REP,123
+Hancock,Precinct 19,State House,1,MARK ZATEZALO,REP,145
+Hancock,Precinct 19,State House,1,PAT MCGEEHAN,REP,122
+Hancock,Precinct 19,State House,1,RANDY SWARTZMILLER,DEM,100
+Hancock,Precinct 19,State House,1,RONNIE D. JONES,DEM,78
+Hancock,Precinct 19,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,164
+Hancock,Precinct 20,U.S. Senate,,BOB HENRY BABER,MTN,6
+Hancock,Precinct 20,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Hancock,Precinct 20,U.S. Senate,,NATALIE TENNANT,DEM,188
+Hancock,Precinct 20,U.S. Senate,,PHIL HUDOK,CST,5
+Hancock,Precinct 20,U.S. Senate,,SHELLEY MOORE CAPITO,REP,221
+Hancock,Precinct 20,U.S. House,1,DAVID B. MCKINLEY,REP,264
+Hancock,Precinct 20,U.S. House,1,GLEN B GAINER III,DEM,142
+Hancock,Precinct 20,State Senate,1,ROCKY FITZSIMMONS,DEM,217
+Hancock,Precinct 20,State Senate,1,RYAN FERNS,REP,201
+Hancock,Precinct 20,State House,1,MARK ZATEZALO,REP,239
+Hancock,Precinct 20,State House,1,PAT MCGEEHAN,REP,178
+Hancock,Precinct 20,State House,1,RANDY SWARTZMILLER,DEM,194
+Hancock,Precinct 20,State House,1,RONNIE D. JONES,DEM,149
+Hancock,Precinct 20,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,285
+Hancock,Precinct 21,U.S. Senate,,BOB HENRY BABER,MTN,4
+Hancock,Precinct 21,U.S. Senate,,JOHN S. BUCKLEY,LIB,5
+Hancock,Precinct 21,U.S. Senate,,NATALIE TENNANT,DEM,105
+Hancock,Precinct 21,U.S. Senate,,PHIL HUDOK,CST,5
+Hancock,Precinct 21,U.S. Senate,,SHELLEY MOORE CAPITO,REP,186
+Hancock,Precinct 21,U.S. House,1,DAVID B. MCKINLEY,REP,212
+Hancock,Precinct 21,U.S. House,1,GLEN B GAINER III,DEM,80
+Hancock,Precinct 21,State Senate,1,ROCKY FITZSIMMONS,DEM,143
+Hancock,Precinct 21,State Senate,1,RYAN FERNS,REP,151
+Hancock,Precinct 21,State House,1,MARK ZATEZALO,REP,185
+Hancock,Precinct 21,State House,1,PAT MCGEEHAN,REP,121
+Hancock,Precinct 21,State House,1,RANDY SWARTZMILLER,DEM,130
+Hancock,Precinct 21,State House,1,RONNIE D. JONES,DEM,96
+Hancock,Precinct 21,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,191
+Hancock,Precinct 22,U.S. Senate,,BOB HENRY BABER,MTN,4
+Hancock,Precinct 22,U.S. Senate,,JOHN S. BUCKLEY,LIB,6
+Hancock,Precinct 22,U.S. Senate,,NATALIE TENNANT,DEM,129
+Hancock,Precinct 22,U.S. Senate,,PHIL HUDOK,CST,2
+Hancock,Precinct 22,U.S. Senate,,SHELLEY MOORE CAPITO,REP,169
+Hancock,Precinct 22,U.S. House,1,DAVID B. MCKINLEY,REP,187
+Hancock,Precinct 22,U.S. House,1,GLEN B GAINER III,DEM,107
+Hancock,Precinct 22,State Senate,1,ROCKY FITZSIMMONS,DEM,151
+Hancock,Precinct 22,State Senate,1,RYAN FERNS,REP,155
+Hancock,Precinct 22,State House,1,MARK ZATEZALO,REP,175
+Hancock,Precinct 22,State House,1,PAT MCGEEHAN,REP,122
+Hancock,Precinct 22,State House,1,RANDY SWARTZMILLER,DEM,147
+Hancock,Precinct 22,State House,1,RONNIE D. JONES,DEM,107
+Hancock,Precinct 22,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,210
+Hancock,Precinct 23,U.S. Senate,,BOB HENRY BABER,MTN,4
+Hancock,Precinct 23,U.S. Senate,,JOHN S. BUCKLEY,LIB,14
+Hancock,Precinct 23,U.S. Senate,,NATALIE TENNANT,DEM,141
+Hancock,Precinct 23,U.S. Senate,,PHIL HUDOK,CST,9
+Hancock,Precinct 23,U.S. Senate,,SHELLEY MOORE CAPITO,REP,214
+Hancock,Precinct 23,U.S. House,1,DAVID B. MCKINLEY,REP,238
+Hancock,Precinct 23,U.S. House,1,GLEN B GAINER III,DEM,121
+Hancock,Precinct 23,State Senate,1,ROCKY FITZSIMMONS,DEM,180
+Hancock,Precinct 23,State Senate,1,RYAN FERNS,REP,199
+Hancock,Precinct 23,State House,1,MARK ZATEZALO,REP,248
+Hancock,Precinct 23,State House,1,PAT MCGEEHAN,REP,161
+Hancock,Precinct 23,State House,1,RANDY SWARTZMILLER,DEM,152
+Hancock,Precinct 23,State House,1,RONNIE D. JONES,DEM,112
+Hancock,Precinct 23,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,242
+Hancock,Precinct 24,U.S. Senate,,BOB HENRY BABER,MTN,5
+Hancock,Precinct 24,U.S. Senate,,JOHN S. BUCKLEY,LIB,4
+Hancock,Precinct 24,U.S. Senate,,NATALIE TENNANT,DEM,67
+Hancock,Precinct 24,U.S. Senate,,PHIL HUDOK,CST,1
+Hancock,Precinct 24,U.S. Senate,,SHELLEY MOORE CAPITO,REP,129
+Hancock,Precinct 24,U.S. House,1,DAVID B. MCKINLEY,REP,148
+Hancock,Precinct 24,U.S. House,1,GLEN B GAINER III,DEM,45
+Hancock,Precinct 24,State Senate,1,ROCKY FITZSIMMONS,DEM,89
+Hancock,Precinct 24,State Senate,1,RYAN FERNS,REP,115
+Hancock,Precinct 24,State House,1,MARK ZATEZALO,REP,136
+Hancock,Precinct 24,State House,1,PAT MCGEEHAN,REP,99
+Hancock,Precinct 24,State House,1,RANDY SWARTZMILLER,DEM,71
+Hancock,Precinct 24,State House,1,RONNIE D. JONES,DEM,61
+Hancock,Precinct 24,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,118
+Hancock,Precinct 25,U.S. Senate,,BOB HENRY BABER,MTN,1
+Hancock,Precinct 25,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Hancock,Precinct 25,U.S. Senate,,NATALIE TENNANT,DEM,111
+Hancock,Precinct 25,U.S. Senate,,PHIL HUDOK,CST,1
+Hancock,Precinct 25,U.S. Senate,,SHELLEY MOORE CAPITO,REP,206
+Hancock,Precinct 25,U.S. House,1,DAVID B. MCKINLEY,REP,214
+Hancock,Precinct 25,U.S. House,1,GLEN B GAINER III,DEM,104
+Hancock,Precinct 25,State Senate,1,ROCKY FITZSIMMONS,DEM,149
+Hancock,Precinct 25,State Senate,1,RYAN FERNS,REP,176
+Hancock,Precinct 25,State House,1,MARK ZATEZALO,REP,219
+Hancock,Precinct 25,State House,1,PAT MCGEEHAN,REP,153
+Hancock,Precinct 25,State House,1,RANDY SWARTZMILLER,DEM,123
+Hancock,Precinct 25,State House,1,RONNIE D. JONES,DEM,91
+Hancock,Precinct 25,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,186
+Hancock,Precinct 27,U.S. Senate,,BOB HENRY BABER,MTN,3
+Hancock,Precinct 27,U.S. Senate,,JOHN S. BUCKLEY,LIB,12
+Hancock,Precinct 27,U.S. Senate,,NATALIE TENNANT,DEM,111
+Hancock,Precinct 27,U.S. Senate,,PHIL HUDOK,CST,5
+Hancock,Precinct 27,U.S. Senate,,SHELLEY MOORE CAPITO,REP,219
+Hancock,Precinct 27,U.S. House,1,DAVID B. MCKINLEY,REP,220
+Hancock,Precinct 27,U.S. House,1,GLEN B GAINER III,DEM,101
+Hancock,Precinct 27,State Senate,1,ROCKY FITZSIMMONS,DEM,137
+Hancock,Precinct 27,State Senate,1,RYAN FERNS,REP,207
+Hancock,Precinct 27,State House,1,MARK ZATEZALO,REP,222
+Hancock,Precinct 27,State House,1,PAT MCGEEHAN,REP,150
+Hancock,Precinct 27,State House,1,RANDY SWARTZMILLER,DEM,137
+Hancock,Precinct 27,State House,1,RONNIE D. JONES,DEM,107
+Hancock,Precinct 27,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,199
+Hancock,Precinct 28,U.S. Senate,,BOB HENRY BABER,MTN,8
+Hancock,Precinct 28,U.S. Senate,,JOHN S. BUCKLEY,LIB,8
+Hancock,Precinct 28,U.S. Senate,,NATALIE TENNANT,DEM,165
+Hancock,Precinct 28,U.S. Senate,,PHIL HUDOK,CST,3
+Hancock,Precinct 28,U.S. Senate,,SHELLEY MOORE CAPITO,REP,279
+Hancock,Precinct 28,U.S. House,1,DAVID B. MCKINLEY,REP,317
+Hancock,Precinct 28,U.S. House,1,GLEN B GAINER III,DEM,135
+Hancock,Precinct 28,State Senate,1,ROCKY FITZSIMMONS,DEM,216
+Hancock,Precinct 28,State Senate,1,RYAN FERNS,REP,244
+Hancock,Precinct 28,State House,1,MARK ZATEZALO,REP,295
+Hancock,Precinct 28,State House,1,PAT MCGEEHAN,REP,215
+Hancock,Precinct 28,State House,1,RANDY SWARTZMILLER,DEM,205
+Hancock,Precinct 28,State House,1,RONNIE D. JONES,DEM,137
+Hancock,Precinct 28,Circuit Judge - Unexpired Term,1,DAVID J. SIMS,DEM,291
